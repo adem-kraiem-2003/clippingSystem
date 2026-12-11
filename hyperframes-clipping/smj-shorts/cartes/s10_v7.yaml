@@ -1,0 +1,43 @@
+clip: s10v7
+sujet: PUB
+histoire: pub_v7
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [2539.20, 2626.72]
+queue: 1.0
+hote:
+- [2539.20, 2549.92, michael]
+retirer:
+- [2546.50, 2547.66, « so it's »]
+- [2549.92, 2604.80, passage sur Mindful Agency, le capital et les pubs télé]
+- [2610.50, 2611.52, pause]
+- [2613.18, 2617.22, « i mean digital marketing is how you get information to the world »]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 14.3, duree: 2.2}
+lignes:
+- phrase: i asked you how are you marketing this lawsuit against meta
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: you're like oh meta meta ads
+  camera: humour
+  intensite: 2
+  cadre: solo_ms
+- phrase: of course we're throwing money as fast as we can
+  cadre: solo_ms
+- phrase: systems being used against itself
+  cadre: solo_cu
+- phrase: if you're going to change the game you have to know it you have to know how to play it you know how to beat it and then you can change it
+  cadre: solo_ms
+- phrase: right now the game is digital marketing
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  texte: [cap:right now the game is, gros:digital marketing]
+- phrase: of course we're going to use meta of course we're going to use their own platforms to advertise they're the best platforms they're the most addictive they're the most shareable
+  cadre: solo_ms
+- phrase: of course we're going to use them
+  camera: aucune
+  cadre: solo_cu

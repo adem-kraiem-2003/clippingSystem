@@ -1,0 +1,828 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 17.966666666666665,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "title",
+      "start": 0.0,
+      "end": 17.966666666666665,
+      "layer": "upper",
+      "segment": {
+        "text": "Dasgas Dom Stole Grandma's Scooter And She Chased Him In GTA 6"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "context",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.05,
+      "end": 0.59,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I'm gonna take"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.59,
+      "end": 0.89,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "her on the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.89,
+      "end": 1.71,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "run."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 1.71,
+      "end": 2.29,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I'm gonna take"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 2.29,
+      "end": 2.49,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "her on the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 2.49,
+      "end": 2.91,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "run."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 4.09,
+      "end": 4.97,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Catch a n****"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 4.97,
+      "end": 5.87,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "wearing Viva."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 5.87,
+      "end": 6.43,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "We gonna knock"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 6.43,
+      "end": 6.85,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "off his"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 6.85,
+      "end": 8.096,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "hoochis."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.096,
+      "end": 8.31,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Hold on,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.31,
+      "end": 8.39,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "b****."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.39,
+      "end": 8.55,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "You gotta"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.55,
+      "end": 9.312,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "catch me."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 9.312,
+      "end": 9.49,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "You gotta"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 9.49,
+      "end": 10.368,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "catch me."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.368,
+      "end": 11.072,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Watch me."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.072,
+      "end": 11.29,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I'm in a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.29,
+      "end": 11.67,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "crib and I'm"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.67,
+      "end": 12.01,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "smoking on"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 12.01,
+      "end": 12.61,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Gracie."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 13.806666666666668,
+      "end": 14.056666666666668,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Why the f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "comedy",
+      "start": 13.806666666666668,
+      "end": 14.107,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "record_scratch",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "« why is she so fast » : effet comique",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 13.806666666666668,
+      "end": 15.756666666666668,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "« Why is she so fast? » : la chute",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 14.056666666666668,
+      "end": 14.51666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "this b**** so"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 14.51666666666667,
+      "end": 15.534666666666663,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "fast, though?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 15.534666666666663,
+      "end": 15.996666666666666,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Taking you on"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 15.996666666666666,
+      "end": 16.636666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "that run,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 16.636666666666667,
+      "end": 16.816666666666666,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "though."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 16.816666666666666,
+      "end": 17.05666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "We had to"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c30",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 17.05666666666667,
+      "end": 17.796666666666663,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "take over."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c31",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 17.796666666666663,
+      "end": 17.966666666666665,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "We"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

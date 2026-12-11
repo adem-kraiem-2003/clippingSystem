@@ -1,0 +1,430 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/gta_moment_set.json",
+  "$defs": {
+    "GtaMoment": {
+      "additionalProperties": false,
+      "properties": {
+        "moment_id": {
+          "pattern": "^gtam_\\d{4}$",
+          "title": "Moment Id",
+          "type": "string"
+        },
+        "window_id": {
+          "pattern": "^gtw_\\d{4}$",
+          "title": "Window Id",
+          "type": "string"
+        },
+        "rank": {
+          "minimum": 1,
+          "title": "Rank",
+          "type": "integer"
+        },
+        "start_time": {
+          "minimum": 0,
+          "title": "Start Time",
+          "type": "number"
+        },
+        "end_time": {
+          "minimum": 0,
+          "title": "End Time",
+          "type": "number"
+        },
+        "category": {
+          "enum": [
+            "police_chase",
+            "crash_explosion",
+            "npc_behavior",
+            "funny_situation",
+            "mission_failure",
+            "rare_event",
+            "combat_action",
+            "discovery",
+            "vehicle_stunt",
+            "dangerous_situation",
+            "environment_interaction",
+            "cinematic_moment",
+            "unusual_decision",
+            "unclassified"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 300,
+          "title": "Description",
+          "type": "string"
+        },
+        "visual_evidence": {
+          "items": {
+            "$ref": "#/$defs/VisualEvidence"
+          },
+          "title": "Visual Evidence",
+          "type": "array"
+        },
+        "signal_evidence": {
+          "items": {
+            "$ref": "#/$defs/SignalEvidence"
+          },
+          "minItems": 1,
+          "title": "Signal Evidence",
+          "type": "array"
+        },
+        "gameplay_interest_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Gameplay Interest Score",
+          "type": "number"
+        },
+        "visual_potential_score": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visual Potential Score",
+          "type": "number"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "ranking_factors": {
+          "$ref": "#/$defs/RankingFactors"
+        },
+        "narrative_context": {
+          "$ref": "#/$defs/NarrativeContext"
+        },
+        "recommended_clip_format": {
+          "anyOf": [
+            {
+              "enum": [
+                "CRAZY_GAMEPLAY",
+                "UNEXPECTED_EVENT",
+                "GTA_DISCOVERY",
+                "FUNNY_MOMENT",
+                "STORY_DRIVEN"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Recommended Clip Format"
+        },
+        "reason": {
+          "maxLength": 300,
+          "title": "Reason",
+          "type": "string"
+        },
+        "assessor": {
+          "enum": [
+            "claude_skill",
+            "ollama_vision",
+            "fake",
+            "none"
+          ],
+          "title": "Assessor",
+          "type": "string"
+        }
+      },
+      "required": [
+        "moment_id",
+        "window_id",
+        "rank",
+        "start_time",
+        "end_time",
+        "category",
+        "description",
+        "visual_evidence",
+        "signal_evidence",
+        "gameplay_interest_score",
+        "visual_potential_score",
+        "confidence",
+        "ranking_factors",
+        "narrative_context",
+        "recommended_clip_format",
+        "reason",
+        "assessor"
+      ],
+      "title": "GtaMoment",
+      "type": "object"
+    },
+    "NarrativeContext": {
+      "additionalProperties": false,
+      "properties": {
+        "setup_start": {
+          "minimum": 0,
+          "title": "Setup Start",
+          "type": "number"
+        },
+        "event_start": {
+          "minimum": 0,
+          "title": "Event Start",
+          "type": "number"
+        },
+        "peak_time": {
+          "minimum": 0,
+          "title": "Peak Time",
+          "type": "number"
+        },
+        "resolution_end": {
+          "minimum": 0,
+          "title": "Resolution End",
+          "type": "number"
+        },
+        "before": {
+          "default": "",
+          "maxLength": 200,
+          "title": "Before",
+          "type": "string"
+        },
+        "after": {
+          "default": "",
+          "maxLength": 200,
+          "title": "After",
+          "type": "string"
+        }
+      },
+      "required": [
+        "setup_start",
+        "event_start",
+        "peak_time",
+        "resolution_end"
+      ],
+      "title": "NarrativeContext",
+      "type": "object"
+    },
+    "RankingFactors": {
+      "additionalProperties": false,
+      "properties": {
+        "unexpectedness": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Unexpectedness",
+          "type": "number"
+        },
+        "visual_clarity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visual Clarity",
+          "type": "number"
+        },
+        "intensity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "narrative_completeness": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Narrative Completeness",
+          "type": "number"
+        },
+        "standalone_value": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Standalone Value",
+          "type": "number"
+        },
+        "rarity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Rarity",
+          "type": "number"
+        }
+      },
+      "required": [
+        "unexpectedness",
+        "visual_clarity",
+        "intensity",
+        "narrative_completeness",
+        "standalone_value",
+        "rarity"
+      ],
+      "title": "RankingFactors",
+      "type": "object"
+    },
+    "RejectedAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "window_id": {
+          "pattern": "^gtw_\\d{4}$",
+          "title": "Window Id",
+          "type": "string"
+        },
+        "errors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        }
+      },
+      "required": [
+        "window_id",
+        "errors"
+      ],
+      "title": "RejectedAssessment",
+      "type": "object"
+    },
+    "SignalEvidence": {
+      "additionalProperties": false,
+      "description": "Valeur mesurée (sans modèle) à l'origine d'une fenêtre, à un instant réel de la vidéo source.",
+      "properties": {
+        "signal": {
+          "enum": [
+            "local_motion",
+            "camera_motion",
+            "cut",
+            "flash",
+            "warm_flash",
+            "police_lights",
+            "audio_transient",
+            "loudness_jump"
+          ],
+          "title": "Signal",
+          "type": "string"
+        },
+        "t": {
+          "minimum": 0,
+          "title": "T",
+          "type": "number"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "z": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Z"
+        }
+      },
+      "required": [
+        "signal",
+        "t",
+        "value"
+      ],
+      "title": "SignalEvidence",
+      "type": "object"
+    },
+    "VisualEvidence": {
+      "additionalProperties": false,
+      "description": "Observation sur une image réellement extraite du dossier (nom de fichier et instant exacts).",
+      "properties": {
+        "t": {
+          "minimum": 0,
+          "title": "T",
+          "type": "number"
+        },
+        "frame": {
+          "pattern": "^frame_\\d{2}\\.jpg$",
+          "title": "Frame",
+          "type": "string"
+        },
+        "observation": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Observation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "t",
+        "frame",
+        "observation"
+      ],
+      "title": "VisualEvidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source_fingerprint": {
+      "title": "Source Fingerprint",
+      "type": "string"
+    },
+    "duration_s": {
+      "exclusiveMinimum": 0,
+      "title": "Duration S",
+      "type": "number"
+    },
+    "rules_version": {
+      "title": "Rules Version",
+      "type": "string"
+    },
+    "assessor": {
+      "enum": [
+        "claude_skill",
+        "ollama_vision",
+        "fake",
+        "none"
+      ],
+      "title": "Assessor",
+      "type": "string"
+    },
+    "windows_detected": {
+      "minimum": 0,
+      "title": "Windows Detected",
+      "type": "integer"
+    },
+    "shortlisted": {
+      "items": {
+        "pattern": "^gtw_\\d{4}$",
+        "type": "string"
+      },
+      "title": "Shortlisted",
+      "type": "array"
+    },
+    "pending": {
+      "items": {
+        "pattern": "^gtw_\\d{4}$",
+        "type": "string"
+      },
+      "title": "Pending",
+      "type": "array"
+    },
+    "rejected": {
+      "items": {
+        "$ref": "#/$defs/RejectedAssessment"
+      },
+      "title": "Rejected",
+      "type": "array"
+    },
+    "moments": {
+      "items": {
+        "$ref": "#/$defs/GtaMoment"
+      },
+      "title": "Moments",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source_fingerprint",
+    "duration_s",
+    "rules_version",
+    "assessor",
+    "windows_detected",
+    "shortlisted",
+    "pending",
+    "rejected",
+    "moments"
+  ],
+  "title": "Sortie du module gta_moment_intelligence (gta/moments/moments.json)",
+  "type": "object"
+}

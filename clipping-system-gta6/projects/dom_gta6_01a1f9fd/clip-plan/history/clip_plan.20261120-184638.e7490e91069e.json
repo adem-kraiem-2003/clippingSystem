@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f9fd-5127-72b8-8f27-2a9387d271da.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 20.6,
+      "duration": 20.794,
+      "hook": "Grandma chases Dasgas Dom's scooter",
+      "topic": "Jason rides a pink mobility scooter while a grandma runs after him; 'why is she so fast though?'",
+      "reason": "Absurd chase that reads instantly; the most explicit lyric is cut and the clip stops before the sexual verse.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "Dasgas Dom couldn't outrun grandma on a scooter in GTA 6",
+      "caption": "Why is grandma this fast 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 20.794,
+        "first_word": "w_000001",
+        "last_word": "w_000073",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "I'm gonna take her on the run. I'm gonna take",
+        "last_words": "you on that run, though. We had to take over."
+      },
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f5bf-ebdf-7071-a9ab-7861d9729311.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 17.9,
+      "duration": 18.17,
+      "hook": "Dasgas Dom watches a fight on his phone while driving",
+      "topic": "Dom reads Lucia's text, then watches an in-game video of a fight outside the 24/7 while driving",
+      "reason": "Short and self-contained: the phone video builds up to the knockdown and Dom's reaction (« and he's on the floor »), facecam on top.",
+      "context_needed": "none",
+      "estimated_quality": 5,
+      "title": "Dasgas Dom watched a fight on his phone while driving in GTA 6",
+      "caption": "Texting and driving in GTA 6 hits different 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 18.17,
+        "first_word": "w_000001",
+        "last_word": "w_000023",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "I don't know how I get through this seen this",
+        "last_words": "that nigga in a dick And he's on the floor"
+      },
+      "evidence": null
+    }
+  ]
+}

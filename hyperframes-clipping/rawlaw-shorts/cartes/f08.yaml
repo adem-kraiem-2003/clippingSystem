@@ -1,0 +1,221 @@
+clip: f08
+sujet: THE BANK DRIVE-THROUGH ANALOGY
+source:
+- 1280.2
+- 1338.75
+ouverture:
+- 1329.4
+- 1332.9
+hote:
+- - 1303.3
+  - 1305.55
+- - 1315.6
+  - 1316.0
+retirer:
+- - 1311.05
+  - 1315.4
+  - « you'd just be, you know, brr, I mean »
+- - 1324.05
+  - 1325.2
+  - répétition
+- - 1332.9
+  - 1334.05
+  - « Yeah. And so »
+mots_cles:
+- circle
+- repetition
+- donuts
+- working
+- return
+lignes:
+- phrase: i'm never going to do nothing but circle
+  camera: punch
+  intensite: 2
+  raison: la phrase folle en premier
+  texte:
+  - cap:i'm never going to do
+  - cap:nothing but circle
+  son: statement
+  animation: l'image se fige sur « nothing », cercle au feutre rouge tracé sur John au mot circle (famille E)
+  image_ia: —
+  fige:
+    depuis: nothing
+    mot: circle
+    marque: cercle
+    duree: 1.7
+- phrase: it's like this
+  camera: aucune
+  intensite: 2
+  raison: on repart au début
+  texte:
+  - cap:it's like this
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: as long as i know i'm getting x amount of cases for x amount of dollars
+  camera: poussee
+  intensite: 2
+  raison: la règle de John, la courbe la montre
+  texte:
+  - cap:as long as i know i'm getting
+  - cap:x amount of cases
+  - cap:for x amount of dollars
+  animation: carte en verre, courbe lumineuse qui monte (famille B)
+  image_ia: —
+  y: 1020
+  carte:
+    titre: X amount of cases
+    valeurs:
+    - texte: X amount of dollars
+      mot: dollars
+- phrase: i look at it like this
+  camera: punch
+  intensite: 1
+  raison: il annonce l'image
+  texte:
+  - cap:i look at it like this
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: if i told you that every time you went into the drive-thru teller and put $100 in the bank
+  camera: aucune
+  intensite: 2
+  raison: la voiture arrive au guichet sur ses mots
+  fx:
+    type: papier
+    dessin: banque_depot
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:if i told you that every time you went
+  - cap:into the drive-thru teller
+  - cap:and put $100 in the bank
+  animation: monde papier, banque vue de dessus, la voiture arrive au guichet
+  image_ia: —
+  y: 1290
+- phrase: that the bank would take your $100 and give you $100
+  camera: aucune
+  intensite: 2
+  raison: montant à confirmer à l'écoute, jamais en grand
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: but you could only do it one time per drive-thru
+  camera: punch
+  intensite: 2
+  raison: la règle du jeu
+  texte:
+  - cap:but you could only do it
+  - gros:one time
+  - cap:per drive-thru
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: how many times would you circle that bank a day to do that
+  camera: aucune
+  intensite: 2
+  raison: la voiture tourne de plus en plus vite
+  fx:
+    type: papier
+    dessin: banque_boucle
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:how many times would you
+  - cap:circle that bank a day
+  - cap:to do that
+  animation: la voiture fait des tours, une pièce par tour
+  image_ia: —
+  y: 1290
+- phrase: it's like you'd just be doing motherfucking donuts
+  camera: aucune
+  intensite: 2
+  raison: la voiture tourne sur elle-même, traces de pneus
+  fx:
+    type: papier
+    dessin: donuts
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:it's like you'd just be doing
+  - it:motherfucking donuts
+  son: humor
+  animation: traces de pneus et voiture qui tourne
+  image_ia: —
+  y: 1290
+- phrase: as long as i'm getting that kind of return and i can quantify it
+  camera: poussee
+  intensite: 2
+  raison: il revient au sérieux
+  texte:
+  - cap:as long as i'm getting
+  - cap:that kind of return
+  - cap:and i can quantify it
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: i'm going to stay in that drive-through teller and i'm just going to stay there
+  camera: poussee
+  intensite: 1
+  raison: il insiste
+  texte:
+  - cap:i'm going to stay in that drive-through teller
+  - cap:and i'm just going to
+  - espace:stay there
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: i'm just going to put my 100 in get back to the back of the line
+  camera: aucune
+  intensite: 2
+  raison: la boucle, de nœud en nœud
+  fx:
+    type: panneau
+    noeuds:
+    - mot: put
+      label: Put my 100 in
+    - mot: back
+      label: Back of the line
+  texte:
+  - cap:i'm just going to put my 100 in
+  - cap:get back to the back of the line
+  son: transition
+  animation: panneau strié, chemin lumineux de nœud en nœud (Ref 2)
+  image_ia: —
+  y: 170
+- phrase: and i'm never going to do nothing but circle
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:and i'm never going to do
+  - it:nothing but circle
+  son: payoff
+  animation: 'la phrase d''ouverture revient : nouvelle image figée, cercle au feutre une seconde fois'
+  image_ia: —
+  fige:
+    depuis: nothing
+    mot: circle
+    marque: cercle
+    duree: 1.5
+- phrase: it's working and until it stops working i'm going to keep driving through the drive-thru
+  camera: poussee
+  intensite: 3
+  raison: la leçon
+  fx:
+    type: derriere
+    mot: WORKING
+    style: contour
+  texte:
+  - cap:it's working and until it stops working
+  - cap:i'm going to keep driving
+  - cap:through the drive-thru
+  son: end
+  animation: WORKING en contour cyan derrière la tête
+  image_ia: —
+  plein: true
+mixte: true
+titre: false
+accent: cyan
+transition: coupe
+famille:
+- E
+- B

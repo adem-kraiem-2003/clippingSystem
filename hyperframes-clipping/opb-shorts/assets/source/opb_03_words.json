@@ -1,0 +1,812 @@
+[
+{
+"text": "you",
+"start": 0.0,
+"end": 0.1
+},
+{
+"text": "can't",
+"start": 0.1,
+"end": 0.38
+},
+{
+"text": "force",
+"start": 0.38,
+"end": 0.76
+},
+{
+"text": "what",
+"start": 0.76,
+"end": 2.06
+},
+{
+"text": "people",
+"start": 2.06,
+"end": 2.48
+},
+{
+"text": "like",
+"start": 2.48,
+"end": 3.22
+},
+{
+"text": "but",
+"start": 3.22,
+"end": 3.6
+},
+{
+"text": "you",
+"start": 3.6,
+"end": 3.76
+},
+{
+"text": "can",
+"start": 3.76,
+"end": 3.9
+},
+{
+"text": "definitely",
+"start": 3.9,
+"end": 4.38
+},
+{
+"text": "pump",
+"start": 4.38,
+"end": 6.26
+},
+{
+"text": "it",
+"start": 6.26,
+"end": 6.42
+},
+{
+"text": "up",
+"start": 6.42,
+"end": 6.6
+},
+{
+"text": "you",
+"start": 6.6,
+"end": 6.94
+},
+{
+"text": "can",
+"start": 6.94,
+"end": 7.2
+},
+{
+"text": "i",
+"start": 7.2,
+"end": 7.62
+},
+{
+"text": "heard",
+"start": 7.62,
+"end": 8.04
+},
+{
+"text": "you're",
+"start": 8.04,
+"end": 8.72
+},
+{
+"text": "able",
+"start": 8.72,
+"end": 8.82
+},
+{
+"text": "to",
+"start": 8.82,
+"end": 8.94
+},
+{
+"text": "fake",
+"start": 8.94,
+"end": 9.16
+},
+{
+"text": "streams",
+"start": 9.16,
+"end": 9.68
+},
+{
+"text": "for",
+"start": 9.68,
+"end": 10.54
+},
+{
+"text": "sure",
+"start": 10.54,
+"end": 10.82
+},
+{
+"text": "you",
+"start": 10.82,
+"end": 11.2
+},
+{
+"text": "can",
+"start": 11.2,
+"end": 11.4
+},
+{
+"text": "i",
+"start": 11.4,
+"end": 11.96
+},
+{
+"text": "mean",
+"start": 11.96,
+"end": 12.22
+},
+{
+"text": "you",
+"start": 12.22,
+"end": 12.54
+},
+{
+"text": "know",
+"start": 12.54,
+"end": 12.78
+},
+{
+"text": "men",
+"start": 12.78,
+"end": 13.4
+},
+{
+"text": "lie",
+"start": 13.4,
+"end": 13.56
+},
+{
+"text": "women",
+"start": 13.56,
+"end": 13.82
+},
+{
+"text": "lie",
+"start": 13.82,
+"end": 14.04
+},
+{
+"text": "numbers",
+"start": 14.04,
+"end": 14.38
+},
+{
+"text": "lie",
+"start": 14.38,
+"end": 14.72
+},
+{
+"text": "like",
+"start": 14.72,
+"end": 15.2
+},
+{
+"text": "in",
+"start": 15.86,
+"end": 16.38
+},
+{
+"text": "today's",
+"start": 16.38,
+"end": 16.9
+},
+{
+"text": "eight",
+"start": 16.9,
+"end": 17.16
+},
+{
+"text": "i",
+"start": 17.16,
+"end": 17.34
+},
+{
+"text": "mean",
+"start": 17.34,
+"end": 17.48
+},
+{
+"text": "we've",
+"start": 17.48,
+"end": 17.7
+},
+{
+"text": "all",
+"start": 17.7,
+"end": 17.88
+},
+{
+"text": "have",
+"start": 17.88,
+"end": 18.58
+},
+{
+"text": "you",
+"start": 18.58,
+"end": 18.7
+},
+{
+"text": "seen",
+"start": 18.7,
+"end": 19.04
+},
+{
+"text": "the",
+"start": 19.04,
+"end": 19.3
+},
+{
+"text": "the",
+"start": 19.3,
+"end": 19.48
+},
+{
+"text": "bot",
+"start": 19.48,
+"end": 19.76
+},
+{
+"text": "farms",
+"start": 19.76,
+"end": 20.5
+},
+{
+"text": "with",
+"start": 20.5,
+"end": 20.82
+},
+{
+"text": "the",
+"start": 20.82,
+"end": 20.94
+},
+{
+"text": "phones",
+"start": 20.94,
+"end": 21.28
+},
+{
+"text": "like",
+"start": 21.28,
+"end": 21.52
+},
+{
+"text": "you",
+"start": 21.52,
+"end": 21.7
+},
+{
+"text": "have",
+"start": 21.7,
+"end": 21.86
+},
+{
+"text": "bot",
+"start": 21.86,
+"end": 22.08
+},
+{
+"text": "farms",
+"start": 22.08,
+"end": 22.44
+},
+{
+"text": "somebody",
+"start": 22.44,
+"end": 22.92
+},
+{
+"text": "can",
+"start": 22.92,
+"end": 23.12
+},
+{
+"text": "pay",
+"start": 23.12,
+"end": 23.3
+},
+{
+"text": "to",
+"start": 23.3,
+"end": 23.42
+},
+{
+"text": "have",
+"start": 23.42,
+"end": 23.54
+},
+{
+"text": "bot",
+"start": 23.54,
+"end": 23.68
+},
+{
+"text": "farms",
+"start": 23.68,
+"end": 23.92
+},
+{
+"text": "yeah",
+"start": 23.92,
+"end": 24.2
+},
+{
+"text": "i",
+"start": 24.2,
+"end": 24.46
+},
+{
+"text": "think",
+"start": 24.46,
+"end": 24.6
+},
+{
+"text": "you",
+"start": 24.6,
+"end": 24.72
+},
+{
+"text": "can",
+"start": 24.72,
+"end": 24.86
+},
+{
+"text": "pay",
+"start": 24.86,
+"end": 24.98
+},
+{
+"text": "to",
+"start": 24.98,
+"end": 25.12
+},
+{
+"text": "do",
+"start": 25.12,
+"end": 25.24
+},
+{
+"text": "anything",
+"start": 25.24,
+"end": 25.48
+},
+{
+"text": "these",
+"start": 25.48,
+"end": 25.7
+},
+{
+"text": "days",
+"start": 25.7,
+"end": 25.88
+},
+{
+"text": "absolutely",
+"start": 25.88,
+"end": 26.36
+},
+{
+"text": "you",
+"start": 26.36,
+"end": 26.52
+},
+{
+"text": "can",
+"start": 26.52,
+"end": 26.6
+},
+{
+"text": "definitely",
+"start": 26.6,
+"end": 26.8
+},
+{
+"text": "ever",
+"start": 26.8,
+"end": 27.06
+},
+{
+"text": "do",
+"start": 27.06,
+"end": 27.38
+},
+{
+"text": "that",
+"start": 27.38,
+"end": 27.54
+},
+{
+"text": "oh",
+"start": 27.54,
+"end": 28.38
+},
+{
+"text": "yeah",
+"start": 28.38,
+"end": 28.56
+},
+{
+"text": "for",
+"start": 28.56,
+"end": 28.74
+},
+{
+"text": "sure",
+"start": 28.74,
+"end": 29.02
+},
+{
+"text": "artists",
+"start": 29.02,
+"end": 29.62
+},
+{
+"text": "record",
+"start": 29.62,
+"end": 30.12
+},
+{
+"text": "labels",
+"start": 30.12,
+"end": 30.54
+},
+{
+"text": "like",
+"start": 30.54,
+"end": 30.88
+},
+{
+"text": "yeah",
+"start": 30.88,
+"end": 31.16
+},
+{
+"text": "you",
+"start": 31.16,
+"end": 31.34
+},
+{
+"text": "name",
+"start": 31.34,
+"end": 31.5
+},
+{
+"text": "it",
+"start": 31.5,
+"end": 31.68
+},
+{
+"text": "all",
+"start": 31.68,
+"end": 32.08
+},
+{
+"text": "the",
+"start": 32.08,
+"end": 32.22
+},
+{
+"text": "time",
+"start": 32.22,
+"end": 32.42
+},
+{
+"text": "oh",
+"start": 32.42,
+"end": 34.04
+},
+{
+"text": "yeah",
+"start": 34.04,
+"end": 34.18
+},
+{
+"text": "it",
+"start": 34.18,
+"end": 34.3
+},
+{
+"text": "happens",
+"start": 34.3,
+"end": 34.64
+},
+{
+"text": "you",
+"start": 34.64,
+"end": 35.5
+},
+{
+"text": "know",
+"start": 35.5,
+"end": 35.6
+},
+{
+"text": "how",
+"start": 35.6,
+"end": 35.78
+},
+{
+"text": "much",
+"start": 35.78,
+"end": 35.78
+},
+{
+"text": "do",
+"start": 35.78,
+"end": 35.78
+},
+{
+"text": "they",
+"start": 35.78,
+"end": 35.86
+},
+{
+"text": "spend",
+"start": 35.86,
+"end": 36.1
+},
+{
+"text": "to",
+"start": 36.1,
+"end": 36.32
+},
+{
+"text": "fake",
+"start": 36.32,
+"end": 36.56
+},
+{
+"text": "streams",
+"start": 36.56,
+"end": 36.98
+},
+{
+"text": "um",
+"start": 36.98,
+"end": 37.98
+},
+{
+"text": "you",
+"start": 38.68,
+"end": 39.22
+},
+{
+"text": "can",
+"start": 39.22,
+"end": 39.38
+},
+{
+"text": "spend",
+"start": 39.38,
+"end": 39.64
+},
+{
+"text": "a",
+"start": 39.64,
+"end": 39.8
+},
+{
+"text": "lot",
+"start": 39.8,
+"end": 39.9
+},
+{
+"text": "of",
+"start": 39.9,
+"end": 40.02
+},
+{
+"text": "money",
+"start": 40.02,
+"end": 40.3
+},
+{
+"text": "like",
+"start": 40.3,
+"end": 40.58
+},
+{
+"text": "millions",
+"start": 40.58,
+"end": 41.2
+},
+{
+"text": "hundred",
+"start": 41.2,
+"end": 41.96
+},
+{
+"text": "thousands",
+"start": 41.96,
+"end": 42.3
+},
+{
+"text": "you're",
+"start": 42.3,
+"end": 43.36
+},
+{
+"text": "gonna",
+"start": 43.36,
+"end": 43.48
+},
+{
+"text": "spend",
+"start": 43.48,
+"end": 43.72
+},
+{
+"text": "a",
+"start": 43.72,
+"end": 43.88
+},
+{
+"text": "million",
+"start": 43.88,
+"end": 44.14
+},
+{
+"text": "you're",
+"start": 44.14,
+"end": 44.52
+},
+{
+"text": "gonna",
+"start": 44.52,
+"end": 44.6
+},
+{
+"text": "spend",
+"start": 44.6,
+"end": 44.78
+},
+{
+"text": "a",
+"start": 44.78,
+"end": 44.94
+},
+{
+"text": "million",
+"start": 44.94,
+"end": 45.26
+},
+{
+"text": "on",
+"start": 45.26,
+"end": 46.28
+},
+{
+"text": "faking",
+"start": 46.28,
+"end": 46.56
+},
+{
+"text": "streams",
+"start": 46.56,
+"end": 46.94
+},
+{
+"text": "if",
+"start": 46.94,
+"end": 47.3
+},
+{
+"text": "you're",
+"start": 47.3,
+"end": 48.18
+},
+{
+"text": "profiting",
+"start": 48.18,
+"end": 48.78
+},
+{
+"text": "uh",
+"start": 48.78,
+"end": 50.24
+},
+{
+"text": "tens",
+"start": 50.24,
+"end": 50.82
+},
+{
+"text": "of",
+"start": 50.82,
+"end": 51.02
+},
+{
+"text": "millions",
+"start": 51.02,
+"end": 51.34
+},
+{
+"text": "yeah",
+"start": 51.34,
+"end": 51.68
+},
+{
+"text": "you're",
+"start": 51.68,
+"end": 52.12
+},
+{
+"text": "gonna",
+"start": 52.12,
+"end": 52.18
+},
+{
+"text": "to",
+"start": 52.18,
+"end": 52.28
+},
+{
+"text": "spend",
+"start": 52.28,
+"end": 52.44
+},
+{
+"text": "thousands",
+"start": 52.44,
+"end": 52.9
+},
+{
+"text": "if",
+"start": 52.9,
+"end": 53.22
+},
+{
+"text": "you're",
+"start": 53.22,
+"end": 53.38
+},
+{
+"text": "profiting",
+"start": 53.38,
+"end": 53.8
+},
+{
+"text": "hundreds",
+"start": 53.8,
+"end": 54.06
+},
+{
+"text": "of",
+"start": 54.06,
+"end": 54.34
+},
+{
+"text": "thousands,",
+"start": 54.34,
+"end": 54.68
+},
+{
+"text": "you",
+"start": 54.86,
+"end": 54.92
+},
+{
+"text": "see",
+"start": 54.92,
+"end": 55.02
+},
+{
+"text": "what",
+"start": 55.02,
+"end": 55.1
+},
+{
+"text": "I'm",
+"start": 55.1,
+"end": 55.16
+},
+{
+"text": "saying?",
+"start": 55.16,
+"end": 55.36
+}
+]

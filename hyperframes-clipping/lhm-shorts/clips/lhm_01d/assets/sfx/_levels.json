@@ -1,0 +1,30 @@
+{
+ "lhm_hit_light": {
+  "mean_db": -26.1,
+  "duration": 0.161
+ },
+ "lhm_ov_air_swoosh": {
+  "mean_db": -23.1,
+  "duration": 0.49
+ },
+ "lhm_tink_glass": {
+  "mean_db": -25.8,
+  "duration": 0.231
+ },
+ "lhm_ui_swipe_in": {
+  "mean_db": -18.7,
+  "duration": 0.258
+ },
+ "lhm_ui_swipe_out": {
+  "mean_db": -16.4,
+  "duration": 0.258
+ },
+ "lhm_whoosh_reverse": {
+  "mean_db": -23.6,
+  "duration": 0.6
+ },
+ "lhm_whoosh_soft": {
+  "mean_db": -22.2,
+  "duration": 0.55
+ }
+}

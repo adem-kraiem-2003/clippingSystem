@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Thème unique clair/sombre : Theme.Material3.DayNight bascule tout seul grâce aux deux fichiers colors.xml
+  (values/ et values-night/). Le choix « Système / Clair / Sombre » des paramètres se fait en Java avec
+  AppCompatDelegate.setDefaultNightMode(...).
+-->
+<resources>
+    <style name="Theme.OllamaChat" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Couleurs Material 3 -->
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="colorPrimaryContainer">@color/color_tonal</item>
+        <item name="colorOnPrimaryContainer">@color/color_primary_strong</item>
+        <item name="colorSecondary">@color/color_primary_strong</item>
+        <item name="colorOnSecondary">@color/color_on_primary</item>
+        <item name="colorSecondaryContainer">@color/color_tonal</item>
+        <item name="colorOnSecondaryContainer">@color/color_primary_strong</item>
+        <item name="colorSurface">@color/color_surface</item>
+        <item name="colorOnSurface">@color/color_on_surface</item>
+        <item name="colorSurfaceVariant">@color/color_container_low</item>
+        <item name="colorOnSurfaceVariant">@color/color_on_surface_muted</item>
+        <item name="colorOutline">@color/color_outline</item>
+        <item name="colorOutlineVariant">@color/color_outline</item>
+        <item name="colorError">@color/color_error</item>
+        <item name="colorOnError">@color/color_on_error</item>
+        <item name="colorErrorContainer">@color/color_error_container</item>
+        <item name="colorOnErrorContainer">@color/color_error</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorOnBackground">@color/color_on_surface</item>
+
+        <!-- Barre d'état -->
+        <item name="android:statusBarColor">@color/color_background</item>
+        <item name="android:windowLightStatusBar">@bool/light_status_bar</item>
+
+        <!-- Texte par défaut -->
+        <item name="android:textColorPrimary">@color/color_on_surface</item>
+        <item name="android:textColorSecondary">@color/color_on_surface_muted</item>
+        <item name="android:textColorHint">@color/color_on_surface_muted</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- Animations entre les écrans (res/anim/activity_*.xml) -->
+        <item name="android:windowAnimationStyle">@style/Animation.OC.Activity</item>
+
+        <!-- Feuille modale arrondie -->
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.OC.BottomSheetDialog</item>
+    </style>
+</resources>

@@ -1,0 +1,1139 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 21.563,
+  "edit_hash": "419506a680bd05e8887ceca782bd0f2da62afebef557a67b9e30121eb954bdb4",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "FAST_PACED",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 21.566666666666666,
+    "keep_methods": [
+      "margin",
+      "margin"
+    ],
+    "removals": [
+      {
+        "start": 9.166666666666666,
+        "end": 10.7,
+        "origin": "coupe w_000438-w_000441 (aparté redondant avec « 37 minutes away »; plan sans visage)",
+        "kind": "words",
+        "method": "word_times",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 9.166666666666666,
+        "out_start": 0.0,
+        "out_end": 9.166666666666666,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 10.7,
+        "src_end": 21.566666666666666,
+        "out_start": 9.166666666666666,
+        "out_end": 20.033333333333335,
+        "transition": "cut"
+      }
+    ],
+    "duration": 20.033333333333335
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 20.033333333333335,
+      "layout": "track_face",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 7.712,
+      "peak_start": 7.811999999999999,
+      "peak_end": 9.312,
+      "end": 10.011999999999999,
+      "factor": 1.08,
+      "reason": "la sortie ratée"
+    },
+    {
+      "start": 10.698666666666664,
+      "peak_start": 10.798666666666664,
+      "peak_end": 12.298666666666664,
+      "end": 12.998666666666663,
+      "factor": 1.08,
+      "reason": "le total"
+    },
+    {
+      "start": 15.59866666666667,
+      "peak_start": 15.69866666666667,
+      "peak_end": 16.398666666666667,
+      "end": 17.098666666666666,
+      "factor": 1.08,
+      "reason": "la faim comme excuse"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.15,
+        "end": 0.352,
+        "words": [
+          {
+            "id": "w_000409",
+            "text": "I",
+            "start": 0.15,
+            "end": 0.192,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000410",
+            "text": "might",
+            "start": 0.192,
+            "end": 0.352,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.352,
+        "end": 0.592,
+        "words": [
+          {
+            "id": "w_000411",
+            "text": "be",
+            "start": 0.352,
+            "end": 0.492,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000412",
+            "text": "the",
+            "start": 0.492,
+            "end": 0.592,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.592,
+        "end": 1.172,
+        "words": [
+          {
+            "id": "w_000413",
+            "text": "best",
+            "start": 0.592,
+            "end": 0.832,
+            "emphasized": true,
+            "tone": "green"
+          },
+          {
+            "id": "w_000414",
+            "text": "driver",
+            "start": 0.832,
+            "end": 1.172,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.172,
+        "end": 1.432,
+        "words": [
+          {
+            "id": "w_000415",
+            "text": "in",
+            "start": 1.172,
+            "end": 1.352,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000416",
+            "text": "the",
+            "start": 1.352,
+            "end": 1.432,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.432,
+        "end": 1.852,
+        "words": [
+          {
+            "id": "w_000417",
+            "text": "world.",
+            "start": 1.432,
+            "end": 1.712,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.852,
+        "end": 2.292,
+        "words": [
+          {
+            "id": "w_000418",
+            "text": "I",
+            "start": 1.852,
+            "end": 2.092,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000419",
+            "text": "probably",
+            "start": 2.092,
+            "end": 2.292,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.292,
+        "end": 2.592,
+        "words": [
+          {
+            "id": "w_000420",
+            "text": "could",
+            "start": 2.292,
+            "end": 2.432,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000421",
+            "text": "be",
+            "start": 2.432,
+            "end": 2.592,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.592,
+        "end": 3.052,
+        "words": [
+          {
+            "id": "w_000422",
+            "text": "an",
+            "start": 2.592,
+            "end": 2.732,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000423",
+            "text": "F1",
+            "start": 2.732,
+            "end": 3.052,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.052,
+        "end": 3.612,
+        "words": [
+          {
+            "id": "w_000424",
+            "text": "driver",
+            "start": 3.052,
+            "end": 3.332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000425",
+            "text": "if",
+            "start": 3.332,
+            "end": 3.612,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.612,
+        "end": 3.952,
+        "words": [
+          {
+            "id": "w_000426",
+            "text": "I",
+            "start": 3.612,
+            "end": 3.672,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000427",
+            "text": "really",
+            "start": 3.672,
+            "end": 3.952,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.952,
+        "end": 4.652,
+        "words": [
+          {
+            "id": "w_000428",
+            "text": "wanted",
+            "start": 3.952,
+            "end": 4.232,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000429",
+            "text": "to.",
+            "start": 4.232,
+            "end": 4.452,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.262,
+        "end": 7.072,
+        "words": [
+          {
+            "id": "w_000430",
+            "text": "Oh,",
+            "start": 6.262,
+            "end": 6.472,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000431",
+            "text": "f***",
+            "start": 6.472,
+            "end": 6.872,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.712,
+        "end": 8.052,
+        "words": [
+          {
+            "id": "w_000433",
+            "text": "Just",
+            "start": 7.712,
+            "end": 7.832,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000434",
+            "text": "missed",
+            "start": 7.832,
+            "end": 8.052,
+            "emphasized": false,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.052,
+        "end": 8.792,
+        "words": [
+          {
+            "id": "w_000435",
+            "text": "the",
+            "start": 8.052,
+            "end": 8.192,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000436",
+            "text": "exit,",
+            "start": 8.192,
+            "end": 8.652,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.792,
+        "end": 9.278666666666666,
+        "words": [
+          {
+            "id": "w_000437",
+            "text": "bruh.",
+            "start": 8.792,
+            "end": 9.072,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.278666666666666,
+        "end": 9.658666666666665,
+        "words": [
+          {
+            "id": "w_000442",
+            "text": "Just",
+            "start": 9.278666666666666,
+            "end": 9.418666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000443",
+            "text": "added",
+            "start": 9.418666666666667,
+            "end": 9.658666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.658666666666665,
+        "end": 10.698666666666664,
+        "words": [
+          {
+            "id": "w_000444",
+            "text": "seven",
+            "start": 9.658666666666665,
+            "end": 10.098666666666666,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000445",
+            "text": "minutes.",
+            "start": 10.098666666666666,
+            "end": 10.498666666666669,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.698666666666664,
+        "end": 11.438666666666666,
+        "words": [
+          {
+            "id": "w_000446",
+            "text": "37",
+            "start": 10.698666666666664,
+            "end": 10.95866666666667,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000447",
+            "text": "minutes",
+            "start": 10.95866666666667,
+            "end": 11.438666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.438666666666666,
+        "end": 12.248666666666669,
+        "words": [
+          {
+            "id": "w_000448",
+            "text": "away",
+            "start": 11.438666666666666,
+            "end": 11.738666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000449",
+            "text": "now.",
+            "start": 11.738666666666667,
+            "end": 11.938666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.248666666666669,
+        "end": 12.618666666666666,
+        "words": [
+          {
+            "id": "w_000450",
+            "text": "Puerto",
+            "start": 12.248666666666669,
+            "end": 12.338666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000451",
+            "text": "Rico,",
+            "start": 12.338666666666665,
+            "end": 12.558666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 12.618666666666666,
+        "end": 12.898666666666667,
+        "words": [
+          {
+            "id": "w_000452",
+            "text": "don't",
+            "start": 12.618666666666666,
+            "end": 12.778666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000453",
+            "text": "tell",
+            "start": 12.778666666666666,
+            "end": 12.898666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 12.898666666666667,
+        "end": 13.238666666666667,
+        "words": [
+          {
+            "id": "w_000454",
+            "text": "me",
+            "start": 12.898666666666667,
+            "end": 13.058666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000455",
+            "text": "y'all",
+            "start": 13.058666666666667,
+            "end": 13.238666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 13.238666666666667,
+        "end": 13.938666666666666,
+        "words": [
+          {
+            "id": "w_000457",
+            "text": "like",
+            "start": 13.238666666666667,
+            "end": 13.598666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000458",
+            "text": "Miami",
+            "start": 13.598666666666666,
+            "end": 13.938666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 13.938666666666666,
+        "end": 14.418666666666667,
+        "words": [
+          {
+            "id": "w_000459",
+            "text": "for",
+            "start": 13.938666666666666,
+            "end": 14.198666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000460",
+            "text": "real",
+            "start": 14.198666666666664,
+            "end": 14.418666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 14.418666666666667,
+        "end": 14.698666666666664,
+        "words": [
+          {
+            "id": "w_000461",
+            "text": "with",
+            "start": 14.418666666666667,
+            "end": 14.578666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000462",
+            "text": "the",
+            "start": 14.578666666666667,
+            "end": 14.698666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 14.698666666666664,
+        "end": 15.59866666666667,
+        "words": [
+          {
+            "id": "w_000463",
+            "text": "exits,",
+            "start": 14.698666666666664,
+            "end": 15.078666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000464",
+            "text": "bruh.",
+            "start": 15.298666666666666,
+            "end": 15.498666666666669,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 15.59866666666667,
+        "end": 15.898666666666667,
+        "words": [
+          {
+            "id": "w_000465",
+            "text": "I'm",
+            "start": 15.59866666666667,
+            "end": 15.658666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000466",
+            "text": "hungry",
+            "start": 15.658666666666665,
+            "end": 15.77866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.898666666666667,
+        "end": 16.838666666666665,
+        "words": [
+          {
+            "id": "w_000468",
+            "text": "as",
+            "start": 15.898666666666667,
+            "end": 16.09866666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000469",
+            "text": "f***",
+            "start": 16.09866666666667,
+            "end": 16.398666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.838666666666665,
+        "end": 17.41866666666667,
+        "words": [
+          {
+            "id": "w_000470",
+            "text": "Nah,",
+            "start": 16.838666666666665,
+            "end": 17.158666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000471",
+            "text": "I",
+            "start": 17.338666666666665,
+            "end": 17.41866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.41866666666667,
+        "end": 17.63866666666667,
+        "words": [
+          {
+            "id": "w_000472",
+            "text": "ain't",
+            "start": 17.41866666666667,
+            "end": 17.538666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000473",
+            "text": "gonna",
+            "start": 17.538666666666668,
+            "end": 17.63866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.63866666666667,
+        "end": 18.058666666666664,
+        "words": [
+          {
+            "id": "w_000474",
+            "text": "lie,",
+            "start": 17.63866666666667,
+            "end": 17.838666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000475",
+            "text": "I'm",
+            "start": 17.938666666666666,
+            "end": 18.058666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.058666666666664,
+        "end": 18.378666666666664,
+        "words": [
+          {
+            "id": "w_000476",
+            "text": "a",
+            "start": 18.058666666666664,
+            "end": 18.198666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000477",
+            "text": "dead",
+            "start": 18.198666666666664,
+            "end": 18.378666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.378666666666664,
+        "end": 18.81866666666667,
+        "words": [
+          {
+            "id": "w_000478",
+            "text": "a**",
+            "start": 18.378666666666664,
+            "end": 18.578666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000479",
+            "text": "thinking",
+            "start": 18.578666666666667,
+            "end": 18.81866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.81866666666667,
+        "end": 19.398666666666667,
+        "words": [
+          {
+            "id": "w_000480",
+            "text": "about",
+            "start": 18.81866666666667,
+            "end": 19.038666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000481",
+            "text": "moving",
+            "start": 19.038666666666668,
+            "end": 19.398666666666667,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.398666666666667,
+        "end": 20.033333333333335,
+        "words": [
+          {
+            "id": "w_000482",
+            "text": "out",
+            "start": 19.398666666666667,
+            "end": 19.618666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000483",
+            "text": "here.",
+            "start": 19.618666666666666,
+            "end": 19.938666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Best driver... until the exit",
+      "start": 0.0,
+      "end": 20.033333333333335,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 7.712,
+      "end": 11.938666666666666,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_001_detour",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_001_detour.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_001_detour/index.html)",
+        "attribution": null
+      }
+    },
+    {
+      "start": 16.838666666666665,
+      "end": 19.938666666666666,
+      "layout": "full",
+      "kind": "video",
+      "asset": {
+        "asset_id": "pr_street_mobil",
+        "file": "D:\\clipping-system\\assets\\broll\\pr_street_mobil.mp4",
+        "license": "licensed",
+        "source": "Spending $9,700 in 72 hours in 2 different countries (juvon, droits permission) 174.6-178.2 s",
+        "attribution": null
+      }
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "digital_zoom",
+      "start": 6.262,
+      "end": 7.312,
+      "layer": "camera",
+      "params": {
+        "at_s": 0.0,
+        "factor": 1.3,
+        "hold_s": 0.5,
+        "focus_x": 0.5,
+        "focus_y": 0.2859
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 6.262
+        },
+        {
+          "at": "end",
+          "t": 6.762
+        }
+      ],
+      "asset": null,
+      "asset_hash": null,
+      "width": 1080,
+      "height": 1090,
+      "beat": "reaction",
+      "reason": "il réalise qu'il a raté la sortie",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "headline_wipe",
+      "start": 12.249,
+      "end": 15.499,
+      "layer": "half",
+      "params": {
+        "kicker": "Puerto Rico",
+        "lines": [
+          "SAME EXITS",
+          "AS MIAMI?"
+        ],
+        "highlight": "MIAMI",
+        "tone": "red"
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 12.249
+        },
+        {
+          "at": "peak",
+          "t": 12.489
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\9e1adde9c986f36d21de.webm",
+      "asset_hash": "9e1adde9c986f36d21de",
+      "width": 1080,
+      "height": 545,
+      "beat": "claim",
+      "reason": "il compare les sorties de Puerto Rico à celles de Miami",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 7.712,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clipping-system\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 10.698666666666664,
+      "category": "pop",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "pop_bubble",
+        "file": "D:\\clipping-system\\assets\\sfx\\pop_bubble.wav",
+        "license": "original",
+        "source": "generated:pop",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 12.249,
+      "category": "transition",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "ui_swipe_out",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_swipe_out.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/minimize_001.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": 0.2583958333333333,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "transition.swipe",
+      "origin": "motion:m02",
+      "priority": 2
+    },
+    {
+      "at": 12.489,
+      "category": "impact",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "hit_plate",
+        "file": "D:\\clipping-system\\assets\\sfx\\hit_plate.wav",
+        "license": "cc0",
+        "source": "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactPlate_heavy_000.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": 0.4886666666666667,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "accent.short_impact",
+      "origin": "motion:m02",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.15,
+      4.452
+    ],
+    [
+      6.262,
+      16.399
+    ],
+    [
+      16.839,
+      19.939
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : suivi du visage 100 %",
+    "Montage : 21.6 s bruts → 20.0 s (1.5 s retirés en 1 coupe(s))",
+    "35 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "3 zoom(s), 0 punch-in, 0 flash",
+    "4 effet(s) sonore(s)",
+    "Pas de musique",
+    "2 motion(s) : digital_zoom 6.3-7.3 s, headline_wipe 12.2-15.5 s",
+    "2 B-roll : juvon_001_detour (original), pr_street_mobil (licensed)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres blancs mot par mot (gros mots masqués), liste animée du détour, B-roll de route, zooms légers, effets discrets, aparté coupé ; motions : digital_zoom, headline_wipe, sons calés sur les animations",
+  "campaign": "juvon",
+  "watermark": null
+}

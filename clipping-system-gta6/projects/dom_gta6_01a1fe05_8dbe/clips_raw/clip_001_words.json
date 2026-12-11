@@ -1,0 +1,58 @@
+[
+  {
+    "id": "w_000001",
+    "word": "You",
+    "start": 3.54,
+    "end": 3.82,
+    "probability": 0.357,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000002",
+    "word": "can't",
+    "start": 3.82,
+    "end": 4.0,
+    "probability": 0.975,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000003",
+    "word": "even",
+    "start": 4.0,
+    "end": 4.08,
+    "probability": 0.967,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000004",
+    "word": "steal",
+    "start": 4.08,
+    "end": 4.32,
+    "probability": 0.973,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000005",
+    "word": "this",
+    "start": 4.32,
+    "end": 4.46,
+    "probability": 0.703,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000006",
+    "word": "bitch.",
+    "start": 4.46,
+    "end": 4.62,
+    "probability": 0.27,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000007",
+    "word": "Let's",
+    "start": 4.9,
+    "end": 5.1,
+    "probability": 0.885,
+    "segment": "s_00002"
+  }
+]

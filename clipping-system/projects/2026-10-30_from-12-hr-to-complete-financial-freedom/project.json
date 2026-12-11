@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "name": "2026-10-30_from-12-hr-to-complete-financial-freedom",
+  "created_at": "2026-10-30T08:58:55+00:00",
+  "source": {
+    "kind": "file",
+    "reference": "C:\\Users\\Gigabyte\\Downloads\\From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+    "title": "From $12 hr To COMPLETE Financial Freedom With YouTube Automation",
+    "uploader": null,
+    "channel": null,
+    "duration_s": 1994.408,
+    "upload_date": null,
+    "webpage_url": null,
+    "license": null,
+    "was_live": null
+  },
+  "media": {
+    "path": "C:\\Users\\Gigabyte\\Downloads\\From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 1994.408,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "size_bytes": 403624928,
+    "modified_ns": 1793350057402376700
+  },
+  "rights": {
+    "status": "unknown",
+    "license_detected": null,
+    "notes": "Fichier local : préciser son origine et les droits."
+  },
+  "campaign": null,
+  "stages": {
+    "acquired": {
+      "completed_at": "2026-10-30T08:58:55+00:00",
+      "details": {
+        "mode": "reference",
+        "copied": false
+      }
+    },
+    "transcribed": {
+      "completed_at": "2026-10-30T09:09:34+00:00",
+      "details": {
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "language": "en",
+        "words": 5334,
+        "segments": 363,
+        "dropped_segments": 0,
+        "compressed_segments": 0,
+        "silences": 807,
+        "elapsed_s": 627.9,
+        "speed_x_realtime": 3.2
+      }
+    },
+    "signals": {
+      "completed_at": "2026-10-30T09:09:42+00:00",
+      "details": {
+        "sources": {
+          "replay": false,
+          "comments": null,
+          "energy": true,
+          "chat": false
+        },
+        "hot_zones": 12
+      }
+    },
+    "plan_validated": {
+      "completed_at": "2026-10-30T09:37:12+00:00",
+      "details": {
+        "plan_hash": "c59ea673f26830ff18d22413018d0786bfdba9800b1a98e967d563405ca93b8f",
+        "clips": 12,
+        "approved": 12,
+        "warnings": 6
+      }
+    },
+    "extracted": {
+      "completed_at": "2026-10-30T09:38:44+00:00",
+      "details": {
+        "clips": {
+          "clip_001": "ok",
+          "clip_002": "ok",
+          "clip_003": "ok",
+          "clip_004": "ok",
+          "clip_005": "ok",
+          "clip_006": "ok",
+          "clip_007": "ok",
+          "clip_008": "ok",
+          "clip_009": "ok",
+          "clip_010": "ok",
+          "clip_011": "ok",
+          "clip_012": "ok"
+        },
+        "plan_hash": "c59ea673f26830ff18d22413018d0786bfdba9800b1a98e967d563405ca93b8f"
+      }
+    }
+  }
+}

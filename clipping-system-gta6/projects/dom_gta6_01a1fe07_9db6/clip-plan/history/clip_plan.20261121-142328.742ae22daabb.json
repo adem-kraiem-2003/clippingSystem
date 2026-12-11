@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fe07-9db6-7acd-80c5-4ef98172c6a1.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 36.8,
+      "duration": 37.274,
+      "hook": "GTA 6 has a barbershop with wild haircuts",
+      "topic": "The new GTA 6 barbershop: browse haircuts with names and prices, preview them on the character, buy one, and Dom loves it ('badass')",
+      "reason": "New GTA 6 mechanic shown clearly: the haircut menu (names, prices, colour combos), the preview from several angles, the purchase, and Dom's reactions.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "GTA 6 Has A Barbershop With Wild Haircuts And Dasgas Dom Loves It",
+      "caption": "The barbershop in GTA 6 is wild 💈 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 37.274,
+        "first_word": "w_000001",
+        "last_word": "w_000041",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "around whoa whoa what what the fuck nigga yes what",
+        "last_words": "with this one heavy oh yeah badass yeah bad fucking"
+      },
+      "evidence": null
+    }
+  ]
+}

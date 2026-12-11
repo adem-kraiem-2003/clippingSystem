@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "From the murder to 'Beautiful death', in order.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 5.8,
+        "payoff_end": 28.3,
+        "reaction_end": 28.6
+      },
+      "criteria": {
+        "hook": 0.65,
+        "narrative_completeness": 0.7,
+        "standalone_clarity": 0.65,
+        "payoff": 0.65,
+        "visual_readability": 0.65
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Dom's own lines carry the joke; the mission call that follows (game dialogue) is left out."
+    }
+  ]
+}

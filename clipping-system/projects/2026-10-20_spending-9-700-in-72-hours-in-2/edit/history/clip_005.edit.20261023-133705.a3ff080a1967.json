@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_005",
+  "analysis": {
+    "types": [
+      "narrative",
+      "emotional"
+    ],
+    "emotion": "inspiring",
+    "pace": "medium",
+    "summary": "À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt aurait échoué.",
+    "moments": [
+      {
+        "at": "w_003342",
+        "kind": "hook",
+        "note": "la pensée d'ouverture"
+      },
+      {
+        "at": "w_003364",
+        "kind": "context",
+        "note": "le rêve"
+      },
+      {
+        "at": "w_003418",
+        "kind": "claim",
+        "note": "le résultat"
+      },
+      {
+        "at": "w_003445",
+        "kind": "payoff",
+        "note": "le retournement"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 + motions : citation en verre givré, rêves en orbite, titre « millionaire à 21 », annotation sur la chute"
+  },
+  "structure": {
+    "start": "w_003342",
+    "end": "w_003454:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003431",
+      "end": "w_003454:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.7,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "resserrer la seule hésitation longue (« if I… »)"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003418",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le résultat"
+    },
+    {
+      "at": "w_003445",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le retournement final"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "emphasis": [
+      "w_003372",
+      "w_003363",
+      "w_003408",
+      "w_003409",
+      "w_003448",
+      "w_003418",
+      "w_003419",
+      "w_003420"
+    ],
+    "hide": [],
+    "corrections": {},
+    "tones": {
+      "w_003408": "red",
+      "w_003409": "red"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "At 16 he had two dreams",
+      "at": "@start",
+      "until": "@end",
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003394",
+      "until": "w_003402:end",
+      "reason": "le travail de chaque jour, la route en pleine image",
+      "suggestion": "forest_road_pov",
+      "source": {
+        "kind": "asset",
+        "asset": "forest_road_pov"
+      },
+      "layout": "full"
+    },
+    {
+      "at": "w_003385",
+      "until": "w_003388:end",
+      "reason": "argent qui jaillit sur « millionaire » (1)",
+      "suggestion": "money_burst",
+      "source": {
+        "kind": "asset",
+        "asset": "money_burst"
+      },
+      "layout": "overlay"
+    },
+    {
+      "at": "w_003420",
+      "until": "w_003422:end",
+      "reason": "argent qui jaillit sur « millionaire » (2)",
+      "suggestion": "money_burst",
+      "source": {
+        "kind": "asset",
+        "asset": "money_burst"
+      },
+      "layout": "overlay"
+    },
+    {
+      "at": "w_003440",
+      "until": "w_003442:end",
+      "reason": "argent qui jaillit sur « millionaire » (3)",
+      "suggestion": "money_burst",
+      "source": {
+        "kind": "asset",
+        "asset": "money_burst"
+      },
+      "layout": "overlay"
+    },
+    {
+      "at": "w_003452",
+      "until": "@end",
+      "reason": "argent qui jaillit sur « millionaire » (4)",
+      "suggestion": "money_burst",
+      "source": {
+        "kind": "asset",
+        "asset": "money_burst"
+      },
+      "layout": "overlay"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003385",
+      "sound": "notification",
+      "variant": "cash_register",
+      "level": "normal",
+      "reason": "caisse enregistreuse sur « millionaire » (1)"
+    },
+    {
+      "at": "w_003420",
+      "sound": "notification",
+      "variant": "cash_register",
+      "level": "normal",
+      "reason": "caisse enregistreuse sur « millionaire » (2)"
+    },
+    {
+      "at": "w_003440",
+      "sound": "notification",
+      "variant": "cash_register",
+      "level": "normal",
+      "reason": "caisse enregistreuse sur « millionaire » (3)"
+    },
+    {
+      "at": "w_003452",
+      "sound": "notification",
+      "variant": "cash_register",
+      "level": "normal",
+      "reason": "caisse enregistreuse sur « millionaire » (4)"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "motions": [
+    {
+      "type": "glass_type",
+      "at": "w_003342",
+      "until": "w_003358:end",
+      "beat": "quote",
+      "params": {
+        "kicker": "Remember this",
+        "text": "It's easy to forget how far you've already came",
+        "highlight": [
+          "far"
+        ]
+      },
+      "sfx": "auto",
+      "reason": "la pensée d'ouverture, à retenir",
+      "priority": 2,
+      "confidence": 0.8
+    },
+    {
+      "type": "orbit",
+      "at": "w_003368",
+      "until": "w_003389:end",
+      "beat": "enumeration",
+      "params": {
+        "x": 0.5,
+        "y": 0.28,
+        "items": [
+          {
+            "label": "NBA",
+            "at": "w_003372"
+          },
+          {
+            "label": "Millionaire",
+            "at": "w_003384"
+          },
+          {
+            "label": "College",
+            "at": "w_003389"
+          }
+        ]
+      },
+      "sfx": "auto",
+      "reason": "les deux rêves de ses 16 ans",
+      "priority": 2,
+      "confidence": 0.8
+    },
+    {
+      "type": "headline_wipe",
+      "at": "w_003416",
+      "until": "w_003424:end",
+      "beat": "claim",
+      "params": {
+        "kicker": "Dropped out",
+        "lines": [
+          "Millionaire",
+          "at 21"
+        ],
+        "highlight": "Millionaire"
+      },
+      "sfx": "auto",
+      "reason": "le résultat, écrit comme un titre",
+      "priority": 2,
+      "confidence": 0.8
+    },
+    {
+      "type": "doodle_boil",
+      "at": "w_003445",
+      "until": "@end",
+      "beat": "claim",
+      "params": {
+        "marks": [
+          {
+            "shape": "circle",
+            "x": 0.5,
+            "y": 0.28,
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at": "w_003445"
+          },
+          {
+            "shape": "arrow",
+            "x": 0.66,
+            "y": 0.32,
+            "w": 0.17,
+            "h": 0.12,
+            "color": "yellow",
+            "label": "Not at 19",
+            "at": "w_003448"
+          }
+        ]
+      },
+      "sfx": "auto",
+      "reason": "la chute : plus tôt, ça n'aurait pas marché",
+      "priority": 2,
+      "confidence": 0.8
+    }
+  ],
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres Pop, citation en verre givré, rêves en orbite autour de Juvon, titre balayé « millionaire at 21 », annotation dessinée sur la chute, B-roll de route, argent et caisse enregistreuse à chaque « millionaire », zooms légers"
+  }
+}

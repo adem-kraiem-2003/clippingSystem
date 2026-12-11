@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Jason file sur un scooter rose, une grand-mère le poursuit en courant : « why is she so fast though? »",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "la poursuite démarre"
+      },
+      {
+        "at": "w_000055",
+        "kind": "punchline",
+        "note": "« Why the f*** this b**** so fast, though? »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom rapide sur la réplique forte, un effet sonore ; phrase sexuelle explicite coupée"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000073:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000055",
+      "end": "w_000073:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_000048",
+      "end": "w_000054",
+      "reason": "phrase sexuelle explicite (« eat that granny… »)",
+      "transition": "cut"
+    }
+  ],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000055",
+      "until": "w_000062:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« Why is she so fast? » : la chute"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000061"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_000012": "on the"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Stole Grandma's Scooter And She Chased Him In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000055",
+      "sound": "comedy",
+      "variant": "record_scratch",
+      "level": "normal",
+      "reason": "« why is she so fast » : effet comique"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zoom et effet sonore sur la chute, phrase explicite coupée, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

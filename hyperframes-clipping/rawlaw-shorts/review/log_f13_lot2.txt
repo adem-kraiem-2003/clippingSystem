@@ -1,0 +1,18 @@
+f13: 35.8 s, 40 blocs, 6 passages à détourer
+person_5 (derriere) : 74 images en 73 s
+person_15 (chemin) : 43 images en 40 s
+   19.92 s  pic  19.93 s  accent     accent_pluck_0    gain  -10.0 dB  marge sous la voix  10.3 dB  (voix locale -22.0 dB, crête locale 0.0 dB)
+   21.30 s  pic  21.46 s  scene      wipe_simple_1     gain  -10.0 dB  marge sous la voix   6.2 dB  (voix locale -18.1 dB, crête locale -0.0 dB)
+   23.46 s  pic  23.90 s  scene      wipe_fast_1       gain   -5.2 dB  marge sous la voix   7.8 dB  (voix locale -19.7 dB, crête locale 0.8 dB)
+   26.65 s  pic  26.95 s  accent     accent_air_1      gain  -12.0 dB  marge sous la voix  14.7 dB  (voix locale -17.6 dB, crête locale -0.1 dB)
+   29.85 s  pic  29.92 s  scene      wipe_air_1        gain   -1.8 dB  marge sous la voix  10.2 dB  (voix locale -11.8 dB, crête locale 1.5 dB)
+   31.30 s  pic  31.31 s  mot        word_soft_0       gain   -1.8 dB  marge sous la voix   6.0 dB  (voix locale -12.0 dB, crête locale 1.3 dB)
+   33.70 s  pic  33.86 s  scene      wipe_simple_2     gain   -8.5 dB  marge sous la voix  11.1 dB  (voix locale -11.7 dB, crête locale 1.5 dB)
+   34.47 s  pic  34.48 s  end        end_tink          gain   -3.4 dB  marge sous la voix  11.1 dB  (voix locale -12.4 dB, crête locale 1.5 dB)
+f13: 14 calques d'effet, 18 blocs de texte, 16 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f13\renders\f13_v1.mp4
+   31.2 MB · 35.8s video · rendered in 2m 56.3s
+   screenshot capture · hardware gpu · compile 2.4s · extract 8.7s · audio 2.2s · probe 1.1s · setup 6.5s · capture 1m 52.4s · encode 39.1s · assemble 4.4s
+f13_master.mp4 {'avant_LUFS': -16.55, 'avant_TP': -1.58, 'apres_LUFS': -14.6, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f13", "durée_s": 35.78, "dans_la_cible": true, "blocs": 40, "grands_changements": 31, "événements_par_minute": 95.6, "échecs": {}}
+fini : f13

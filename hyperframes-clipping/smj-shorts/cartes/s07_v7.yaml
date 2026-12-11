@@ -1,0 +1,45 @@
+clip: s07v7
+sujet: PRODUIT
+histoire: produit_v7
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [422.58, 481.14]
+queue: 1.0
+retirer:
+- [426.46, 433.54, « the actual social media product is a is an actual product instead of a um you know a negligence claim »]
+- [436.22, 438.30, « um and »]
+- [444.00, 445.04, « um and »]
+- [450.98, 463.74, « algorithmic feed… cat pictures… maximizes addiction » (couvert par le clip 1)]
+- [467.72, 469.72, « because addictive behavior » (garde le « there's » qui suit)]
+- [475.88, 476.32, pause]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 4.1, duree: 2.2}
+lignes:
+- phrase: this isn't about first amendment rights or you know the content itself it's about the product
+  cadre: solo_cu
+- phrase: and they're saying that the product was designed in a way that's defective
+  cadre: solo_ms
+  cles: [defective]
+- phrase: there are things that are in the design that make it very addictive for children
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: and it's intentionally designed that way
+  cadre: solo_ms
+  texte: [cap:and it's, gros:intentionally, cap:designed that way]
+- phrase: there's things called intermittent variable reward systems and very simply put it's likes and notifications
+  cadre: solo_ms
+  sans_texte: true
+- phrase: and they know that the younger you are the more likely you're going to be on this platform forever
+  camera: aucune
+  cadre: solo_cu
+  texte: [cap:and they know that the younger you are, cap:the more likely you're going to be, cap:on this platform, gros:forever]
+- phrase: there's a lot of neuroscience that says that you get that addictive behavior before the age of 15 and so after 15 it's a lot harder
+  cadre: solo_ms
+- phrase: and so they started actually optimizing to addict younger and younger users of the platform
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  texte: [cap:and so they started actually optimizing, cap:to addict, gros:younger and younger, cap:users of the platform]

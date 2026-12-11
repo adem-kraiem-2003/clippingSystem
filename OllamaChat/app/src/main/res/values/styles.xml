@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Styles OllamaChat (préfixe « OC »). Un style = un composant du design system Clean Mint.
+
+  POLICE : DESIGN.md demande « Plus Jakarta Sans ». Tant qu'elle n'est pas ajoutée au projet
+  (Android Studio > Resource Manager > + > Font > Plus Jakarta Sans), on utilise la police système
+  (« sans-serif » / « sans-serif-medium »). Pour basculer : remplacer ces deux valeurs
+  dans ce fichier et dans themes.xml par @font/plus_jakarta_sans.
+-->
+<resources>
+
+    <!-- ================= Typographie ================= -->
+    <style name="TextAppearance.OC" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/color_on_surface</item>
+    </style>
+
+    <style name="TextAppearance.OC.HeadlineLg">
+        <item name="android:textSize">@dimen/text_headline_lg</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="lineHeight">34sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.HeadlineMd">
+        <item name="android:textSize">@dimen/text_headline_md</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="lineHeight">28sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.HeadlineSm">
+        <item name="android:textSize">@dimen/text_headline_sm</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="lineHeight">24sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.BodyLg">
+        <item name="android:textSize">@dimen/text_body_lg</item>
+        <item name="lineHeight">24sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.BodyMd">
+        <item name="android:textSize">@dimen/text_body_md</item>
+        <item name="lineHeight">20sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.LabelMd">
+        <item name="android:textSize">@dimen/text_label</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="lineHeight">20sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="lineHeight">16sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.CaptionBold">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="lineHeight">16sp</item>
+    </style>
+
+    <style name="TextAppearance.OC.Button">
+        <item name="android:textSize">@dimen/text_body_lg</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Titre de section des paramètres : « COMPTE », « SERVEUR OLLAMA »… -->
+    <style name="TextAppearance.OC.SectionLabel">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textColor">@color/color_on_surface_muted</item>
+    </style>
+
+    <style name="TextAppearance.OC.Mono">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">@color/color_code_text</item>
+    </style>
+
+    <!-- ================= Formes ================= -->
+    <style name="ShapeAppearanceOverlay.OC.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.OC.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">@dimen/radius_sheet</item>
+        <item name="cornerSizeTopRight">@dimen/radius_sheet</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- ================= Boutons ================= -->
+    <!-- Plein, pilule, 56 dp : « Créer un compte », « Se connecter », « Commencer » -->
+    <style name="Widget.OC.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">@dimen/size_button</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="iconTint">@color/color_on_primary</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.Button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- Tonal : « Se connecter » de la page de bienvenue -->
+    <style name="Widget.OC.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">@dimen/size_button</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="backgroundTint">@color/color_tonal_soft</item>
+        <item name="android:textColor">@color/color_primary_strong</item>
+        <item name="iconTint">@color/color_primary_strong</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.Button</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- Contouré : « Tester le serveur » -->
+    <style name="Widget.OC.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="strokeColor">@color/color_primary</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="android:textColor">@color/color_primary_strong</item>
+        <item name="iconTint">@color/color_primary_strong</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.LabelMd</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- Discret (fond gris très clair) : « Se déconnecter », « Tester le serveur » dans les paramètres -->
+    <style name="Widget.OC.Button.Quiet" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="backgroundTint">@color/color_container_low</item>
+        <item name="android:textColor">@color/color_on_surface_muted</item>
+        <item name="iconTint">@color/color_on_surface_muted</item>
+        <item name="iconPadding">4dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.LabelMd</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- Danger : « Supprimer toutes mes conversations » -->
+    <style name="Widget.OC.Button.Danger" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">@dimen/size_touch</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="backgroundTint">@color/color_error_container_soft</item>
+        <item name="android:textColor">@color/color_error</item>
+        <item name="iconTint">@color/color_error</item>
+        <item name="iconPadding">4dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.LabelMd</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- Lien (« Créer un compte » en bas du formulaire de connexion) -->
+    <style name="Widget.OC.Button.Link" parent="Widget.Material3.Button.TextButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:textColor">@color/color_primary_strong</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.LabelMd</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Segment Système / Clair / Sombre (dans un MaterialButtonToggleGroup) -->
+    <style name="Widget.OC.Button.Segment" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="backgroundTint">@color/segment_bg</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.OC.LabelMd</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- ================= Champs de saisie : pilule, contour 1 dp, focus 1,5 dp ================= -->
+    <style name="Widget.OC.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/color_surface</item>
+        <item name="boxStrokeColor">@color/box_stroke</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">1.5dp</item>
+        <item name="boxCornerRadiusTopStart">@dimen/radius_input</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_input</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_input</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_input</item>
+        <item name="hintEnabled">false</item>
+        <item name="startIconTint">@color/color_on_surface_muted</item>
+        <item name="endIconTint">@color/color_on_surface_muted</item>
+        <item name="helperTextTextColor">@color/color_on_surface_muted</item>
+        <item name="android:textColorHint">@color/color_on_surface_muted</item>
+    </style>
+
+    <!-- Champ multiligne (prompt système) : coins moins arrondis -->
+    <style name="Widget.OC.TextInputLayout.Multiline" parent="Widget.OC.TextInputLayout">
+        <item name="boxCornerRadiusTopStart">@dimen/radius_card</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/radius_card</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/radius_card</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/radius_card</item>
+    </style>
+
+    <!-- ================= Feuille modale (sélecteur de modèle) ================= -->
+    <style name="Widget.OC.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="backgroundTint">@color/color_surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearanceOverlay.OC.Sheet</item>
+    </style>
+
+    <style name="ThemeOverlay.OC.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.OC.BottomSheet</item>
+    </style>
+    <!-- ================= Cartes de suggestion (accueil du chat) ================= -->
+    <!-- Carte cliquable : fond + bord fin, ondulation au toucher, léger enfoncement à l'appui (press_scale). -->
+    <style name="Widget.OC.SuggestionCard" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:background">@drawable/bg_suggestion_card</item>
+        <item name="android:foreground">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style>
+
+    <!-- ================= Animations entre les écrans (thème : android:windowAnimationStyle) ================= -->
+    <style name="Animation.OC.Activity" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/activity_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/activity_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/activity_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/activity_close_exit</item>
+    </style>
+
+</resources>

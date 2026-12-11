@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "candidate_id": "gtc_0001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "Dom's rant about the price of gas, then the hold-up, in order.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 32.3,
+        "payoff_end": 39.8,
+        "reaction_end": 40.4
+      },
+      "criteria": {
+        "hook": 0.6,
+        "narrative_completeness": 0.7,
+        "standalone_clarity": 0.7,
+        "payoff": 0.5,
+        "visual_readability": 0.6
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Short and clear; the hold-up gives the clip an ending. Modest visuals (night, gas station)."
+    }
+  ]
+}

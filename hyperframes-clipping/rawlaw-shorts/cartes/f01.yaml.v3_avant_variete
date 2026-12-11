@@ -1,0 +1,214 @@
+clip: f01
+mixte: true
+sujet: WHY TIME IN BUSINESS BUILDS CREDIBILITY
+source:
+- 155.05
+- 202.95
+ouverture:
+- 168.8
+- 171.05
+retirer:
+- - 158.5
+  - 159.46
+  - faux départ
+- - 171.9
+  - 177.7
+  - 'chiffre daté : 35 ans'
+- - 193.0
+  - 197.6
+  - phrase de transition
+cadres:
+- - 155.0
+  - 157.2
+  - split
+mots_cles:
+- credible
+- reputation
+lignes:
+- phrase: because most businesses go out of business
+  camera: punch
+  intensite: 2
+  raison: la phrase qui fait peur, dès la première seconde
+  fx:
+    type: derriere
+    mot: OUT
+    style: chrome
+  texte:
+  - cap:because most businesses
+  - it:go out of business
+  son: statement
+  animation: OUT chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: our greatest strength is the time we've been in business
+  camera: poussee
+  intensite: 1
+  raison: retour au début du raisonnement, l'hôte à l'écran
+  texte:
+  - cap:our greatest strength is
+  - xl:the time
+  - cap:we've been in business
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: look at a business
+  camera: aucune
+  intensite: 2
+  raison: 'il nous fait regarder : les mots tournent autour de lui'
+  fx:
+    type: arc
+  animation: mots en arc derrière la tête (Ref 1)
+  image_ia: —
+- phrase: and one of the first things you want to know is
+  camera: poussee
+  intensite: 1
+  raison: il prépare la question
+  texte:
+  - cap:and one of the first things
+  - cap:you want to know is
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: how long have they been in business
+  camera: punch
+  intensite: 2
+  raison: la question que tout le monde se pose, en grand
+  fx:
+    type: derriere
+    mot: HOW LONG
+    couleur: or
+  texte:
+  - it:how long have they
+  - it:been in business
+  animation: HOW LONG géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: the longer somebody's been in business the more credible they are
+  camera: poussee
+  intensite: 2
+  raison: la courbe monte avec le temps, c'est exactement sa phrase
+  texte:
+  - cap:the longer somebody's been in business
+  - it:the more credible they are
+  animation: carte en verre, courbe lumineuse qui monte (Ref 2)
+  image_ia: —
+  y: 1020
+  carte:
+    titre: The longer in business
+    valeurs:
+    - texte: more credible
+      mot: credible
+- phrase: why
+  camera: punch
+  intensite: 2
+  raison: la question qui relance
+  texte:
+  - xl:why
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: because most businesses go out of business
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:because most businesses
+  - it:go out of business
+  son: payoff
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: if you pull up to a restaurant and the parking lot's full
+  camera: aucune
+  intensite: 2
+  raison: les voitures remplissent les places jusqu'au mot full
+  fx:
+    type: papier
+    dessin: parking_plein
+    sans_personne: true
+    vide: true
+    etendre: 1
+  texte:
+  - cap:if you pull up to a restaurant
+  - cap:and the parking lot's
+  - it:full
+  son: transition
+  animation: monde papier (Ref 1), parking_plein
+  image_ia: —
+  y: 1290
+- phrase: you walk up and you'll wait in line
+  camera: aucune
+  intensite: 2
+  raison: la file se forme devant la porte
+  texte:
+  - cap:you walk up and
+  - it:you'll wait in line
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  monde: papier
+  y: 1290
+- phrase: if you pull into a restaurant and the parking lot's empty
+  camera: aucune
+  intensite: 2
+  raison: même parking, fenêtres éteintes, une seule voiture entre
+  fx:
+    type: papier
+    dessin: parking_vide
+    sans_personne: true
+    vide: true
+    etendre: 1
+  texte:
+  - cap:if you pull into a restaurant
+  - cap:and the parking lot's
+  - it:empty
+  son: transition
+  animation: monde papier (Ref 1), parking_vide
+  image_ia: —
+  y: 1290
+- phrase: you pull out
+  camera: aucune
+  intensite: 2
+  raison: la voiture repart sur ses mots
+  texte:
+  - it:you pull out
+  son: humor
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  monde: papier
+  y: 1290
+- phrase: you don't even get out of the car because you've seen all you need to see
+  camera: punch
+  intensite: 2
+  raison: le cadre se pose sur son regard quand il dit seen
+  fx:
+    type: suivi
+    zone: visage
+    label: SEEN
+    depart: seen
+  texte:
+  - cap:you don't even get out of the car
+  - cap:because you've seen
+  - it:all you need to see
+  animation: cadre de suivi sur le regard (Ref 1)
+  image_ia: —
+- phrase: it's reputation years in and years out
+  camera: poussee
+  intensite: 3
+  raison: le mot qui reste, posé par les années
+  fx:
+    type: derriere
+    mot: REPUTATION
+    style: chrome
+  texte:
+  - cap:it's
+  - it:reputation
+  - cap:years in and years out
+  son: end
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+  puces:
+  - mot: in
+    label: Years in
+    x: 120
+    y: 1085
+    icone: calendrier
+  - mot: out
+    label: Years out
+    x: 600
+    y: 1085
+    icone: calendrier

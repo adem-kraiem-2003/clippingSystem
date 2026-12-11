@@ -1,0 +1,84 @@
+{
+  "clip_id": "clip_003",
+  "mode": "preview",
+  "file": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\previews\\clip_003_preview.mp4",
+  "status": "warn",
+  "checks": [
+    {
+      "name": "format",
+      "status": "ok",
+      "detail": "540x960 h264 yuv420p / aac 48000 Hz (attendu 540x960 h264 yuv420p / aac), pixels carrés : oui"
+    },
+    {
+      "name": "durée",
+      "status": "ok",
+      "detail": "vidéo 31.70 s, audio 31.70 s, plan 31.70 s"
+    },
+    {
+      "name": "décodage",
+      "status": "ok",
+      "detail": "aucune erreur"
+    },
+    {
+      "name": "images noires",
+      "status": "ok",
+      "detail": "aucune"
+    },
+    {
+      "name": "images figées",
+      "status": "ok",
+      "detail": "aucune"
+    },
+    {
+      "name": "silences",
+      "status": "ok",
+      "detail": "aucun silence involontaire"
+    },
+    {
+      "name": "volume",
+      "status": "ok",
+      "detail": "-14.8 LUFS (cible -14), crête vraie -2.0 dBTP (max -1)"
+    },
+    {
+      "name": "textes dans la zone sûre",
+      "status": "ok",
+      "detail": "tous les textes dans la zone sûre"
+    },
+    {
+      "name": "sous-titres visibles",
+      "status": "ok",
+      "detail": "61/61 groupes vus à l'image (68 au total)"
+    },
+    {
+      "name": "visage cadré",
+      "status": "warn",
+      "detail": "visage entier et centré sur 49% des images contrôlées (41)"
+    },
+    {
+      "name": "voix et effets",
+      "status": "ok",
+      "detail": "pire écart effets/voix -8.2 dB, au-dessus du plafond (-6 dB) 0.00 s, au-dessus de la voix 0.00 s"
+    },
+    {
+      "name": "sons répétés",
+      "status": "ok",
+      "detail": "aucun"
+    },
+    {
+      "name": "sons empilés",
+      "status": "ok",
+      "detail": "aucun"
+    },
+    {
+      "name": "synchro des sons",
+      "status": "ok",
+      "detail": "0 son(s) de motion calés à l'image près"
+    },
+    {
+      "name": "vidéos des motions",
+      "status": "ok",
+      "detail": "2 vidéo(s) transparentes conformes"
+    }
+  ],
+  "created_at": "2026-10-27T00:24:30+00:00"
+}

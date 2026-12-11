@@ -1,0 +1,1410 @@
+[
+  {
+    "id": "w_002357",
+    "word": "the",
+    "start": 0.026,
+    "end": 0.366,
+    "probability": 0.984,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002358",
+    "word": "problem",
+    "start": 0.366,
+    "end": 0.686,
+    "probability": 1.0,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002359",
+    "word": "is",
+    "start": 0.686,
+    "end": 0.966,
+    "probability": 1.0,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002360",
+    "word": "you",
+    "start": 0.966,
+    "end": 1.146,
+    "probability": 0.916,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002361",
+    "word": "don't",
+    "start": 1.146,
+    "end": 1.366,
+    "probability": 1.0,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002362",
+    "word": "believe",
+    "start": 1.366,
+    "end": 1.766,
+    "probability": 1.0,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002363",
+    "word": "in",
+    "start": 1.766,
+    "end": 2.086,
+    "probability": 1.0,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002364",
+    "word": "yourself.",
+    "start": 2.086,
+    "end": 2.486,
+    "probability": 0.999,
+    "segment": "s_00128"
+  },
+  {
+    "id": "w_002365",
+    "word": "You",
+    "start": 2.666,
+    "end": 2.886,
+    "probability": 0.998,
+    "segment": "s_00129"
+  },
+  {
+    "id": "w_002366",
+    "word": "don't",
+    "start": 2.886,
+    "end": 3.066,
+    "probability": 1.0,
+    "segment": "s_00129"
+  },
+  {
+    "id": "w_002367",
+    "word": "believe.",
+    "start": 3.066,
+    "end": 3.346,
+    "probability": 1.0,
+    "segment": "s_00129"
+  },
+  {
+    "id": "w_002368",
+    "word": "And",
+    "start": 3.526,
+    "end": 3.806,
+    "probability": 0.993,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002369",
+    "word": "the",
+    "start": 3.806,
+    "end": 3.966,
+    "probability": 0.998,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002370",
+    "word": "main",
+    "start": 3.966,
+    "end": 4.146,
+    "probability": 0.998,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002371",
+    "word": "reason",
+    "start": 4.146,
+    "end": 4.446,
+    "probability": 1.0,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002372",
+    "word": "why",
+    "start": 4.446,
+    "end": 4.606,
+    "probability": 1.0,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002373",
+    "word": "you",
+    "start": 4.606,
+    "end": 4.726,
+    "probability": 1.0,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002374",
+    "word": "don't",
+    "start": 4.726,
+    "end": 4.946,
+    "probability": 1.0,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002375",
+    "word": "believe",
+    "start": 4.946,
+    "end": 5.486,
+    "probability": 1.0,
+    "segment": "s_00130"
+  },
+  {
+    "id": "w_002376",
+    "word": "is",
+    "start": 5.486,
+    "end": 6.026,
+    "probability": 0.974,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002377",
+    "word": "honestly",
+    "start": 6.026,
+    "end": 6.326,
+    "probability": 0.987,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002378",
+    "word": "because",
+    "start": 6.326,
+    "end": 6.566,
+    "probability": 0.99,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002379",
+    "word": "of",
+    "start": 6.566,
+    "end": 6.766,
+    "probability": 1.0,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002380",
+    "word": "your",
+    "start": 6.766,
+    "end": 6.906,
+    "probability": 0.999,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002381",
+    "word": "surroundings,",
+    "start": 6.906,
+    "end": 7.386,
+    "probability": 0.968,
+    "segment": "s_00131"
+  },
+  {
+    "id": "w_002382",
+    "word": "because",
+    "start": 7.706,
+    "end": 7.946,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002383",
+    "word": "of",
+    "start": 7.946,
+    "end": 8.226,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002384",
+    "word": "what",
+    "start": 8.226,
+    "end": 8.586,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002385",
+    "word": "people",
+    "start": 8.586,
+    "end": 8.906,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002386",
+    "word": "have",
+    "start": 8.906,
+    "end": 9.166,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002387",
+    "word": "put",
+    "start": 9.166,
+    "end": 9.386,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002388",
+    "word": "in",
+    "start": 9.386,
+    "end": 9.486,
+    "probability": 0.999,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002389",
+    "word": "your",
+    "start": 9.486,
+    "end": 9.646,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002390",
+    "word": "ear.",
+    "start": 9.646,
+    "end": 9.926,
+    "probability": 1.0,
+    "segment": "s_00132"
+  },
+  {
+    "id": "w_002391",
+    "word": "Because",
+    "start": 10.206,
+    "end": 10.446,
+    "probability": 0.996,
+    "segment": "s_00133"
+  },
+  {
+    "id": "w_002392",
+    "word": "think",
+    "start": 10.446,
+    "end": 10.686,
+    "probability": 0.947,
+    "segment": "s_00133"
+  },
+  {
+    "id": "w_002393",
+    "word": "about",
+    "start": 10.686,
+    "end": 10.906,
+    "probability": 1.0,
+    "segment": "s_00133"
+  },
+  {
+    "id": "w_002394",
+    "word": "it.",
+    "start": 10.906,
+    "end": 11.086,
+    "probability": 1.0,
+    "segment": "s_00133"
+  },
+  {
+    "id": "w_002395",
+    "word": "Like,",
+    "start": 11.206,
+    "end": 11.486,
+    "probability": 0.691,
+    "segment": "s_00134"
+  },
+  {
+    "id": "w_002396",
+    "word": "you",
+    "start": 11.666,
+    "end": 11.826,
+    "probability": 1.0,
+    "segment": "s_00134"
+  },
+  {
+    "id": "w_002397",
+    "word": "know",
+    "start": 11.826,
+    "end": 11.966,
+    "probability": 1.0,
+    "segment": "s_00134"
+  },
+  {
+    "id": "w_002398",
+    "word": "the",
+    "start": 11.966,
+    "end": 12.106,
+    "probability": 0.927,
+    "segment": "s_00134"
+  },
+  {
+    "id": "w_002399",
+    "word": "saying,",
+    "start": 12.106,
+    "end": 12.506,
+    "probability": 0.996,
+    "segment": "s_00134"
+  },
+  {
+    "id": "w_002400",
+    "word": "if",
+    "start": 12.866,
+    "end": 13.006,
+    "probability": 0.906,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002401",
+    "word": "you",
+    "start": 13.006,
+    "end": 13.086,
+    "probability": 1.0,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002402",
+    "word": "hang",
+    "start": 13.086,
+    "end": 13.266,
+    "probability": 0.998,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002403",
+    "word": "around",
+    "start": 13.266,
+    "end": 13.446,
+    "probability": 0.999,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002404",
+    "word": "nine",
+    "start": 13.446,
+    "end": 13.666,
+    "probability": 0.628,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002405",
+    "word": "millionaires,",
+    "start": 13.666,
+    "end": 14.206,
+    "probability": 0.997,
+    "segment": "s_00135"
+  },
+  {
+    "id": "w_002406",
+    "word": "you'll",
+    "start": 14.266,
+    "end": 14.566,
+    "probability": 0.998,
+    "segment": "s_00136"
+  },
+  {
+    "id": "w_002407",
+    "word": "be",
+    "start": 14.566,
+    "end": 14.686,
+    "probability": 1.0,
+    "segment": "s_00136"
+  },
+  {
+    "id": "w_002408",
+    "word": "the",
+    "start": 14.686,
+    "end": 14.806,
+    "probability": 1.0,
+    "segment": "s_00136"
+  },
+  {
+    "id": "w_002409",
+    "word": "10th",
+    "start": 14.806,
+    "end": 15.126,
+    "probability": 0.978,
+    "segment": "s_00136"
+  },
+  {
+    "id": "w_002410",
+    "word": "one.",
+    "start": 15.126,
+    "end": 15.306,
+    "probability": 1.0,
+    "segment": "s_00136"
+  },
+  {
+    "id": "w_002411",
+    "word": "So",
+    "start": 15.486,
+    "end": 15.926,
+    "probability": 0.999,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002412",
+    "word": "if",
+    "start": 15.926,
+    "end": 16.346,
+    "probability": 0.88,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002413",
+    "word": "you",
+    "start": 16.346,
+    "end": 16.486,
+    "probability": 1.0,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002414",
+    "word": "hung",
+    "start": 16.486,
+    "end": 16.786,
+    "probability": 0.976,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002415",
+    "word": "around",
+    "start": 16.786,
+    "end": 17.006,
+    "probability": 1.0,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002416",
+    "word": "nine",
+    "start": 17.006,
+    "end": 17.246,
+    "probability": 0.99,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002417",
+    "word": "millionaires,",
+    "start": 17.246,
+    "end": 17.726,
+    "probability": 0.999,
+    "segment": "s_00137"
+  },
+  {
+    "id": "w_002418",
+    "word": "do",
+    "start": 17.726,
+    "end": 17.926,
+    "probability": 0.309,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002419",
+    "word": "you",
+    "start": 17.926,
+    "end": 18.106,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002420",
+    "word": "honestly",
+    "start": 18.106,
+    "end": 18.546,
+    "probability": 0.998,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002421",
+    "word": "believe",
+    "start": 18.546,
+    "end": 19.066,
+    "probability": 0.999,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002422",
+    "word": "that",
+    "start": 19.066,
+    "end": 19.466,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002423",
+    "word": "you",
+    "start": 19.466,
+    "end": 19.846,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002424",
+    "word": "think",
+    "start": 19.846,
+    "end": 20.226,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002425",
+    "word": "you",
+    "start": 20.226,
+    "end": 20.506,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002426",
+    "word": "can't",
+    "start": 20.506,
+    "end": 20.826,
+    "probability": 0.999,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002427",
+    "word": "be",
+    "start": 20.826,
+    "end": 20.926,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002428",
+    "word": "a",
+    "start": 20.926,
+    "end": 21.046,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002429",
+    "word": "millionaire",
+    "start": 21.046,
+    "end": 21.406,
+    "probability": 0.999,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002430",
+    "word": "when",
+    "start": 21.406,
+    "end": 21.866,
+    "probability": 0.921,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002431",
+    "word": "that's",
+    "start": 21.866,
+    "end": 22.186,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002432",
+    "word": "all",
+    "start": 22.186,
+    "end": 22.426,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002433",
+    "word": "you",
+    "start": 22.426,
+    "end": 22.626,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002434",
+    "word": "see",
+    "start": 22.626,
+    "end": 22.826,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002435",
+    "word": "every",
+    "start": 22.826,
+    "end": 23.046,
+    "probability": 0.975,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002436",
+    "word": "day",
+    "start": 23.046,
+    "end": 23.246,
+    "probability": 1.0,
+    "segment": "s_00138"
+  },
+  {
+    "id": "w_002437",
+    "word": "when",
+    "start": 23.246,
+    "end": 23.586,
+    "probability": 0.484,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002438",
+    "word": "that's",
+    "start": 23.586,
+    "end": 23.826,
+    "probability": 0.999,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002439",
+    "word": "all",
+    "start": 23.826,
+    "end": 24.046,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002440",
+    "word": "that's",
+    "start": 24.046,
+    "end": 24.326,
+    "probability": 0.939,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002441",
+    "word": "around",
+    "start": 24.326,
+    "end": 24.506,
+    "probability": 0.998,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002442",
+    "word": "you",
+    "start": 24.506,
+    "end": 24.706,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002443",
+    "word": "all",
+    "start": 24.706,
+    "end": 25.066,
+    "probability": 0.95,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002444",
+    "word": "that's",
+    "start": 25.066,
+    "end": 25.366,
+    "probability": 0.903,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002445",
+    "word": "around",
+    "start": 25.366,
+    "end": 25.546,
+    "probability": 0.999,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002446",
+    "word": "you",
+    "start": 25.546,
+    "end": 25.766,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002447",
+    "word": "is",
+    "start": 25.766,
+    "end": 25.946,
+    "probability": 0.998,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002448",
+    "word": "people",
+    "start": 25.946,
+    "end": 26.206,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002449",
+    "word": "that",
+    "start": 26.206,
+    "end": 26.446,
+    "probability": 0.999,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002450",
+    "word": "they",
+    "start": 26.446,
+    "end": 26.906,
+    "probability": 0.781,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002451",
+    "word": "know",
+    "start": 26.906,
+    "end": 27.106,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002452",
+    "word": "one",
+    "start": 27.106,
+    "end": 27.326,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002453",
+    "word": "way",
+    "start": 27.326,
+    "end": 27.506,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002454",
+    "word": "of",
+    "start": 27.506,
+    "end": 27.646,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002455",
+    "word": "life",
+    "start": 27.646,
+    "end": 27.886,
+    "probability": 1.0,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002456",
+    "word": "they",
+    "start": 27.886,
+    "end": 28.206,
+    "probability": 0.997,
+    "segment": "s_00139"
+  },
+  {
+    "id": "w_002457",
+    "word": "know",
+    "start": 28.206,
+    "end": 28.526,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002458",
+    "word": "the",
+    "start": 28.526,
+    "end": 28.946,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002459",
+    "word": "only",
+    "start": 28.946,
+    "end": 29.126,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002460",
+    "word": "way",
+    "start": 29.126,
+    "end": 29.306,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002461",
+    "word": "you",
+    "start": 29.306,
+    "end": 29.466,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002462",
+    "word": "can",
+    "start": 29.466,
+    "end": 29.606,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002463",
+    "word": "make",
+    "start": 29.606,
+    "end": 29.826,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002464",
+    "word": "it",
+    "start": 29.826,
+    "end": 29.966,
+    "probability": 0.999,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002465",
+    "word": "is",
+    "start": 29.966,
+    "end": 30.146,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002466",
+    "word": "you",
+    "start": 30.146,
+    "end": 30.226,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002467",
+    "word": "got",
+    "start": 30.226,
+    "end": 30.366,
+    "probability": 0.909,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002468",
+    "word": "to",
+    "start": 30.366,
+    "end": 30.466,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002469",
+    "word": "do",
+    "start": 30.466,
+    "end": 30.606,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002470",
+    "word": "this",
+    "start": 30.606,
+    "end": 30.826,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002471",
+    "word": "this",
+    "start": 30.826,
+    "end": 31.046,
+    "probability": 0.995,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002472",
+    "word": "this",
+    "start": 31.046,
+    "end": 31.266,
+    "probability": 0.983,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002473",
+    "word": "or",
+    "start": 31.266,
+    "end": 31.686,
+    "probability": 0.991,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002474",
+    "word": "they",
+    "start": 31.686,
+    "end": 31.986,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002475",
+    "word": "think",
+    "start": 31.986,
+    "end": 32.326,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002476",
+    "word": "that",
+    "start": 32.326,
+    "end": 32.586,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002477",
+    "word": "you",
+    "start": 32.586,
+    "end": 32.826,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002478",
+    "word": "can't",
+    "start": 32.826,
+    "end": 33.046,
+    "probability": 1.0,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002479",
+    "word": "make",
+    "start": 33.046,
+    "end": 33.206,
+    "probability": 0.999,
+    "segment": "s_00140"
+  },
+  {
+    "id": "w_002480",
+    "word": "it",
+    "start": 33.206,
+    "end": 33.326,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002481",
+    "word": "that's",
+    "start": 33.326,
+    "end": 33.526,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002482",
+    "word": "for",
+    "start": 33.526,
+    "end": 33.606,
+    "probability": 0.975,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002483",
+    "word": "people",
+    "start": 33.606,
+    "end": 33.806,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002484",
+    "word": "on",
+    "start": 33.806,
+    "end": 33.986,
+    "probability": 0.999,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002485",
+    "word": "tv",
+    "start": 33.986,
+    "end": 34.266,
+    "probability": 0.981,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002486",
+    "word": "that's",
+    "start": 34.266,
+    "end": 34.626,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002487",
+    "word": "for",
+    "start": 34.626,
+    "end": 34.866,
+    "probability": 0.994,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002488",
+    "word": "people",
+    "start": 34.866,
+    "end": 35.366,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002489",
+    "word": "that",
+    "start": 35.366,
+    "end": 35.686,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002490",
+    "word": "have",
+    "start": 35.686,
+    "end": 36.226,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002491",
+    "word": "you",
+    "start": 36.226,
+    "end": 36.686,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002492",
+    "word": "know",
+    "start": 36.686,
+    "end": 36.886,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002493",
+    "word": "that's",
+    "start": 36.886,
+    "end": 37.446,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002494",
+    "word": "for",
+    "start": 37.446,
+    "end": 37.686,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002495",
+    "word": "people",
+    "start": 37.686,
+    "end": 37.926,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002496",
+    "word": "that",
+    "start": 37.926,
+    "end": 38.066,
+    "probability": 0.314,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002497",
+    "word": "have",
+    "start": 38.066,
+    "end": 38.226,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002498",
+    "word": "rich",
+    "start": 38.226,
+    "end": 38.446,
+    "probability": 1.0,
+    "segment": "s_00141"
+  },
+  {
+    "id": "w_002499",
+    "word": "friends",
+    "start": 38.446,
+    "end": 38.846,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002500",
+    "word": "rich",
+    "start": 38.846,
+    "end": 39.146,
+    "probability": 0.999,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002501",
+    "word": "parents",
+    "start": 39.146,
+    "end": 39.566,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002502",
+    "word": "or",
+    "start": 39.566,
+    "end": 39.766,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002503",
+    "word": "whatever",
+    "start": 39.766,
+    "end": 40.046,
+    "probability": 0.999,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002504",
+    "word": "like",
+    "start": 40.046,
+    "end": 40.406,
+    "probability": 0.999,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002505",
+    "word": "most",
+    "start": 40.406,
+    "end": 40.826,
+    "probability": 0.999,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002506",
+    "word": "likely",
+    "start": 40.826,
+    "end": 41.066,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002507",
+    "word": "you",
+    "start": 41.066,
+    "end": 41.206,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002508",
+    "word": "have",
+    "start": 41.206,
+    "end": 41.366,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002509",
+    "word": "a",
+    "start": 41.366,
+    "end": 41.486,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002510",
+    "word": "lot",
+    "start": 41.486,
+    "end": 41.546,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002511",
+    "word": "of",
+    "start": 41.546,
+    "end": 41.666,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002512",
+    "word": "that",
+    "start": 41.666,
+    "end": 41.866,
+    "probability": 0.993,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002513",
+    "word": "around",
+    "start": 41.866,
+    "end": 42.266,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002514",
+    "word": "you",
+    "start": 42.266,
+    "end": 42.526,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002515",
+    "word": "and",
+    "start": 42.526,
+    "end": 42.986,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002516",
+    "word": "that",
+    "start": 42.986,
+    "end": 43.386,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002517",
+    "word": "is",
+    "start": 43.386,
+    "end": 43.886,
+    "probability": 1.0,
+    "segment": "s_00142"
+  },
+  {
+    "id": "w_002518",
+    "word": "bringing",
+    "start": 43.886,
+    "end": 44.346,
+    "probability": 0.679,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002519",
+    "word": "your",
+    "start": 44.346,
+    "end": 44.566,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002520",
+    "word": "confidence",
+    "start": 44.566,
+    "end": 44.966,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002521",
+    "word": "level",
+    "start": 44.966,
+    "end": 45.286,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002522",
+    "word": "down",
+    "start": 45.286,
+    "end": 45.666,
+    "probability": 0.999,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002523",
+    "word": "to",
+    "start": 45.666,
+    "end": 46.046,
+    "probability": 0.978,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002524",
+    "word": "believe",
+    "start": 46.046,
+    "end": 46.326,
+    "probability": 0.985,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002525",
+    "word": "in",
+    "start": 46.326,
+    "end": 46.446,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002526",
+    "word": "yourself",
+    "start": 46.446,
+    "end": 46.746,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002527",
+    "word": "that",
+    "start": 46.746,
+    "end": 46.946,
+    "probability": 0.979,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002528",
+    "word": "you",
+    "start": 46.946,
+    "end": 47.086,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002529",
+    "word": "can",
+    "start": 47.086,
+    "end": 47.186,
+    "probability": 0.874,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002530",
+    "word": "actually",
+    "start": 47.186,
+    "end": 47.446,
+    "probability": 0.999,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002531",
+    "word": "achieve",
+    "start": 47.446,
+    "end": 47.786,
+    "probability": 1.0,
+    "segment": "s_00143"
+  },
+  {
+    "id": "w_002532",
+    "word": "it",
+    "start": 47.786,
+    "end": 47.966,
+    "probability": 0.999,
+    "segment": "s_00143"
+  }
+]

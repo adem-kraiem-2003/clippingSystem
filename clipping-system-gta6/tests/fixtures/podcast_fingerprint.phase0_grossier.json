@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "pipeline": "ce7a560581dc90db",
+    "styles": "e1fa974ef6768398",
+    "campaigns": "11db399c1c89707b",
+    "motions": "3cda446c230bce4d"
+  },
+  "hardware_without_paths": {
+    "whisper": "a6984c3cbd4128c1",
+    "encode": "1672612add611437"
+  },
+  "editorial_profiles": {
+    "generic": "64026f733cd3955a",
+    "hoodrich": "9b11e299c6c95a3a"
+  },
+  "schemas": {
+    "business_assessment.json": "de3b32376afc304c",
+    "candidate_map.json": "c635c9b80dbdb217",
+    "clip_plan.json": "4f2fa4919332c47d",
+    "clip_review.json": "71e597226e67d2e6",
+    "clip_selection.json": "5e315d2637703e33",
+    "humor_candidate.json": "e324def1c9ef563b",
+    "humor_event.json": "f577345cf59b7842",
+    "story_assessment.json": "05bb503183a3281d"
+  },
+  "render_plans": {
+    "CLEAN_PODCAST": "7ca8cdaab79f28bd",
+    "DRAMATIC": "460c19a2aec26d46",
+    "EDUCATIONAL": "7379c42561a8419d",
+    "FAST_PACED": "3a46b7459cb94579",
+    "HIGH_ENERGY": "fb93c756e6bc79dc",
+    "MEME": "c5652656f925faee",
+    "MINIMAL": "b835d1e90093ce5a",
+    "STORYTELLING": "ff03db87ddb6d4aa"
+  }
+}

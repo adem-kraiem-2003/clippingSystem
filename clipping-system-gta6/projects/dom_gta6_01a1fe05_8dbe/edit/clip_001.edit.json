@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "surprising"
+    ],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "Dom s'approche d'une supercar rouge verrouillée ; le jeu propose « Clone key » et « Smash window ».",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "« You can't even steal this b**** »"
+      },
+      {
+        "at": "t=6.5",
+        "kind": "payoff",
+        "note": "les options « Clone key » et « Smash window » apparaissent"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "nouveau mécanisme de GTA 6 : le jeu d'abord ; gros sous-titres, zoom lent sur les options affichées, whoosh à leur apparition ; aucune coupe"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "t=8.8",
+    "teaser": null,
+    "payoff": {
+      "start": "t=6.0",
+      "end": "t=8.8"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "t=5.4",
+      "until": "t=7.8",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "les options « Clone key » et « Smash window » apparaissent"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000004"
+    ],
+    "hide": [
+      {
+        "start": "w_000007",
+        "end": "w_000007",
+        "reason": "mot isolé, la phrase est coupée avant la suite"
+      }
+    ],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "GTA 6 Lets You Clone The Key Or Smash The Window To Steal A Supercar",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "t=6.5",
+      "sound": "whoosh",
+      "variant": "whoosh_soft",
+      "level": "normal",
+      "reason": "les options apparaissent"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, gros sous-titres mot par mot, zoom et effet sur les options affichées, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

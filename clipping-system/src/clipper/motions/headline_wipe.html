@@ -1,0 +1,42 @@
+<!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-headline .block { position: absolute; left: 64px; right: 64px; top: 62px; }
+  .m-headline .kicker {
+    display: inline-block; margin-bottom: 18px; padding: 10px 20px 8px; border-radius: 10px;
+    font: 700 32px "UI"; letter-spacing: 0.08em; text-transform: uppercase;
+    color: #050505; background: var(--tone);
+    animation: hw-kick 360ms var(--spring) ${kicker_at} both;
+  }
+  .m-headline .line { position: relative; display: table; margin: 0 0 6px; }
+  .m-headline .txt {
+    display: block; padding: 0 6px;
+    font: 900 ${size}px/1.04 "Pop"; text-transform: uppercase; color: #fff;
+    -webkit-text-stroke: 10px #000; paint-order: stroke fill;
+    text-shadow: 0 8px 0 rgba(0, 0, 0, 0.45);
+    animation: hw-show 1ms linear calc(var(--t) + 240ms) both;
+  }
+  .m-headline .hl { color: var(--tone); }
+  .m-headline .wipe {
+    position: absolute; left: 0; right: 0; top: 6%; bottom: 6%; display: block;
+    background: var(--tone); transform: scaleX(0);
+    animation: hw-in 240ms var(--ease-in-out) var(--t) both,
+      hw-out 300ms var(--ease-in-out) calc(var(--t) + 240ms) forwards;
+  }
+  .m-headline .rule {
+    display: block; width: 46%; height: 12px; margin-top: 14px; border-radius: 6px;
+    background: var(--tone); transform-origin: left center;
+    animation: hw-rule 420ms var(--ease-expo) ${rule_at} both;
+  }
+  @keyframes hw-in { from { transform-origin: left center; transform: scaleX(0); } to { transform-origin: left center; transform: scaleX(1); } }
+  @keyframes hw-out { from { transform-origin: right center; transform: scaleX(1); } to { transform-origin: right center; transform: scaleX(0); } }
+  @keyframes hw-show { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes hw-kick { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+  @keyframes hw-rule { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>
+<div class="m m-headline exit" style="--tone: var(--$tone)">
+  <div class="block">
+    $kicker
+    $lines
+    <i class="rule"></i>
+  </div>
+</div>

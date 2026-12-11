@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "Show the GTA 6 workout from the bench press to the squat rack.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 3.6,
+        "payoff_end": 25.3,
+        "reaction_end": 25.6
+      },
+      "criteria": {
+        "hook": 0.7,
+        "narrative_completeness": 0.7,
+        "standalone_clarity": 0.8,
+        "payoff": 0.7,
+        "visual_readability": 0.8
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "New feature (gym) and a funny failure."
+    }
+  ]
+}

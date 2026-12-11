@@ -1,0 +1,588 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 43.56666666666667,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "title",
+      "start": 0.0,
+      "end": 43.56666666666667,
+      "layer": "upper",
+      "segment": {
+        "text": "How Pool Works In GTA 6 And Dasgas Dom Already Hates It"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "context",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 1.0,
+      "end": 6.9,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la jauge de puissance se charge avant le tir",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 15.6,
+      "end": 16.14,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "The controls"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 16.14,
+      "end": 16.66,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "this year are"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 16.66,
+      "end": 17.26,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "so f******"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 17.26,
+      "end": 18.06,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "confusing, not"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 18.06,
+      "end": 18.41,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "even"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 20.58,
+      "end": 21.18,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "dead-ass"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 21.18,
+      "end": 22.016,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "annoying as"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 22.016,
+      "end": 22.439999999999998,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "f***."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 25.43,
+      "end": 26.816,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I ran."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 26.816,
+      "end": 27.15,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "N****, this is"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 27.15,
+      "end": 27.69,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Flexico's"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 27.69,
+      "end": 28.07,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "song, what the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 28.07,
+      "end": 28.509999999999998,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "f***?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 34.72,
+      "end": 35.3,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "F***, I missed"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 35.3,
+      "end": 35.88,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "that?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 39.424,
+      "end": 40.160000000000004,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Fuckin' it."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 40.0,
+      "end": 43.56666666666667,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la blanche est empochée : « Shut the f*** up »",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "comedy",
+      "start": 40.1,
+      "end": 40.4,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "record_scratch",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "la bannière « CUE BALL POCKETED »",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 41.73,
+      "end": 42.08,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Go f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 42.08,
+      "end": 42.43,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "already?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 42.43,
+      "end": 43.03,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Shut the f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 43.03,
+      "end": 43.49,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "up."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

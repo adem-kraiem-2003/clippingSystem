@@ -1,0 +1,443 @@
+# Identité visuelle et sonore de la chaîne. Le code ne contient aucune de ces valeurs : tout se règle ici.
+# Couleurs en #RRGGBB. Tailles en pixels pour une image 1080x1920 (l'aperçu est mis à l'échelle).
+
+identity:
+  fonts_dir: C:/Windows/Fonts
+  caption_font: Arial Black
+  overlay_font: Arial Black
+  card_font: Arial Black
+  # Zones que l'interface des Shorts peut recouvrir (fractions de l'image) : aucun texte ne doit y entrer.
+  safe_zone: {top: 0.10, bottom: 0.20, left: 0.06, right: 0.12}
+  # Centre vertical de chaque position de texte (fraction de la hauteur).
+  positions: {top: 0.16, upper: 0.29, middle: 0.50, lower_middle: 0.68, bar_top: 0.195, box_lower: 0.575,
+              band_bottom: 0.734}
+  # Mise en page « image entière sur fond flou » : centre vertical de l'image nette (au-dessus du filigrane de campagne).
+  fit_foreground_y: 0.36
+  fit_background_dim: 0.55
+  # Cadre « image carrée entre deux barres noires » (référence jj15.mp4 : image de 0,2135 à 0,781 de la hauteur).
+  # Sans cette clé, l'image remplit tout le cadre 9:16. Les textes `bar_top` et `box_lower` suivent ce cadre.
+  letterbox: {top: 0.2135, height: 0.5675, background: "#000000"}
+  box_opacity: 0.85
+  shadow_opacity: 0.5
+  progress_bar_px: 10
+
+# Profils de couleur : une seule couleur d'accent par profil, pour ne pas surcharger l'image.
+profiles:
+  DEFAULT:
+    description: "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne"
+    primary: "#FFFFFF"
+    accent: "#FFD60A"
+    stroke: "#000000"
+    shadow: "#000000"
+    box: "#000000"
+    card: "#141414"
+    card_text: "#FFFFFF"
+  DRAMATIC:
+    description: "Texte blanc, accent rouge, contraste élevé : tension, choc, moment fort"
+    primary: "#FFFFFF"
+    accent: "#FF3B30"
+    stroke: "#000000"
+    shadow: "#000000"
+    box: "#000000"
+    card: "#0A0A0A"
+    card_text: "#FFFFFF"
+  EDUCATIONAL:
+    description: "Texte blanc, accent bleu : explication, chiffres, notions"
+    primary: "#FFFFFF"
+    accent: "#3D9BFF"
+    stroke: "#000000"
+    shadow: "#000000"
+    box: "#0B1B2E"
+    card: "#0E2A47"
+    card_text: "#FFFFFF"
+  ENERGETIC:
+    description: "Texte blanc, accent vert vif : énergie, exploit, célébration"
+    primary: "#FFFFFF"
+    accent: "#39E75F"
+    stroke: "#000000"
+    shadow: "#000000"
+    box: "#000000"
+    card: "#101810"
+    card_text: "#FFFFFF"
+  DARK:
+    description: "Texte gris clair, accent violet, fonds noirs : ambiance sombre ou nocturne"
+    primary: "#EDEDED"
+    accent: "#B388FF"
+    stroke: "#000000"
+    shadow: "#000000"
+    box: "#000000"
+    card: "#000000"
+    card_text: "#EDEDED"
+  CLEAN:
+    description: "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille"
+    primary: "#FFFFFF"
+    accent: "#FFFFFF"
+    stroke: "#111111"
+    shadow: "#000000"
+    box: "#1C1C1E"
+    card: "#1C1C1E"
+    card_text: "#FFFFFF"
+
+caption_presets:
+  bold_highlight:
+    description: "Deux ou trois mots en capitales, le mot prononcé passe en couleur d'accent, apparition en pop"
+    font_size: 80
+    bold: true
+    stroke_px: 7
+    shadow_px: 3
+    case: upper
+    max_words: 3
+    max_chars: 14
+    animation: pop
+    highlight: active_word
+    emphasis_scale: 1.15
+    strip_punctuation: true
+  karaoke:
+    description: "Courte phrase en capitales, chaque mot s'allume quand il est dit, sans animation d'entrée"
+    font_size: 68
+    bold: true
+    stroke_px: 6
+    shadow_px: 2
+    case: upper
+    max_words: 4
+    max_chars: 17
+    animation: none
+    highlight: active_word
+    emphasis_scale: 1.1
+    strip_punctuation: true
+  kinetic:
+    description: "Typographie cinétique : un mot blanc en capitales à la fois, il apparaît (fondu et flou) quand il est dit"
+    font_size: 52
+    bold: true
+    stroke_px: 4
+    shadow_px: 2
+    case: upper
+    max_words: 1
+    max_chars: 16
+    animation: none
+    highlight: emphasis_only
+    emphasis_scale: 1.12
+    strip_punctuation: true
+    reveal: true
+  pop:
+    description: "Pop : capitales épaisses à contour noir, deux mots au plus ; les mots clés grossissent en vert (gain) ou en rouge (perte)"
+    font_size: 92
+    bold: true
+    stroke_px: 9
+    shadow_px: 4
+    case: upper
+    max_words: 2
+    max_chars: 14
+    animation: pop
+    highlight: none
+    emphasis_scale: 1.14
+    strip_punctuation: true
+    tones: true
+  clean:
+    description: "Sous-titres sobres en minuscules, seuls les mots-clés passent en couleur, fondu léger"
+    font_size: 60
+    bold: true
+    stroke_px: 5
+    shadow_px: 0
+    case: sentence
+    max_words: 5
+    max_chars: 20
+    animation: fade
+    highlight: emphasis_only
+    emphasis_scale: 1.0
+    strip_punctuation: false
+  minimal:
+    description: "Discret : petit texte, aucune couleur, aucune animation"
+    font_size: 54
+    bold: false
+    stroke_px: 4
+    shadow_px: 0
+    case: sentence
+    max_words: 6
+    max_chars: 24
+    animation: none
+    highlight: none
+    emphasis_scale: 1.0
+    strip_punctuation: false
+
+# Textes à l'écran (distincts des sous-titres). text_color / box : primary, accent ou dark (couleur de boîte).
+overlay_styles:
+  headline:
+    description: "Accroche ou annonce en gros, blanc sur boîte sombre"
+    font_size: 76
+    case: upper
+    text_color: primary
+    box: dark
+    box_padding_px: 16
+    stroke_px: 0
+    max_chars: 30
+  label:
+    description: "Étiquette courte (lieu, date, nom), texte sombre sur boîte d'accent"
+    font_size: 50
+    case: upper
+    text_color: dark
+    box: accent
+    box_padding_px: 10
+    stroke_px: 0
+    max_chars: 28
+  context:
+    description: "Phrase de contexte ou de commentaire, taille moyenne, sur boîte sombre"
+    font_size: 44
+    case: sentence
+    text_color: primary
+    box: dark
+    box_padding_px: 14
+    stroke_px: 0
+    max_chars: 90
+  stat:
+    description: "Chiffre clé en très gros, couleur d'accent, sans boîte"
+    font_size: 124
+    case: upper
+    text_color: accent
+    box: none
+    box_padding_px: 0
+    stroke_px: 8
+    max_chars: 12
+  question:
+    description: "Question posée au spectateur, accent sur boîte sombre"
+    font_size: 64
+    case: upper
+    text_color: accent
+    box: dark
+    box_padding_px: 14
+    stroke_px: 0
+    max_chars: 40
+  bar:
+    description: "Texte fixe d'une ligne dans la barre noire du haut : Arial Black blanc, mots clés en vert ou rouge, collé au bord de l'image"
+    font_size: 66
+    case: sentence
+    text_color: primary
+    box: none
+    box_padding_px: 0
+    stroke_px: 0
+    max_chars: 32
+    side_margin_px: 40
+    tones: true
+  title:
+    description: "Titre-phrase fixe du clip (format d'exemple GTA de la campagne RUCKUS) : texte sombre sur boîte claire, à la jonction webcam / jeu"
+    font_size: 52
+    case: as_is
+    text_color: dark
+    box: light
+    box_padding_px: 14
+    stroke_px: 0
+    max_chars: 90
+    side_margin_px: 130               # au moins la zone sûre (safe_zone.right = 0,12 × 1080) : un titre long passe à la ligne
+
+# Couleurs de l'attention : vert = ce qui gagne (argent, réussite), rouge = ce qui perd (échec, danger).
+# Un mot du lexique prend la couleur dans les presets à `tones: true` et les textes à `tones: true` ; le rouge l'emporte.
+# Mots en minuscules, un seul mot par entrée ; `patterns` : expressions régulières sur le mot entier (montants).
+tones:
+  green:
+    color: "#2BFF6B"
+    words: [money, cash, rich, wealth, wealthy, profit, profits, win, won, winning, success, successful, freedom, free,
+            million, millions, millionaire, billion, billionaire, thousand, paid, earn, earned, earning, income, best,
+            love, great, good, amazing, growth, saved, dollars, dollar, bucks]
+    patterns: ['\$\d[\d,.]*[kmb]?', '\d[\d,.]*[kmb]']
+  red:
+    color: "#FF3B3B"
+    words: [lost, lose, losing, loss, broke, fail, failed, failure, worst, bad, hate, hated, stop, quit, dead, scam,
+            fake, poor, debt, pain, never, nothing, wrong, terrible, awful, undrinkable, missed, miss, stuck, waste,
+            wasted, problem, problems, scared, fear, hurt, useless, nobody]
+
+# Cartes graphiques générées (B-roll original) : fond de la couleur « card » du profil, titre et sous-titre.
+card:
+  title_size: 96
+  subtitle_size: 50
+  max_title_chars: 30
+  max_subtitle_chars: 70
+  fade_s: 0.12
+  # Centre vertical du bloc titre + sous-titre selon la mise en page (fraction de la hauteur).
+  title_y: {full: 0.45, top_half: 0.24}
+
+# Stratégies de montage : ce que chaque style autorise. Le validateur fait respecter ces limites.
+# Motions (config/motions.yaml) : max_motions_per_min et motion_min_gap_s (entre la fin d'une motion et la suivante).
+# max_sfx_per_min borne les effets écrits dans la section `sfx` du plan ; max_motion_sfx_per_min borne ceux que les
+# motions ajoutent (budget à part, pour qu'ils ne soient pas retirés par les effets du plan). max_sfx_per_10s : plafond
+# de sons, tous confondus, sur toute fenêtre de 10 s (fatigue) ; les tics très courts des motions (rôles text.tick,
+# text.click, data.tick, text.blip, ui.click) ne comptent pas dans les budgets par minute, mais dans ce plafond.
+# sound_character : caractère sonore préféré quand plusieurs sons conviennent à un rôle (dans l'ordre).
+strategies:
+  FAST_PACED:
+    description: "Rythme serré : pauses resserrées, coupes franches, zooms motivés, humour et réactions"
+    caption_presets: [bold_highlight, karaoke, kinetic, pop]
+    zoom_min_spacing_s: 2.5
+    max_zooms_per_min: 10
+    max_sfx_per_min: 8
+    max_overlays: 4
+    transitions: [cut, punch_in, flash]
+    music: optional
+    max_motions_per_min: 8
+    motion_min_gap_s: 1.5
+    max_sfx_per_10s: 6
+    max_motion_sfx_per_min: 8
+    sound_character: [digital, organic]
+  HIGH_ENERGY:
+    description: "Énergie maximale : exploits, cris, célébrations. Zooms forts, flashs, effets sonores"
+    caption_presets: [bold_highlight, karaoke, kinetic, pop]
+    zoom_min_spacing_s: 2.0
+    max_zooms_per_min: 12
+    max_sfx_per_min: 10
+    max_overlays: 4
+    transitions: [cut, punch_in, flash]
+    music: optional
+    max_motions_per_min: 10
+    motion_min_gap_s: 1.0
+    max_sfx_per_10s: 7
+    max_motion_sfx_per_min: 10
+    sound_character: [digital, cinematic]
+  MEME:
+    description: "Ton absurde ou ironique : textes décalés, effets comiques, zooms secs sur les réactions"
+    caption_presets: [bold_highlight, karaoke, kinetic, pop]
+    zoom_min_spacing_s: 2.0
+    max_zooms_per_min: 12
+    max_sfx_per_min: 12
+    max_overlays: 5
+    transitions: [cut, punch_in, flash]
+    music: optional
+    max_motions_per_min: 10
+    motion_min_gap_s: 1.0
+    max_sfx_per_10s: 8
+    max_motion_sfx_per_min: 10
+    sound_character: [cartoon, digital]
+  STORYTELLING:
+    description: "Récit : garder les pauses qui portent l'émotion, zooms lents, musique douce, peu d'effets"
+    caption_presets: [clean, karaoke, kinetic, pop]
+    zoom_min_spacing_s: 5.0
+    max_zooms_per_min: 5
+    max_sfx_per_min: 2
+    max_overlays: 3
+    transitions: [cut, punch_in]
+    music: recommended
+    max_motions_per_min: 3
+    motion_min_gap_s: 4.0
+    max_sfx_per_10s: 3
+    max_motion_sfx_per_min: 3
+    sound_character: [organic, airy, cinematic]
+  DRAMATIC:
+    description: "Tension ou moment fort : montée progressive, zoom fort sur la réaction, silence avant la chute"
+    caption_presets: [bold_highlight, clean, kinetic, pop]
+    zoom_min_spacing_s: 3.5
+    max_zooms_per_min: 6
+    max_sfx_per_min: 4
+    max_overlays: 3
+    transitions: [cut, punch_in, flash]
+    music: recommended
+    max_motions_per_min: 4
+    motion_min_gap_s: 3.0
+    max_sfx_per_10s: 4
+    max_motion_sfx_per_min: 4
+    sound_character: [cinematic, organic]
+  EDUCATIONAL:
+    description: "Explication : sous-titres lisibles, mots-clés en couleur, textes pour les chiffres, peu de mouvement"
+    caption_presets: [clean, karaoke, kinetic, pop]
+    zoom_min_spacing_s: 6.0
+    max_zooms_per_min: 4
+    max_sfx_per_min: 3
+    max_overlays: 5
+    transitions: [cut, punch_in]
+    music: optional
+    max_motions_per_min: 6
+    motion_min_gap_s: 2.0
+    max_sfx_per_10s: 5
+    max_motion_sfx_per_min: 5
+    sound_character: [digital, organic]
+  CLEAN_PODCAST:
+    description: "Conversation posée : cadrage stable, sous-titres sobres, aucune fioriture"
+    caption_presets: [clean, minimal, karaoke]
+    zoom_min_spacing_s: 8.0
+    max_zooms_per_min: 3
+    max_sfx_per_min: 1
+    max_overlays: 2
+    transitions: [cut]
+    music: optional
+    max_motions_per_min: 2
+    motion_min_gap_s: 8.0
+    max_sfx_per_10s: 2
+    max_motion_sfx_per_min: 2
+    sound_character: [organic, airy]
+  MINIMAL:
+    description: "Le contenu parle seul : sous-titres discrets, pas d'effets sonores, pas de musique"
+    caption_presets: [minimal, clean]
+    zoom_min_spacing_s: 10.0
+    max_zooms_per_min: 2
+    max_sfx_per_min: 0
+    max_overlays: 1
+    transitions: [cut]
+    music: never
+    max_motions_per_min: 1
+    motion_min_gap_s: 10.0
+    max_sfx_per_10s: 0
+    max_motion_sfx_per_min: 0
+    sound_character: []
+  # Profil GTA6_LIVESTREAM. Musique : jamais choisie automatiquement (R5) ; « optional » veut dire qu'un humain peut
+  # nommer une piste précise de la bibliothèque, licence déclarée.
+  GTA_RAW:
+    description: "GTA brut : coupes et cadrage seulement, sous-titres discrets, ni zoom, ni effet, ni musique"
+    caption_presets: [minimal]
+    zoom_min_spacing_s: 60.0
+    max_zooms_per_min: 0
+    max_sfx_per_min: 0
+    max_overlays: 1
+    transitions: [cut]
+    music: never
+    max_motions_per_min: 0
+    motion_min_gap_s: 60.0
+    max_sfx_per_10s: 0
+    max_motion_sfx_per_min: 0
+    sound_character: []
+  GTA_STANDARD:
+    description: "GTA par défaut : sous-titres sobres, au plus 2 zooms motivés par minute, effets rares, chat quand il sert"
+    caption_presets: [clean, minimal]
+    zoom_min_spacing_s: 15.0
+    max_zooms_per_min: 2
+    max_sfx_per_min: 2
+    max_overlays: 2
+    transitions: [cut]
+    music: optional
+    max_motions_per_min: 1
+    motion_min_gap_s: 15.0
+    max_sfx_per_10s: 1
+    max_motion_sfx_per_min: 1
+    sound_character: [organic]
+  GTA_ADVANCED:
+    description: "GTA travaillé : zooms et coupes sur l'action, quelques effets, toujours au service du moment"
+    caption_presets: [bold_highlight, clean, kinetic]
+    zoom_min_spacing_s: 5.0
+    max_zooms_per_min: 5
+    max_sfx_per_min: 4
+    max_overlays: 3
+    transitions: [cut, punch_in]
+    music: optional
+    max_motions_per_min: 3
+    motion_min_gap_s: 5.0
+    max_sfx_per_10s: 2
+    max_motion_sfx_per_min: 3
+    sound_character: [digital, organic]
+
+zoom:
+  strengths: {subtle: 1.08, medium: 1.16, strong: 1.30}
+  ease_s: {smooth: 0.5, snap: 0.1, slow: 3.0}
+  hold_s: 1.6
+  return_s: 0.7
+  hard_min_spacing_s: 1.5
+  punch_in: 1.12
+  max_factor: 1.45
+
+# Niveaux relatifs à la voix du clip (dB). La voix reste toujours prioritaire.
+sound:
+  sfx_db: {subtle: -14, normal: -8, strong: -3}
+  music_db: {low: -22, medium: -17, high: -12}
+  ducking_db: -7
+  duck_margin_s: 0.2
+  duck_smooth_s: 0.3
+  highpass_hz: 70
+  true_peak_db: -3.0
+  noise_reduction:
+    light: {reduction_db: 8, floor_db: -45}
+    medium: {reduction_db: 14, floor_db: -40}

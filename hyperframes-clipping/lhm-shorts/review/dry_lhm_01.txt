@@ -1,0 +1,139 @@
+== lhm_01a : 34.3 s (ouverture 2.0 s, fin figée 0.0 s)
+  [  0.2] hold on. Don't say any other word. Hold on. she's like, Oh, I got this problem.
+  [  3.7] I immediately stopped and say, okay, hold on. Don't say any other word. Hold on. Do you need a solution to this problem?
+  [  9.8] Or do you, do you need me to listen to you,
+  [ 12.8] you know, talk about this problem? You know, which one of these two things do you need?
+  [ 15.9] Right. Because I'm not, I'm not going to go down this road until you tell me.
+  [ 19.8] And if you tell me you want to, I also say this, but we're not done yet. I said, if you tell me you need a solution, you better mean it.
+  [ 26.4] Don't tell me you need a solution and then you don't want it.
+  [ 30.1] Decide right now. Because sometimes the solution will require you to be better. Bingo.
+  étiquettes : james 0.1-2.8, lily 31.1-33.7
+== lhm_01b : 28.4 s (ouverture 1.8 s, fin figée 0.0 s)
+  [  0.1] what type of woman are you going to be I was giving a young woman advice and I said just write down the type of man that you want on a on a piece of paper yeah she wrote super detailed
+  [ 11.1] all the things I was like down down to like his coffee order get everything yeah she wrote it down I said okay great flip it over the page write
+  [ 19.7] what
+  [ 20.4] type of woman this man would choose and never look at that back piece of paper again only focus on the front what type of woman are you going to be
+  étiquettes : lily 0.1-2.8
+== lhm_01c : 36.7 s (ouverture 4.0 s, fin figée 0.0 s)
+  [  0.2] does the woman you're with get something that you know you like without you asking, One of the things I guess I,
+  [  6.2] small things I would do,
+  [  7.9] I'm giving away alpha, but maybe it'll help somebody.
+  [ 11.2] Is when you pull up to a gas station or wherever,
+  [ 14.8] does the woman you're with get something that you know you like without you asking,
+  [ 19.2] right? Which is a simple gesture. It's not like she's got to do everything in the world.
+  [ 24.6] But it's a simple kind of, like,
+  [ 26.7] she just does it without him, you know. It's almost instinctual to think of him. Exactly.
+  [ 32.4] I think that's a big tell. Because, you know,
+  [ 35.0] people tell you what they're about in the small
+  étiquettes : james 0.1-2.8
+== lhm_01d : 50.6 s (ouverture 0.0 s, fin figée 0.0 s)
+  [  0.0] So, James, why are so many women single? I would say in the current moment, probably a blatant
+  [  6.6] lack of respect. A lot of the experiences I've had
+  [ 10.1] a lot of the dating experiences other quality friends of mine have had is,
+  [ 14.4] I think women generally have just a lack of self-awareness and respect for the people they're going to base Not always, but I would say typically that's the case. how does that usually manifest lack of communication actually
+  [ 26.3] okay does she ghost well that I mean which is would be expected you know we've heard those stories that sure talk about ghosting but that's one of the ways in which it manifests it's also say something out and to take them two or three days respond but then they want you to respond immediately and it's like well there needs to be a reciprocal sort of you know communication style that makes sense
+  étiquettes : lily 1.0-2.8, james 3.0-5.4
+== lhm_01e : 43.1 s (ouverture 2.2 s, fin figée 0.0 s)
+  [  0.1] you're
+  [  0.6] never going to find another woman like me honey every woman thinks she is so unbelievably unique and a lot of women are but they don't act like it all the time you're
+  [ 10.1] never going to find another woman like me honey i just need to go to another bar another lip filler place and I'll find exactly you copy and paste they
+  [ 17.9] all believe that they should have someone who is unique like you so they have this weird self-perception where they are just like
+  [ 27.6] plastic model the same low standards as all these other women and then they see someone like you who's building something highly educated super handsome very sharp all the things I try and then they say well, I deserve a guy like that because I'm so unique and
+  étiquettes : lily 0.8-3.4
+== lhm_01f : 55.7 s (ouverture 3.2 s, fin figée 0.0 s)
+  [  0.2] the bottom 95 are subhuman to women the top five percent of men are the hyper desirable 100 the bottom 95 are subhuman to women it's very true i mean you you i've seen this manifest in personal with you know at a restaurant you know
+  [ 17.8] a lot of times they have
+  [ 19.9] regard for people who work like a like a waiter or you know a man who works a restaurant don't look him in the eyes a person or something like this that's very real all the women are clambering i have this image in my head of that world war z when they're in jerusalem trying to climb up that wall right they're trying to get to the one man at the top, whereas the other 95 % of men who are good quality, maybe not the giga chad with the jawline and the ego, but they have a lot to offer and they will love a woman very, very well, which is truly what she wants. They're all going after that top
+  étiquettes : lily 0.5-3.1, james 22.5-25.1
+== lhm_01g : 45.6 s (ouverture 2.4 s, fin figée 0.0 s)
+  [  0.0] a dude doesn't marry a woman for the money she makes does the amount of money she makes matter to him
+  [  5.4] because it matters to her okay she
+  [  7.7] will not date someone who makes less than her 100 women only date up on the socioeconomic scale or equal
+  [ 13.4] not down
+  [ 14.5] typically no i mean
+  [ 16.8] i don't to me it wouldn't really matter because you find all these women who are in their 30s
+  [ 22.3] is no man wanting to commit to me i make 130 000 a year i can financially contribute you're saying does not matter no i mean i mean a dude doesn't marry a woman for the money she makes and and she would be mad if he did yeah we all know that 100 so it's almost like they want to have their cake and eat it too and the plight of all women ever it's just not how it
+  étiquettes : lily 2.5-5.1, james 9.6-12.2
+== lhm_01h : 49.8 s (ouverture 3.0 s, fin figée 0.0 s)
+  [  0.4] the only two things where men are actually allowed to lead and it'd be all because in
+  [  4.6] country dancing and dating, there's the only two things where men are actually allowed to lead and it'd be all right. See, that's a great point.
+  [ 11.9] Leading in terms of initiating. Country dancing, he's allowed to lead all the time because he has to. and the dance will be terrible if she's controlling him. in dating,
+  [ 20.7] no matter how feminist someone gets, they still expect him to open.
+  [ 24.8] She's going to open up the door.
+  [ 26.3] He has to walk through it. He has to ask her, not physically, because, of course, you know, chivalry is not dead. But she
+  [ 33.2] expects him to ask her out. She expects him to ask the father. She expects him to get on his knee and ask her to marry him. So the expectation is still that men lead. So therefore,
+  [ 44.7] the onus is on them to be better communicators because they have to set the pace of the
+  étiquettes : lily 0.1-2.8, james 10.2-11.5
+== lhm_01i : 53.7 s (ouverture 2.8 s, fin figée 0.0 s)
+  [  0.0] It took a man going to war to make that And I think that the thing that
+  [  5.0] in my generation forget is that all of, I'm not using the example of going to Cesar or whatever, but just having a well put together home with desirable furniture, with a car you actually want to drive.
+  [ 18.5] It took a man going to war to make that happen. Ah,
+  [ 22.9] because no woman wants a man while he's in his brutal warrior chaos But women only want these guys when they're out the other end of that. But that's a very small window of men. 100%. Who are not already married, out of the chaos season, fully functional in form,
+  [ 42.7] completely mature, and ready for I always have this saying,
+  [ 47.5] hard has about an 85 % attrition rate. For all my digital people out there, that's a 15 % conversion rate. Oh,
+  étiquettes : james 0.1-2.8, lily 21.7-24.3
+== lhm_01j : 49.8 s (ouverture 3.5 s, fin figée 0.0 s)
+  [  0.1] who has terrible bed head and snored all night and has bad bad we see the beautiful romance where he's 70 years old and they're dancing in the street and still wildly in love with each other but we didn't see all the times they forgave each other all the times they chose each other every morning they've woken up next to each other and been like who is that person who has terrible bed head and snored all night and has bad bad breath we don't see that we just see their highlights so what i hear you saying is women look at the highlights of everyone else's relationships not only in their real life but also in it like instagram and then they compare it to the low lights of their own relationship because they could be in the moment where he's going through the struggle, the battle,
+  [ 46.6] the risk, and she's saying, well, why don't I have
+  étiquettes : james 29.9-32.5, lily 0.1-2.8
+== lhm_01k1 : 40.5 s (ouverture 3.5 s, fin figée 0.0 s)
+  [  0.0] Lily Kate says women should be useless and would find a husband. No. i've
+  [  4.1] been seeing this trend on social media and
+  [  7.7] it's dating advice women give other women but it's encouraging women to be more useless so women
+  [ 14.9] are saying just stop doing the most do the basics be
+  [ 18.9] respectful be kind be pretty and let it's interesting because as a conservative and as a christian my initial reaction to that is that's
+  [ 27.6] not Then I think about it more and
+  [ 29.9] I think the reason why it would work is this and that's actually not the most horrible advice I've ever heard. Lily Kate says women should be useless and would find a husband. No. Highly intellectual people understand what I'm
+  étiquettes : lily 0.1-2.8
+== lhm_01k2 : 46.2 s (ouverture 3.3 s, fin figée 0.0 s)
+  [  0.0] unspoken expectations always lead to premeditated resentment If since
+  [  4.5] women are relational and there's unspoken social contracts with every interaction a woman has men don't have this
+  [ 10.2] expect reciprocation if
+  [ 12.3] she's doing the most
+  [ 13.5] then when
+  [ 14.6] she's not getting that that which she expects back from him she is going to get mad at him because unspoken expectations always lead to premeditated resentment on the flip side if she's just you know she's chilling not like demanding much from him and and giving back what she's being poured into which is how a woman should be in a in a funny way,
+  [ 39.4] because women are reciprocal,
+  [ 41.1] the useless woman theory actually might be decent dating advice for young
+  étiquettes : lily 0.1-2.8
+== lhm_01l : 42.4 s (ouverture 4.1 s, fin figée 0.0 s)
+  [  0.0] women have an amazing way of overlooking execution actions But
+  [  4.8] passion is met with execution, that would probably be the best definition I have. To look for? to look for is
+  [ 15.3] does
+  [ 15.8] his passion match the level of execution yeah putting into his no that that that right there if there's no execution on the back end then probably probably not which women have an amazing way of overlooking execution actions and looking just at words passion sure and so what i'm hearing is you're telling women to look at actions yeah both are important he can act all day on stuff that doesn't move the needle and have no passion he's not going to get
+  étiquettes : james 5.1-7.7, lily 0.1-2.8
+== lhm_01m : 37.0 s (ouverture 2.5 s, fin figée 0.0 s)
+  [  0.1] don't know the word ineffable, but they do know the term brain I've found that young women, they'll come complain to me about dating, but they don't communicate Meaning they can't conversate?
+  [ 10.7] They don't add much? They're not that? I think they're self-centered.
+  [ 13.8] Ah. I think they're self-centered. I truly think they're self, I mean, not everyone again, but I think they are. You're, so the art of conversation and not just self-promotion is gone. Yeah, I agree. Yeah, I mean, and also with people having TikTok brain, they haven't read anything. They don't get references. And so, you know, there is some of that. They don't know the word ineffable, but they do know the term brain
+  étiquettes : james 2.7-4.7, lily 0.1-2.5
+== lhm_01n : 22.0 s (ouverture 0.0 s, fin figée 0.0 s)
+  [  0.0] really a here today gone the next kind of culture
+  [  3.8] if i can use a metaphor that's okay you know private equity's gone around buying up a lot of businesses and it's sort of a cheap in cheap out kind of kind of deal and i think that is a metaphor for how dating is like fast turnover exactly it's It's sort of a fast fashion type of thing, yeah. Dating is now fast fashion.
+  [ 21.8] Yeah,
+  étiquettes : james 0.1-2.8
+== lhm_01o : 14.0 s (ouverture 0.0 s, fin figée 0.0 s)
+  [  0.0] you
+  [  0.6] really can't be feminist and feminine at the same time so I always say you have to fight radical feminism with radical femininity always have to because that will inspire masculinity out of men what a bar bars yeah all day I should be a rapper
+  étiquettes : lily 2.9-5.5
+== lhm_01p : 25.4 s (ouverture 0.0 s, fin figée 0.0 s)
+  [  0.0] not people get caught up in therapy speak oh absolutely
+  [  3.0] ariana grande came out with a new album and it's all therapy speak
+  [  6.7] and it's really interesting because also people are criticizing the odyssey that came on this summer because it's also full of therapy speak so we've almost made our language so emotional and so impractical that it almost feels better to talk about it
+  [ 24.6] then not do
+  étiquettes : lily 0.7-2.1
+== lhm_01q : 26.8 s (ouverture 0.0 s, fin figée 0.0 s)
+  [  0.0] So you own a business.
+  [  1.4] Do you approach dating like a business at all? Interesting question.
+  [  5.5] Never thought of it that way.
+  [  7.1] On reflection,
+  [  9.0] I would say at this point I probably do.
+  [ 12.6] And just because, you know, I've had so many ghostings and so many, you know.
+  [ 17.8] Dead ends. dead ends that it's kind of like okay let's just get practical about which you know you can't completely be practical you can't systematize love isn't practical but
+  [ 26.4] you
+  étiquettes : lily 0.1-1.5, james 4.0-6.6
+== lhm_01r : 37.7 s (ouverture 4.4 s, fin figée 0.0 s)
+  [  0.1] young women someday to marry a guy like Charlie you have to be like Erica then. charlie didn't marry erica because she was just
+  [  7.8] as accomplished or just as aggressive or just as good of a debater if you know her I mean she is probably she does not have an evil bone in her body she is the sweetest kindest most personable woman and she's graceful and she's elegant and she is unbelievably feminine and the world hates that but everybody feels if
+  [ 29.4] you want you know young women someday to marry a guy like Charlie you have to be like Erica then.
+  [ 35.8] And there's no escaping that you can't get around
+  étiquettes : lily 0.1-2.8

@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_003272",
+    "last": "w_003278",
+    "start": 0.172,
+    "end": 1.832,
+    "text": "Oh, y 'all got real oxtails, gang.",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003273",
+    "last": "w_003277",
+    "start": 0.372,
+    "end": 1.512,
+    "text": "y 'all got real oxtails,",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "topic_change",
+    "first": "w_003279",
+    "last": "w_003282",
+    "start": 3.692,
+    "end": 4.792,
+    "text": "Food wasn't all my",
+    "evidence": "pause de 1.9 s",
+    "confidence": 0.4,
+    "motions": [
+      "cut",
+      "headline_wipe",
+      "paper_cut",
+      "zoom_through"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_003299",
+    "last": "w_003299",
+    "start": 8.612,
+    "end": 8.992,
+    "text": "Dominican",
+    "evidence": "nom propre « Dominican »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003313",
+    "last": "w_003313",
+    "start": 12.352,
+    "end": 12.672,
+    "text": "10",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  }
+]

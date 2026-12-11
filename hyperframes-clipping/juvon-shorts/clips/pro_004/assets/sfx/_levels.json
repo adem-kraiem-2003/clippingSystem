@@ -1,0 +1,46 @@
+{
+ "chime_two": {
+  "mean_db": -14.5,
+  "duration": 0.721
+ },
+ "hit_punch_medium": {
+  "mean_db": -17.2,
+  "duration": 0.431
+ },
+ "hit_soft": {
+  "mean_db": -17.4,
+  "duration": 0.527
+ },
+ "rise_phaser": {
+  "mean_db": -18.0,
+  "duration": 0.518
+ },
+ "swell_reverse": {
+  "mean_db": -21.3,
+  "duration": 1.2
+ },
+ "tink_glass": {
+  "mean_db": -21.8,
+  "duration": 0.231
+ },
+ "transition_swoosh": {
+  "mean_db": -19.2,
+  "duration": 0.35
+ },
+ "ui_confirm_a": {
+  "mean_db": -11.3,
+  "duration": 0.29
+ },
+ "ui_swipe_in": {
+  "mean_db": -13.0,
+  "duration": 0.258
+ },
+ "whoosh_field": {
+  "mean_db": -11.5,
+  "duration": 0.954
+ },
+ "whoosh_soft": {
+  "mean_db": -18.0,
+  "duration": 0.55
+ }
+}

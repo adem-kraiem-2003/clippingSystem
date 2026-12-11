@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S4 Paramètres — maquette : maquettes/S4_parametres_clair.png
+     Sections : Compte · Serveur Ollama · Modèle · Apparence · Données. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    android:orientation="vertical"
+    tools:context=".ui.settings.SettingsActivity">
+
+    <!-- Barre (sa hauteur grandit de celle de la barre d'état : util/InsetsHelper) -->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/size_header"
+        android:background="@color/color_surface"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="@dimen/space_md">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="@dimen/size_icon_button"
+            android:layout_height="@dimen/size_icon_button"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_back"
+            app:tint="@color/color_on_surface" />
+
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_sm"
+            android:layout_weight="1"
+            android:text="@string/settings_title"
+            android:textAppearance="@style/TextAppearance.OC.HeadlineSm" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/space_md">
+
+            <!-- ===== COMPTE ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xs"
+                android:layout_marginBottom="@dimen/space_xs"
+                android:text="@string/settings_section_account"
+                android:textAppearance="@style/TextAppearance.OC.SectionLabel" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/color_surface"
+                app:cardCornerRadius="@dimen/radius_card"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/color_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_md">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <!-- Initiale du nom (première lettre) -->
+                        <TextView
+                            android:id="@+id/tv_avatar"
+                            android:layout_width="@dimen/size_avatar"
+                            android:layout_height="@dimen/size_avatar"
+                            android:background="@drawable/bg_circle_primary"
+                            android:gravity="center"
+                            android:textAppearance="@style/TextAppearance.OC.HeadlineSm"
+                            android:textColor="@color/color_on_primary"
+                            tools:text="A" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_md"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tv_user_name"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textAppearance="@style/TextAppearance.OC.HeadlineSm"
+                                tools:text="Alex Martin" />
+
+                            <TextView
+                                android:id="@+id/tv_user_email"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:ellipsize="end"
+                                android:maxLines="1"
+                                android:textAppearance="@style/TextAppearance.OC.Caption"
+                                android:textColor="@color/color_on_surface_muted"
+                                tools:text="alex.martin@exemple.com" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_sign_out"
+                        style="@style/Widget.OC.Button.Quiet"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="@dimen/space_md"
+                        android:text="@string/action_sign_out"
+                        app:icon="@drawable/ic_logout" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== SERVEUR OLLAMA ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xs"
+                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginBottom="@dimen/space_xs"
+                android:text="@string/settings_section_server"
+                android:textAppearance="@style/TextAppearance.OC.SectionLabel" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/color_surface"
+                app:cardCornerRadius="@dimen/radius_card"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/color_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_md">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:labelFor="@+id/et_server_url"
+                        android:text="@string/field_server_url"
+                        android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                        android:textColor="@color/color_on_surface_muted" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_server_url"
+                        style="@style/Widget.OC.TextInputLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs"
+                        app:endIconCheckable="false"
+                        app:endIconContentDescription="@string/field_server_url"
+                        app:endIconDrawable="@drawable/ic_dns"
+                        app:endIconMode="custom">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_server_url"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/field_server_url_hint"
+                            android:imeOptions="actionNext"
+                            android:inputType="textUri"
+                            android:maxLines="1"
+                            android:textAppearance="@style/TextAppearance.OC.BodyMd"
+                            tools:text="http://10.0.2.2:11434" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_md"
+                        android:labelFor="@+id/et_api_key"
+                        android:text="@string/field_api_key"
+                        android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                        android:textColor="@color/color_on_surface_muted" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_api_key"
+                        style="@style/Widget.OC.TextInputLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs"
+                        app:endIconMode="password_toggle">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_api_key"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:hint="@string/field_api_key_hint"
+                            android:imeOptions="actionDone"
+                            android:inputType="textPassword"
+                            android:maxLines="1"
+                            android:textAppearance="@style/TextAppearance.OC.BodyMd" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_test_server"
+                        style="@style/Widget.OC.Button.Quiet"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="@dimen/space_md"
+                        android:text="@string/action_test_server"
+                        android:textColor="@color/color_primary_strong"
+                        app:icon="@drawable/ic_sensors"
+                        app:iconTint="@color/color_primary_strong" />
+
+                    <LinearLayout
+                        android:id="@+id/ll_server_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_sm"
+                        android:background="@drawable/bg_status_ok"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="@dimen/space_md"
+                        android:paddingTop="@dimen/space_sm"
+                        android:paddingEnd="@dimen/space_md"
+                        android:paddingBottom="@dimen/space_sm"
+                        android:visibility="gone"
+                        tools:visibility="visible">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:importantForAccessibility="no"
+                            android:id="@+id/iv_server_status"
+                            android:src="@drawable/ic_check_circle"
+                            app:tint="@color/color_primary_strong" />
+
+                        <TextView
+                            android:id="@+id/tv_server_status"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/space_sm"
+                            android:layout_weight="1"
+                            android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                            android:textColor="@color/color_primary_strong"
+                            tools:text="Serveur joignable · Ollama 0.40.16" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== MODÈLE ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xs"
+                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginBottom="@dimen/space_xs"
+                android:text="@string/settings_section_model"
+                android:textAppearance="@style/TextAppearance.OC.SectionLabel" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/color_surface"
+                app:cardCornerRadius="@dimen/radius_card"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/color_outline"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="@dimen/space_md">
+
+                    <!-- Modèle par défaut (liste déroulante) -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:labelFor="@+id/act_default_model"
+                        android:text="@string/settings_default_model"
+                        android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                        android:textColor="@color/color_on_surface_muted" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_default_model"
+                        style="@style/Widget.OC.TextInputLayout"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs"
+                        app:endIconMode="dropdown_menu"
+                        app:startIconDrawable="@drawable/ic_smart_toy"
+                        app:startIconTint="@color/color_primary">
+
+                        <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                            android:id="@+id/act_default_model"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="none"
+                            android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                            tools:text="qwen3.5:4b" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Température -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_lg"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/settings_temperature"
+                            android:textAppearance="@style/TextAppearance.OC.LabelMd" />
+
+                        <TextView
+                            android:id="@+id/tv_temperature_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_badge_tonal"
+                            android:paddingStart="@dimen/space_sm"
+                            android:paddingTop="2dp"
+                            android:paddingEnd="@dimen/space_sm"
+                            android:paddingBottom="2dp"
+                            android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                            android:textColor="@color/color_primary_strong"
+                            tools:text="0,7" />
+                    </LinearLayout>
+
+                    <com.google.android.material.slider.Slider
+                        android:id="@+id/sl_temperature"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:contentDescription="@string/settings_temperature"
+                        android:stepSize="0.1"
+                        android:value="0.7"
+                        android:valueFrom="0.0"
+                        android:valueTo="2.0"
+                        app:haloColor="@color/color_ripple"
+                        app:thumbColor="@color/color_primary"
+                        app:tickVisible="false"
+                        app:trackColorActive="@color/color_primary"
+                        app:trackColorInactive="@color/color_tonal" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/settings_temperature_low"
+                            android:textAppearance="@style/TextAppearance.OC.Caption"
+                            android:textColor="@color/color_on_surface_muted" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="end"
+                            android:text="@string/settings_temperature_high"
+                            android:textAppearance="@style/TextAppearance.OC.Caption"
+                            android:textColor="@color/color_on_surface_muted" />
+                    </LinearLayout>
+
+                    <!-- Prompt système -->
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_lg"
+                        android:labelFor="@+id/et_system_prompt"
+                        android:text="@string/settings_system_prompt"
+                        android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+                        android:textColor="@color/color_on_surface_muted" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/til_system_prompt"
+                        style="@style/Widget.OC.TextInputLayout.Multiline"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_xs">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/et_system_prompt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="top|start"
+                            android:hint="@string/settings_system_prompt_hint"
+                            android:inputType="textMultiLine|textCapSentences"
+                            android:minLines="3"
+                            android:textAppearance="@style/TextAppearance.OC.BodyMd" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Réflexion du modèle -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/space_md"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="@dimen/space_md"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/settings_show_thinking"
+                                android:textAppearance="@style/TextAppearance.OC.LabelMd" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="@string/settings_show_thinking_desc"
+                                android:textAppearance="@style/TextAppearance.OC.Caption"
+                                android:textColor="@color/color_on_surface_muted" />
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/sw_show_thinking"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:contentDescription="@string/settings_show_thinking" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== APPARENCE ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xs"
+                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginBottom="@dimen/space_xs"
+                android:text="@string/settings_section_appearance"
+                android:textAppearance="@style/TextAppearance.OC.SectionLabel" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/color_surface"
+                app:cardCornerRadius="@dimen/radius_card"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/color_outline"
+                app:strokeWidth="1dp">
+
+                <!-- Système / Clair / Sombre : AppCompatDelegate.setDefaultNightMode(...) -->
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/toggle_theme"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/space_md"
+                    android:background="@drawable/bg_segmented"
+                    android:padding="@dimen/space_xs"
+                    app:checkedButton="@+id/btn_theme_system"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@id/btn_theme_system"
+                        style="@style/Widget.OC.Button.Segment"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/theme_system" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_theme_light"
+                        style="@style/Widget.OC.Button.Segment"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/theme_light" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_theme_dark"
+                        style="@style/Widget.OC.Button.Segment"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/theme_dark" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ===== DONNÉES ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_xs"
+                android:layout_marginTop="@dimen/space_lg"
+                android:layout_marginBottom="@dimen/space_xs"
+                android:text="@string/settings_section_data"
+                android:textAppearance="@style/TextAppearance.OC.SectionLabel" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardBackgroundColor="@color/color_surface"
+                app:cardCornerRadius="@dimen/radius_card"
+                app:cardElevation="0dp"
+                app:strokeColor="@color/color_outline"
+                app:strokeWidth="1dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_delete_all"
+                    style="@style/Widget.OC.Button.Danger"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/size_touch"
+                    android:layout_margin="@dimen/space_md"
+                    android:text="@string/settings_delete_all"
+                    app:icon="@drawable/ic_delete_sweep" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Pied de page -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_lg"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingBottom="@dimen/space_md">
+
+                <ImageView
+                    android:layout_width="@dimen/size_avatar_sm"
+                    android:layout_height="@dimen/size_avatar_sm"
+                    android:background="@drawable/bg_circle_tonal"
+                    android:importantForAccessibility="no"
+                    android:padding="7dp"
+                    android:src="@drawable/ic_code"
+                    app:tint="@color/color_primary_strong" />
+
+                <TextView
+                    android:id="@+id/tv_version"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_sm"
+                    android:gravity="center"
+                    android:text="@string/settings_version"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

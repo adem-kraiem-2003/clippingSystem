@@ -1,0 +1,876 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 29.933333333333337,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "title",
+      "start": 0.0,
+      "end": 29.933333333333337,
+      "layer": "upper",
+      "segment": {
+        "text": "Dasgas Dom Says Lucia Ran Through Fire Like Ghost Rider In GTA 6"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "context",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.1373333333333333,
+      "end": 0.5533333333333332,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "F***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 0.1373333333333333,
+      "end": 5.3133333333333335,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la fuite de la maison en feu",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 2.2813333333333334,
+      "end": 2.6133333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "The money"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 2.6133333333333333,
+      "end": 3.653333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "b**** you"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 3.653333333333333,
+      "end": 4.093333333333334,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "trying to grab"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 4.093333333333334,
+      "end": 5.289333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "some money."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 5.289333333333333,
+      "end": 6.073333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Oh, you crazy"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 7.561333333333334,
+      "end": 8.297333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Okay,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.297333333333333,
+      "end": 8.513333333333334,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "okay,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.513333333333334,
+      "end": 8.973333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "nevermind."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.973333333333333,
+      "end": 9.293333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I can't grab"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 9.293333333333333,
+      "end": 10.025333333333332,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "the money."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.025333333333332,
+      "end": 10.293333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I can't grab"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.293333333333333,
+      "end": 10.633333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "the money."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.633333333333333,
+      "end": 11.193333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Oh my god."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.193333333333333,
+      "end": 11.533333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Oh, what am"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.533333333333333,
+      "end": 11.883333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I doing?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 13.193333333333333,
+      "end": 14.193333333333332,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "F*** oh"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 19.693333333333335,
+      "end": 20.293333333333326,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "You"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 20.917333333333332,
+      "end": 21.413333333333327,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "telling me I'm"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 21.413333333333327,
+      "end": 21.693333333333328,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "supposed to"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 21.693333333333328,
+      "end": 22.073333333333338,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "believe that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 22.073333333333338,
+      "end": 22.453333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "this b******"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 22.453333333333333,
+      "end": 22.993333333333325,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "ran through"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 22.993333333333325,
+      "end": 23.989333333333335,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "fire"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 23.989333333333335,
+      "end": 24.793333333333337,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Like like like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 24.793333333333337,
+      "end": 25.21333333333334,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "the ghost"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "impact",
+      "start": 24.97333333333333,
+      "end": 25.273,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "impact_boom",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "appuie « Ghost Rider »",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 24.97333333333333,
+      "end": 26.23333333333333,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "« Ghost Rider »",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 25.21333333333334,
+      "end": 26.493333333333325,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "rider and just"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 26.493333333333325,
+      "end": 27.013333333333335,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "jumped out"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 27.013333333333335,
+      "end": 27.193333333333328,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c30",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 27.193333333333328,
+      "end": 27.793333333333337,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "m***********"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c31",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 27.793333333333337,
+      "end": 28.933333333333337,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "like the metro"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c32",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 28.933333333333337,
+      "end": 29.67333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "booming album"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

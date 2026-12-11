@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_005",
+  "analysis": {
+    "types": [
+      "narrative",
+      "emotional"
+    ],
+    "emotion": "inspiring",
+    "pace": "medium",
+    "summary": "À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt aurait échoué.",
+    "moments": [
+      {
+        "at": "w_003342",
+        "kind": "hook",
+        "note": "la pensée d'ouverture"
+      },
+      {
+        "at": "w_003364",
+        "kind": "context",
+        "note": "le rêve"
+      },
+      {
+        "at": "w_003418",
+        "kind": "claim",
+        "note": "le résultat"
+      },
+      {
+        "at": "w_003445",
+        "kind": "payoff",
+        "note": "le retournement"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "STORYTELLING",
+    "profile": "DEFAULT",
+    "reason": "Récit personnel en voix off : peu de zooms, sous-titres karaoké, une chute sur la dernière phrase"
+  },
+  "structure": {
+    "start": "w_003342",
+    "end": "w_003454:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003431",
+      "end": "w_003454:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.7,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "resserrer la seule hésitation longue (« if I… »)"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003418",
+      "until": null,
+      "strength": "medium",
+      "ease": "smooth",
+      "reason": "le résultat"
+    },
+    {
+      "at": "w_003445",
+      "until": "@end",
+      "strength": "medium",
+      "ease": "smooth",
+      "reason": "le retournement final"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "karaoke",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003372",
+      "w_003363",
+      "w_003408",
+      "w_003409",
+      "w_003448",
+      "w_003418",
+      "w_003419",
+      "w_003420"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "MILLIONAIRE AT 21, NOT 19",
+      "at": "@start",
+      "until": "w_003359:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    },
+    {
+      "text": "WOULD YOU WAIT?",
+      "at": "w_003445",
+      "until": "@end",
+      "style": "question",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "question"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait d'un vlog de voyage, passage en voix off (fichier local, droits non précisés)",
+    "added_value": "accroche écrite, sous-titres karaoké, recadrage vertical, zooms sur le résultat et la chute, question finale"
+  }
+}

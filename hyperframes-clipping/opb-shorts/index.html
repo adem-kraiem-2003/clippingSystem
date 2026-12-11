@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>clip_004 — Honest review</title>
+<style>
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("assets/fonts/segoeuib.ttf"); font-weight: 700; }
+@font-face { font-family: "Impact"; src: url("assets/fonts/impact.ttf"); font-weight: 400; }
+@font-face { font-family: "Hand"; src: url("assets/fonts/segoeprb.ttf"); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; color: #fff; }
+#band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; background: #000; }
+.cam { position: absolute; inset: 0; }
+.cam video { position: absolute; top: 0; height: 1090px; width: 1938px; object-fit: cover; }
+.vignette { position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,.42) 100%); }
+/* Barre du haut et progression */
+#topbar { position: absolute; left: 0; right: 0; top: 340px; height: 64px; display: flex; align-items: center;
+  justify-content: center; gap: 16px; font: 700 42px "UI"; letter-spacing: .01em; animation: rise .5s cubic-bezier(.16,1,.3,1) both; }
+#topbar .flag { width: 54px; height: 36px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.5); }
+#progress { position: absolute; left: 0; top: 404px; width: 1080px; height: 6px; background: #2BFF6B;
+  transform-origin: 0 50%; animation: grow 17.327s linear both; }
+@keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rise { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: none; } }
+/* Sous-titres : un mot actif dans une pastille colorée */
+.cap { position: absolute; left: 40px; right: 40px; top: 1236px; text-align: center; line-height: 1.12;
+  animation: cap-in .16s cubic-bezier(.34,1.56,.64,1) both; }
+.cap .w { position: relative; display: inline-block; margin: 0 20px; }
+.cap .w b { position: relative; z-index: 1; display: inline-block; font: 900 86px "Black"; color: #fff;
+  -webkit-text-stroke: 11px #000; paint-order: stroke fill; text-shadow: 0 7px 0 rgba(0,0,0,.55);
+  animation: word-on var(--b) cubic-bezier(.34,1.56,.64,1) var(--a) forwards; }
+.cap .w i { display: none; position: absolute; left: -16px; right: -16px; top: 10px; bottom: 0; border-radius: 18px;
+  transform: rotate(-2deg) scale(.6); opacity: 0; animation: word-box .2s cubic-bezier(.34,1.56,.64,1) var(--a) both; }
+.cap .w.red i, .cap .w.green i { display: block; }
+.cap .w.red i { background: #FF3B3B; }
+.cap .w.green i { background: #2BFF6B; }
+.cap .w.red b { animation-name: word-key; }
+.cap .w.green b { animation-name: word-dark; }
+@keyframes cap-in { from { transform: scale(.72) translateY(26px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes word-box { from { transform: rotate(-2deg) scale(.6); opacity: 0; } to { transform: rotate(-2deg) scale(1); opacity: 1; } }
+@keyframes word-on { 0% { color: #2BFF6B; transform: scale(1.12); } 25%, 99.9% { color: #2BFF6B; transform: scale(1); }
+  100% { color: #fff; transform: scale(1); } }
+@keyframes word-key { 0% { transform: scale(1.14); } 25%, 100% { transform: scale(1); } }
+@keyframes word-dark { 0% { transform: scale(1.14); color: #04140a; -webkit-text-stroke-color: transparent; text-shadow: none; }
+  25%, 100% { transform: scale(1); color: #04140a; -webkit-text-stroke-color: transparent; text-shadow: none; } }
+/* Accroche : REAL OXTAILS */
+#slam { position: absolute; left: 0; right: 0; top: 190px; text-align: center; }
+#slam b { display: block; font: 400 250px/0.9 "Impact"; letter-spacing: .01em; -webkit-text-stroke: 14px #000;
+  paint-order: stroke fill; text-shadow: 0 14px 0 rgba(0,0,0,.6); }
+#slam .l1 { color: #fff; animation: slam .2s cubic-bezier(.2,.9,.3,1.25) .06s both, shake .1s steps(3) .26s 1, out .26s ease-in 1.06s forwards; }
+#slam .l2 { color: #2BFF6B; animation: slam .2s cubic-bezier(.2,.9,.3,1.25) .38s both, shake .1s steps(3) .58s 1, out .26s ease-in 1.04s forwards; }
+#slam .ring { position: absolute; left: 50%; top: 190px; width: 160px; height: 160px; margin: -80px 0 0 -80px;
+  border: 10px solid #2BFF6B; border-radius: 50%; animation: ring .5s cubic-bezier(.16,1,.3,1) .4s both; }
+@keyframes slam { from { transform: scale(2.6); filter: blur(10px); opacity: 0; } to { transform: scale(1); filter: blur(0); opacity: 1; } }
+@keyframes shake { 0% { transform: translate(9px,-5px); } 33% { transform: translate(-8px,6px); } 66% { transform: translate(5px,3px); } 100% { transform: none; } }
+@keyframes out { to { transform: scale(.85); opacity: 0; } }
+@keyframes ring { 0% { transform: scale(.3); opacity: 0; } 2% { opacity: 1; } 100% { transform: scale(5.5); opacity: 0; } }
+/* Arrêt sur image détouré : A PART OF TRAVELING */
+#freeze .bg { position: absolute; inset: 0; width: 100%; height: 100%; animation: dim .14s ease-out both; }
+#freeze .paper-g { position: absolute; left: 90px; top: 30px; width: 900px; height: 700px; background: #2BFF6B;
+  border-radius: 12px; transform: rotate(-6deg); animation: paper-in .2s cubic-bezier(.16,1,.3,1) .04s both; }
+#freeze .paper-c { position: absolute; left: 150px; top: 80px; width: 790px; height: 620px; background: #F3ECD9;
+  transform: rotate(3deg); animation: paper-in2 .22s cubic-bezier(.16,1,.3,1) .08s both;
+  box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+#freeze .tape { position: absolute; left: 430px; top: 38px; width: 230px; height: 64px; background: rgba(255,240,200,.75);
+  transform: rotate(-4deg); animation: pop .16s cubic-bezier(.34,1.56,.64,1) .2s both; }
+#freeze .cut { position: absolute; inset: 0; width: 100%; height: 100%; transform-origin: 50% 100%;
+  filter: drop-shadow(8px 0 0 #fff) drop-shadow(-8px 0 0 #fff) drop-shadow(0 8px 0 #fff) drop-shadow(0 -8px 0 #fff)
+    drop-shadow(0 22px 26px rgba(0,0,0,.55));
+  animation: lift .22s cubic-bezier(.34,1.56,.64,1) .02s both; }
+#freeze .label { position: absolute; left: 60px; right: 60px; top: 700px; text-align: center; transform: rotate(-3deg); }
+#freeze .label span { display: inline-block; font: 400 128px/1 "Impact"; color: #0b0b0b; background: #F3ECD9;
+  padding: 10px 22px 4px; margin: 6px; box-shadow: 0 10px 0 rgba(0,0,0,.35); animation: pop .16s cubic-bezier(.34,1.56,.64,1) var(--d) both; }
+#freeze .label span.hl { background: #2BFF6B; }
+#freeze .flash, .flash { position: absolute; inset: 0; background: #fff; animation: flash .12s linear both; }
+@keyframes dim { from { filter: none; } to { filter: brightness(.42) blur(7px) saturate(.6); } }
+@keyframes paper-in { from { transform: rotate(-6deg) translateX(-115%); } to { transform: rotate(-6deg); } }
+@keyframes paper-in2 { from { transform: rotate(3deg) translateX(115%); } to { transform: rotate(3deg); } }
+@keyframes lift { from { transform: scale(1) rotate(0); } to { transform: scale(.8) rotate(-2.5deg); } }
+@keyframes pop { from { transform: scale(.3); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes flash { from { opacity: .9; } to { opacity: 0; } }
+/* Zoom numérique : lignes d'écran */
+#glitch { position: absolute; inset: 0; mix-blend-mode: screen;
+  background: repeating-linear-gradient(0deg, rgba(255,0,80,.28) 0 3px, transparent 3px 9px),
+              repeating-linear-gradient(90deg, rgba(0,255,220,.16) 0 40px, transparent 40px 110px);
+  animation: glitch-move .14s steps(4) both; }
+@keyframes glitch-move { 0% { transform: translateX(-18px); opacity: 1; } 50% { transform: translateX(14px); } 100% { transform: none; opacity: 0; } }
+/* Notes : la carte à droite, opposée au visage */
+#card { position: absolute; left: 600px; top: 64px; width: 448px; }
+#card .kick, #card .row { background: rgba(10,12,16,.76); border: 2px solid rgba(255,255,255,.16);
+  box-shadow: 0 18px 44px rgba(0,0,0,.5); }
+#card.shake { }
+#card .kick { display: inline-block; font: 700 26px "UI"; letter-spacing: .14em; color: rgba(255,255,255,.8);
+  padding: 10px 20px; border-radius: 99px; margin-bottom: 14px; animation: card-in .34s cubic-bezier(.34,1.56,.64,1) .02s both; }
+#card .row { position: relative; height: 132px; padding: 18px 26px 0; margin-bottom: 14px; border-radius: 26px; opacity: 0;
+  animation: row-in .3s cubic-bezier(.34,1.56,.64,1) var(--in) both; }
+@keyframes row-in { from { transform: translateX(110%) rotate(4deg); opacity: 1; } to { transform: none; opacity: 1; } }
+#card .lab { font: 700 30px "UI"; letter-spacing: .06em; color: rgba(255,255,255,.86); }
+#card .num { position: absolute; right: 26px; top: 10px; display: flex; align-items: baseline; gap: 4px; }
+#card .roll { display: inline-block; height: 104px; overflow: hidden; font: 400 104px/104px "Impact"; }
+#card .col { display: flex; flex-direction: column; animation: roll .36s cubic-bezier(.16,1,.3,1) var(--go) both; }
+#card .col em { font-style: normal; height: 104px; }
+#card .ten { font: 400 46px "Impact"; color: rgba(255,255,255,.75); opacity: 0; animation: pop .16s ease-out var(--ten) both; }
+#card .bar { position: absolute; left: 26px; right: 26px; bottom: 20px; height: 12px; border-radius: 6px; background: rgba(255,255,255,.12); }
+#card .bar i { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w); border-radius: 6px; background: #fff;
+  transform-origin: 0 50%; animation: fill .5s cubic-bezier(.16,1,.3,1) var(--go) both; }
+#card .g .roll, #card .g .ten { color: #2BFF6B; } #card .g .bar i { background: #2BFF6B; box-shadow: 0 0 18px #2BFF6B; }
+#card .r .roll, #card .r .ten { color: #FF3B3B; } #card .r .bar i { background: #FF3B3B; }
+#card .g .roll { text-shadow: 0 0 22px rgba(43,255,107,.6); }
+@keyframes card-in { from { transform: translateX(120%) rotate(6deg); } to { transform: none; } }
+@keyframes roll { from { transform: translateY(0); } to { transform: translateY(calc(-104px * var(--n))); } }
+@keyframes fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+#card-shake { position: absolute; inset: 0; animation: shake .12s steps(3) 6.34s 2; }
+/* Confettis et éclair rouge */
+#confetti { position: absolute; left: 950px; top: 330px; }
+#confetti s { position: absolute; left: 0; top: 0; border-radius: 3px; opacity: 0;
+  animation: burst .55s cubic-bezier(.16,1,.3,1) var(--d) both, drop .6s cubic-bezier(.5,0,.75,0) calc(var(--d) + .5s) forwards; }
+@keyframes burst { from { transform: translate(0,0) rotate(0); opacity: 1; } to { transform: translate(var(--dx),var(--dy)) rotate(var(--rot)); opacity: 1; } }
+@keyframes drop { from { transform: translate(var(--dx),var(--dy)) rotate(var(--rot)); opacity: 1; }
+  to { transform: translate(var(--dx),calc(var(--dy) + var(--fall))) rotate(calc(var(--rot) * 1.6)); opacity: 0; } }
+#redflash { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 50%, transparent 40%, rgba(255,40,40,.65) 100%);
+  animation: red .45s ease-out both; }
+@keyframes red { 0% { opacity: 0; } 15% { opacity: 1; } 100% { opacity: 0; } }
+
+#cam1 { transform-origin: 540px 545px; animation: cam1-move 17.327s linear both; }
+@keyframes cam1-move {
+  0.0000% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  11.2483% { transform: translateX(0px) scale(1.07); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: step-end; }
+  11.2541% { transform: translateX(0px) scale(1.12); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.16,1,0.3,1); }
+  21.6425% { transform: translateX(0px) scale(1.03); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+}
+#cam2 { transform-origin: 540px 244px; animation: cam2-move 17.327s linear both; }
+@keyframes cam2-move {
+  0.0000% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  21.6425% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  35.7823% { transform: translateX(0px) scale(1.06); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.7,0,0.84,0); }
+  36.6480% { transform: translateX(-340px) scale(1.08); filter: blur(26px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+}
+#cam3 { transform-origin: 400px 549px; animation: cam3-move 17.327s linear both; }
+@keyframes cam3-move {
+  0.0000% { transform: translateX(340px) scale(1.0); filter: blur(26px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  36.6480% { transform: translateX(340px) scale(1.0); filter: blur(26px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.16,1,0.3,1); }
+  37.3406% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  37.5137% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(2.40) contrast(1.45) hue-rotate(28deg); animation-timing-function: cubic-bezier(0.16,1,0.3,1); }
+  37.8600% { transform: translateX(-6px) scale(1.24); filter: blur(0px) saturate(2.40) contrast(1.45) hue-rotate(28deg); animation-timing-function: linear; }
+  38.0908% { transform: translateX(4px) scale(1.24); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  48.5947% { transform: translateX(0px) scale(1.24); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.77,0,0.175,1); }
+  51.3649% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  58.0597% { transform: translateX(0px) scale(1.0); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.16,1,0.3,1); }
+  58.9831% { transform: translateX(0px) scale(1.05); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  75.6045% { transform: translateX(0px) scale(1.05); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: cubic-bezier(0.16,1,0.3,1); }
+  76.5280% { transform: translateX(0px) scale(1.1); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  92.9186% { transform: translateX(0px) scale(1.1); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  93.0917% { transform: translateX(16px) scale(1.14); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  93.3226% { transform: translateX(-14px) scale(1.14); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  93.5534% { transform: translateX(10px) scale(1.14); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  93.7843% { transform: translateX(-6px) scale(1.14); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  94.1305% { transform: translateX(0px) scale(1.14); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+  100.0000% { transform: translateX(0px) scale(1.15); filter: blur(0px) saturate(1.00) contrast(1.00) hue-rotate(0deg); animation-timing-function: linear; }
+}</style>
+</head>
+<body>
+<div id="root" data-composition-id="clip-004" data-start="0" data-width="1080" data-height="1920" data-duration="17.327" data-no-timeline>
+<div id="band"><div class="cam" id="cam1"><video id="v1" class="clip" src="assets/video/clip_004_source.mp4" playsinline data-has-audio="true" data-start="0.000" data-duration="1.950" data-media-start="0.000" data-track-index="0" data-volume="1" data-audio-group="master" style="left:-429px"></video><video id="v2" class="clip" src="assets/video/clip_004_source.mp4" playsinline data-has-audio="true" data-start="1.950" data-duration="1.800" data-media-start="3.600" data-track-index="0" data-volume="1" data-audio-group="master" style="left:-429px"></video></div><div class="cam" id="cam2"><video id="v3" class="clip" src="assets/video/clip_004_source.mp4" playsinline data-has-audio="true" data-start="3.750" data-duration="2.600" data-media-start="5.400" data-track-index="0" data-volume="1" data-audio-group="master" style="left:-236px"></video></div><div class="cam" id="cam3"><video id="v4" class="clip" src="assets/video/clip_004_source.mp4" playsinline data-has-audio="true" data-start="6.350" data-duration="10.977" data-media-start="8.000" data-track-index="0" data-volume="1" data-audio-group="master" style="left:-352px"></video></div><div class="vignette"></div>
+<div id="hook" class="clip " data-start="0.550" data-duration="1.400" data-track-index="2"><div id="slam"><b class="l1">REAL</b><b class="l2">OXTAILS</b><span class="ring"></span></div></div>
+<div id="freeze" class="clip " data-start="4.100" data-duration="0.960" data-track-index="2" style="position:absolute;inset:0"><img class="bg" src="assets/img/freeze_bg.jpg" alt=""><div class="paper-g"></div><div class="paper-c"></div><div class="tape"></div><img class="cut" src="assets/img/freeze_cut.png" alt=""><div class="label"><span style="--d:.02s">A PART</span><span style="--d:.18s">OF</span><span class="hl" style="--d:.30s">TRAVELING</span></div><div class="flash"></div></div>
+<div id="flash-out" class="clip flash" data-start="5.040" data-duration="0.120" data-track-index="2"></div>
+<div id="glitch" class="clip " data-start="6.490" data-duration="0.160" data-track-index="2"></div>
+<div id="flash-not" class="clip flash" data-start="6.490" data-duration="0.080" data-track-index="2"></div>
+<div id="ratings" class="clip " data-start="9.760" data-duration="7.567" data-track-index="2" style="position:absolute;inset:0"><div id="card-shake"><div id="card"><div class="kick">DOMINICAN FOOD</div><div class="row " style="--in:0.300s;--go:0.300s;--ten:0.940s;--n:6;--w:60%"><div class="lab">OVERALL</div><div class="num"><span class="roll"><span class="col"><em>0</em><em>1</em><em>2</em><em>3</em><em>4</em><em>5</em><em>6</em></span></span><span class="ten">/10</span></div><div class="bar"><i></i></div></div><div class="row g" style="--in:2.480s;--go:3.340s;--ten:3.540s;--n:7;--w:70%"><div class="lab">OXTAIL</div><div class="num"><span class="roll"><span class="col"><em>0</em><em>1</em><em>2</em><em>3</em><em>4</em><em>5</em><em>6</em><em>7</em></span></span><span class="ten">/10</span></div><div class="bar"><i></i></div></div><div class="row r" style="--in:4.260s;--go:6.060s;--ten:6.240s;--n:3;--w:30%"><div class="lab">THE OTHER</div><div class="num"><span class="roll"><span class="col"><em>0</em><em>1</em><em>2</em><em>3</em></span></span><span class="ten">/10</span></div><div class="bar"><i></i></div></div></div></div></div>
+<div id="confetti-host" class="clip " data-start="13.380" data-duration="1.320" data-track-index="2" style="position:absolute;inset:0"><div id="confetti"><s style="--dx:-48px;--dy:97px;--fall:66px;--rot:22deg;--d:0.022s;width:18px;height:10px;background:#2BFF6B"></s><s style="--dx:141px;--dy:54px;--fall:95px;--rot:-258deg;--d:0.005s;width:10px;height:10px;background:#FFFFFF"></s><s style="--dx:-168px;--dy:86px;--fall:110px;--rot:50deg;--d:0.004s;width:10px;height:10px;background:#2BFF6B"></s><s style="--dx:-82px;--dy:-49px;--fall:105px;--rot:-220deg;--d:0.025s;width:10px;height:10px;background:#9BFFBE"></s><s style="--dx:-153px;--dy:-40px;--fall:74px;--rot:49deg;--d:0.038s;width:18px;height:28px;background:#2BFF6B"></s><s style="--dx:-108px;--dy:112px;--fall:65px;--rot:-176deg;--d:0.041s;width:10px;height:28px;background:#FFFFFF"></s><s style="--dx:-115px;--dy:56px;--fall:89px;--rot:-151deg;--d:0.011s;width:18px;height:22px;background:#2BFF6B"></s><s style="--dx:19px;--dy:-98px;--fall:100px;--rot:-94deg;--d:0.027s;width:14px;height:28px;background:#9BFFBE"></s><s style="--dx:-77px;--dy:-62px;--fall:73px;--rot:-95deg;--d:0.056s;width:18px;height:22px;background:#2BFF6B"></s><s style="--dx:-181px;--dy:97px;--fall:106px;--rot:225deg;--d:0.019s;width:10px;height:28px;background:#FFFFFF"></s><s style="--dx:-54px;--dy:-152px;--fall:66px;--rot:-244deg;--d:0.016s;width:18px;height:22px;background:#2BFF6B"></s><s style="--dx:-32px;--dy:-92px;--fall:85px;--rot:47deg;--d:0.041s;width:18px;height:28px;background:#9BFFBE"></s><s style="--dx:-166px;--dy:59px;--fall:62px;--rot:-23deg;--d:0.010s;width:18px;height:22px;background:#2BFF6B"></s><s style="--dx:72px;--dy:65px;--fall:119px;--rot:-61deg;--d:0.055s;width:14px;height:10px;background:#FFFFFF"></s><s style="--dx:-110px;--dy:2px;--fall:82px;--rot:-218deg;--d:0.026s;width:14px;height:28px;background:#2BFF6B"></s><s style="--dx:-166px;--dy:-54px;--fall:131px;--rot:275deg;--d:0.009s;width:14px;height:28px;background:#9BFFBE"></s><s style="--dx:53px;--dy:105px;--fall:99px;--rot:53deg;--d:0.016s;width:10px;height:10px;background:#2BFF6B"></s><s style="--dx:140px;--dy:4px;--fall:105px;--rot:272deg;--d:0.041s;width:14px;height:28px;background:#FFFFFF"></s><s style="--dx:-163px;--dy:-16px;--fall:64px;--rot:240deg;--d:0.047s;width:18px;height:28px;background:#2BFF6B"></s><s style="--dx:131px;--dy:-132px;--fall:92px;--rot:-238deg;--d:0.038s;width:14px;height:22px;background:#9BFFBE"></s><s style="--dx:91px;--dy:37px;--fall:73px;--rot:-96deg;--d:0.003s;width:10px;height:22px;background:#2BFF6B"></s><s style="--dx:108px;--dy:0px;--fall:109px;--rot:-258deg;--d:0.012s;width:10px;height:22px;background:#FFFFFF"></s><s style="--dx:-118px;--dy:117px;--fall:89px;--rot:-226deg;--d:0.051s;width:14px;height:28px;background:#2BFF6B"></s><s style="--dx:146px;--dy:-6px;--fall:67px;--rot:-239deg;--d:0.021s;width:14px;height:22px;background:#9BFFBE"></s><s style="--dx:-18px;--dy:189px;--fall:62px;--rot:271deg;--d:0.032s;width:10px;height:28px;background:#2BFF6B"></s><s style="--dx:94px;--dy:124px;--fall:84px;--rot:86deg;--d:0.005s;width:10px;height:28px;background:#FFFFFF"></s></div></div>
+<div id="redflash" class="clip " data-start="16.080" data-duration="0.470" data-track-index="2"></div>
+</div>
+<div id="topbar" class="clip " data-start="0.000" data-duration="17.327" data-track-index="1"><svg class="flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect width="12.5" height="8" fill="#002D62"/><rect x="17.5" width="12.5" height="8" fill="#CE1126"/><rect y="12" width="12.5" height="8" fill="#CE1126"/><rect x="17.5" y="12" width="12.5" height="8" fill="#002D62"/></svg><span>Honest review: Dominican food</span></div>
+<div id="progress" class="clip " data-start="0.000" data-duration="17.327" data-track-index="1"></div>
+<div id="cap00" class="clip cap" data-start="0.172" data-duration="0.378" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.120s"><i></i><b>OH,</b></span> <span class="w " style="--a:0.200s;--b:0.120s"><i></i><b>Y'ALL</b></span> <span class="w " style="--a:0.300s;--b:0.140s"><i></i><b>GOT</b></span></div>
+<div id="cap01" class="clip cap" data-start="1.692" data-duration="0.350" data-track-index="3"><span class="w green" style="--a:0.000s;--b:0.140s"><i></i><b>GANG.</b></span></div>
+<div id="cap02" class="clip cap" data-start="2.042" data-duration="0.920" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.400s"><i></i><b>FOOD</b></span> <span class="w red" style="--a:0.400s;--b:0.360s"><i></i><b>WASN'T</b></span> <span class="w " style="--a:0.760s;--b:0.160s"><i></i><b>ALL</b></span></div>
+<div id="cap03" class="clip cap" data-start="2.962" data-duration="0.560" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.180s"><i></i><b>MY</b></span> <span class="w " style="--a:0.180s;--b:0.360s"><i></i><b>STYLE,</b></span></div>
+<div id="cap04" class="clip cap" data-start="3.522" data-duration="0.578" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.260s"><i></i><b>BUT</b></span> <span class="w " style="--a:0.260s;--b:0.300s"><i></i><b>THAT'S</b></span> <span class="w " style="--a:0.560s;--b:0.120s"><i></i><b>A</b></span></div>
+<div id="cap05" class="clip cap" data-start="5.102" data-duration="0.580" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.120s"><i></i><b>YOU</b></span> <span class="w " style="--a:0.100s;--b:0.180s"><i></i><b>GOTTA</b></span> <span class="w " style="--a:0.280s;--b:0.300s"><i></i><b>TRY</b></span></div>
+<div id="cap06" class="clip cap" data-start="5.682" data-duration="0.660" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.140s"><i></i><b>IT</b></span> <span class="w " style="--a:0.140s;--b:0.120s"><i></i><b>FOR</b></span> <span class="w " style="--a:0.220s;--b:0.340s"><i></i><b>YOURSELF.</b></span></div>
+<div id="cap07" class="clip cap" data-start="6.342" data-duration="0.620" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.160s"><i></i><b>I'M</b></span> <span class="w red" style="--a:0.160s;--b:0.200s"><i></i><b>NOT</b></span> <span class="w " style="--a:0.360s;--b:0.260s"><i></i><b>A</b></span></div>
+<div id="cap08" class="clip cap" data-start="6.962" data-duration="0.800" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.380s"><i></i><b>DOMINICAN</b></span> <span class="w " style="--a:0.380s;--b:0.420s"><i></i><b>FOOD</b></span></div>
+<div id="cap09" class="clip cap" data-start="7.762" data-duration="0.820" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.240s"><i></i><b>TYPE</b></span> <span class="w " style="--a:0.240s;--b:0.180s"><i></i><b>OF</b></span> <span class="w " style="--a:0.420s;--b:0.240s"><i></i><b>GUY,</b></span></div>
+<div id="cap10" class="clip cap" data-start="8.582" data-duration="1.000" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.280s"><i></i><b>BUT</b></span> <span class="w " style="--a:0.280s;--b:0.580s"><i></i><b>I'D</b></span> <span class="w " style="--a:0.860s;--b:0.140s"><i></i><b>PROBABLY</b></span></div>
+<div id="cap11" class="clip cap" data-start="9.582" data-duration="0.480" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.180s"><i></i><b>SAY</b></span> <span class="w " style="--a:0.180s;--b:0.140s"><i></i><b>LIKE</b></span> <span class="w " style="--a:0.320s;--b:0.160s"><i></i><b>A</b></span></div>
+<div id="cap12" class="clip cap" data-start="10.062" data-duration="0.640" data-track-index="3"><span class="w green" style="--a:0.000s;--b:0.240s"><i></i><b>SIX</b></span> <span class="w " style="--a:0.240s;--b:0.220s"><i></i><b>OUT</b></span> <span class="w " style="--a:0.460s;--b:0.180s"><i></i><b>OF</b></span></div>
+<div id="cap13" class="clip cap" data-start="10.702" data-duration="1.540" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.320s"><i></i><b>10</b></span> <span class="w " style="--a:0.320s;--b:0.700s"><i></i><b>OVERALL.</b></span></div>
+<div id="cap14" class="clip cap" data-start="12.242" data-duration="0.540" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.280s"><i></i><b>OXTAIL</b></span> <span class="w " style="--a:0.280s;--b:0.140s"><i></i><b>WAS</b></span> <span class="w " style="--a:0.420s;--b:0.120s"><i></i><b>PROBABLY</b></span></div>
+<div id="cap15" class="clip cap" data-start="12.782" data-duration="1.180" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.160s"><i></i><b>LIKE</b></span> <span class="w " style="--a:0.160s;--b:0.160s"><i></i><b>A</b></span> <span class="w green" style="--a:0.320s;--b:0.260s"><i></i><b>SEVEN.</b></span></div>
+<div id="cap16" class="clip cap" data-start="14.022" data-duration="0.660" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.200s"><i></i><b>THE</b></span> <span class="w " style="--a:0.200s;--b:0.160s"><i></i><b>OTHER</b></span> <span class="w " style="--a:0.360s;--b:0.300s"><i></i><b>SH*T</b></span></div>
+<div id="cap17" class="clip cap" data-start="14.682" data-duration="0.880" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.280s"><i></i><b>WAS</b></span> <span class="w " style="--a:0.280s;--b:0.320s"><i></i><b>PROBABLY</b></span> <span class="w " style="--a:0.600s;--b:0.280s"><i></i><b>LIKE</b></span></div>
+<div id="cap18" class="clip cap" data-start="15.562" data-duration="1.765" data-track-index="3"><span class="w " style="--a:0.000s;--b:0.260s"><i></i><b>A</b></span> <span class="w red" style="--a:0.260s;--b:1.400s"><i></i><b>THREE.</b></span></div>
+<hf-audio-group id="master" data-label="Mix final" data-volume="1" data-fx-chain='{"version": 1, "nodes": [{"type": "gain", "id": "m1", "label": "Niveau Shorts", "params": {"gain": 7.5}}, {"type": "limiter", "id": "m2", "label": "Plafond", "params": {"limit": -2.5, "attack": 1, "release": 80, "level_out": 0}}]}'></hf-audio-group>
+<audio id="sfx00" src="assets/sfx/whoosh_field.wav" data-start="0.420" data-duration="0.954" data-track-index="5" data-volume="0.119" data-audio-group="master"></audio>
+<audio id="sfx01" src="assets/sfx/hit_punch_medium.wav" data-start="0.680" data-duration="0.431" data-track-index="6" data-volume="0.407" data-audio-group="master"></audio>
+<audio id="sfx02" src="assets/sfx/boom_low.wav" data-start="0.950" data-duration="1.400" data-track-index="7" data-volume="0.295" data-audio-group="master"></audio>
+<audio id="sfx03" src="assets/sfx/fall_phaser.wav" data-start="2.440" data-duration="0.467" data-track-index="5" data-volume="0.168" data-audio-group="master"></audio>
+<audio id="sfx04" src="assets/sfx/hit_light.wav" data-start="4.100" data-duration="0.161" data-track-index="6" data-volume="0.562" data-audio-group="master"></audio>
+<audio id="sfx05" src="assets/sfx/ui_swipe_in.wav" data-start="4.140" data-duration="0.258" data-track-index="7" data-volume="0.141" data-audio-group="master"></audio>
+<audio id="sfx06" src="assets/sfx/tink_glass.wav" data-start="4.420" data-duration="0.231" data-track-index="5" data-volume="0.437" data-audio-group="master"></audio>
+<audio id="sfx07" src="assets/sfx/ui_swipe_out.wav" data-start="5.000" data-duration="0.258" data-track-index="6" data-volume="0.126" data-audio-group="master"></audio>
+<audio id="sfx08" src="assets/sfx/whoosh_field.wav" data-start="6.180" data-duration="0.954" data-track-index="7" data-volume="0.150" data-audio-group="master"></audio>
+<audio id="sfx09" src="assets/sfx/glitch_zap.wav" data-start="6.490" data-duration="1.019" data-track-index="5" data-volume="0.129" data-audio-group="master"></audio>
+<audio id="sfx10" src="assets/sfx/ui_swipe_in.wav" data-start="9.760" data-duration="0.258" data-track-index="6" data-volume="0.126" data-audio-group="master"></audio>
+<audio id="sfx11" src="assets/sfx/ui_count_a.wav" data-start="10.060" data-duration="1.000" data-track-index="7" data-volume="0.266" data-audio-group="master"></audio>
+<audio id="sfx12" src="assets/sfx/hit_light.wav" data-start="10.380" data-duration="0.161" data-track-index="5" data-volume="0.501" data-audio-group="master"></audio>
+<audio id="sfx13" src="assets/sfx/tink_glass.wav" data-start="12.240" data-duration="0.231" data-track-index="6" data-volume="0.389" data-audio-group="master"></audio>
+<audio id="sfx14" src="assets/sfx/rise_power_c.wav" data-start="13.020" data-duration="0.520" data-track-index="7" data-volume="0.155" data-audio-group="master"></audio>
+<audio id="sfx15" src="assets/sfx/chime_two.wav" data-start="13.380" data-duration="0.721" data-track-index="5" data-volume="0.237" data-audio-group="master"></audio>
+<audio id="sfx16" src="assets/sfx/tink_glass.wav" data-start="14.020" data-duration="0.231" data-track-index="6" data-volume="0.389" data-audio-group="master"></audio>
+<audio id="sfx17" src="assets/sfx/fall_high.wav" data-start="15.820" data-duration="0.520" data-track-index="7" data-volume="0.112" data-audio-group="master"></audio>
+<audio id="sfx18" src="assets/sfx/hit_punch_heavy.wav" data-start="16.080" data-duration="0.649" data-track-index="5" data-volume="0.501" data-audio-group="master"></audio>
+</div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "s_00001",
+    "start": 7.6,
+    "end": 9.54,
+    "text": "What the fuck?",
+    "first_word": "w_000001",
+    "last_word": "w_000003",
+    "avg_logprob": -0.495,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.253
+  },
+  {
+    "id": "s_00002",
+    "start": 20.83,
+    "end": 34.28,
+    "text": "Shit. Oh, fuck. What the fuck is that?",
+    "first_word": "w_000004",
+    "last_word": "w_000011",
+    "avg_logprob": -0.495,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.253
+  },
+  {
+    "id": "s_00003",
+    "start": 41.61,
+    "end": 47.64,
+    "text": "Yo, what the fuck?",
+    "first_word": "w_000012",
+    "last_word": "w_000015",
+    "avg_logprob": -0.495,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.253
+  },
+  {
+    "id": "s_00004",
+    "start": 50.81,
+    "end": 53.69,
+    "text": "Nigga, Bigfoot just took my fucking butt.",
+    "first_word": "w_000016",
+    "last_word": "w_000022",
+    "avg_logprob": -0.495,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.253
+  },
+  {
+    "id": "s_00005",
+    "start": 54.69,
+    "end": 55.57,
+    "text": "Dude",
+    "first_word": "w_000023",
+    "last_word": "w_000023",
+    "avg_logprob": -0.495,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.253
+  }
+]

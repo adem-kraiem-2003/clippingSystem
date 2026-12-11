@@ -1,0 +1,506 @@
+[
+  {
+    "id": "w_000001",
+    "word": "Bitch,",
+    "start": 0.0,
+    "end": 0.202,
+    "probability": 0.603,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000002",
+    "word": "who",
+    "start": 0.542,
+    "end": 1.062,
+    "probability": 0.935,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000003",
+    "word": "the",
+    "start": 1.062,
+    "end": 1.242,
+    "probability": 0.922,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000004",
+    "word": "fuck",
+    "start": 1.242,
+    "end": 1.722,
+    "probability": 0.928,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000005",
+    "word": "is",
+    "start": 1.722,
+    "end": 2.002,
+    "probability": 0.99,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000006",
+    "word": "you,",
+    "start": 2.002,
+    "end": 2.202,
+    "probability": 0.936,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000007",
+    "word": "bitch?",
+    "start": 2.362,
+    "end": 2.702,
+    "probability": 0.955,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000008",
+    "word": "I",
+    "start": 3.222,
+    "end": 3.222,
+    "probability": 0.977,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000009",
+    "word": "don't",
+    "start": 3.222,
+    "end": 8.522,
+    "probability": 0.99,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000010",
+    "word": "give",
+    "start": 8.522,
+    "end": 8.522,
+    "probability": 0.998,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000011",
+    "word": "a",
+    "start": 8.522,
+    "end": 8.622,
+    "probability": 0.996,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000012",
+    "word": "fuck.",
+    "start": 8.622,
+    "end": 9.142,
+    "probability": 0.911,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000013",
+    "word": "Fucking",
+    "start": 9.582,
+    "end": 9.962,
+    "probability": 0.823,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000014",
+    "word": "put",
+    "start": 9.962,
+    "end": 10.162,
+    "probability": 0.995,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000015",
+    "word": "your",
+    "start": 10.162,
+    "end": 10.262,
+    "probability": 0.998,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000016",
+    "word": "hands",
+    "start": 10.262,
+    "end": 10.502,
+    "probability": 0.999,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000017",
+    "word": "on",
+    "start": 10.502,
+    "end": 10.642,
+    "probability": 1.0,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000018",
+    "word": "me,",
+    "start": 10.642,
+    "end": 10.782,
+    "probability": 1.0,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000019",
+    "word": "bitch.",
+    "start": 10.862,
+    "end": 11.182,
+    "probability": 1.0,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000020",
+    "word": "You're",
+    "start": 13.602,
+    "end": 14.282,
+    "probability": 0.784,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000021",
+    "word": "being",
+    "start": 14.282,
+    "end": 14.502,
+    "probability": 0.988,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000022",
+    "word": "harassed?",
+    "start": 14.502,
+    "end": 15.662,
+    "probability": 0.998,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000023",
+    "word": "I'll",
+    "start": 19.442,
+    "end": 19.962,
+    "probability": 0.59,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000024",
+    "word": "show",
+    "start": 19.962,
+    "end": 20.102,
+    "probability": 0.973,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000025",
+    "word": "your",
+    "start": 20.102,
+    "end": 20.342,
+    "probability": 0.427,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000026",
+    "word": "ass",
+    "start": 20.342,
+    "end": 20.562,
+    "probability": 0.908,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000027",
+    "word": "bitch",
+    "start": 20.562,
+    "end": 20.882,
+    "probability": 0.368,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000028",
+    "word": "sit",
+    "start": 20.882,
+    "end": 21.922,
+    "probability": 0.133,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000029",
+    "word": "the",
+    "start": 21.922,
+    "end": 22.142,
+    "probability": 0.782,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000030",
+    "word": "fuck",
+    "start": 22.142,
+    "end": 22.322,
+    "probability": 0.989,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000031",
+    "word": "down",
+    "start": 22.322,
+    "end": 22.642,
+    "probability": 0.684,
+    "segment": "s_00005"
+  },
+  {
+    "id": "w_000032",
+    "word": "Fuck",
+    "start": 27.342,
+    "end": 27.862,
+    "probability": 0.391,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000033",
+    "word": "you",
+    "start": 27.862,
+    "end": 28.382,
+    "probability": 0.994,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000034",
+    "word": "bitch",
+    "start": 28.382,
+    "end": 28.682,
+    "probability": 0.943,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000035",
+    "word": "the",
+    "start": 28.682,
+    "end": 29.922,
+    "probability": 0.719,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000036",
+    "word": "fuck",
+    "start": 29.922,
+    "end": 30.182,
+    "probability": 0.986,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000037",
+    "word": "out",
+    "start": 30.182,
+    "end": 30.402,
+    "probability": 0.862,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000038",
+    "word": "of",
+    "start": 30.402,
+    "end": 30.462,
+    "probability": 0.992,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000039",
+    "word": "here",
+    "start": 30.462,
+    "end": 30.642,
+    "probability": 0.964,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000040",
+    "word": "stupid",
+    "start": 32.052,
+    "end": 33.112,
+    "probability": 0.893,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000041",
+    "word": "fucking",
+    "start": 33.112,
+    "end": 33.592,
+    "probability": 0.933,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000042",
+    "word": "bitch",
+    "start": 33.592,
+    "end": 34.012,
+    "probability": 0.994,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000043",
+    "word": "who",
+    "start": 34.012,
+    "end": 35.272,
+    "probability": 0.525,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000044",
+    "word": "the",
+    "start": 35.272,
+    "end": 35.392,
+    "probability": 0.982,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000045",
+    "word": "fuck",
+    "start": 35.392,
+    "end": 35.692,
+    "probability": 0.995,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000046",
+    "word": "are",
+    "start": 35.692,
+    "end": 35.792,
+    "probability": 0.964,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000047",
+    "word": "those",
+    "start": 35.792,
+    "end": 36.012,
+    "probability": 0.999,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000048",
+    "word": "whores",
+    "start": 36.012,
+    "end": 36.272,
+    "probability": 0.807,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000049",
+    "word": "talking",
+    "start": 36.272,
+    "end": 36.572,
+    "probability": 0.958,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000050",
+    "word": "to?",
+    "start": 36.572,
+    "end": 36.832,
+    "probability": 0.835,
+    "segment": "s_00006"
+  },
+  {
+    "id": "w_000051",
+    "word": "Stupid",
+    "start": 44.332,
+    "end": 44.852,
+    "probability": 0.974,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000052",
+    "word": "bitch",
+    "start": 44.852,
+    "end": 45.112,
+    "probability": 0.98,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000053",
+    "word": "wanna",
+    "start": 45.112,
+    "end": 45.312,
+    "probability": 0.506,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000054",
+    "word": "fucking",
+    "start": 45.312,
+    "end": 45.692,
+    "probability": 0.968,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000055",
+    "word": "lay",
+    "start": 45.692,
+    "end": 46.252,
+    "probability": 0.928,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000056",
+    "word": "a",
+    "start": 46.252,
+    "end": 46.432,
+    "probability": 0.987,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000057",
+    "word": "hand",
+    "start": 46.432,
+    "end": 46.592,
+    "probability": 0.999,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000058",
+    "word": "on",
+    "start": 46.592,
+    "end": 46.732,
+    "probability": 0.997,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000059",
+    "word": "me",
+    "start": 46.732,
+    "end": 46.992,
+    "probability": 0.999,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000060",
+    "word": "get",
+    "start": 46.992,
+    "end": 48.032,
+    "probability": 0.787,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000061",
+    "word": "out",
+    "start": 55.522,
+    "end": 55.662,
+    "probability": 0.959,
+    "segment": "s_00007"
+  },
+  {
+    "id": "w_000062",
+    "word": "Get",
+    "start": 57.162,
+    "end": 57.402,
+    "probability": 0.694,
+    "segment": "s_00008"
+  },
+  {
+    "id": "w_000063",
+    "word": "out!",
+    "start": 57.402,
+    "end": 57.522,
+    "probability": 0.886,
+    "segment": "s_00008"
+  }
+]

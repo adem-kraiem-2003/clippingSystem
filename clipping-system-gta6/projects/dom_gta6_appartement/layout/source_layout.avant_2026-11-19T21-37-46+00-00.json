@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "samples": 120,
+  "sample_times": [
+    3.66,
+    5.136,
+    6.613,
+    8.089,
+    9.566,
+    11.042,
+    12.518,
+    13.995,
+    15.471,
+    16.947,
+    18.424,
+    19.9,
+    21.376,
+    22.853,
+    24.329,
+    25.806,
+    27.282,
+    28.758,
+    30.235,
+    31.711,
+    33.187,
+    34.664,
+    36.14,
+    37.616,
+    39.093,
+    40.569,
+    42.045,
+    43.522,
+    44.998,
+    46.475,
+    47.951,
+    49.427,
+    50.904,
+    52.38,
+    53.856,
+    55.333,
+    56.809,
+    58.285,
+    59.762,
+    61.238,
+    62.714,
+    64.191,
+    65.667,
+    67.144,
+    68.62,
+    70.096,
+    71.573,
+    73.049,
+    74.525,
+    76.002,
+    77.478,
+    78.954,
+    80.431,
+    81.907,
+    83.384,
+    84.86,
+    86.336,
+    87.813,
+    89.289,
+    90.765,
+    92.242,
+    93.718,
+    95.194,
+    96.671,
+    98.147,
+    99.623,
+    101.1,
+    102.576,
+    104.053,
+    105.529,
+    107.005,
+    108.482,
+    109.958,
+    111.434,
+    112.911,
+    114.387,
+    115.863,
+    117.34,
+    118.816,
+    120.293,
+    121.769,
+    123.245,
+    124.722,
+    126.198,
+    127.674,
+    129.151,
+    130.627,
+    132.103,
+    133.58,
+    135.056,
+    136.532,
+    138.009,
+    139.485,
+    140.962,
+    142.438,
+    143.914,
+    145.391,
+    146.867,
+    148.343,
+    149.82,
+    151.296,
+    152.772,
+    154.249,
+    155.725,
+    157.201,
+    158.678,
+    160.154,
+    161.631,
+    163.107,
+    164.583,
+    166.06,
+    167.536,
+    169.012,
+    170.489,
+    171.965,
+    173.441,
+    174.918,
+    176.394,
+    177.871,
+    179.347
+  ],
+  "facecam": null,
+  "candidates": [
+    {
+      "face_box": [
+        0.8316,
+        0.1714,
+        0.0311,
+        0.0716
+      ],
+      "region": [
+        0.813,
+        0.1356,
+        0.0684,
+        0.1432
+      ],
+      "hits": 51,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.425,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.425,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0049,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 0.111,
+          "threshold": 0.5,
+          "passed": true,
+          "note": ""
+        }
+      },
+      "confidence": 0.5,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.8111,
+        0.1724,
+        0.0505,
+        0.1224
+      ],
+      "region": [
+        0.7808,
+        0.1112,
+        0.1111,
+        0.2447
+      ],
+      "hits": 34,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.283,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.425,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0048,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 0.044,
+          "threshold": 0.5,
+          "passed": true,
+          "note": ""
+        }
+      },
+      "confidence": 0.5,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.196,
+        0.1496,
+        0.031,
+        0.0658
+      ],
+      "region": [
+        0.1774,
+        0.1167,
+        0.0682,
+        0.1317
+      ],
+      "hits": 30,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.25,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0074,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 1.805,
+          "threshold": 0.5,
+          "passed": false,
+          "note": ""
+        }
+      },
+      "confidence": 0.308,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.8216,
+        0.169,
+        0.0276,
+        0.0651
+      ],
+      "region": [
+        0.805,
+        0.1364,
+        0.0607,
+        0.1302
+      ],
+      "hits": 27,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.225,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0057,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 0.286,
+          "threshold": 0.5,
+          "passed": true,
+          "note": ""
+        }
+      },
+      "confidence": 0.487,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.3604,
+        0.126,
+        0.0569,
+        0.1246
+      ],
+      "region": [
+        0.3262,
+        0.0637,
+        0.1253,
+        0.2493
+      ],
+      "hits": 10,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.083,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.014,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0171,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 2.285,
+          "threshold": 0.5,
+          "passed": false,
+          "note": ""
+        }
+      },
+      "confidence": 0.184,
+      "accepted": false
+    }
+  ],
+  "confidence": 0.0,
+  "sheet": "layout/source_layout_sheet.jpg",
+  "extra_masks": [],
+  "approved": false,
+  "approved_at": null
+}

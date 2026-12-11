@@ -1,0 +1,170 @@
+clip: f12
+sujet: BEING SMART ENOUGH TO HIRE SMARTER PEOPLE
+source:
+- 2090.65
+- 2145.65
+ouverture:
+- 2130.6
+- 2134.95
+hote:
+- - 2090.65
+  - 2096.6
+- - 2109.1
+  - 2109.7
+retirer:
+- - 2095.4
+  - 2096.6
+  - « On the, on social? Yeah. »
+- - 2104.3
+  - 2106.95
+  - faux départ
+- - 2109.72
+  - 2110.4
+  - faux départ
+- - 2111.5
+  - 2114.8
+  - répétitions
+- - 2114.81
+  - 2115.0
+  - bégaiement
+- - 2117.7
+  - 2118.45
+  - faux départ
+mots_cles:
+- smart
+- dangerous
+- fuck
+- find
+lignes:
+- phrase: smart enough to go find people who are
+  camera: punch
+  intensite: 2
+  raison: sa recette en une phrase
+  fx:
+    type: derriere
+    mot: SMART
+    couleur: or
+  texte:
+  - sm:smart enough to
+  - xl:go find people
+  - md:who are
+  son: statement
+  animation: SMART géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: and when did you guys figure out like man this is a real player and we need to jump on this right now
+  camera: aucune
+  intensite: 2
+  raison: l'hôte pose la question
+  son: transition
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: in my book one of the most important things i write is this
+  camera: aucune
+  intensite: 2
+  raison: 'il cite son livre : on le montre, sans titre'
+  fx:
+    type: papier
+    image: livre
+    decalage: 0
+    sans_personne: true
+  texte:
+  - sm:in my book
+  - md:one of the most important things
+  - sm:i write is this
+  son: transition
+  animation: monde papier, image livre
+  graphique: —
+  image_ia: livre
+  y: 1330
+- phrase: i'm not a smart person
+  camera: punch
+  intensite: 2
+  raison: l'aveu
+  texte:
+  - md:i'm not a
+  - xl:smart person
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: bullshit
+  camera: humour
+  intensite: 2
+  raison: la réaction de l'hôte
+  texte:
+  - xl:bullshit
+  son: humor
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: a street smart person
+  camera: aucune
+  intensite: 2
+  raison: il se corrige
+  fx:
+    type: arc
+  animation: mots en arc qui sortent de derrière la tête
+  graphique: —
+  image_ia: —
+- phrase: i'm not smart smart but i'm smart enough to know that i'm not smart
+  camera: poussee
+  intensite: 2
+  raison: la phrase de son livre
+  texte:
+  - md:i'm not smart smart
+  - sm:but i'm
+  - xl:smart enough
+  - sm:to know that i'm not smart
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: and what i'm not smart about and smart enough to go find people who are
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - sm:and what i'm not smart about
+  - sm:and smart enough to
+  - xl:go find people who are
+  son: payoff
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: the most dangerous person in the world
+  camera: poussee
+  intensite: 3
+  raison: la montée
+  fx:
+    type: derriere
+    mot: DANGEROUS
+    couleur: rouge
+  texte:
+  - sm:the most
+  - xl:dangerous person
+  - sm:in the world
+  son: riser
+  animation: DANGEROUS géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: is a dumb fuck who thinks they're smart
+  camera: punch
+  intensite: 3
+  raison: la chute
+  texte:
+  - sm:is a
+  - xl:dumb fuck
+  - sm:who thinks they're smart
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: i know what i don't know
+  camera: punch
+  intensite: 2
+  raison: la fin
+  texte:
+  - xl:i know what i don't know
+  son: end
+  animation: texte animé
+  graphique: —
+  image_ia: —

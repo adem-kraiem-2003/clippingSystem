@@ -1,0 +1,68 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 4.66,
+    "text": "Easy. Wait, wait, wait, but like, where do I cash this shit out? Fuck all that other shit.",
+    "first_word": "w_000001",
+    "last_word": "w_000018",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  },
+  {
+    "id": "s_00002",
+    "start": 9.6,
+    "end": 23.08,
+    "text": "$44 to fill up my gas? This game is way too realistic. I'm literally in New Zealand, what are you niggas talking about?",
+    "first_word": "w_000019",
+    "last_word": "w_000041",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  },
+  {
+    "id": "s_00003",
+    "start": 32.26,
+    "end": 34.92,
+    "text": "How you doing, sir? Put the fucking money.",
+    "first_word": "w_000042",
+    "last_word": "w_000049",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  },
+  {
+    "id": "s_00004",
+    "start": 35.32,
+    "end": 39.68,
+    "text": "Give me everything. Give me fucking everything.",
+    "first_word": "w_000050",
+    "last_word": "w_000056",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  },
+  {
+    "id": "s_00005",
+    "start": 44.02,
+    "end": 44.5,
+    "text": "Okay.",
+    "first_word": "w_000057",
+    "last_word": "w_000057",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  },
+  {
+    "id": "s_00006",
+    "start": 45.5,
+    "end": 46.2,
+    "text": "Give me a-",
+    "first_word": "w_000058",
+    "last_word": "w_000061",
+    "avg_logprob": -0.323,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.514
+  }
+]

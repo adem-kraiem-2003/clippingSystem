@@ -1,0 +1,6 @@
+lhm_01k23 : niveau de parole -26.7 dB, crête de parole -15.1 dB, 5 sons (v2)
+    2.87 s  pic   3.17 s  transition smooth_whoosh     gain  -20.1 dB  marge sous la voix  11.8 dB  (voix locale -28.6 dB, crête locale -13.3 dB)
+   23.01 s  pic  23.12 s  riser      short_riser       gain  -24.3 dB  marge sous la voix  12.3 dB  (voix locale -27.4 dB, crête locale -14.2 dB)
+   23.15 s  pic  23.16 s  payoff     soft_impact       gain  -17.4 dB  marge sous la voix  10.4 dB  (voix locale -27.4 dB, crête locale -14.2 dB)
+   46.33 s  pic  46.35 s  payoff     reveal_impact     gain  -18.5 dB  marge sous la voix   6.0 dB  (voix locale -28.2 dB, crête locale -9.0 dB)
+   49.64 s  pic  49.77 s  end        end_chime         gain  -20.5 dB  marge sous la voix   6.0 dB  (voix locale -27.9 dB, crête locale -8.2 dB)

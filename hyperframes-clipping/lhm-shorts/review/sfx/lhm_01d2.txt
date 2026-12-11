@@ -1,0 +1,6 @@
+lhm_01d2 : niveau de parole -36.6 dB, crête de parole -25.0 dB, 5 sons (v2)
+    0.00 s  pic   0.30 s  transition smooth_whoosh     gain  -25.0 dB  marge sous la voix  14.5 dB  (voix locale -30.8 dB, crête locale -18.2 dB)
+    2.96 s  pic   2.99 s  tag        soft_pop          gain  -30.2 dB  marge sous la voix  10.4 dB  (voix locale -37.9 dB, crête locale -23.5 dB)
+    7.95 s  pic   8.09 s  fah        fah               gain  -28.1 dB  marge sous la voix   6.0 dB  (voix de la phrase -35.7 dB, crête locale -20.7 dB)
+   44.53 s  pic  44.53 s  payoff     soft_impact       gain  -27.6 dB  marge sous la voix   8.2 dB  (voix locale -39.8 dB, crête locale -24.4 dB)
+   53.03 s  pic  53.04 s  end        end_tink          gain  -29.9 dB  marge sous la voix  13.5 dB  (voix locale -36.6 dB, crête locale -25.0 dB)

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 1090px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 4.280s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.6s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 1090px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.6s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1104px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 4.6s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="4.6" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1B · 10/13</div>
+  <div class="mk-name">Orbit</div>
+  <div class="mk-hyp">3 à 6 pastilles qui entrent en basculant en 3D puis tournent en ellipse autour de la tête (ou d&#x27;un mot central)</div>
+  <div class="mk-band">
+<img class="mk-backdrop" src="backdrop_a.jpg" alt=""><div class="m-stage"><style>
+  .m-orbit .ring {
+    position: absolute; left: 151px; top: 131px; width: 778px; height: 349px;
+    box-sizing: border-box; border-radius: 50%; border: 3px dashed rgba(255, 255, 255, 0.32);
+    animation: ob-ring 600ms var(--ease-expo) 0s both;
+  }
+  .m-orbit .core {
+    position: absolute; left: 540px; top: 305px; width: 0px; height: 0px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; padding: 20px;
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.28), rgba(10, 14, 20, 0.86) 62%);
+    border: 3px solid var(--tone); box-shadow: 0 0 60px var(--glow), 0 24px 50px rgba(0, 0, 0, 0.5);
+    font: 900 64px/1.02 "Pop"; text-transform: uppercase; color: #fff;
+    animation: ob-core 520ms var(--spring) 0.08s both;
+  }
+  .m-orbit .sat {
+    position: absolute; left: 0; top: 0;
+    offset-path: path("M 151.2 305.2 A 388.8 174.4 0 1 1 928.8 305.2 A 388.8 174.4 0 1 1 151.2 305.2 Z"); offset-rotate: 0deg; offset-anchor: 50% 50%;
+    animation: ob-travel 4.6s linear 0s both;
+  }
+  .m-orbit .pill {
+    display: flex; align-items: center; gap: 14px; padding: 16px 26px 14px; border-radius: 40px; white-space: nowrap;
+    background: rgba(10, 14, 20, 0.88); border: 2px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+    font: 700 38px "UI"; text-transform: uppercase; color: #fff;
+    animation: ob-flip 560ms var(--ease-expo) var(--t) both;
+  }
+  .m-orbit .pill i { width: 18px; height: 18px; border-radius: 50%; background: var(--tone); box-shadow: 0 0 14px var(--tone); }
+  .m-orbit .stage3d { position: absolute; inset: 0; perspective: 900px; }
+  @keyframes ob-ring { from { opacity: 0; transform: scale(0.6) rotate(-20deg); } to { opacity: 1; transform: none; } }
+  @keyframes ob-core { from { opacity: 0; transform: scale(0.3); } to { opacity: 1; transform: none; } }
+  @keyframes ob-travel { from { offset-distance: var(--from); } to { offset-distance: var(--to); } }
+  @keyframes ob-flip { from { opacity: 0; transform: rotateX(88deg) rotateY(-30deg) translateZ(160px); filter: blur(6px); }
+                       to { opacity: 1; transform: none; filter: blur(0); } }
+</style>
+<div class="m m-orbit exit" style="--tone: var(--green); --glow: rgba(43, 255, 107, 0.35)">
+  <div class="ring"></div>
+  <div class="stage3d"><div class="sat" style="--from:0.0%;--to:32.0%"><div class="pill" style="--t:0.400s"><i></i>NBA</div></div><div class="sat" style="--from:25.0%;--to:57.0%"><div class="pill" style="--t:0.700s"><i></i>Millionaire</div></div><div class="sat" style="--from:50.0%;--to:82.0%"><div class="pill" style="--t:1.000s"><i></i>College</div></div><div class="sat" style="--from:75.0%;--to:107.0%"><div class="pill" style="--t:1.300s"><i></i>Every day</div></div></div>
+  
+</div>
+</div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : enumeration, explanation, person<br><b>son : start → transition.whoosh</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:8.70%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:15.22%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:21.74%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:28.26%;--c:#2bff6b"><i></i><span>item</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_008",
+  "analysis": {
+    "types": [
+      "story",
+      "funny"
+    ],
+    "emotion": "wholesome",
+    "pace": "medium",
+    "summary": "Il aurait voulu nager avec les dauphins et jouer avec les singes, n'a fait ni l'un ni l'autre et promet de mieux planifier.",
+    "moments": [
+      {
+        "at": "w_003883",
+        "kind": "hook",
+        "note": "le premier regret"
+      },
+      {
+        "at": "w_003895",
+        "kind": "punchline",
+        "note": "l'aveu"
+      },
+      {
+        "at": "w_003908",
+        "kind": "claim",
+        "note": "la résolution"
+      },
+      {
+        "at": "w_003927",
+        "kind": "payoff",
+        "note": "la promesse"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "STORYTELLING",
+    "profile": "CLEAN",
+    "reason": "Confidence légère à l'aéroport : sous-titres sobres, un seul zoom, silences gardés ; début coupé avant l'écran noir et le flash de la source"
+  },
+  "structure": {
+    "start": "w_003883",
+    "end": "w_003930:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003908",
+      "end": "w_003930:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.9,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "garder le temps avant « I ain't do neither one of them »"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003895",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "l'aveu"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003889",
+      "w_003894",
+      "w_003898",
+      "w_003924",
+      "w_003925"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "TWO THINGS I MISSED",
+      "at": "@start",
+      "until": "w_003894:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait d'un vlog de voyage (fichier local, droits non précisés)",
+    "added_value": "ouverture resserrée (écran noir et transition de la source retirés), accroche écrite, sous-titres sobres, recadrage vertical au visage, un zoom sur l'aveu"
+  }
+}

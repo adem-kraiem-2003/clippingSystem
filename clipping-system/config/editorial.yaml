@@ -1,0 +1,43 @@
+# Profils éditoriaux de la sélection multi-agents (`clipper agents select --profile <nom>`).
+# Trois natures de règles, à ne pas confondre :
+#  - priorities et selection_rules : critères de sélection, donnés au Clip Strategist et au Clip Critic ;
+#  - blocking : contraintes bloquantes vérifiées par Python ; un clip_score élevé ne les contourne jamais ;
+#  - execution : contraintes du montage, reportées dans le rapport ; la sélection ne peut pas les vérifier.
+
+profiles:
+  hoodrich:
+    title: "Hoodrich (Kick)"
+    priorities: [credit, funding, business, money, entrepreneurship, strong opinions, viewer questions, stories,
+                 entertaining stream moments]
+    selection_rules:
+      - "Hook the viewer within the first 1-2 seconds: start with the strongest statement, question, or moment."
+      - "The clip must feel complete and make sense without needing context from the full stream."
+      - "Choose moments with genuine standalone value; avoid random stream sections with no clear hook, value, or takeaway."
+      - "Do not change, exaggerate, or misrepresent what Hoodrich says."
+      - "Do not add claims of guaranteed funding, credit approval, income, business results, or other guarantees."
+    blocking:
+      # Contexte nécessaire maximal (none < low < medium < high) jugé par le Clip Strategist.
+      max_context_needed: low
+      # Promesses interdites dans les textes écrits pour le public (accroche, titre, légende, texte à l'écran).
+      claim_patterns: ["guarantee(d|s)?", "100\\s?%\\s?(approv|fund|guarant)", "(instant|automatic) (approval|funding)",
+                       "(you will|you'll|you are going to|you're going to) (get|make|earn) (approved|funded|rich|\\$)",
+                       "risk[- ]free", "get rich", "never (get )?denied", "approved (for sure|every time)"]
+    execution:
+      - "Insérer la vidéo dans le cadre Kick fourni (filigrane) : fichier à obtenir, non géré par le moteur de rendu."
+      - "Aucun filigrane d'IA sur la vidéo."
+      - "Sous-titres propres et lisibles, rythme rapide, temps morts et pauses inutiles retirés."
+      - "Montage naturel et professionnel, sans effets qui détournent du propos."
+      - "Ne pas reposter le montage d'un autre clipper ni un contenu recyclé : non vérifiable automatiquement."
+
+  generic:
+    title: "Générique"
+    priorities: [funny moments, stories, strong opinions, useful information, reactions]
+    selection_rules:
+      - "Hook the viewer within the first 1-2 seconds."
+      - "The clip must make sense without context from the full video."
+      - "Do not change, exaggerate, or misrepresent what the speaker says."
+    blocking:
+      max_context_needed: medium
+      claim_patterns: ["guarantee(d|s)?"]
+    execution:
+      - "Sous-titres lisibles, temps morts retirés."

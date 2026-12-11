@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fa47-d681-7f3b-a5ad-f01aa9a6c570.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 16.0,
+      "end": 59.6,
+      "duration": 43.578,
+      "hook": "How pool works in GTA 6",
+      "topic": "The new pool mini-game in GTA 6: aim with a guide, hold to charge the power ring, shoot, then the table view with 'Stripe pocketed' and a scratched cue ball",
+      "reason": "Chosen by the user: a new GTA 6 event, so the viewer must discover it clearly and simply. The clip shows the whole mechanic in order (aim, power ring, shot, table view, banner 'CUE BALL POCKETED') with the full game frame.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "How Pool Works In GTA 6 And Dasgas Dom Already Hates It",
+      "caption": "Pool in GTA 6 looks insane 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 16.0,
+        "end": 59.578,
+        "first_word": "w_000001",
+        "last_word": "w_000040",
+        "start_method": "requested",
+        "end_method": "gap",
+        "first_words": "The fucking controls this year are so fucking confusing, it's",
+        "last_words": "that? Fuckin' it. Go fuck already? Shut the fuck up."
+      },
+      "evidence": null
+    }
+  ]
+}

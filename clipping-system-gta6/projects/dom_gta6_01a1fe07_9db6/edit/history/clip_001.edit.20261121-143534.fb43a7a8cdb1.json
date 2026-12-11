@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "excited",
+    "pace": "slow",
+    "summary": "Le barbier de GTA 6 : le menu des coupes avec noms et prix, l'aperçu sous plusieurs angles, l'achat, puis les réactions de Dom (« that's badass »).",
+    "moments": [
+      {
+        "at": "w_000013",
+        "kind": "reaction",
+        "note": "« that's badass »"
+      },
+      {
+        "at": "t=22.2",
+        "kind": "payoff",
+        "note": "la coupe est appliquée"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "nouveau mécanisme de GTA 6 (jeu recadré, webcam en haut) : le menu du barbier d'abord et en clair ; gros sous-titres, zoom rapide sur « badass », bruit de caisse à l'achat ; aucune coupe"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "t=36.8",
+    "teaser": null,
+    "payoff": {
+      "start": "t=22.0",
+      "end": "t=36.8"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000013",
+      "until": "w_000015:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« that's badass » : la coupe aux flammes décolorées"
+    },
+    {
+      "at": "t=22.0",
+      "until": "t=25.0",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "la coupe est appliquée"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000014",
+      "w_000038"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "GTA 6 Has A Barbershop With Wild Haircuts And Dasgas Dom Loves It",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "t=22.2",
+      "sound": "notification",
+      "variant": "cash_register",
+      "level": "normal",
+      "reason": "la coupe est achetée et appliquée"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "montage centré sur le jeu pour un nouveau mécanisme : le menu du barbier montré en entier, titre-phrase fixe, gros sous-titres mot par mot, zoom et bruit de caisse à l'achat, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

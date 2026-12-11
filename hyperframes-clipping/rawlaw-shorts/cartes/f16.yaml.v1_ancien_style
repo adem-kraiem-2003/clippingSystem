@@ -1,0 +1,173 @@
+clip: f16
+sujet: AI, OPPORTUNITY AND FOOL'S GOLD
+source:
+- 3466.65
+- 3544.35
+ouverture:
+- 3528.15
+- 3531.25
+hote:
+- - 3466.6
+  - 3471.15
+- - 3494.25
+  - 3494.8
+- - 3502.0
+  - 3502.6
+retirer:
+- - 3471.1
+  - 3492.7
+  - fin de question et phrase hésitante
+- - 3508.9
+  - 3516.5
+  - plan d'embauche daté
+- - 3519.4
+  - 3523.6
+  - phrase incertaine à l'écoute
+- - 3531.5
+  - 3535.8
+  - « and what I would tell everybody out there in internet land is »
+corriger:
+  3536.04: that
+mots_cles:
+- gold
+- fool's
+- youth
+- peril
+lignes:
+- phrase: you can end up with more fool's gold than real gold
+  camera: punch
+  intensite: 2
+  raison: l'avertissement en premier
+  fx:
+    type: derriere
+    mot: GOLD
+    couleur: or
+  texte:
+  - sm:you can end up with more
+  - xl:fool's gold
+  - md:than real gold
+  son: statement
+  animation: GOLD géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: do you think that it's going to become a lot more difficult for new businesses
+  camera: aucune
+  intensite: 2
+  raison: l'hôte pose la question
+  son: transition
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: i never count anybody out
+  camera: punch
+  intensite: 2
+  raison: sa réponse
+  texte:
+  - md:i never count
+  - xl:anybody out
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: because i think youth and innovation and energy can always trump seniority
+  camera: poussee
+  intensite: 2
+  raison: l'idée
+  fx:
+    type: derriere
+    mot: YOUTH
+    couleur: or
+  texte:
+  - sm:because i think
+  - xl:youth
+  - sm:and innovation and energy
+  - md:can always trump seniority
+  animation: YOUTH géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: and ai is an unknown quantity right now
+  camera: poussee
+  intensite: 1
+  raison: le doute
+  texte:
+  - sm:and ai is an
+  - xl:unknown quantity
+  - sm:right now
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: it's not going away
+  camera: punch
+  intensite: 2
+  raison: il pose le fait
+  fx:
+    type: arc
+  animation: mots en arc qui sortent de derrière la tête
+  graphique: —
+  image_ia: —
+- phrase: with that said it can also be this gold rush for ai
+  camera: aucune
+  intensite: 2
+  raison: une image pour l'idée
+  fx:
+    type: papier
+    image: ruee_or
+    decalage: 0
+    sans_personne: true
+    etendre: 1
+  texte:
+  - sm:with that said it can also be
+  - xl:this gold rush
+  - sm:for ai
+  son: transition
+  animation: monde papier, image ruee_or
+  graphique: —
+  image_ia: ruee_or
+  y: 1330
+- phrase: you can end up with more fool's gold than real gold
+  camera: aucune
+  intensite: 2
+  raison: l'image reste
+  texte:
+  - sm:you can end up with more
+  - xl:fool's gold
+  - md:than real gold
+  animation: texte animé
+  graphique: —
+  image_ia: —
+  monde: papier
+  y: 1330
+- phrase: all that glitters is not gold
+  camera: punch
+  intensite: 2
+  raison: le proverbe
+  texte:
+  - sm:all that glitters
+  - xl:is not gold
+  son: payoff
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: there's a lot of gold that's not gold
+  camera: poussee
+  intensite: 2
+  raison: il insiste
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: it's just wood painted yellow
+  camera: aucune
+  intensite: 2
+  raison: 'il décrit l''image : on la montre'
+  fx:
+    type: papier
+    image: bois_peint
+    decalage: 0
+    sans_personne: true
+  texte:
+  - sm:it's just
+  - xl:wood painted yellow
+  son: end
+  animation: monde papier, image bois_peint
+  graphique: —
+  image_ia: bois_peint
+  y: 1330

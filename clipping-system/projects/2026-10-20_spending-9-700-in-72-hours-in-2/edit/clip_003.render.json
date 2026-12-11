@@ -1,0 +1,1785 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_003",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_003_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 31.949,
+  "edit_hash": "e4880419e209b5dd05c37158a51237aed3d8ab9edb5ab63356ee02ed1f3ed81b",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "FAST_PACED",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.23333333333333334,
+    "keep_end": 31.933333333333334,
+    "keep_methods": [
+      "margin",
+      "margin"
+    ],
+    "removals": [],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.23333333333333334,
+        "src_end": 31.933333333333334,
+        "out_start": 0.0,
+        "out_end": 31.7,
+        "transition": "cut"
+      }
+    ],
+    "duration": 31.7
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 31.7,
+      "layout": "track_face",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "fit_blur",
+  "zooms": [
+    {
+      "start": 8.316666666666668,
+      "peak_start": 8.816666666666668,
+      "peak_end": 9.916666666666668,
+      "end": 10.616666666666667,
+      "factor": 1.08,
+      "reason": "le concept"
+    },
+    {
+      "start": 23.056666666666665,
+      "peak_start": 23.556666666666665,
+      "peak_end": 25.176666666666666,
+      "end": 25.876666666666665,
+      "factor": 1.08,
+      "reason": "la découverte"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.0,
+        "end": 0.4166666666666667,
+        "words": [
+          {
+            "id": "w_001972",
+            "text": "I",
+            "start": 0.0,
+            "end": 0.11666666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001973",
+            "text": "started",
+            "start": 0.11666666666666664,
+            "end": 0.4166666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.4166666666666667,
+        "end": 1.2566666666666666,
+        "words": [
+          {
+            "id": "w_001974",
+            "text": "like",
+            "start": 0.4166666666666667,
+            "end": 0.6566666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001975",
+            "text": "recording",
+            "start": 0.6566666666666667,
+            "end": 1.2566666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.2566666666666666,
+        "end": 1.9766666666666666,
+        "words": [
+          {
+            "id": "w_001976",
+            "text": "clips.",
+            "start": 1.2566666666666666,
+            "end": 1.8166666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.9766666666666666,
+        "end": 2.0966666666666667,
+        "words": [
+          {
+            "id": "w_001977",
+            "text": "This",
+            "start": 1.9766666666666666,
+            "end": 2.0366666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001978",
+            "text": "is",
+            "start": 2.0366666666666666,
+            "end": 2.0966666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.0966666666666667,
+        "end": 2.216666666666667,
+        "words": [
+          {
+            "id": "w_001979",
+            "text": "when",
+            "start": 2.0966666666666667,
+            "end": 2.1766666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001980",
+            "text": "I",
+            "start": 2.1766666666666667,
+            "end": 2.216666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.216666666666667,
+        "end": 2.4966666666666666,
+        "words": [
+          {
+            "id": "w_001981",
+            "text": "was",
+            "start": 2.216666666666667,
+            "end": 2.3566666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001982",
+            "text": "like",
+            "start": 2.3566666666666665,
+            "end": 2.4966666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.4966666666666666,
+        "end": 2.9766666666666666,
+        "words": [
+          {
+            "id": "w_001983",
+            "text": "probably",
+            "start": 2.4966666666666666,
+            "end": 2.8166666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001984",
+            "text": "like",
+            "start": 2.8166666666666664,
+            "end": 2.9766666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.9766666666666666,
+        "end": 3.3366666666666664,
+        "words": [
+          {
+            "id": "w_001985",
+            "text": "my",
+            "start": 2.9766666666666666,
+            "end": 3.0966666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001986",
+            "text": "senior",
+            "start": 3.0966666666666667,
+            "end": 3.3366666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.3366666666666664,
+        "end": 3.876666666666667,
+        "words": [
+          {
+            "id": "w_001987",
+            "text": "high",
+            "start": 3.3366666666666664,
+            "end": 3.5366666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001988",
+            "text": "school.",
+            "start": 3.5366666666666666,
+            "end": 3.756666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.876666666666667,
+        "end": 4.016666666666667,
+        "words": [
+          {
+            "id": "w_001989",
+            "text": "I",
+            "start": 3.876666666666667,
+            "end": 3.8966666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001990",
+            "text": "was",
+            "start": 3.8966666666666665,
+            "end": 4.016666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.016666666666667,
+        "end": 4.476666666666667,
+        "words": [
+          {
+            "id": "w_001991",
+            "text": "recording",
+            "start": 4.016666666666667,
+            "end": 4.476666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.476666666666667,
+        "end": 5.236666666666666,
+        "words": [
+          {
+            "id": "w_001992",
+            "text": "clips",
+            "start": 4.476666666666667,
+            "end": 5.016666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001993",
+            "text": "and",
+            "start": 5.016666666666667,
+            "end": 5.236666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.236666666666666,
+        "end": 5.776666666666666,
+        "words": [
+          {
+            "id": "w_001994",
+            "text": "just",
+            "start": 5.236666666666666,
+            "end": 5.3966666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001995",
+            "text": "posting",
+            "start": 5.3966666666666665,
+            "end": 5.776666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.776666666666666,
+        "end": 6.276666666666666,
+        "words": [
+          {
+            "id": "w_001996",
+            "text": "it",
+            "start": 5.776666666666666,
+            "end": 5.976666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001997",
+            "text": "on",
+            "start": 5.976666666666667,
+            "end": 6.276666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.276666666666666,
+        "end": 6.8966666666666665,
+        "words": [
+          {
+            "id": "w_001998",
+            "text": "YouTube",
+            "start": 6.276666666666666,
+            "end": 6.636666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_001999",
+            "text": "just",
+            "start": 6.636666666666667,
+            "end": 6.8966666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.8966666666666665,
+        "end": 7.4366666666666665,
+        "words": [
+          {
+            "id": "w_002000",
+            "text": "putting",
+            "start": 6.8966666666666665,
+            "end": 7.116666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002001",
+            "text": "clips",
+            "start": 7.116666666666666,
+            "end": 7.4366666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.4366666666666665,
+        "end": 8.036666666666667,
+        "words": [
+          {
+            "id": "w_002002",
+            "text": "together.",
+            "start": 7.4366666666666665,
+            "end": 7.736666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.036666666666667,
+        "end": 8.316666666666668,
+        "words": [
+          {
+            "id": "w_002005",
+            "text": "that's",
+            "start": 8.036666666666667,
+            "end": 8.316666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 8.316666666666668,
+        "end": 8.696666666666667,
+        "words": [
+          {
+            "id": "w_002006",
+            "text": "technically",
+            "start": 8.316666666666668,
+            "end": 8.696666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 8.696666666666667,
+        "end": 9.236666666666668,
+        "words": [
+          {
+            "id": "w_002007",
+            "text": "faceless",
+            "start": 8.696666666666667,
+            "end": 9.236666666666668,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 9.236666666666668,
+        "end": 9.556666666666667,
+        "words": [
+          {
+            "id": "w_002008",
+            "text": "YouTube",
+            "start": 9.236666666666668,
+            "end": 9.556666666666667,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 9.556666666666667,
+        "end": 10.516666666666667,
+        "words": [
+          {
+            "id": "w_002009",
+            "text": "because",
+            "start": 9.556666666666667,
+            "end": 10.076666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002010",
+            "text": "it's",
+            "start": 10.076666666666668,
+            "end": 10.516666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 10.516666666666667,
+        "end": 10.836666666666668,
+        "words": [
+          {
+            "id": "w_002011",
+            "text": "not",
+            "start": 10.516666666666667,
+            "end": 10.636666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002012",
+            "text": "your",
+            "start": 10.636666666666667,
+            "end": 10.836666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 10.836666666666668,
+        "end": 11.656666666666668,
+        "words": [
+          {
+            "id": "w_002013",
+            "text": "face",
+            "start": 10.836666666666668,
+            "end": 11.136666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002014",
+            "text": "showing,",
+            "start": 11.136666666666667,
+            "end": 11.496666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 11.656666666666668,
+        "end": 11.836666666666668,
+        "words": [
+          {
+            "id": "w_002015",
+            "text": "right?",
+            "start": 11.656666666666668,
+            "end": 11.736666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.836666666666668,
+        "end": 12.036666666666667,
+        "words": [
+          {
+            "id": "w_002016",
+            "text": "So",
+            "start": 11.836666666666668,
+            "end": 11.936666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002017",
+            "text": "I",
+            "start": 11.936666666666667,
+            "end": 12.036666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.036666666666667,
+        "end": 12.316666666666668,
+        "words": [
+          {
+            "id": "w_002018",
+            "text": "was",
+            "start": 12.036666666666667,
+            "end": 12.156666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002019",
+            "text": "getting",
+            "start": 12.156666666666668,
+            "end": 12.316666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.316666666666668,
+        "end": 13.136666666666667,
+        "words": [
+          {
+            "id": "w_002020",
+            "text": "views,",
+            "start": 12.316666666666668,
+            "end": 12.796666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002021",
+            "text": "but",
+            "start": 12.856666666666667,
+            "end": 13.136666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.136666666666667,
+        "end": 13.456666666666667,
+        "words": [
+          {
+            "id": "w_002022",
+            "text": "I",
+            "start": 13.136666666666667,
+            "end": 13.256666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002023",
+            "text": "wasn't",
+            "start": 13.256666666666668,
+            "end": 13.456666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.456666666666667,
+        "end": 13.816666666666668,
+        "words": [
+          {
+            "id": "w_002024",
+            "text": "really",
+            "start": 13.456666666666667,
+            "end": 13.596666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002025",
+            "text": "making",
+            "start": 13.596666666666668,
+            "end": 13.816666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.816666666666668,
+        "end": 14.356666666666667,
+        "words": [
+          {
+            "id": "w_002026",
+            "text": "money",
+            "start": 13.816666666666668,
+            "end": 14.116666666666667,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_002027",
+            "text": "like",
+            "start": 14.116666666666667,
+            "end": 14.356666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.356666666666667,
+        "end": 14.856666666666667,
+        "words": [
+          {
+            "id": "w_002028",
+            "text": "that,",
+            "start": 14.356666666666667,
+            "end": 14.616666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002029",
+            "text": "you",
+            "start": 14.816666666666668,
+            "end": 14.856666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.856666666666667,
+        "end": 15.116666666666667,
+        "words": [
+          {
+            "id": "w_002030",
+            "text": "know?",
+            "start": 14.856666666666667,
+            "end": 14.956666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.116666666666667,
+        "end": 15.596666666666668,
+        "words": [
+          {
+            "id": "w_002031",
+            "text": "So",
+            "start": 15.116666666666667,
+            "end": 15.236666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002032",
+            "text": "then",
+            "start": 15.236666666666668,
+            "end": 15.596666666666668,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.596666666666668,
+        "end": 16.196666666666665,
+        "words": [
+          {
+            "id": "w_002033",
+            "text": "I",
+            "start": 15.596666666666668,
+            "end": 15.856666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002034",
+            "text": "seen",
+            "start": 15.856666666666667,
+            "end": 16.196666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.196666666666665,
+        "end": 16.536666666666665,
+        "words": [
+          {
+            "id": "w_002035",
+            "text": "something",
+            "start": 16.196666666666665,
+            "end": 16.536666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.536666666666665,
+        "end": 17.256666666666664,
+        "words": [
+          {
+            "id": "w_002036",
+            "text": "about",
+            "start": 16.536666666666665,
+            "end": 16.936666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002037",
+            "text": "people",
+            "start": 16.936666666666667,
+            "end": 17.256666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.256666666666664,
+        "end": 18.276666666666667,
+        "words": [
+          {
+            "id": "w_002038",
+            "text": "doing",
+            "start": 17.256666666666664,
+            "end": 17.596666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002039",
+            "text": "similar",
+            "start": 17.596666666666664,
+            "end": 18.276666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.276666666666667,
+        "end": 18.656666666666666,
+        "words": [
+          {
+            "id": "w_002040",
+            "text": "things",
+            "start": 18.276666666666667,
+            "end": 18.496666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002041",
+            "text": "to",
+            "start": 18.496666666666666,
+            "end": 18.656666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.656666666666666,
+        "end": 18.896666666666665,
+        "words": [
+          {
+            "id": "w_002042",
+            "text": "what",
+            "start": 18.656666666666666,
+            "end": 18.776666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002043",
+            "text": "I",
+            "start": 18.776666666666667,
+            "end": 18.896666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.896666666666665,
+        "end": 19.456666666666667,
+        "words": [
+          {
+            "id": "w_002044",
+            "text": "was",
+            "start": 18.896666666666665,
+            "end": 19.056666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002045",
+            "text": "doing,",
+            "start": 19.056666666666665,
+            "end": 19.296666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.456666666666667,
+        "end": 19.836666666666666,
+        "words": [
+          {
+            "id": "w_002046",
+            "text": "but",
+            "start": 19.456666666666667,
+            "end": 19.676666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002047",
+            "text": "like",
+            "start": 19.676666666666666,
+            "end": 19.836666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.836666666666666,
+        "end": 20.136666666666667,
+        "words": [
+          {
+            "id": "w_002048",
+            "text": "at",
+            "start": 19.836666666666666,
+            "end": 19.996666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002049",
+            "text": "a",
+            "start": 19.996666666666666,
+            "end": 20.136666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.136666666666667,
+        "end": 20.736666666666665,
+        "words": [
+          {
+            "id": "w_002050",
+            "text": "way",
+            "start": 20.136666666666667,
+            "end": 20.356666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002051",
+            "text": "higher",
+            "start": 20.356666666666666,
+            "end": 20.736666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.736666666666665,
+        "end": 21.396666666666665,
+        "words": [
+          {
+            "id": "w_002052",
+            "text": "level",
+            "start": 20.736666666666665,
+            "end": 21.176666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002053",
+            "text": "in",
+            "start": 21.176666666666666,
+            "end": 21.396666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.396666666666665,
+        "end": 21.936666666666667,
+        "words": [
+          {
+            "id": "w_002054",
+            "text": "scale.",
+            "start": 21.396666666666665,
+            "end": 21.816666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.936666666666667,
+        "end": 22.476666666666667,
+        "words": [
+          {
+            "id": "w_002055",
+            "text": "And",
+            "start": 21.936666666666667,
+            "end": 22.336666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002056",
+            "text": "I",
+            "start": 22.336666666666666,
+            "end": 22.476666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.476666666666667,
+        "end": 22.776666666666667,
+        "words": [
+          {
+            "id": "w_002057",
+            "text": "found",
+            "start": 22.476666666666667,
+            "end": 22.636666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002058",
+            "text": "out",
+            "start": 22.636666666666667,
+            "end": 22.776666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.776666666666667,
+        "end": 22.916666666666664,
+        "words": [
+          {
+            "id": "w_002059",
+            "text": "it",
+            "start": 22.776666666666667,
+            "end": 22.836666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002060",
+            "text": "was",
+            "start": 22.836666666666666,
+            "end": 22.916666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.916666666666664,
+        "end": 23.436666666666667,
+        "words": [
+          {
+            "id": "w_002061",
+            "text": "a",
+            "start": 22.916666666666664,
+            "end": 23.056666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002062",
+            "text": "business",
+            "start": 23.056666666666665,
+            "end": 23.436666666666667,
+            "emphasized": true,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.436666666666667,
+        "end": 23.916666666666664,
+        "words": [
+          {
+            "id": "w_002063",
+            "text": "model",
+            "start": 23.436666666666667,
+            "end": 23.776666666666667,
+            "emphasized": true,
+            "tone": "green"
+          },
+          {
+            "id": "w_002064",
+            "text": "that",
+            "start": 23.776666666666667,
+            "end": 23.916666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.916666666666664,
+        "end": 24.156666666666666,
+        "words": [
+          {
+            "id": "w_002065",
+            "text": "people",
+            "start": 23.916666666666664,
+            "end": 24.156666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.156666666666666,
+        "end": 24.716666666666665,
+        "words": [
+          {
+            "id": "w_002066",
+            "text": "actually",
+            "start": 24.156666666666666,
+            "end": 24.396666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002067",
+            "text": "live",
+            "start": 24.396666666666665,
+            "end": 24.716666666666665,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.716666666666665,
+        "end": 25.296666666666667,
+        "words": [
+          {
+            "id": "w_002068",
+            "text": "off",
+            "start": 24.716666666666665,
+            "end": 24.916666666666664,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_002069",
+            "text": "of.",
+            "start": 24.916666666666664,
+            "end": 25.176666666666666,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.296666666666667,
+        "end": 25.536666666666665,
+        "words": [
+          {
+            "id": "w_002070",
+            "text": "And",
+            "start": 25.296666666666667,
+            "end": 25.336666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002071",
+            "text": "I'm",
+            "start": 25.336666666666666,
+            "end": 25.536666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.536666666666665,
+        "end": 25.816666666666666,
+        "words": [
+          {
+            "id": "w_002072",
+            "text": "like,",
+            "start": 25.536666666666665,
+            "end": 25.636666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002073",
+            "text": "damn,",
+            "start": 25.696666666666665,
+            "end": 25.776666666666667,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.816666666666666,
+        "end": 26.176666666666666,
+        "words": [
+          {
+            "id": "w_002074",
+            "text": "I'm",
+            "start": 25.816666666666666,
+            "end": 25.996666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002075",
+            "text": "already",
+            "start": 25.996666666666666,
+            "end": 26.176666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.176666666666666,
+        "end": 26.776666666666667,
+        "words": [
+          {
+            "id": "w_002076",
+            "text": "doing",
+            "start": 26.176666666666666,
+            "end": 26.456666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002077",
+            "text": "this.",
+            "start": 26.456666666666667,
+            "end": 26.696666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.776666666666667,
+        "end": 26.936666666666667,
+        "words": [
+          {
+            "id": "w_002079",
+            "text": "And then",
+            "start": 26.776666666666667,
+            "end": 26.856666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002080",
+            "text": "I",
+            "start": 26.856666666666666,
+            "end": 26.936666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.936666666666667,
+        "end": 27.676666666666666,
+        "words": [
+          {
+            "id": "w_002081",
+            "text": "just",
+            "start": 26.936666666666667,
+            "end": 27.176666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002082",
+            "text": "dove",
+            "start": 27.176666666666666,
+            "end": 27.676666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.676666666666666,
+        "end": 28.476666666666667,
+        "words": [
+          {
+            "id": "w_002083",
+            "text": "into",
+            "start": 27.676666666666666,
+            "end": 28.076666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002084",
+            "text": "it,",
+            "start": 28.076666666666664,
+            "end": 28.356666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 28.476666666666667,
+        "end": 28.836666666666666,
+        "words": [
+          {
+            "id": "w_002085",
+            "text": "found",
+            "start": 28.476666666666667,
+            "end": 28.636666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002086",
+            "text": "out",
+            "start": 28.636666666666667,
+            "end": 28.836666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 28.836666666666666,
+        "end": 29.356666666666666,
+        "words": [
+          {
+            "id": "w_002087",
+            "text": "more",
+            "start": 28.836666666666666,
+            "end": 29.116666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002088",
+            "text": "about",
+            "start": 29.116666666666667,
+            "end": 29.356666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.356666666666666,
+        "end": 29.716666666666665,
+        "words": [
+          {
+            "id": "w_002089",
+            "text": "it",
+            "start": 29.356666666666666,
+            "end": 29.556666666666665,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002090",
+            "text": "and",
+            "start": 29.556666666666665,
+            "end": 29.716666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.716666666666665,
+        "end": 30.536666666666665,
+        "words": [
+          {
+            "id": "w_002091",
+            "text": "then",
+            "start": 29.716666666666665,
+            "end": 29.956666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002092",
+            "text": "you're",
+            "start": 29.956666666666667,
+            "end": 30.536666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.536666666666665,
+        "end": 30.936666666666667,
+        "words": [
+          {
+            "id": "w_002093",
+            "text": "stuck",
+            "start": 30.536666666666665,
+            "end": 30.736666666666665,
+            "emphasized": false,
+            "tone": "red"
+          },
+          {
+            "id": "w_002094",
+            "text": "with",
+            "start": 30.736666666666665,
+            "end": 30.936666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.936666666666667,
+        "end": 31.236666666666665,
+        "words": [
+          {
+            "id": "w_002095",
+            "text": "it",
+            "start": 30.936666666666667,
+            "end": 31.096666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_002096",
+            "text": "ever",
+            "start": 31.096666666666664,
+            "end": 31.236666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.236666666666665,
+        "end": 31.7,
+        "words": [
+          {
+            "id": "w_002097",
+            "text": "since.",
+            "start": 31.236666666666665,
+            "end": 31.576666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "How I started faceless YouTube",
+      "start": 0.0,
+      "end": 31.7,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 3.876666666666667,
+      "end": 7.736666666666666,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_003_start_a",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_003_start_a.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_003_start_a/index.html)",
+        "attribution": null
+      },
+      "reason": "étape 1"
+    },
+    {
+      "start": 11.836666666666668,
+      "end": 14.956666666666667,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_003_start_b",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_003_start_b.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_003_start_b/index.html)",
+        "attribution": null
+      },
+      "reason": "étape 2"
+    },
+    {
+      "start": 21.936666666666667,
+      "end": 25.176666666666666,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_003_start_c",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_003_start_c.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_003_start_c/index.html)",
+        "attribution": null
+      },
+      "reason": "étape 3"
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "glass_type",
+      "start": 8.037,
+      "end": 11.497,
+      "layer": "half",
+      "params": {
+        "kicker": "Faceless YouTube",
+        "text": "It's not your face showing",
+        "highlight": [
+          "face"
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 8.037
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\d48f41ab0e134809f301.webm",
+      "asset_hash": "d48f41ab0e134809f301",
+      "width": 1080,
+      "height": 545,
+      "beat": "definition",
+      "reason": "la définition de « faceless YouTube »",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "doodle_boil",
+      "start": 29.957,
+      "end": 31.577,
+      "layer": "band",
+      "params": {
+        "marks": [
+          {
+            "shape": "circle",
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at_s": 0.0,
+            "x": 0.5,
+            "y": 0.2526
+          },
+          {
+            "shape": "arrow",
+            "w": 0.1,
+            "h": 0.1,
+            "color": "yellow",
+            "label": "Stuck with it",
+            "at_s": 0.58,
+            "x": 0.7,
+            "y": 0.3849
+          }
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 29.957
+        },
+        {
+          "at": "start",
+          "t": 30.537
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\1d250dbf7da264178327.webm",
+      "asset_hash": "1d250dbf7da264178327",
+      "width": 1080,
+      "height": 1090,
+      "beat": "claim",
+      "reason": "la chute : il est resté dedans",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 3.876666666666667,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clipping-system\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "reason": "entrée de la liste",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 11.836666666666668,
+      "category": "pop",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "pop_bubble",
+        "file": "D:\\clipping-system\\assets\\sfx\\pop_bubble.wav",
+        "license": "original",
+        "source": "generated:pop",
+        "attribution": null
+      },
+      "reason": "étape 2",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 23.056666666666665,
+      "category": "pop",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "pop_bubble",
+        "file": "D:\\clipping-system\\assets\\sfx\\pop_bubble.wav",
+        "license": "original",
+        "source": "generated:pop",
+        "attribution": null
+      },
+      "reason": "étape 3",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.0,
+      31.577
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : suivi du visage 100 %",
+    "Montage : 31.9 s bruts → 31.7 s (0.0 s retirés en 0 coupe(s))",
+    "68 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "3 effet(s) sonore(s)",
+    "Pas de musique",
+    "2 motion(s) : glass_type 8.0-11.5 s, doodle_boil 30.0-31.6 s",
+    "3 B-roll : juvon_003_start_a (original), juvon_003_start_b (original), juvon_003_start_c (original)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres blancs mot par mot, liste animée « How it started » en trois temps, zooms légers, effets discrets ; motions : glass_type, doodle_boil, sons calés sur les animations",
+  "campaign": "juvon",
+  "watermark": null
+}

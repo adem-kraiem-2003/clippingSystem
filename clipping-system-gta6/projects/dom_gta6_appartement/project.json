@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "name": "dom_gta6_appartement",
+  "created_at": "2026-11-19T21:32:33+00:00",
+  "source": {
+    "kind": "file",
+    "reference": "C:\\Users\\Gigabyte\\Downloads\\01a1f0f2-e4f4-728c-9387-a9ae1f6735e3.mp4",
+    "title": "01a1f0f2-e4f4-728c-9387-a9ae1f6735e3",
+    "uploader": null,
+    "channel": null,
+    "duration_s": 183.007,
+    "upload_date": null,
+    "webpage_url": null,
+    "license": null,
+    "was_live": null
+  },
+  "media": {
+    "path": "C:\\Users\\Gigabyte\\Downloads\\01a1f0f2-e4f4-728c-9387-a9ae1f6735e3.mp4",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 183.007,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "size_bytes": 82579619,
+    "modified_ns": 1795043926251629000
+  },
+  "rights": {
+    "status": "unknown",
+    "license_detected": null,
+    "notes": "Fichier local : préciser son origine et les droits."
+  },
+  "campaign": null,
+  "stages": {
+    "acquired": {
+      "completed_at": "2026-11-19T21:32:33+00:00",
+      "details": {
+        "mode": "reference",
+        "copied": false
+      }
+    },
+    "transcribed": {
+      "completed_at": "2026-11-19T21:33:28+00:00",
+      "details": {
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "language": "en",
+        "words": 353,
+        "segments": 39,
+        "dropped_segments": 0,
+        "compressed_segments": 0,
+        "silences": 74,
+        "elapsed_s": 15.1,
+        "speed_x_realtime": 12.1
+      }
+    },
+    "gta6_livestream": {
+      "completed_at": "2026-11-19T21:39:07+00:00",
+      "details": {
+        "profile": "GTA6_LIVESTREAM"
+      }
+    },
+    "gta_moments": {
+      "completed_at": "2026-11-19T21:40:57+00:00",
+      "details": {
+        "windows": 4,
+        "shortlisted": 1,
+        "moments": 1,
+        "pending": 0,
+        "rejected": 0,
+        "assessor": "claude_skill"
+      }
+    },
+    "reaction_cues": {
+      "completed_at": "2026-11-19T21:39:17+00:00",
+      "details": {
+        "available": true,
+        "cues": 1
+      }
+    },
+    "gta_candidates": {
+      "completed_at": "2026-11-19T21:41:11+00:00",
+      "details": {
+        "candidates": 1,
+        "qualified": 0,
+        "chat_delay_s": null
+      }
+    }
+  }
+}

@@ -1,0 +1,1206 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_01a1fe07_9db6\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 37.3,
+  "edit_hash": "fb43a7a8cdb1451462ff87e377bb8e6cb8ff8ba810f54b00ee0b5d6db671716e",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 37.266666666666666,
+    "keep_methods": [
+      "margin",
+      "gap"
+    ],
+    "removals": [],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 37.266666666666666,
+        "out_start": 0.0,
+        "out_end": 37.266666666666666,
+        "transition": "cut"
+      }
+    ],
+    "duration": 37.266666666666666
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 37.266666666666666,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 14.26,
+      "peak_start": 14.36,
+      "peak_end": 15.552,
+      "end": 16.252,
+      "factor": 1.16,
+      "reason": "« that's badass » : la coupe aux flammes décolorées"
+    },
+    {
+      "start": 22.0,
+      "peak_start": 25.0,
+      "peak_end": 25.0,
+      "end": 25.7,
+      "factor": 1.16,
+      "reason": "la coupe est appliquée"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.064,
+        "end": 0.48000000000000004,
+        "words": [
+          {
+            "id": "w_000001",
+            "text": "around",
+            "start": 0.064,
+            "end": 0.28,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.256,
+        "end": 7.32,
+        "words": [
+          {
+            "id": "w_000002",
+            "text": "whoa",
+            "start": 4.256,
+            "end": 4.46,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000003",
+            "text": "whoa",
+            "start": 4.46,
+            "end": 6.24,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000004",
+            "text": "what",
+            "start": 6.24,
+            "end": 7.32,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.32,
+        "end": 8.168,
+        "words": [
+          {
+            "id": "w_000005",
+            "text": "what",
+            "start": 7.32,
+            "end": 7.968,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.2,
+        "end": 11.38,
+        "words": [
+          {
+            "id": "w_000006",
+            "text": "the",
+            "start": 10.2,
+            "end": 10.56,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000007",
+            "text": "f***",
+            "start": 10.56,
+            "end": 11.16,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000008",
+            "text": "n****",
+            "start": 11.16,
+            "end": 11.38,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.38,
+        "end": 13.78,
+        "words": [
+          {
+            "id": "w_000009",
+            "text": "yes",
+            "start": 11.38,
+            "end": 12.04,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000010",
+            "text": "what",
+            "start": 12.04,
+            "end": 13.46,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000011",
+            "text": "the",
+            "start": 13.46,
+            "end": 13.78,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.78,
+        "end": 14.66,
+        "words": [
+          {
+            "id": "w_000012",
+            "text": "oh",
+            "start": 13.78,
+            "end": 14.26,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000013",
+            "text": "that's",
+            "start": 14.26,
+            "end": 14.66,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.66,
+        "end": 15.751999999999999,
+        "words": [
+          {
+            "id": "w_000014",
+            "text": "badass",
+            "start": 14.66,
+            "end": 15.1,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000015",
+            "text": "not",
+            "start": 15.1,
+            "end": 15.552,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.528,
+        "end": 19.0,
+        "words": [
+          {
+            "id": "w_000016",
+            "text": "gonna",
+            "start": 18.528,
+            "end": 18.6,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000017",
+            "text": "lie",
+            "start": 18.6,
+            "end": 18.78,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000018",
+            "text": "this",
+            "start": 18.78,
+            "end": 19.0,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.0,
+        "end": 19.48,
+        "words": [
+          {
+            "id": "w_000019",
+            "text": "one's",
+            "start": 19.0,
+            "end": 19.22,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000020",
+            "text": "cooler",
+            "start": 19.22,
+            "end": 19.48,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.48,
+        "end": 20.48,
+        "words": [
+          {
+            "id": "w_000021",
+            "text": "though",
+            "start": 19.48,
+            "end": 19.74,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000022",
+            "text": "i",
+            "start": 19.74,
+            "end": 20.42,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000023",
+            "text": "kind",
+            "start": 20.42,
+            "end": 20.48,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.48,
+        "end": 20.96,
+        "words": [
+          {
+            "id": "w_000024",
+            "text": "of",
+            "start": 20.48,
+            "end": 20.66,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000025",
+            "text": "f***",
+            "start": 20.66,
+            "end": 20.8,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000026",
+            "text": "with",
+            "start": 20.8,
+            "end": 20.96,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.96,
+        "end": 21.84,
+        "words": [
+          {
+            "id": "w_000027",
+            "text": "this",
+            "start": 20.96,
+            "end": 21.1,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000028",
+            "text": "one",
+            "start": 21.1,
+            "end": 21.24,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000029",
+            "text": "heavy",
+            "start": 21.24,
+            "end": 21.84,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.84,
+        "end": 22.279999999999998,
+        "words": [
+          {
+            "id": "w_000030",
+            "text": "i",
+            "start": 21.84,
+            "end": 22.08,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.36,
+        "end": 24.76,
+        "words": [
+          {
+            "id": "w_000031",
+            "text": "f***",
+            "start": 24.36,
+            "end": 24.5,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000032",
+            "text": "with",
+            "start": 24.5,
+            "end": 24.66,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000033",
+            "text": "this",
+            "start": 24.704,
+            "end": 24.76,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.76,
+        "end": 25.36,
+        "words": [
+          {
+            "id": "w_000034",
+            "text": "one",
+            "start": 24.76,
+            "end": 24.864,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000035",
+            "text": "heavy",
+            "start": 24.9,
+            "end": 25.16,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.55,
+        "end": 33.510000000000005,
+        "words": [
+          {
+            "id": "w_000036",
+            "text": "oh",
+            "start": 32.55,
+            "end": 33.05,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000037",
+            "text": "yeah",
+            "start": 33.056,
+            "end": 33.31,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 34.83,
+        "end": 36.032,
+        "words": [
+          {
+            "id": "w_000038",
+            "text": "badass",
+            "start": 34.83,
+            "end": 35.424,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 36.032,
+        "end": 36.51,
+        "words": [
+          {
+            "id": "w_000039",
+            "text": "yeah",
+            "start": 36.032,
+            "end": 36.11,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000040",
+            "text": "bad",
+            "start": 36.11,
+            "end": 36.51,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 36.51,
+        "end": 37.11,
+        "words": [
+          {
+            "id": "w_000041",
+            "text": "f******",
+            "start": 36.51,
+            "end": 36.91,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "GTA 6 Has A Barbershop With Wild Haircuts And Dasgas Dom Loves It",
+      "start": 0.0,
+      "end": 37.266666666666666,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 22.2,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "reason": "la coupe est achetée et appliquée",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.064,
+      0.28
+    ],
+    [
+      4.256,
+      7.968
+    ],
+    [
+      10.2,
+      15.552
+    ],
+    [
+      18.528,
+      22.08
+    ],
+    [
+      24.36,
+      25.16
+    ],
+    [
+      32.55,
+      33.31
+    ],
+    [
+      34.83,
+      35.424
+    ],
+    [
+      36.032,
+      36.91
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 37.3 s bruts → 37.3 s (0.0 s retirés en 0 coupe(s))",
+    "19 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "1 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "montage centré sur le jeu pour un nouveau mécanisme : le menu du barbier montré en entier, titre-phrase fixe, gros sous-titres mot par mot, zoom et bruit de caisse à l'achat, insulte bipée, gros mots masqués, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.2812,
+      "h": 0.4
+    },
+    "gameplay": {
+      "x": 0.2812,
+      "y": 0.0,
+      "w": 0.7188,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 3.75,
+        "x": 0.5007,
+        "y": 0.5904
+      },
+      {
+        "t": 4.0,
+        "x": 0.5537,
+        "y": 0.5492
+      },
+      {
+        "t": 4.25,
+        "x": 0.5588,
+        "y": 0.5386
+      },
+      {
+        "t": 4.5,
+        "x": 0.551,
+        "y": 0.542
+      },
+      {
+        "t": 4.75,
+        "x": 0.5679,
+        "y": 0.5298
+      },
+      {
+        "t": 5.0,
+        "x": 0.5514,
+        "y": 0.5323
+      },
+      {
+        "t": 5.25,
+        "x": 0.5089,
+        "y": 0.5658
+      },
+      {
+        "t": 5.5,
+        "x": 0.4935,
+        "y": 0.5742
+      },
+      {
+        "t": 8.5,
+        "x": 0.5326,
+        "y": 0.54
+      },
+      {
+        "t": 8.75,
+        "x": 0.5731,
+        "y": 0.5237
+      },
+      {
+        "t": 9.0,
+        "x": 0.5767,
+        "y": 0.538
+      },
+      {
+        "t": 9.25,
+        "x": 0.5685,
+        "y": 0.5561
+      },
+      {
+        "t": 9.5,
+        "x": 0.5698,
+        "y": 0.568
+      },
+      {
+        "t": 9.75,
+        "x": 0.5806,
+        "y": 0.5527
+      },
+      {
+        "t": 10.0,
+        "x": 0.5774,
+        "y": 0.5489
+      },
+      {
+        "t": 10.25,
+        "x": 0.5727,
+        "y": 0.5582
+      },
+      {
+        "t": 10.5,
+        "x": 0.588,
+        "y": 0.5495
+      },
+      {
+        "t": 10.75,
+        "x": 0.5946,
+        "y": 0.5335
+      },
+      {
+        "t": 11.0,
+        "x": 0.5865,
+        "y": 0.549
+      },
+      {
+        "t": 11.25,
+        "x": 0.5832,
+        "y": 0.5692
+      },
+      {
+        "t": 11.5,
+        "x": 0.5849,
+        "y": 0.5636
+      },
+      {
+        "t": 11.75,
+        "x": 0.5866,
+        "y": 0.5568
+      },
+      {
+        "t": 12.0,
+        "x": 0.5892,
+        "y": 0.5662
+      },
+      {
+        "t": 12.25,
+        "x": 0.5901,
+        "y": 0.5497
+      },
+      {
+        "t": 12.5,
+        "x": 0.5573,
+        "y": 0.5466
+      },
+      {
+        "t": 12.75,
+        "x": 0.5301,
+        "y": 0.561
+      },
+      {
+        "t": 13.0,
+        "x": 0.518,
+        "y": 0.5706
+      },
+      {
+        "t": 13.25,
+        "x": 0.4889,
+        "y": 0.5839
+      },
+      {
+        "t": 13.5,
+        "x": 0.4906,
+        "y": 0.5899
+      },
+      {
+        "t": 13.75,
+        "x": 0.524,
+        "y": 0.5791
+      },
+      {
+        "t": 14.0,
+        "x": 0.5611,
+        "y": 0.552
+      },
+      {
+        "t": 14.25,
+        "x": 0.5821,
+        "y": 0.5456
+      },
+      {
+        "t": 14.5,
+        "x": 0.5827,
+        "y": 0.5332
+      },
+      {
+        "t": 14.75,
+        "x": 0.5932,
+        "y": 0.5292
+      },
+      {
+        "t": 15.25,
+        "x": 0.6051,
+        "y": 0.5185
+      },
+      {
+        "t": 15.5,
+        "x": 0.6016,
+        "y": 0.5227
+      },
+      {
+        "t": 15.75,
+        "x": 0.6456,
+        "y": 0.529
+      },
+      {
+        "t": 16.0,
+        "x": 0.6408,
+        "y": 0.5268
+      },
+      {
+        "t": 16.25,
+        "x": 0.6257,
+        "y": 0.55
+      },
+      {
+        "t": 16.5,
+        "x": 0.6218,
+        "y": 0.5448
+      },
+      {
+        "t": 16.75,
+        "x": 0.6147,
+        "y": 0.5406
+      },
+      {
+        "t": 17.0,
+        "x": 0.5948,
+        "y": 0.5345
+      },
+      {
+        "t": 17.25,
+        "x": 0.5825,
+        "y": 0.5515
+      },
+      {
+        "t": 17.5,
+        "x": 0.5717,
+        "y": 0.5418
+      },
+      {
+        "t": 17.75,
+        "x": 0.5445,
+        "y": 0.5493
+      },
+      {
+        "t": 18.0,
+        "x": 0.5367,
+        "y": 0.5562
+      },
+      {
+        "t": 18.25,
+        "x": 0.5274,
+        "y": 0.5643
+      },
+      {
+        "t": 18.5,
+        "x": 0.5479,
+        "y": 0.5484
+      },
+      {
+        "t": 18.75,
+        "x": 0.5736,
+        "y": 0.537
+      },
+      {
+        "t": 19.0,
+        "x": 0.6055,
+        "y": 0.533
+      },
+      {
+        "t": 19.25,
+        "x": 0.6136,
+        "y": 0.5343
+      },
+      {
+        "t": 19.5,
+        "x": 0.6258,
+        "y": 0.5336
+      },
+      {
+        "t": 19.75,
+        "x": 0.6064,
+        "y": 0.548
+      },
+      {
+        "t": 20.0,
+        "x": 0.5955,
+        "y": 0.5771
+      },
+      {
+        "t": 20.25,
+        "x": 0.5761,
+        "y": 0.5884
+      },
+      {
+        "t": 20.5,
+        "x": 0.5831,
+        "y": 0.5938
+      },
+      {
+        "t": 20.75,
+        "x": 0.5908,
+        "y": 0.598
+      },
+      {
+        "t": 21.0,
+        "x": 0.611,
+        "y": 0.6116
+      },
+      {
+        "t": 21.25,
+        "x": 0.5764,
+        "y": 0.6106
+      },
+      {
+        "t": 21.5,
+        "x": 0.5839,
+        "y": 0.6118
+      },
+      {
+        "t": 21.75,
+        "x": 0.5175,
+        "y": 0.6378
+      },
+      {
+        "t": 22.0,
+        "x": 0.5311,
+        "y": 0.6406
+      },
+      {
+        "t": 24.25,
+        "x": 0.6235,
+        "y": 0.5681
+      },
+      {
+        "t": 24.5,
+        "x": 0.6398,
+        "y": 0.5644
+      },
+      {
+        "t": 24.75,
+        "x": 0.6677,
+        "y": 0.577
+      },
+      {
+        "t": 25.0,
+        "x": 0.6851,
+        "y": 0.5905
+      },
+      {
+        "t": 25.25,
+        "x": 0.6946,
+        "y": 0.5922
+      },
+      {
+        "t": 25.5,
+        "x": 0.6894,
+        "y": 0.5639
+      },
+      {
+        "t": 25.75,
+        "x": 0.6557,
+        "y": 0.558
+      },
+      {
+        "t": 26.0,
+        "x": 0.6457,
+        "y": 0.5334
+      },
+      {
+        "t": 26.25,
+        "x": 0.5739,
+        "y": 0.5486
+      },
+      {
+        "t": 28.5,
+        "x": 0.5729,
+        "y": 0.4851
+      },
+      {
+        "t": 28.75,
+        "x": 0.5854,
+        "y": 0.4802
+      },
+      {
+        "t": 29.0,
+        "x": 0.5705,
+        "y": 0.4748
+      },
+      {
+        "t": 29.25,
+        "x": 0.5619,
+        "y": 0.4734
+      },
+      {
+        "t": 29.5,
+        "x": 0.5589,
+        "y": 0.4792
+      },
+      {
+        "t": 29.75,
+        "x": 0.5601,
+        "y": 0.4757
+      },
+      {
+        "t": 30.0,
+        "x": 0.5708,
+        "y": 0.4713
+      },
+      {
+        "t": 30.25,
+        "x": 0.5734,
+        "y": 0.4786
+      },
+      {
+        "t": 30.5,
+        "x": 0.5773,
+        "y": 0.4973
+      },
+      {
+        "t": 31.75,
+        "x": 0.5526,
+        "y": 0.6248
+      },
+      {
+        "t": 32.0,
+        "x": 0.5326,
+        "y": 0.6582
+      },
+      {
+        "t": 32.25,
+        "x": 0.5228,
+        "y": 0.6961
+      },
+      {
+        "t": 32.5,
+        "x": 0.5204,
+        "y": 0.7244
+      },
+      {
+        "t": 32.75,
+        "x": 0.5086,
+        "y": 0.7394
+      },
+      {
+        "t": 33.0,
+        "x": 0.5012,
+        "y": 0.7357
+      },
+      {
+        "t": 33.25,
+        "x": 0.5229,
+        "y": 0.7238
+      },
+      {
+        "t": 33.5,
+        "x": 0.5339,
+        "y": 0.7114
+      },
+      {
+        "t": 33.75,
+        "x": 0.5318,
+        "y": 0.6971
+      },
+      {
+        "t": 34.0,
+        "x": 0.5409,
+        "y": 0.6904
+      },
+      {
+        "t": 34.25,
+        "x": 0.5563,
+        "y": 0.6889
+      },
+      {
+        "t": 34.5,
+        "x": 0.5486,
+        "y": 0.6944
+      },
+      {
+        "t": 34.75,
+        "x": 0.5482,
+        "y": 0.7039
+      },
+      {
+        "t": 35.0,
+        "x": 0.5449,
+        "y": 0.7205
+      },
+      {
+        "t": 35.25,
+        "x": 0.551,
+        "y": 0.7162
+      },
+      {
+        "t": 35.5,
+        "x": 0.5475,
+        "y": 0.707
+      },
+      {
+        "t": 35.75,
+        "x": 0.5551,
+        "y": 0.7053
+      },
+      {
+        "t": 36.0,
+        "x": 0.5574,
+        "y": 0.6947
+      },
+      {
+        "t": 36.25,
+        "x": 0.572,
+        "y": 0.6792
+      },
+      {
+        "t": 36.5,
+        "x": 0.5611,
+        "y": 0.649
+      },
+      {
+        "t": 36.75,
+        "x": 0.5503,
+        "y": 0.6397
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000008",
+        "start": 11.07,
+        "end": 11.47,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000007",
+      "w_000008",
+      "w_000025",
+      "w_000031",
+      "w_000041"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.1462,
+      0.2072
+    ]
+  }
+}

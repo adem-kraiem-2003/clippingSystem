@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_008",
+  "analysis": {
+    "types": [
+      "story",
+      "funny"
+    ],
+    "emotion": "wholesome",
+    "pace": "medium",
+    "summary": "Il aurait voulu nager avec les dauphins et jouer avec les singes, n'a fait ni l'un ni l'autre et promet de mieux planifier.",
+    "moments": [
+      {
+        "at": "w_003883",
+        "kind": "hook",
+        "note": "le premier regret"
+      },
+      {
+        "at": "w_003895",
+        "kind": "punchline",
+        "note": "l'aveu"
+      },
+      {
+        "at": "w_003908",
+        "kind": "claim",
+        "note": "la résolution"
+      },
+      {
+        "at": "w_003927",
+        "kind": "payoff",
+        "note": "la promesse"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : le programme raté en liste animée, rayé quand il avoue n'avoir rien fait"
+  },
+  "structure": {
+    "start": "w_003883",
+    "end": "w_003930:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003908",
+      "end": "w_003930:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.9,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "garder le temps avant « I ain't do neither one of them »"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003895",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "l'aveu"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "kinetic",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003889",
+      "w_003894",
+      "w_003898",
+      "w_003924",
+      "w_003925"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_003923": "sh*t"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "TWO THINGS I MISSED",
+      "at": "@start",
+      "until": "w_003886:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003889",
+      "until": "w_003906:end",
+      "reason": "le programme prévu, rayé",
+      "suggestion": "juvon_008_plan",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_008_plan"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003889",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "entrée de la liste"
+    },
+    {
+      "at": "w_003898",
+      "sound": "hit",
+      "variant": null,
+      "level": "subtle",
+      "reason": "les deux sont rayés"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres blancs mot par mot (gros mot masqué), liste animée rayée, zoom léger, effets discrets"
+  }
+}

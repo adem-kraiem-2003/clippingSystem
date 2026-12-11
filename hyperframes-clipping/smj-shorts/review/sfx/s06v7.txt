@@ -1,0 +1,7 @@
+s06v7 : niveau de parole -29.5 dB, crête de parole -17.0 dB, 6 sons (v2)
+    0.32 s  pic   0.33 s  tic        tic_0             gain  -24.3 dB  marge sous la voix  13.7 dB  (voix locale -29.9 dB, crête locale -14.6 dB)
+    3.76 s  pic   3.77 s  tic        tic_1             gain  -17.5 dB  marge sous la voix  13.1 dB  (voix locale -23.6 dB, crête locale -7.8 dB)
+   22.44 s  pic  22.45 s  tic        tic_2             gain  -22.4 dB  marge sous la voix  13.2 dB  (voix locale -28.4 dB, crête locale -12.6 dB)
+   23.02 s  pic  23.03 s  tic        tic_3             gain  -25.1 dB  marge sous la voix  16.1 dB  (voix locale -28.3 dB, crête locale -15.4 dB)
+   26.44 s  pic  26.45 s  tic        tic_4             gain  -24.3 dB  marge sous la voix  14.2 dB  (voix locale -29.4 dB, crête locale -14.6 dB)
+   33.00 s  pic  33.01 s  end        end_tink          gain  -25.1 dB  marge sous la voix   6.0 dB  (voix locale -39.3 dB, crête locale -16.6 dB)

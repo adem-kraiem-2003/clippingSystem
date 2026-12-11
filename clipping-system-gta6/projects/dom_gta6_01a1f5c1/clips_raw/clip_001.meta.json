@@ -1,0 +1,68 @@
+{
+  "key": {
+    "start": 29.8,
+    "end": 48.09,
+    "source_size": 57332368,
+    "source_modified_ns": 1795129625044188300,
+    "encoder": "h264_nvenc",
+    "config": {
+      "nvenc": {
+        "preset": "p5",
+        "cq": 17
+      },
+      "x264": {
+        "preset": "veryfast",
+        "crf": 16
+      },
+      "audio_bitrate": "192k"
+    }
+  },
+  "clip_id": "clip_001",
+  "status": "ok",
+  "problems": [],
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f5c1-cd81-77b9-baf3-256b69277c67.mp4",
+  "start": 29.8,
+  "end": 48.09,
+  "duration": 18.29,
+  "created_at": "2026-11-20T17:31:54+00:00",
+  "elapsed_s": 4.0,
+  "command": [
+    "D:\\tools\\ffmpeg\\bin\\ffmpeg.exe",
+    "-y",
+    "-hide_banner",
+    "-nostats",
+    "-loglevel",
+    "error",
+    "-ss",
+    "29.800",
+    "-i",
+    "C:\\Users\\Gigabyte\\Downloads\\01a1f5c1-cd81-77b9-baf3-256b69277c67.mp4",
+    "-t",
+    "18.290",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c:v",
+    "h264_nvenc",
+    "-preset",
+    "p5",
+    "-rc",
+    "vbr",
+    "-cq",
+    "17",
+    "-b:v",
+    "0",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "192k",
+    "-ar",
+    "48000",
+    "-movflags",
+    "+faststart",
+    "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_01a1f5c1\\clips_raw\\clip_001_source.mp4"
+  ]
+}

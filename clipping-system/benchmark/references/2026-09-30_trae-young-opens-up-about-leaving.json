@@ -1,0 +1,344 @@
+{
+  "project": "2026-09-30_trae-young-opens-up-about-leaving",
+  "stream_type": "podcast à deux voix (Trae Young x MPJ, 1 h 21), énergie audio seule",
+  "label_origin": "plan de 48 moments tirés du brief de campagne et de la transcription ; 14 approuvés par l'utilisateur (paliers A+B), 34 proposés",
+  "limits": "Sélection validée, pas une annotation exhaustive : un moment absent n'est pas forcément mauvais, la précision mesurée est une borne basse.",
+  "moments": [
+    {
+      "id": "clip_001",
+      "start": 131.51,
+      "end": 153.67,
+      "tier": "candidate",
+      "title": "When Trae and MPJ First Played"
+    },
+    {
+      "id": "clip_002",
+      "start": 177.98,
+      "end": 206.18,
+      "tier": "candidate",
+      "title": "The AAU Kid Built Like an Adult"
+    },
+    {
+      "id": "clip_003",
+      "start": 310.86,
+      "end": 358.55,
+      "tier": "candidate",
+      "title": "The Best AAU Duo of All Time?"
+    },
+    {
+      "id": "clip_004",
+      "start": 393.42,
+      "end": 439.97,
+      "tier": "candidate",
+      "title": "Who Was Ranked Above Trae Young?"
+    },
+    {
+      "id": "clip_005",
+      "start": 478.81,
+      "end": 516.99,
+      "tier": "candidate",
+      "title": "The Coach Who Changed Trae's Mindset"
+    },
+    {
+      "id": "clip_006",
+      "start": 517.23,
+      "end": 552.09,
+      "tier": "candidate",
+      "title": "MPJ Almost Quit MOKAN"
+    },
+    {
+      "id": "clip_007",
+      "start": 649.27,
+      "end": 693.22,
+      "tier": "candidate",
+      "title": "The 'My Bad' Push-Up Rule"
+    },
+    {
+      "id": "clip_009",
+      "start": 728.79,
+      "end": 758.37,
+      "tier": "candidate",
+      "title": "MPJ Credits Trae for His #1 Ranking"
+    },
+    {
+      "id": "clip_010",
+      "start": 829.75,
+      "end": 865.74,
+      "tier": "candidate",
+      "title": "Trae on Team USA: Gold Medal, Few Minutes"
+    },
+    {
+      "id": "clip_011",
+      "start": 954.47,
+      "end": 993.27,
+      "tier": "selected",
+      "title": "The Light Switch Fight"
+    },
+    {
+      "id": "clip_012",
+      "start": 1059.09,
+      "end": 1102.72,
+      "tier": "candidate",
+      "title": "Trae Thought He Was Better Than the #1 PG"
+    },
+    {
+      "id": "clip_013",
+      "start": 1152.42,
+      "end": 1210.14,
+      "tier": "candidate",
+      "title": "What MPJ's Dad Told Trae"
+    },
+    {
+      "id": "clip_014",
+      "start": 1286.85,
+      "end": 1312.0,
+      "tier": "candidate",
+      "title": "When Trae Knew He'd Make the NBA"
+    },
+    {
+      "id": "clip_015",
+      "start": 1431.96,
+      "end": 1486.06,
+      "tier": "candidate",
+      "title": "Bucket or Assist? How Trae Decides"
+    },
+    {
+      "id": "clip_016",
+      "start": 1496.9,
+      "end": 1532.62,
+      "tier": "candidate",
+      "title": "Why Trae Loves Passing"
+    },
+    {
+      "id": "clip_017",
+      "start": 1573.19,
+      "end": 1614.49,
+      "tier": "selected",
+      "title": "Trae Passes You Open"
+    },
+    {
+      "id": "clip_018",
+      "start": 1691.88,
+      "end": 1731.38,
+      "tier": "candidate",
+      "title": "Three Players Who Draw Double Teams"
+    },
+    {
+      "id": "clip_019",
+      "start": 1767.32,
+      "end": 1812.16,
+      "tier": "candidate",
+      "title": "Trae's Verdict on AJ"
+    },
+    {
+      "id": "clip_021",
+      "start": 1904.02,
+      "end": 1943.8,
+      "tier": "candidate",
+      "title": "Is the East Deeper Than the West?"
+    },
+    {
+      "id": "clip_022",
+      "start": 1996.87,
+      "end": 2043.32,
+      "tier": "candidate",
+      "title": "Trae's Fresh Start in Washington"
+    },
+    {
+      "id": "clip_023",
+      "start": 2172.94,
+      "end": 2204.24,
+      "tier": "selected",
+      "title": "Why Trae Thinks He Gets Hated On"
+    },
+    {
+      "id": "clip_024",
+      "start": 2328.6,
+      "end": 2380.12,
+      "tier": "candidate",
+      "title": "Trae's Advice for Small Guards"
+    },
+    {
+      "id": "clip_025",
+      "start": 2391.42,
+      "end": 2442.82,
+      "tier": "candidate",
+      "title": "Small Guards: Shoot or Be a Pest"
+    },
+    {
+      "id": "clip_026",
+      "start": 2501.32,
+      "end": 2553.68,
+      "tier": "candidate",
+      "title": "Logo Threes Take Work"
+    },
+    {
+      "id": "clip_027",
+      "start": 2657.86,
+      "end": 2694.26,
+      "tier": "candidate",
+      "title": "Ugly Jumpers That Still Go In"
+    },
+    {
+      "id": "clip_028",
+      "start": 2713.5,
+      "end": 2764.68,
+      "tier": "candidate",
+      "title": "Why Can Some Bigs Never Shoot Free Throws?"
+    },
+    {
+      "id": "clip_029",
+      "start": 2767.2,
+      "end": 2802.94,
+      "tier": "candidate",
+      "title": "Would MPJ Shoot Worse Wide Open?"
+    },
+    {
+      "id": "clip_030",
+      "start": 2884.84,
+      "end": 2906.36,
+      "tier": "candidate",
+      "title": "Kawhi's Same-Shot Workout"
+    },
+    {
+      "id": "clip_031",
+      "start": 2965.13,
+      "end": 3024.32,
+      "tier": "selected",
+      "title": "Why Trae Left Atlanta"
+    },
+    {
+      "id": "clip_032",
+      "start": 3025.4,
+      "end": 3053.56,
+      "tier": "selected",
+      "title": "Trae on Leaving Atlanta the Right Way"
+    },
+    {
+      "id": "clip_033",
+      "start": 3141.76,
+      "end": 3187.54,
+      "tier": "candidate",
+      "title": "Trae's All-Star Warning to MPJ"
+    },
+    {
+      "id": "clip_034",
+      "start": 3253.3,
+      "end": 3288.96,
+      "tier": "candidate",
+      "title": "MPJ Answers the 'Not In The Lab' Comments"
+    },
+    {
+      "id": "clip_035",
+      "start": 3309.12,
+      "end": 3329.52,
+      "tier": "candidate",
+      "title": "MPJ and Julius: The Chemistry Plan"
+    },
+    {
+      "id": "clip_036",
+      "start": 3385.26,
+      "end": 3419.26,
+      "tier": "candidate",
+      "title": "Trae Won't Be the Only One Doubled"
+    },
+    {
+      "id": "clip_037",
+      "start": 3440.15,
+      "end": 3485.84,
+      "tier": "selected",
+      "title": "The Off-Ball Side of Trae's Game"
+    },
+    {
+      "id": "clip_038",
+      "start": 3589.45,
+      "end": 3618.31,
+      "tier": "candidate",
+      "title": "Trae Backs Washington Over a Superteam"
+    },
+    {
+      "id": "clip_039",
+      "start": 3651.74,
+      "end": 3708.35,
+      "tier": "selected",
+      "title": "Trae Builds MPJ's Dream Five"
+    },
+    {
+      "id": "clip_040",
+      "start": 3721.07,
+      "end": 3778.54,
+      "tier": "candidate",
+      "title": "MPJ vs Jokic in the Dream Lineup"
+    },
+    {
+      "id": "clip_041",
+      "start": 3809.41,
+      "end": 3862.37,
+      "tier": "selected",
+      "title": "Trae Cuts Jokic: Start, Bench, Cut"
+    },
+    {
+      "id": "clip_042",
+      "start": 3864.99,
+      "end": 3913.69,
+      "tier": "candidate",
+      "title": "How Wemby Stops the Lob"
+    },
+    {
+      "id": "clip_043",
+      "start": 3914.93,
+      "end": 3971.48,
+      "tier": "selected",
+      "title": "Ant, Tatum or Booker? Trae Picks"
+    },
+    {
+      "id": "clip_044",
+      "start": 3972.66,
+      "end": 4021.72,
+      "tier": "candidate",
+      "title": "Steph, Luka, SGA: Trae Won't Pick"
+    },
+    {
+      "id": "clip_045",
+      "start": 4051.14,
+      "end": 4087.32,
+      "tier": "selected",
+      "title": "Trae Says Knicks Fans Started It"
+    },
+    {
+      "id": "clip_046",
+      "start": 4156.12,
+      "end": 4195.92,
+      "tier": "selected",
+      "title": "Trae on Drawing Fouls"
+    },
+    {
+      "id": "clip_047",
+      "start": 4201.44,
+      "end": 4254.22,
+      "tier": "selected",
+      "title": "The Bogdanovic Elbow Story"
+    },
+    {
+      "id": "clip_048",
+      "start": 4294.44,
+      "end": 4324.14,
+      "tier": "selected",
+      "title": "Trae's Iron Man Story About SGA"
+    },
+    {
+      "id": "clip_049",
+      "start": 4379.64,
+      "end": 4435.14,
+      "tier": "selected",
+      "title": "No Beef With Pat Bev?"
+    },
+    {
+      "id": "clip_050",
+      "start": 4780.86,
+      "end": 4807.08,
+      "tier": "candidate",
+      "title": "Trae Remembers Who Spoke Up for Him"
+    }
+  ]
+}

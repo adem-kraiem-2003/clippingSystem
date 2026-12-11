@@ -1,0 +1,49 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 14.75,
+    "end": 40.5,
+    "peak": 31.25,
+    "families": [
+      "motion",
+      "shock",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 13.406,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 31.25,
+        "value": 59.475,
+        "z": 6.72
+      },
+      {
+        "signal": "warm_flash",
+        "t": 31.25,
+        "value": 43.26,
+        "z": null
+      },
+      {
+        "signal": "audio_transient",
+        "t": 19.5,
+        "value": 0.923365,
+        "z": 10.05
+      },
+      {
+        "signal": "cut",
+        "t": 31.25,
+        "value": 59.65,
+        "z": 6.89
+      },
+      {
+        "signal": "camera_motion",
+        "t": 31.5,
+        "value": 0.03,
+        "z": null
+      }
+    ]
+  }
+]

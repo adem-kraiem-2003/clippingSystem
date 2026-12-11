@@ -1,0 +1,41 @@
+{
+  "key": {
+    "render": "9eb84d210bc87edb210342f6169fc359fd5095f31a22f2c4b5951976c7540a6e",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_001",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "son ui_select_b de motion:m01 à 6.26 s retiré : plus de 2 effets de motion sur le clip (stratégie FAST_PACED)",
+    "campagne juvon : gros mot prononcé à 6.5 s (w_000431, « fuck. ») : audible même si masqué à l'écran",
+    "campagne juvon : gros mot prononcé à 6.9 s (w_000432, « Fuck. ») : audible même si masqué à l'écran",
+    "campagne juvon : gros mot prononcé à 16.1 s (w_000469, « fuck. ») : audible même si masqué à l'écran",
+    "campagne juvon : gros mot prononcé à 18.4 s (w_000478, « ass ») : audible même si masqué à l'écran",
+    "campagne juvon : visage à l'écran 76% du temps, tout près du minimum de 75% : la mesure est une estimation"
+  ],
+  "qc": "ok",
+  "duration": 20.033333333333335,
+  "raw": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_001_source.mp4",
+  "created_at": "2026-10-23T20:23:37+00:00",
+  "elapsed_s": 31.0
+}

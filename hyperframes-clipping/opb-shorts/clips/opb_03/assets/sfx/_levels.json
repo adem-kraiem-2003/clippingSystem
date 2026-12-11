@@ -1,0 +1,10 @@
+{
+ "ov_air_swoosh": {
+  "mean_db": -22.1,
+  "duration": 0.49
+ },
+ "ov_pop_drip": {
+  "mean_db": -20.6,
+  "duration": 0.145
+ }
+}

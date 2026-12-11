@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "name": "dom_gta6_01a1fe05_8dbe",
+  "created_at": "2026-11-21T12:46:06+00:00",
+  "source": {
+    "kind": "file",
+    "reference": "C:\\Users\\Gigabyte\\Downloads\\01a1fe05-8dbe-7ca5-9944-8002b567f298.mp4",
+    "title": "01a1fe05-8dbe-7ca5-9944-8002b567f298",
+    "uploader": null,
+    "channel": null,
+    "duration_s": 33.007,
+    "upload_date": null,
+    "webpage_url": null,
+    "license": null,
+    "was_live": null
+  },
+  "media": {
+    "path": "C:\\Users\\Gigabyte\\Downloads\\01a1fe05-8dbe-7ca5-9944-8002b567f298.mp4",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 33.007,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "size_bytes": 25548642,
+    "modified_ns": 1795263171567817800
+  },
+  "rights": {
+    "status": "permission",
+    "license_detected": null,
+    "notes": "Campagne RUCKUS x dasgasd3m (Kick) : couverture confirmée par l'utilisateur le 21 nov. 2026 pour les 7 vidéos du lot. Clip Kick téléchargé par l'utilisateur."
+  },
+  "campaign": null,
+  "stages": {
+    "acquired": {
+      "completed_at": "2026-11-21T12:46:07+00:00",
+      "details": {
+        "mode": "reference",
+        "copied": false
+      }
+    },
+    "transcribed": {
+      "completed_at": "2026-11-21T12:46:18+00:00",
+      "details": {
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "language": "en",
+        "words": 26,
+        "segments": 4,
+        "dropped_segments": 0,
+        "compressed_segments": 0,
+        "silences": 6,
+        "elapsed_s": 8.7,
+        "speed_x_realtime": 3.8
+      }
+    },
+    "gta6_livestream": {
+      "completed_at": "2026-11-21T12:46:19+00:00",
+      "details": {
+        "profile": "GTA6_LIVESTREAM"
+      }
+    },
+    "gta_moments": {
+      "completed_at": "2026-11-21T12:46:43+00:00",
+      "details": {
+        "windows": 0,
+        "shortlisted": 0,
+        "moments": 0,
+        "pending": 0,
+        "rejected": 0,
+        "assessor": "claude_skill"
+      }
+    },
+    "plan_validated": {
+      "completed_at": "2026-11-21T13:05:27+00:00",
+      "details": {
+        "plan_hash": "2c4ca6e9834f2c6fb354ece67d9b678a428338196b09eb49718927f13d55871a",
+        "clips": 1,
+        "approved": 1,
+        "warnings": 1
+      }
+    },
+    "extracted": {
+      "completed_at": "2026-11-21T13:05:31+00:00",
+      "details": {
+        "clips": {
+          "clip_001": "ok"
+        },
+        "plan_hash": "2c4ca6e9834f2c6fb354ece67d9b678a428338196b09eb49718927f13d55871a"
+      }
+    }
+  }
+}

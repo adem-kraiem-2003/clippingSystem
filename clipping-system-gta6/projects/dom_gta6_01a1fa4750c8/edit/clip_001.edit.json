@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "surprising",
+      "reaction"
+    ],
+    "emotion": "shocked",
+    "pace": "medium",
+    "summary": "En plongée, un requin surgit ; Dom panique (« Oh, f*** » répété, « it's a f****** shark ») et Jason le repousse au harpon.",
+    "moments": [
+      {
+        "at": "w_000016",
+        "kind": "hook",
+        "note": "« What is that? »"
+      },
+      {
+        "at": "w_000032",
+        "kind": "punchline",
+        "note": "« It's a f****** shark »"
+      },
+      {
+        "at": "w_000039",
+        "kind": "payoff",
+        "note": "« Holy shit »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom lent sur l'arrivée du requin, zoom rapide et impact sur « it's a shark »"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000040:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000032",
+      "end": "w_000040:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "t=10.4",
+      "until": "t=14.0",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "le requin approche"
+    },
+    {
+      "at": "w_000032",
+      "until": "w_000035:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« It's a f****** shark »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000035",
+      "w_000040"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_000001": "He's",
+      "w_000011": "to Kenton."
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Had To Fight Off A Shark In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000032",
+      "sound": "impact",
+      "variant": "impact_boom",
+      "level": "normal",
+      "reason": "appuie « it's a shark » avec le zoom rapide"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zooms et effet sonore sur les moments forts, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+clip: s09s2
+sujet: ENFANTS
+histoire: dossier_s09
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [2388.40, 2390.42]
+source: [2381.06, 2420.28]
+queue: 1.0
+retirer:
+- [2382.68, 2382.92, premier « the » de « the the real victims »]
+- [2387.02, 2388.40, pause]
+- [2390.42, 2391.72, pause]
+- [2393.60, 2394.80, « it was the first musically site »]
+- [2398.30, 2412.44, phrase sur Snapchat et « so you see this trend going on… »]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 2.1, duree: 2.2}
+lignes:
+- phrase: if you get the kids you know you get the adults
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+- phrase: right now children are really becoming the real victims and a lot of what's going on
+  camera: poussee
+  intensite: 2
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: they're becoming the guinea pigs essentially
+  cadre: solo_cu
+  sans_texte: true
+- phrase: if you get the kids you know you get the adults
+  cadre: solo_cu
+  texte: [cap:if you get, gros:the kids, cap:you know you get, gros:the adults]
+- phrase: and you've seen it with tiktok
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: you know musically it was geared towards like eight-year-olds and ten-year-olds you know and they turned into tiktok
+  cadre: solo_ms
+  sans_texte: true
+- phrase: they talk about gamification i mean it comes from the video game industry which also stems from the gambling industry
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: i mean it's all the same psychology
+  camera: aucune
+  cadre: solo_cu
+  sans_texte: true

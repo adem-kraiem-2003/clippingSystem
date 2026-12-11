@@ -1,0 +1,77 @@
+lhm_01a/index.html écrit, 3116.9 s → 33.7 s (ouverture 2.0 s), 0 bips, 1 zooms, 0 schémas, 6 sons
+  bruit hors bruitages : -72.6 dB (ok) ; marge minimale 7.2 dB (ok) ; 6 sons
+lhm_01a_master.mp4 {'avant_LUFS': -30.07, 'avant_TP': -7.75, 'apres_LUFS': -14.3, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01a
+lhm_01b/index.html écrit, 3116.9 s → 28.4 s (ouverture 1.8 s), 0 bips, 3 zooms, 0 schémas, 6 sons
+  bruit hors bruitages : -72.7 dB (ok) ; marge minimale 7.7 dB (ok) ; 6 sons
+lhm_01b_master.mp4 {'avant_LUFS': -28.08, 'avant_TP': -7.63, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01b
+lhm_01c/index.html écrit, 3116.9 s → 37.0 s (ouverture 4.0 s), 0 bips, 3 zooms, 0 schémas, 7 sons
+  bruit hors bruitages : -74.5 dB (ok) ; marge minimale 7.5 dB (ok) ; 7 sons
+lhm_01c_master.mp4 {'avant_LUFS': -32.7, 'avant_TP': -9.29, 'apres_LUFS': -14.4, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01c
+lhm_01d/index.html écrit, 3116.9 s → 50.8 s (ouverture 0.0 s), 0 bips, 2 zooms, 0 schémas, 9 sons
+  bruit hors bruitages : -79.3 dB (ok) ; marge minimale 11.0 dB (ok) ; 9 sons
+lhm_01d_master.mp4 {'avant_LUFS': -38.12, 'avant_TP': -14.7, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01d
+lhm_01e/index.html écrit, 3116.9 s → 43.3 s (ouverture 2.2 s), 0 bips, 3 zooms, 0 schémas, 7 sons
+  bruit hors bruitages : -73.6 dB (ok) ; marge minimale 10.5 dB (ok) ; 7 sons
+lhm_01e_master.mp4 {'avant_LUFS': -27.53, 'avant_TP': -7.89, 'apres_LUFS': -14.5, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01e
+lhm_01f/index.html écrit, 3116.9 s → 54.3 s (ouverture 3.2 s), 0 bips, 3 zooms, 0 schémas, 10 sons
+  bruit hors bruitages : -71.6 dB (ok) ; marge minimale 6.0 dB (ok) ; 10 sons
+lhm_01f_master.mp4 {'avant_LUFS': -27.93, 'avant_TP': -9.73, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01f
+lhm_01g/index.html écrit, 3116.9 s → 43.3 s (ouverture 2.4 s), 0 bips, 2 zooms, 0 schémas, 9 sons
+  bruit hors bruitages : -67.2 dB (ok) ; marge minimale 6.3 dB (ok) ; 9 sons
+lhm_01g_master.mp4 {'avant_LUFS': -25.5, 'avant_TP': -6.51, 'apres_LUFS': -14.2, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01g
+lhm_01h/index.html écrit, 3116.9 s → 50.5 s (ouverture 3.2 s), 0 bips, 2 zooms, 0 schémas, 8 sons
+  bruit hors bruitages : -71.6 dB (ok) ; marge minimale 11.1 dB (ok) ; 8 sons
+lhm_01h_master.mp4 {'avant_LUFS': -28.83, 'avant_TP': -8.91, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01h
+lhm_01i/index.html écrit, 3116.9 s → 53.9 s (ouverture 3.1 s), 0 bips, 2 zooms, 0 schémas, 8 sons
+  bruit hors bruitages : -76.5 dB (ok) ; marge minimale 6.1 dB (ok) ; 8 sons
+lhm_01i_master.mp4 {'avant_LUFS': -29.37, 'avant_TP': -8.4, 'apres_LUFS': -14.3, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01i
+lhm_01j/index.html écrit, 3116.9 s → 50.1 s (ouverture 3.5 s), 0 bips, 3 zooms, 0 schémas, 6 sons
+  bruit hors bruitages : -68.4 dB (ok) ; marge minimale 3.3 dB (TROP FORT) ; 6 sons
+lhm_01j_master.mp4 {'avant_LUFS': -24.76, 'avant_TP': -7.11, 'apres_LUFS': -14.6, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01j
+lhm_01k1/index.html écrit, 3116.9 s → 40.7 s (ouverture 3.5 s), 0 bips, 1 zooms, 0 schémas, 7 sons
+  bruit hors bruitages : -73.2 dB (ok) ; marge minimale 6.0 dB (ok) ; 7 sons
+lhm_01k1_master.mp4 {'avant_LUFS': -27.65, 'avant_TP': -7.56, 'apres_LUFS': -14.3, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01k1
+lhm_01k2/index.html écrit, 3116.9 s → 45.0 s (ouverture 3.3 s), 0 bips, 2 zooms, 0 schémas, 8 sons
+  bruit hors bruitages : -69.9 dB (ok) ; marge minimale 8.9 dB (ok) ; 8 sons
+lhm_01k2_master.mp4 {'avant_LUFS': -27.0, 'avant_TP': -7.36, 'apres_LUFS': -14.5, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01k2
+lhm_01l/index.html écrit, 3116.9 s → 41.5 s (ouverture 4.1 s), 0 bips, 3 zooms, 0 schémas, 8 sons
+  bruit hors bruitages : -75.5 dB (ok) ; marge minimale 7.8 dB (ok) ; 8 sons
+lhm_01l_master.mp4 {'avant_LUFS': -32.47, 'avant_TP': -11.59, 'apres_LUFS': -14.3, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01l
+lhm_01m/index.html écrit, 3116.9 s → 37.7 s (ouverture 2.9 s), 0 bips, 3 zooms, 0 schémas, 7 sons
+  bruit hors bruitages : -73.7 dB (ok) ; marge minimale 6.0 dB (ok) ; 7 sons
+lhm_01m_master.mp4 {'avant_LUFS': -30.56, 'avant_TP': -10.25, 'apres_LUFS': -14.3, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01m
+lhm_01n/index.html écrit, 3116.9 s → 20.5 s (ouverture 0.0 s), 0 bips, 1 zooms, 0 schémas, 5 sons
+  bruit hors bruitages : -76.4 dB (ok) ; marge minimale 3.4 dB (TROP FORT) ; 5 sons
+lhm_01n_master.mp4 {'avant_LUFS': -34.05, 'avant_TP': -9.29, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01n
+lhm_01o/index.html écrit, 3116.9 s → 14.0 s (ouverture 0.0 s), 0 bips, 2 zooms, 0 schémas, 5 sons
+  bruit hors bruitages : -62.6 dB (ok) ; marge minimale 4.9 dB (TROP FORT) ; 5 sons
+lhm_01o_master.mp4 {'avant_LUFS': -29.3, 'avant_TP': -11.08, 'apres_LUFS': -14.7, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01o
+lhm_01p/index.html écrit, 3116.9 s → 25.8 s (ouverture 0.0 s), 0 bips, 1 zooms, 0 schémas, 4 sons
+  lhm_01p : 4 sons, marge minimale 7.2 dB, bruit hors bruitages -73.8 dB  → ok
+lhm_01p_master.mp4 {'avant_LUFS': -27.26, 'avant_TP': -9.62, 'apres_LUFS': -14.4, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01p
+lhm_01q/index.html écrit, 3116.9 s → 25.6 s (ouverture 0.0 s), 0 bips, 2 zooms, 0 schémas, 6 sons
+  lhm_01q : 6 sons, marge minimale 7.3 dB, bruit hors bruitages -74.3 dB  → ok
+lhm_01q_master.mp4 {'avant_LUFS': -24.68, 'avant_TP': -7.61, 'apres_LUFS': -14.5, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01q
+lhm_01r/index.html écrit, 3116.9 s → 37.9 s (ouverture 4.4 s), 0 bips, 2 zooms, 0 schémas, 7 sons
+  lhm_01r : 7 sons, marge minimale 4.7 dB, bruit hors bruitages -73.4 dB  → À REFAIRE
+lhm_01r_master.mp4 {'avant_LUFS': -28.69, 'avant_TP': -8.42, 'apres_LUFS': -14.5, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01r
+LOT TERMINE

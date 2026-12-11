@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 545px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 3.680s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 545px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 545px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1390px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 4s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="4" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1B · 9/13</div>
+  <div class="mk-name">Glass Type</div>
+  <div class="mk-hyp">panneau de verre givré (l&#x27;image floutée derrière) qui porte une citation ou une définition, mots en cascade</div>
+  <div class="mk-band">
+<div class="mk-upper"><img class="mk-blurred" src="backdrop_a.jpg" alt=""><div class="m-stage"><!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-glass .panel {
+    position: absolute; left: 66px; right: 66px; top: 44px; box-sizing: border-box; padding: 32px 44px 38px;
+    border-radius: 38px; overflow: hidden;
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.08));
+    border: 2px solid rgba(255, 255, 255, 0.34);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    -webkit-backdrop-filter: blur(28px) saturate(150%);
+    backdrop-filter: blur(28px) saturate(150%);
+    animation: gt-in 520ms var(--ease-expo) 0s both;
+  }
+  .m-glass .sheen {
+    position: absolute; top: -40%; bottom: -40%; left: -30%; width: 22%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    transform: translateX(-120%) rotate(18deg);
+    animation: gt-sheen 1100ms var(--ease-in-out) 360ms both;
+  }
+  .m-glass .kicker { display: flex; align-items: center; gap: 14px; margin-bottom: 14px;
+    font: 700 28px "UI"; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85); }
+  .m-glass .kicker i { width: 16px; height: 16px; border-radius: 50%; background: var(--tone); box-shadow: 0 0 18px var(--tone); }
+  .m-glass .text { font: 700 52px/1.16 "UI"; color: #fff; text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35); }
+  .m-glass .w { display: inline-block; margin-right: 0.24em; animation: gt-word 480ms var(--ease-out) var(--t) both; }
+  .m-glass .w.hl { color: var(--tone); }
+  @keyframes gt-in { from { opacity: 0; transform: translateY(30px) scale(0.96); filter: blur(14px); }
+                     to { opacity: 1; transform: none; filter: blur(0); } }
+  @keyframes gt-sheen { from { transform: translateX(-120%) rotate(18deg); } to { transform: translateX(620%) rotate(18deg); } }
+  @keyframes gt-word { from { opacity: 0; transform: translateY(18px); filter: blur(10px); }
+                       to { opacity: 1; transform: none; filter: blur(0); } }
+</style>
+<div class="m m-glass exit" style="--tone: var(--green)">
+  <div class="panel">
+    <div class="sheen"></div>
+    <div class="kicker"><i></i>Remember this</div>
+    <div class="text"><span class="w" style="--t:0.250s">It&#x27;s</span><span class="w" style="--t:0.320s">easy</span><span class="w" style="--t:0.390s">to</span><span class="w" style="--t:0.460s">forget</span><span class="w" style="--t:0.530s">how</span><span class="w hl" style="--t:0.600s">far</span><span class="w" style="--t:0.670s">you&#x27;ve</span><span class="w" style="--t:0.740s">already</span><span class="w" style="--t:0.810s">came</span></div>
+  </div>
+</div>
+</div></div><div class="mk-lower"><img src="backdrop_low.jpg" alt=""></div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : quote, definition, claim<br><b>son : start → text.tick</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

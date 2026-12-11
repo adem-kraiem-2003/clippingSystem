@@ -1,0 +1,33 @@
+paths:
+  ffmpeg_bin: D:/tools/ffmpeg/bin
+  deno_bin: D:/tools/deno
+  font_file: C:/Windows/Fonts/arial.ttf
+  hf_home: D:/tools/cache/huggingface
+  projects_dir: D:/clippingsystem/clipping-system-gta6/projects
+  assets_dir: D:/clippingsystem/clipping-system-gta6/assets
+  # Modèle YuNet (OpenCV Zoo, licence MIT), SHA-256 8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4
+  face_model: D:/tools/models/face_detection_yunet_2023mar.onnx
+  # Modèle de détourage u2net_human_seg (lot 2, motion verify ; github.com/danielgatis/rembg, release v0.0.0),
+  # SHA-256 01eb6a29a5c4d8edb30b56adad9bb3a2a0535338e480724a213e0acfd2d1c73c
+  mask_model: D:/tools/models/u2net_human_seg.onnx
+  # CLI HyperFrames (rendu local des listes animées, `clipper assets motion-list`) : copie déjà installée du projet AURION.
+  hyperframes_bin: D:/tools/hyperframes-0.8.141/node_modules/.bin/hyperframes.cmd
+
+whisper:
+  model: large-v3-turbo
+  language: en
+  device: cuda
+  compute_type: int8_float16
+  vad_filter: true
+  condition_on_previous_text: false
+
+encode:
+  video_encoder: h264_nvenc
+  nvenc:
+    preset: p5
+    cq: 21
+  x264:
+    preset: medium
+    crf: 20
+  audio_bitrate: 160k
+  target_lufs: -14

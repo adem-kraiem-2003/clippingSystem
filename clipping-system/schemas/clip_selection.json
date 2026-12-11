@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/clip_selection.json",
+  "$defs": {
+    "CandidateScores": {
+      "additionalProperties": false,
+      "properties": {
+        "hot_zone_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Hot Zone Score"
+        },
+        "audience_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Audience Score"
+        },
+        "audio_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Audio Score"
+        },
+        "laughter_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Laughter Score"
+        },
+        "humor_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Humor Score"
+        },
+        "humor_confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Humor Confidence"
+        },
+        "business_value_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Business Value Score"
+        },
+        "business_confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Business Confidence"
+        },
+        "story_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Story Score"
+        },
+        "story_confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Story Confidence"
+        }
+      },
+      "required": [
+        "hot_zone_score",
+        "audience_score",
+        "audio_score",
+        "laughter_score",
+        "humor_score",
+        "humor_confidence",
+        "business_value_score",
+        "business_confidence",
+        "story_score",
+        "story_confidence"
+      ],
+      "title": "CandidateScores",
+      "type": "object"
+    },
+    "StrategyCriteria": {
+      "additionalProperties": false,
+      "properties": {
+        "hook": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Hook",
+          "type": "number"
+        },
+        "standalone": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Standalone",
+          "type": "number"
+        },
+        "value": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Value",
+          "type": "number"
+        },
+        "payoff": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Payoff",
+          "type": "number"
+        },
+        "pacing": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Pacing",
+          "type": "number"
+        }
+      },
+      "required": [
+        "hook",
+        "standalone",
+        "value",
+        "payoff",
+        "pacing"
+      ],
+      "title": "StrategyCriteria",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "selection_id": {
+      "pattern": "^sel_\\d{4}$",
+      "title": "Selection Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "pattern": "^cand_\\d{4}$",
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "start": {
+      "minimum": 0,
+      "title": "Start",
+      "type": "number"
+    },
+    "end": {
+      "minimum": 0,
+      "title": "End",
+      "type": "number"
+    },
+    "category": {
+      "enum": [
+        "business",
+        "humor",
+        "story",
+        "reaction",
+        "opinion",
+        "question"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "hook_quote": {
+      "title": "Hook Quote",
+      "type": "string"
+    },
+    "criteria": {
+      "$ref": "#/$defs/StrategyCriteria"
+    },
+    "context_needed": {
+      "enum": [
+        "none",
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Context Needed",
+      "type": "string"
+    },
+    "clip_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Clip Score",
+      "type": "number"
+    },
+    "llm_select": {
+      "title": "Llm Select",
+      "type": "boolean"
+    },
+    "hook": {
+      "title": "Hook",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "topic": {
+      "title": "Topic",
+      "type": "string"
+    },
+    "reason": {
+      "title": "Reason",
+      "type": "string"
+    },
+    "detection": {
+      "$ref": "#/$defs/CandidateScores"
+    }
+  },
+  "required": [
+    "selection_id",
+    "candidate_id",
+    "start",
+    "end",
+    "category",
+    "hook_quote",
+    "criteria",
+    "context_needed",
+    "clip_score",
+    "llm_select",
+    "hook",
+    "title",
+    "topic",
+    "reason",
+    "detection"
+  ],
+  "title": "Clip retenu par le Clip Strategist (clip_score et critères)",
+  "type": "object"
+}

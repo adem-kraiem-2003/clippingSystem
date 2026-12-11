@@ -1,0 +1,134 @@
+{
+  "clip_id": "clip_001",
+  "mode": "final",
+  "file": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_ponton\\clips_final\\clip_001_final.mp4",
+  "status": "ok",
+  "checks": [
+    {
+      "name": "format",
+      "status": "ok",
+      "detail": "1080x1920 h264 yuv420p / aac 48000 Hz (attendu 1080x1920 h264 yuv420p / aac), pixels carrés : oui"
+    },
+    {
+      "name": "durée",
+      "status": "ok",
+      "detail": "vidéo 48.90 s, audio 48.90 s, plan 48.90 s"
+    },
+    {
+      "name": "décodage",
+      "status": "ok",
+      "detail": "aucune erreur"
+    },
+    {
+      "name": "images noires",
+      "status": "ok",
+      "detail": "aucune"
+    },
+    {
+      "name": "images figées",
+      "status": "ok",
+      "detail": "aucune"
+    },
+    {
+      "name": "silences",
+      "status": "ok",
+      "detail": "aucun silence involontaire"
+    },
+    {
+      "name": "volume",
+      "status": "ok",
+      "detail": "-15.1 LUFS (cible -14), crête vraie -1.9 dBTP (max -1)"
+    },
+    {
+      "name": "textes dans la zone sûre",
+      "status": "ok",
+      "detail": "tous les textes dans la zone sûre"
+    },
+    {
+      "name": "sous-titres visibles",
+      "status": "ok",
+      "detail": "27/27 groupes vus à l'image (27 au total)"
+    },
+    {
+      "name": "visage cadré",
+      "status": "ok",
+      "detail": "non applicable (aucun plan suivi avec visage)"
+    },
+    {
+      "name": "voix et effets",
+      "status": "ok",
+      "detail": "pire écart effets/voix -7.9 dB, au-dessus du plafond (-6 dB) 0.00 s, au-dessus de la voix 0.00 s"
+    },
+    {
+      "name": "sons répétés",
+      "status": "ok",
+      "detail": "aucun"
+    },
+    {
+      "name": "sons empilés",
+      "status": "ok",
+      "detail": "aucun"
+    },
+    {
+      "name": "synchro des sons",
+      "status": "ok",
+      "detail": "0 son(s) de motion calés à l'image près"
+    },
+    {
+      "name": "synchro sous-titres",
+      "status": "ok",
+      "detail": "62% des mots retrouvés à l'oreille, écart médian 15 ms ; non retrouvés : b (0.1 s), f (1.2 s), b (2.4 s), idon't (3.2 s), givea (8.5 s), f (8.6 s), f (9.6 s), b (10.9 s), you're (13.6 s), your (20.1 s), ass (20.3 s), b (20.6 s)"
+    },
+    {
+      "name": "gta_facecam",
+      "status": "ok",
+      "detail": "visage dans la région facecam du rendu sur 6/6 images"
+    },
+    {
+      "name": "gta_gameplay",
+      "status": "ok",
+      "detail": "gameplay visible sur 65% du clip (attendu ≥ 50%)"
+    },
+    {
+      "name": "gta_fallback",
+      "status": "ok",
+      "detail": "0% du gameplay suivi demandé en fit_blur (action peu sûre, R2)"
+    },
+    {
+      "name": "gta_chat",
+      "status": "ok",
+      "detail": "aucun chat affiché"
+    },
+    {
+      "name": "gta_chronology",
+      "status": "ok",
+      "detail": "le moment se raconte dans l'ordre de la source"
+    },
+    {
+      "name": "gta_claims",
+      "status": "ok",
+      "detail": "aucune allégation interdite"
+    },
+    {
+      "name": "gta_evidence",
+      "status": "ok",
+      "detail": "chaque moment cité existe et a été regardé"
+    },
+    {
+      "name": "gta_effects",
+      "status": "ok",
+      "detail": "2.5 zooms/min, 0 flash, 2 effets, 0 motions, musique non"
+    },
+    {
+      "name": "gta_censor_text",
+      "status": "ok",
+      "detail": "16 mot(s) masqué(s) à l'écran, aucun en clair"
+    },
+    {
+      "name": "gta_censor_audio",
+      "status": "ok",
+      "detail": "aucun mot à couper au son"
+    }
+  ],
+  "created_at": "2026-11-20T18:39:11+00:00"
+}

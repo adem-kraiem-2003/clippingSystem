@@ -1,0 +1,298 @@
+clip: f06
+sujet: THE BASKETBALL PLAY THAT EXPLAINS PRACTICED LUCK
+source:
+- 810.6
+- 888.75
+ouverture:
+- 877.3
+- 878.45
+retirer:
+- - 813.55
+  - 816.3
+  - aparté
+- - 825.6
+  - 828.0
+  - « the pass. One time on the way home, »
+- - 851.1
+  - 851.9
+  - faux départ
+- - 834.15
+  - 836.5
+  - répétition
+- - 836.9
+  - 842.35
+  - détail
+- - 848.4
+  - 850.2
+  - « They take the ball out under the basket. »
+corriger:
+  822.26: Laettner.
+mots_cles:
+- luck
+- practiced
+lignes:
+- phrase: it's not pure luck
+  camera: punch
+  intensite: 2
+  raison: la thèse en premier
+  fx:
+    type: derriere
+    mot: LUCK
+    style: contour
+  texte:
+  - cap:it's not
+  - cap:pure luck
+  son: statement
+  animation: LUCK chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: practiced luck goes like this
+  camera: aucune
+  intensite: 2
+  raison: on repart au début
+  texte:
+  - gros:practiced luck
+  - cap:goes like this
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: one time grant hill
+  camera: poussee
+  intensite: 1
+  raison: il pose le personnage
+  texte:
+  - cap:one time
+  - cap:grant hill
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: he made the greatest pass of all time in college basketball
+  camera: poussee
+  intensite: 2
+  raison: la promesse
+  texte:
+  - cap:he made the
+  - it:greatest pass of all time
+  - cap:in college basketball
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: threw the ball the length of the floor
+  camera: aucune
+  intensite: 2
+  raison: le ballon traverse tout le terrain au rythme de sa phrase
+  fx:
+    type: panneau
+    dessin: terrain_passe
+    etendre: 2
+  texte:
+  - cap:threw the ball
+  - cap:the length of the floor
+  animation: panneau strié, terrain vu de dessus, le ballon traverse
+  image_ia: —
+  y: 170
+- phrase: hit christian laettner
+  camera: aucune
+  intensite: 2
+  raison: la réception
+  texte:
+  - cap:hit christian laettner
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 170
+- phrase: he turns around and beats kentucky at the buzzer
+  camera: aucune
+  intensite: 2
+  raison: le panier
+  texte:
+  - cap:he turns around and beats kentucky
+  - cap:at the buzzer
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 1330
+- phrase: i said to grant i said how did that pass come to be
+  camera: poussee
+  intensite: 2
+  raison: la vraie question
+  texte:
+  - cap:i said to grant i said
+  - cap:how did that pass
+  - cap:come to be
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: we practiced it every day in practice
+  camera: punch
+  intensite: 2
+  raison: la révélation
+  fx:
+    type: derriere
+    mot: EVERY DAY
+    style: aplat
+  texte:
+  - cap:we practiced it
+  - cap:every day in practice
+  animation: EVERY DAY géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: so when it came time kentucky's up by one two seconds left
+  camera: poussee
+  intensite: 3
+  raison: la tension monte sur sa carte
+  texte:
+  - cap:so when it came time
+  - cap:kentucky's up by one
+  - gros:two seconds left
+  son: riser
+  animation: carte en verre, courbe lumineuse qui monte (Ref 2)
+  image_ia: —
+  y: 1020
+  carte:
+    titre: Kentucky's up by one
+    valeurs:
+    - texte: two seconds left
+      mot: two
+- phrase: coach k calls timeout
+  camera: punch
+  intensite: 2
+  raison: le temps s'arrête
+  texte:
+  - cap:coach k calls
+  - cap:timeout
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: he says grant can you make the pass
+  camera: poussee
+  intensite: 2
+  sans_texte: true
+  raison: le dialogue devient une conversation en bulles de verre
+  animation: bulle de verre
+  image_ia: —
+  bulle:
+    de: Coach K
+    texte: Can you make the pass?
+    cote: gauche
+    mot: can
+- phrase: he says yes i can
+  camera: punch
+  intensite: 2
+  sans_texte: true
+  raison: la réponse arrive de l'autre côté
+  animation: bulle de verre
+  image_ia: —
+  bulle:
+    de: Grant
+    texte: Yes, I can.
+    cote: droite
+    mot: 'yes'
+- phrase: he says christian can you make the shot
+  camera: poussee
+  intensite: 1
+  sans_texte: true
+  raison: même rythme
+  animation: bulle de verre
+  image_ia: —
+  bulle:
+    de: Coach K
+    texte: Can you make the shot?
+    cote: gauche
+    mot: can
+- phrase: yes i can
+  camera: punch
+  intensite: 3
+  sans_texte: true
+  raison: écho
+  animation: bulle de verre
+  image_ia: —
+  bulle:
+    de: Christian
+    texte: Yes, I can.
+    cote: droite
+    mot: 'yes'
+- phrase: then let's go out and win this game
+  camera: poussee
+  intensite: 2
+  raison: la phrase avant l'action
+  texte:
+  - cap:then let's go out and
+  - cap:win this game
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: boom boom boom
+  camera: aucune
+  intensite: 2
+  raison: 'un coup, un geste : passe, réception, panier'
+  fx:
+    type: panneau
+    dessin: terrain_boom
+    etendre: 0
+  texte:
+  - brut:boom boom boom
+  animation: terrain, le ballon avance à chaque boom
+  image_ia: —
+  y: 1340
+- phrase: when you see it on tv you're like that's just pure luck
+  camera: poussee
+  intensite: 1
+  raison: le public se trompe
+  texte:
+  - cap:when you see it on tv you're like
+  - cap:that's just pure luck
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: it's not pure luck
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:it's not
+  - it:pure luck
+  son: payoff
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: pure luck's getting hit by lightning
+  camera: aucune
+  intensite: 2
+  raison: 'il dit l''image : l''éclair tombe sur le mot'
+  fx:
+    type: panneau
+    dessin: foudre_noto
+    etendre: 0
+  texte:
+  - cap:pure luck's getting
+  - cap:hit by lightning
+  animation: éclair animé Noto tel quel, flash blanc
+  image_ia: —
+  y: 1340
+- phrase: this is planned luck
+  camera: poussee
+  intensite: 2
+  cadre: split
+  texte:
+  - cap:this is
+  - espace:planned luck
+  raison: l'hôte écoute, un vrai changement de cadre avant la fin
+  animation: écran partagé
+  image_ia: —
+- phrase: and practiced luck that has been practiced over and over again
+  camera: poussee
+  intensite: 3
+  raison: la leçon
+  fx:
+    type: derriere
+    mot: PRACTICED
+    style: feutre
+  texte:
+  - cap:and practiced luck
+  - cap:that has been practiced
+  - cap:over and over again
+  son: end
+  animation: PRACTICED chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+  plein: true
+mixte: true
+hote: []
+coupes:
+  819.71: 819.668
+  872.684: 872.642
+titre: false
+accent: orange
+transition: poussee
+famille:
+- G
+- B

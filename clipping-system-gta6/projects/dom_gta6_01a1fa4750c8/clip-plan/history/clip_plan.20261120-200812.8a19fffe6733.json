@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fa47-50c8-77e4-9d21-8c2f37924202.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 26.0,
+      "duration": 25.978,
+      "hook": "A shark shows up while Dasgas Dom is diving",
+      "topic": "During a dive mission a shark appears; Dom panics ('Oh, fuck', 'it's a fucking shark') and fights it off with a speargun",
+      "reason": "Surprise, escalating panic and a clear visual threat in 26 s.",
+      "context_needed": "none",
+      "estimated_quality": 8,
+      "title": "Dasgas Dom had to fight off a shark in GTA 6",
+      "caption": "It's a whole shark 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 25.978,
+        "first_word": "w_000001",
+        "last_word": "w_000040",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "It's gonna be fine. Just have to get him back",
+        "last_words": "up. It's a fucking shark. Fuck off. Motherfucker. Holy shit."
+      },
+      "evidence": null
+    }
+  ]
+}

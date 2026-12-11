@@ -1,0 +1,7 @@
+a14r : niveau de parole -14.1 dB, crête de parole -2.1 dB, 6 sons (v2)
+    0.00 s  pic   0.05 s  statement  sub_hit           gain   -3.0 dB  marge sous la voix   9.3 dB  (voix locale -10.1 dB, crête locale 1.5 dB)
+    2.15 s  pic   2.45 s  transition smooth_whoosh     gain   -5.8 dB  marge sous la voix   8.5 dB  (voix locale -17.6 dB, crête locale 1.0 dB)
+   13.62 s  pic  13.63 s  humor      comic_pop         gain   -6.7 dB  marge sous la voix   6.0 dB  (voix locale -14.5 dB, crête locale -0.0 dB)
+   22.32 s  pic  22.43 s  riser      short_riser       gain  -12.7 dB  marge sous la voix  12.3 dB  (voix locale -15.7 dB, crête locale -2.5 dB)
+   24.35 s  pic  24.37 s  payoff     reveal_impact     gain   -3.9 dB  marge sous la voix   6.3 dB  (voix locale -13.3 dB, crête locale 1.5 dB)
+   29.18 s  pic  29.21 s  humor      scratch           gain   -4.4 dB  marge sous la voix   6.0 dB  (voix locale -17.4 dB, crête locale 1.4 dB)

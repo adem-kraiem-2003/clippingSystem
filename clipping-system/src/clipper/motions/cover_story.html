@@ -1,0 +1,47 @@
+<style>
+  .m-cover .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, 0.7) 100%);
+    animation: cv-fade 300ms ease 0s both; }
+  .m-cover .flash { position: absolute; inset: 0; background: #fff; animation: cv-flash 260ms ease-out 0s both; }
+  .m-cover .frame { position: absolute; inset: 24px; border: 6px solid rgba(255, 255, 255, 0.92); border-radius: 4px;
+    animation: cv-frame 420ms var(--ease-expo) 0.1s both; }
+  .m-cover .mast { position: absolute; left: 0; right: 0; top: 34px; text-align: center;
+    font: 700 ${mast_size}px/0.9 "Serif"; letter-spacing: -0.03em; text-transform: uppercase; color: #fff;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+    animation: cv-drop 520ms var(--ease-expo) 0.12s both; }
+  .m-cover .issue { position: absolute; left: 60px; width: 360px; top: ${issue_top}px;
+    font: 700 24px "UI"; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85);
+    border-top: 2px solid rgba(255, 255, 255, 0.6); padding-top: 10px;
+    animation: cv-fade 400ms ease 0.3s both; }
+  .m-cover .price { position: absolute; right: 60px; bottom: 156px; width: 126px; text-align: center;
+    font: 900 30px "Pop"; color: #fff; animation: cv-fade 300ms ease 0.6s both; }
+  .m-cover .lines { position: absolute; left: 60px; top: ${lines_top}px; width: 360px; display: flex; flex-direction: column; gap: 22px; }
+  .m-cover .cl { animation: cv-slide 460ms var(--ease-expo) var(--t) both; }
+  .m-cover .cl b { display: block; font: 700 22px "UI"; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tone); }
+  .m-cover .cl span { display: block; font: 900 40px/1.05 "Pop"; text-transform: uppercase; color: #fff;
+    -webkit-text-stroke: 6px #000; paint-order: stroke fill; }
+  .m-cover .headline { position: absolute; left: 60px; right: 60px; bottom: 74px;
+    font: italic 700 ${head_size}px/1 "SerifI"; color: #fff; text-shadow: 0 6px 22px rgba(0, 0, 0, 0.6);
+    animation: cv-rise 560ms var(--ease-expo) ${head_at} both; }
+  .m-cover .headline em { font-style: italic; color: var(--tone); }
+  .m-cover .barcode { position: absolute; right: 60px; bottom: 74px; width: 110px; height: 70px; padding: 8px; background: #fff;
+    animation: cv-fade 300ms ease 0.6s both; }
+  .m-cover .barcode svg { width: 100%; height: 100%; }
+  @keyframes cv-flash { from { opacity: 0.95; } to { opacity: 0; } }
+  @keyframes cv-fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes cv-frame { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
+  @keyframes cv-drop { from { opacity: 0; transform: translateY(-60px); } to { opacity: 1; transform: none; } }
+  @keyframes cv-slide { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+  @keyframes cv-rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+</style>
+<div class="m m-cover exit" style="--tone: var(--$tone)">
+  <div class="shade"></div>
+  <div class="frame"></div>
+  <div class="mast">$masthead</div>
+  <div class="issue">$issue</div>
+  <div class="price">$price</div>
+  <div class="lines">$lines</div>
+  <div class="headline">$headline</div>
+  <div class="barcode"><svg viewBox="0 0 100 60" preserveAspectRatio="none">$barcode</svg></div>
+  <div class="flash"></div>
+</div>

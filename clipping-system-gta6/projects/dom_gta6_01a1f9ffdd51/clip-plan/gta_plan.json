@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "From the first sight of the creature to Dom waking up.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 7.8,
+        "event_start": 8.5,
+        "payoff_end": 53.7,
+        "reaction_end": 55.8
+      },
+      "criteria": {
+        "hook": 0.85,
+        "narrative_completeness": 0.8,
+        "standalone_clarity": 0.75,
+        "payoff": 0.85,
+        "visual_readability": 0.65
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Surprise plus a quotable payoff; long black screens to tighten."
+    }
+  ]
+}

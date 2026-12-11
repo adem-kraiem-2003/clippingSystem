@@ -1,0 +1,207 @@
+clip: f10
+sujet: WHY JOHN BELIEVES IN A BALANCED MARKETING MIX
+source:
+- 1703.15
+- 1771.95
+ouverture:
+- 1729.85
+- 1733.05
+retirer:
+- - 1721.7
+  - 1729.8
+  - redondance
+- - 1734.0
+  - 1738.45
+  - redondance
+- - 1744.5
+  - 1751.15
+  - redondance
+- - 1752.05
+  - 1753.25
+  - répétition
+- - 1754.45
+  - 1759.1
+  - liste
+mots_cles:
+- sugar
+- balanced
+lignes:
+- phrase: you might be the only one or two ants on that sugar cube
+  camera: punch
+  intensite: 2
+  raison: l'image bizarre qui accroche
+  fx:
+    type: derriere
+    mot: ANTS
+    style: chrome
+  texte:
+  - cap:you might be the only
+  - cap:one or two ants
+  - it:on that sugar cube
+  son: statement
+  animation: ANTS chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: i look at radio and social media like sugar
+  camera: poussee
+  intensite: 1
+  raison: on repart au début
+  texte:
+  - cap:i look at radio and social media
+  - it:like sugar
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: think about two sugar cubes
+  camera: aucune
+  intensite: 2
+  raison: il dessine l'idée avec des mots
+  fx:
+    type: papier
+    dessin: sucres
+    sans_personne: true
+    vide: true
+    etendre: 1
+  texte:
+  - cap:think about
+  - it:two sugar cubes
+  animation: monde papier, deux cubes de sucre
+  image_ia: —
+  y: 1290
+- phrase: okay there's one sugar cube and that's where all the ants are and they're crawling up and they're crawling over each other
+  camera: aucune
+  intensite: 2
+  raison: la foule arrive sur le premier cube
+  texte:
+  - cap:okay there's one sugar cube
+  - it:and that's where all the ants are
+  - cap:and they're crawling up
+  - cap:and they're crawling over each other
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  monde: papier
+  y: 1290
+- phrase: everybody's looking to get something on social media that sugar cube
+  camera: poussee
+  intensite: 1
+  raison: retour sur John
+  texte:
+  - cap:everybody's looking to get something
+  - it:on social media
+  - cap:that sugar cube
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+  puces:
+  - mot: social
+    label: Social media
+    x: 130
+    y: 1085
+    icone: etoile
+- phrase: the radio there's very few ants
+  camera: aucune
+  intensite: 2
+  raison: le contraste tourne autour de lui
+  fx:
+    type: arc
+  animation: mots en arc derrière la tête (Ref 1)
+  image_ia: —
+- phrase: you might be the only one or two ants on that sugar cube
+  camera: aucune
+  intensite: 2
+  raison: le cube tranquille, deux fourmis seulement
+  fx:
+    type: papier
+    dessin: sucre_seul
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:you might be the only
+  - it:one or two ants
+  - cap:on that sugar cube
+  animation: le cube en grand, deux fourmis
+  image_ia: —
+  y: 1290
+- phrase: it might be more advantageous to be over there and to be on the sugar cube all by yourself
+  camera: poussee
+  intensite: 2
+  raison: l'idée à contre-courant
+  texte:
+  - cap:it might be more advantageous
+  - cap:to be over there and to be on the sugar cube
+  - it:all by yourself
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: it's like a meal
+  camera: punch
+  intensite: 2
+  raison: deuxième image
+  texte:
+  - cap:it's like
+  - it:a meal
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: meal has to be balanced
+  camera: punch
+  intensite: 2
+  raison: le mot clé
+  fx:
+    type: derriere
+    mot: BALANCED
+    style: chrome
+  texte:
+  - cap:meal has to be
+  - it:balanced
+  animation: BALANCED chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: you don't just want a big t-bone every night because it's not a balanced meal
+  camera: humour
+  intensite: 2
+  raison: la petite touche drôle
+  fx:
+    type: derriere
+    mot: T-BONE
+    couleur: or
+  texte:
+  - cap:you don't just want
+  - it:a big t-bone
+  - cap:every night because it's not a balanced meal
+  son: humor
+  animation: T-BONE géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: so my balanced meal is radio television social
+  camera: aucune
+  intensite: 2
+  raison: une part par média
+  fx:
+    type: panneau
+    dessin: assiette
+    etendre: 1
+  texte:
+  - cap:so my balanced meal is
+  - cap:radio television social
+  son: transition
+  animation: panneau strié, assiette en trois parts, chacune sur son mot
+  image_ia: —
+  y: 170
+- phrase: and i mix it all up and then it all comes together
+  camera: aucune
+  intensite: 2
+  raison: tout tourne
+  texte:
+  - cap:and i mix it all up and then
+  - cap:it all comes together
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 1320
+- phrase: for a great meal
+  camera: punch
+  intensite: 3
+  raison: la fin, sur John
+  texte:
+  - it:for a great meal
+  son: end
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  plein: true
+mixte: true
+hote: []

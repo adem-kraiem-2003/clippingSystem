@@ -1,0 +1,2002 @@
+{
+  "clip_id": "clip_005",
+  "duration_s": 32.9,
+  "events": [
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.0,
+      "end": 0.52,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "it's easy"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m01",
+      "kind": "motion",
+      "type": "glass_type",
+      "start": 0.0,
+      "end": 4.78,
+      "layer": "half",
+      "segment": {
+        "text": "it's easy to stay focused on what happens next and forget to appreciate how far you've already"
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\081ad206ff21c1274e13.webm",
+        "hash": "081ad206ff21c1274e13",
+        "license": "original"
+      },
+      "params": {
+        "kicker": "Remember this",
+        "text": "It's easy to forget how far you've already came",
+        "highlight": [
+          "far"
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "quote : la pensée d'ouverture, à retenir",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "bar",
+      "start": 0.0,
+      "end": 32.9,
+      "layer": "bar_top",
+      "segment": {
+        "text": "At 16 he had two dreams"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "hook",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "text.tick",
+      "start": 0.0,
+      "end": 0.03,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "click_tick",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.0,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m01",
+      "reason": "son de la motion m01",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.52,
+      "end": 0.84,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "to stay"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.84,
+      "end": 1.32,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "focused on"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.32,
+      "end": 1.78,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "what happens"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.78,
+      "end": 2.52,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "next and"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.52,
+      "end": 3.24,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "forget to"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.24,
+      "end": 4.08,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "appreciate how"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.08,
+      "end": 4.62,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "far you've"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.62,
+      "end": 5.08,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "already came"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.08,
+      "end": 5.42,
+      "layer": "box_lower",
+      "segment": {
+        "text": "when i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.42,
+      "end": 5.96,
+      "layer": "box_lower",
+      "segment": {
+        "text": "was 16"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.96,
+      "end": 6.46,
+      "layer": "box_lower",
+      "segment": {
+        "text": "i had"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.46,
+      "end": 6.8,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a dream"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s02",
+      "kind": "sfx",
+      "type": "transition.whoosh",
+      "start": 6.742,
+      "end": 7.696,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "whoosh_field",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.058,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m02",
+      "reason": "son de la motion m02",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.8,
+      "end": 7.04,
+      "layer": "box_lower",
+      "segment": {
+        "text": "to go"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m02",
+      "kind": "motion",
+      "type": "orbit",
+      "start": 6.8,
+      "end": 12.66,
+      "layer": "band",
+      "segment": {
+        "text": "to go to the nba but i also had another dream that i wanted to be a millionaire before i graduated college i"
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\8c48618c01a4f8881ec1.webm",
+        "hash": "8c48618c01a4f8881ec1",
+        "license": "original"
+      },
+      "params": {
+        "items": [
+          {
+            "label": "NBA",
+            "at_s": 0.52
+          },
+          {
+            "label": "Millionaire",
+            "at_s": 3.48
+          },
+          {
+            "label": "College",
+            "at_s": 5.14
+          }
+        ],
+        "x": 0.5,
+        "y": 0.294
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "enumeration : les deux rêves de ses 16 ans",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "pop",
+      "start": 7.04,
+      "end": 7.32,
+      "layer": "box_lower",
+      "segment": {
+        "text": "to the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "pop",
+      "start": 7.32,
+      "end": 8.0,
+      "layer": "box_lower",
+      "segment": {
+        "text": "nba but"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.0,
+      "end": 8.3,
+      "layer": "box_lower",
+      "segment": {
+        "text": "i also"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.3,
+      "end": 8.86,
+      "layer": "box_lower",
+      "segment": {
+        "text": "had another"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.86,
+      "end": 9.6,
+      "layer": "box_lower",
+      "segment": {
+        "text": "dream that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.6,
+      "end": 9.98,
+      "layer": "box_lower",
+      "segment": {
+        "text": "i wanted"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.98,
+      "end": 10.28,
+      "layer": "box_lower",
+      "segment": {
+        "text": "to be"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.28,
+      "end": 10.84,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a millionaire"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b02",
+      "kind": "broll",
+      "type": "video",
+      "start": 10.44,
+      "end": 11.94,
+      "layer": "overlay",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "money_burst",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s03",
+      "kind": "sfx",
+      "type": "notification",
+      "start": 10.44,
+      "end": 10.74,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "cash_register",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.84,
+      "end": 11.46,
+      "layer": "box_lower",
+      "segment": {
+        "text": "before i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.46,
+      "end": 11.94,
+      "layer": "box_lower",
+      "segment": {
+        "text": "graduated"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.94,
+      "end": 12.74,
+      "layer": "box_lower",
+      "segment": {
+        "text": "college i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.74,
+      "end": 13.18,
+      "layer": "box_lower",
+      "segment": {
+        "text": "put in"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.18,
+      "end": 14.02,
+      "layer": "box_lower",
+      "segment": {
+        "text": "work towards"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b01",
+      "kind": "broll",
+      "type": "video",
+      "start": 13.52,
+      "end": 16.08,
+      "layer": "full",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "forest_road_pov",
+        "hash": null,
+        "license": "licensed"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.02,
+      "end": 14.68,
+      "layer": "box_lower",
+      "segment": {
+        "text": "that every"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.68,
+      "end": 15.12,
+      "layer": "box_lower",
+      "segment": {
+        "text": "single day"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c30",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.12,
+      "end": 15.54,
+      "layer": "box_lower",
+      "segment": {
+        "text": "since the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c31",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.54,
+      "end": 16.08,
+      "layer": "box_lower",
+      "segment": {
+        "text": "age of"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c32",
+      "kind": "caption",
+      "type": "pop",
+      "start": 16.08,
+      "end": 16.96,
+      "layer": "box_lower",
+      "segment": {
+        "text": "16."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c33",
+      "kind": "caption",
+      "type": "pop",
+      "start": 16.96,
+      "end": 17.38,
+      "layer": "box_lower",
+      "segment": {
+        "text": "so i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c34",
+      "kind": "caption",
+      "type": "pop",
+      "start": 17.38,
+      "end": 17.66,
+      "layer": "box_lower",
+      "segment": {
+        "text": "ended up"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c35",
+      "kind": "caption",
+      "type": "pop",
+      "start": 17.66,
+      "end": 18.12,
+      "layer": "box_lower",
+      "segment": {
+        "text": "dropping out"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c36",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.12,
+      "end": 18.62,
+      "layer": "box_lower",
+      "segment": {
+        "text": "of college"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c37",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.62,
+      "end": 20.02,
+      "layer": "box_lower",
+      "segment": {
+        "text": "at 21"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c38",
+      "kind": "caption",
+      "type": "pop",
+      "start": 20.02,
+      "end": 20.58,
+      "layer": "box_lower",
+      "segment": {
+        "text": "years old"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s04",
+      "kind": "sfx",
+      "type": "transition.swipe",
+      "start": 20.434,
+      "end": 20.692,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "ui_swipe_in",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.146,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m03",
+      "reason": "son de la motion m03",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "c39",
+      "kind": "caption",
+      "type": "pop",
+      "start": 20.58,
+      "end": 21.02,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "but also"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m03",
+      "kind": "motion",
+      "type": "headline_wipe",
+      "start": 20.58,
+      "end": 23.52,
+      "layer": "half",
+      "segment": {
+        "text": "but also became a millionaire at 21 years old"
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\8b27f1f1928719a96d5a.webm",
+        "hash": "8b27f1f1928719a96d5a",
+        "license": "original"
+      },
+      "params": {
+        "kicker": "Dropped out",
+        "lines": [
+          "Millionaire",
+          "at 21"
+        ],
+        "highlight": "Millionaire"
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "claim : le résultat, écrit comme un titre",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s05",
+      "kind": "sfx",
+      "type": "accent.short_impact",
+      "start": 20.802,
+      "end": 21.233,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "hit_punch_medium",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.018,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m03",
+      "reason": "son de la motion m03",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "c40",
+      "kind": "caption",
+      "type": "pop",
+      "start": 21.02,
+      "end": 21.76,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "became a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 21.02,
+      "end": 23.32,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le résultat",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b03",
+      "kind": "broll",
+      "type": "video",
+      "start": 21.76,
+      "end": 22.98,
+      "layer": "overlay",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "money_burst",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c41",
+      "kind": "caption",
+      "type": "pop",
+      "start": 21.76,
+      "end": 22.58,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "millionaire at"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s06",
+      "kind": "sfx",
+      "type": "notification",
+      "start": 21.76,
+      "end": 22.06,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "cash_register",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c42",
+      "kind": "caption",
+      "type": "pop",
+      "start": 22.58,
+      "end": 23.24,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "21 years"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c43",
+      "kind": "caption",
+      "type": "pop",
+      "start": 23.24,
+      "end": 23.78,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "old so"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c44",
+      "kind": "caption",
+      "type": "pop",
+      "start": 23.78,
+      "end": 24.53333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c45",
+      "kind": "caption",
+      "type": "pop",
+      "start": 24.53333333333333,
+      "end": 24.833333333333336,
+      "layer": "box_lower",
+      "segment": {
+        "text": "say that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c46",
+      "kind": "caption",
+      "type": "pop",
+      "start": 24.833333333333336,
+      "end": 25.193333333333335,
+      "layer": "box_lower",
+      "segment": {
+        "text": "to say"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c47",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.193333333333335,
+      "end": 25.673333333333332,
+      "layer": "box_lower",
+      "segment": {
+        "text": "if i"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c48",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.673333333333332,
+      "end": 25.993333333333332,
+      "layer": "box_lower",
+      "segment": {
+        "text": "would have"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c49",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.993333333333332,
+      "end": 27.053333333333335,
+      "layer": "box_lower",
+      "segment": {
+        "text": "start trying"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c50",
+      "kind": "caption",
+      "type": "pop",
+      "start": 27.053333333333335,
+      "end": 27.413333333333334,
+      "layer": "box_lower",
+      "segment": {
+        "text": "to become"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c51",
+      "kind": "caption",
+      "type": "pop",
+      "start": 27.413333333333334,
+      "end": 27.893333333333338,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a millionaire"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b04",
+      "kind": "broll",
+      "type": "video",
+      "start": 27.57333333333333,
+      "end": 29.673333333333332,
+      "layer": "overlay",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "money_burst",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s07",
+      "kind": "sfx",
+      "type": "notification",
+      "start": 27.57333333333333,
+      "end": 27.873,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "cash_register",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c52",
+      "kind": "caption",
+      "type": "pop",
+      "start": 27.893333333333338,
+      "end": 29.673333333333332,
+      "layer": "box_lower",
+      "segment": {
+        "text": "at 19"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c53",
+      "kind": "caption",
+      "type": "pop",
+      "start": 29.673333333333332,
+      "end": 30.313333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "or 20"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m04",
+      "kind": "motion",
+      "type": "doodle_boil",
+      "start": 30.313,
+      "end": 32.9,
+      "layer": "band",
+      "segment": {
+        "text": "20 i most likely wouldn't have been a millionaire at 21."
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\ba951ec319bc66c6ff49.webm",
+        "hash": "ba951ec319bc66c6ff49",
+        "license": "original"
+      },
+      "params": {
+        "marks": [
+          {
+            "shape": "circle",
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at_s": 0.0,
+            "x": 0.5,
+            "y": 0.2712
+          },
+          {
+            "shape": "arrow",
+            "w": 0.1,
+            "h": 0.1,
+            "color": "yellow",
+            "label": "Not at 19",
+            "at_s": 0.98,
+            "x": 0.7,
+            "y": 0.4176
+          }
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "claim : la chute : plus tôt, ça n'aurait pas marché",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c54",
+      "kind": "caption",
+      "type": "pop",
+      "start": 30.313333333333333,
+      "end": 31.093333333333334,
+      "layer": "box_lower",
+      "segment": {
+        "text": "i most"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 30.313333333333333,
+      "end": 32.9,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le retournement final",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c55",
+      "kind": "caption",
+      "type": "pop",
+      "start": 31.093333333333334,
+      "end": 31.29333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "likely"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c56",
+      "kind": "caption",
+      "type": "pop",
+      "start": 31.29333333333333,
+      "end": 31.633333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "wouldn't have"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c57",
+      "kind": "caption",
+      "type": "pop",
+      "start": 31.633333333333333,
+      "end": 31.85333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "been a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b05",
+      "kind": "broll",
+      "type": "video",
+      "start": 31.85333333333333,
+      "end": 32.9,
+      "layer": "overlay",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "money_burst",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c58",
+      "kind": "caption",
+      "type": "pop",
+      "start": 31.85333333333333,
+      "end": 32.39333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "millionaire at"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s08",
+      "kind": "sfx",
+      "type": "notification",
+      "start": 31.85333333333333,
+      "end": 32.153,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "cash_register",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c59",
+      "kind": "caption",
+      "type": "pop",
+      "start": 32.39333333333333,
+      "end": 32.9,
+      "layer": "box_lower",
+      "segment": {
+        "text": "21."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

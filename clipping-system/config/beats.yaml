@@ -1,0 +1,33 @@
+# Détection programmatique des passages candidats à une motion (`clipper edit beats`). Ces règles ne décident rien :
+# elles listent des candidats que Claude lit dans edit/analysis/<clip>.beats.md avant de choisir les motions.
+# Mots en minuscules, sans ponctuation. Une expression de plusieurs mots s'écrit avec des espaces.
+
+number_words: [zero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen,
+               fifteen, sixteen, seventeen, eighteen, nineteen, twenty, thirty, forty, fifty, sixty, seventy, eighty,
+               ninety, hundred, thousand, million, billion, half, double, triple]
+units: [dollars, dollar, bucks, k, grand, percent, minutes, minute, hours, hour, days, day, weeks, week, months, month,
+        years, year, times, views, subs, subscribers, followers, miles, pounds]
+enumeration_markers: [first, firstly, second, secondly, third, thirdly, fourth, fifth, last, finally, "number one",
+                      "number two", "number three", "step one", "step two", "rule number", "next one", "another one"]
+enumeration_announce: ["three things", "two things", "four things", "five things", "a few things", "three rules",
+                       "three steps", "three reasons", "two reasons", "top three", "top five"]
+# Une comparaison demande aussi un chiffre à moins de comparison_window_s (deux chiffres proches suffisent).
+comparison_markers: [versus, vs, "compared to", "more than", "less than", "instead of", "went from", "up from",
+                     "down from"]
+app_words: [youtube, tiktok, instagram, insta, snapchat, snap, twitter, facebook, whatsapp, discord, twitch, google,
+            app, apps, phone, iphone, text, texted, message, dm, dms, notification, notifications, website, site, link,
+            uber, airbnb, venmo, paypal, "cash app", zelle, bank, account, followers, subscribers, views, post, posted,
+            video, videos, channel, online, internet, email]
+places: [miami, "puerto rico", "new york", "los angeles", la, atlanta, chicago, houston, dallas, vegas, "las vegas",
+         london, paris, dubai, tokyo, mexico, canada, florida, texas, california, georgia, beach, hotel, airport,
+         college, school, gym, mall, restaurant]
+claim_markers: [never, always, "the key", "the secret", "the truth", "i promise", "trust me", "remember", "the reason",
+                "the problem", "the only", "nobody", "everybody", "literally", "for real", "no cap", "facts"]
+reveal_markers: ["turns out", "it turned out", "the crazy part", "the craziest", "guess what", "plot twist", "and then",
+                 "but then", "suddenly", "until", "finally"]
+topic_markers: [so, anyway, now, okay, alright, "but yeah", "moving on", "next", "speaking of"]
+laughter: [haha, hahaha, lol, lmao, "[laughter]", "(laughs)", "[laughs]"]
+topic_pause_s: 1.0
+hook_window_s: 3.0
+comparison_window_s: 6.0
+energy_z: 1.6

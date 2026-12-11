@@ -1,0 +1,15 @@
+   14.57 s  pic  14.64 s  scene      wipe_air_0        gain   -1.8 dB  marge sous la voix  12.5 dB  (voix locale -9.6 dB, crête locale 1.5 dB)
+   17.70 s  pic  17.86 s  scene      wipe_simple_1     gain  -11.8 dB  marge sous la voix   6.0 dB  (voix locale -20.2 dB, crête locale 0.6 dB)
+   20.38 s  pic  20.39 s  accent     accent_pluck_1    gain   -8.9 dB  marge sous la voix  18.9 dB  (voix locale -12.2 dB, crête locale 1.2 dB)
+   22.20 s  pic  22.31 s  riser      short_riser       gain  -12.7 dB  marge sous la voix  10.3 dB  (voix locale -17.7 dB, crête locale -2.5 dB)
+   24.27 s  pic  24.37 s  caisse     till              gain   -3.6 dB  marge sous la voix   9.6 dB  (voix locale -13.3 dB, crête locale 1.5 dB)
+   25.81 s  pic  26.25 s  scene      wipe_fast_1       gain   -4.6 dB  marge sous la voix  16.1 dB  (voix locale -10.7 dB, crête locale 1.5 dB)
+   28.15 s  pic  28.22 s  scene      wipe_air_1        gain   -3.6 dB  marge sous la voix   6.0 dB  (voix locale -17.8 dB, crête locale 1.0 dB)
+   29.39 s  pic  29.40 s  end        end_tink          gain   -3.5 dB  marge sous la voix   6.3 dB  (voix locale -17.4 dB, crête locale 1.4 dB)
+a14m: 22 calques d'effet, 23 blocs de texte, 15 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\a14m\renders\a14m_v1.mp4
+   37.4 MB · 30.7s video · rendered in 3m 29.1s
+   screenshot capture · hardware gpu · compile 4.1s · extract 0.6s · audio 2.1s · probe 2.2s · setup 7.9s · capture 2m 26.6s · encode 42.9s · assemble 4.4s
+a14m_master.mp4 {'avant_LUFS': -16.29, 'avant_TP': -1.48, 'apres_LUFS': -14.5, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "a14m", "durée_s": 30.7, "dans_la_cible": true, "blocs": 36, "grands_changements": 30, "événements_par_minute": 97.7, "échecs": {}}
+fini : a14m

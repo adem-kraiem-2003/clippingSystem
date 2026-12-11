@@ -1,0 +1,15 @@
+a14r : niveau de parole -14.1 dB, crête de parole -2.1 dB, 6 sons (v2)
+    0.00 s  pic   0.05 s  statement  sub_hit           gain   -3.0 dB  marge sous la voix   9.3 dB  (voix locale -10.1 dB, crête locale 1.5 dB)
+    2.15 s  pic   2.45 s  transition smooth_whoosh     gain   -5.8 dB  marge sous la voix   8.5 dB  (voix locale -17.6 dB, crête locale 1.0 dB)
+   13.62 s  pic  13.63 s  humor      comic_pop         gain   -6.7 dB  marge sous la voix   6.0 dB  (voix locale -14.5 dB, crête locale -0.0 dB)
+   22.32 s  pic  22.43 s  riser      short_riser       gain  -12.7 dB  marge sous la voix  12.3 dB  (voix locale -15.7 dB, crête locale -2.5 dB)
+   24.35 s  pic  24.37 s  payoff     reveal_impact     gain   -3.9 dB  marge sous la voix   6.3 dB  (voix locale -13.3 dB, crête locale 1.5 dB)
+   29.18 s  pic  29.21 s  humor      scratch           gain   -4.4 dB  marge sous la voix   6.0 dB  (voix locale -17.4 dB, crête locale 1.4 dB)
+a14r: 30.7 s, 737 images, 30 blocs, 6 sons
+◇  D:\hyperframes-clipping\rawlaw-shorts\clips\a14r\renders\a14r_v1.mp4
+   48.4 MB · 30.7s video · rendered in 1m 25.1s
+   screenshot capture · hardware gpu · compile 0.9s · extract 4.6s · audio 1.5s · probe 0.3s · setup 4.4s · capture 45.3s · encode 25.7s · assemble 2.3s
+a14r_master.mp4 {'avant_LUFS': -16.34, 'avant_TP': -1.47, 'apres_LUFS': -14.5, 'apres_peak': -2.8, 'aac': '256k'}
+{"clip": "a14r", "samples": 123, "face_seen_pct": 100, "face_height_pct": [13.4, 23.4, 29.6], "logo_on_face_s": [2.6, 2.85, 3.1, 10.1, 11.6, 12.1], "caption_on_face_s": [11.35]}
+{"clip": "a14r", "durée_s": 30.7, "dans_la_cible": true, "blocs": 30, "grands_changements": 16, "événements_par_minute": 87.9, "échecs": {}}
+fini : a14r

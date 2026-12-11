@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "angry",
+    "pace": "slow",
+    "summary": "Le mini-jeu de billard de GTA 6 : visée et jauge de puissance, tir, vue de la table, puis la blanche empochée ; Dom râle contre les commandes.",
+    "moments": [
+      {
+        "at": "t=6.2",
+        "kind": "hook",
+        "note": "le tir après la charge de la jauge"
+      },
+      {
+        "at": "t=40.1",
+        "kind": "payoff",
+        "note": "bannière « CUE BALL POCKETED »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "nouvel événement de GTA 6 (jeu entier visible) : le jeu d'abord et en clair ; gros sous-titres, un zoom lent sur la charge de la jauge, un zoom rapide et un effet comique sur la blanche empochée ; aucune coupe, tout le mécanisme est montré"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "w_000040:end",
+    "teaser": null,
+    "payoff": {
+      "start": "t=40.0",
+      "end": "w_000040:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "fit_blur",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "t=1.0",
+      "until": "t=6.2",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "la jauge de puissance se charge avant le tir"
+    },
+    {
+      "at": "t=40.0",
+      "until": "w_000040:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "la blanche est empochée : « Shut the f*** up »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000003",
+      "w_000040"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "How Pool Works In GTA 6 And Dasgas Dom Already Hates It",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "top",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "t=40.1",
+      "sound": "comedy",
+      "variant": "record_scratch",
+      "level": "normal",
+      "reason": "la bannière « CUE BALL POCKETED »"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du jeu et de Dom seuls ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "montage centré sur le jeu pour un nouvel événement : mécanisme montré en entier et dans l'ordre, titre-phrase, gros sous-titres mot par mot, zooms et effet sur la blanche empochée, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

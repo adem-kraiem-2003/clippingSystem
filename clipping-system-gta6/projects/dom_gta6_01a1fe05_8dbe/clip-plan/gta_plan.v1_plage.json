@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "From the failed supercar theft to the beachfront drive.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 3.5,
+        "payoff_end": 26.0,
+        "reaction_end": 26.3
+      },
+      "criteria": {
+        "hook": 0.5,
+        "narrative_completeness": 0.55,
+        "standalone_clarity": 0.6,
+        "payoff": 0.5,
+        "visual_readability": 0.85
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Scenery and a game prompt; little commentary."
+    }
+  ]
+}

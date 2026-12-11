@@ -1,0 +1,195 @@
+clip: f02
+mixte: true
+sujet: JOHN RESPONDS TO CRITICISM OF LARGE FIRMS
+source:
+- 227.55
+- 308.95
+ouverture:
+- 269.35
+- 270.8
+hote:
+- - 227.5
+  - 232.4
+retirer:
+- - 230.58
+  - 230.9
+  - « and like »
+- - 232.3
+  - 235.5
+  - « I've recently heard you say it »
+- - 262.8
+  - 268.7
+  - adresse d'un autre site
+- - 270.9
+  - 305.1
+  - passage long
+mots_cles:
+- truth
+- fact
+- numbers
+lignes:
+- phrase: we are the opposite of a mill
+  camera: punch
+  intensite: 2
+  raison: la réponse la plus nette
+  fx:
+    type: derriere
+    mot: MILL
+    style: chrome
+  texte:
+  - cap:we are the
+  - it:opposite of a mill
+  son: statement
+  animation: MILL chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: what do you say to the people that think you guys are just taking a bunch
+  camera: aucune
+  intensite: 2
+  raison: 'l''hôte pose la vraie question : c''est elle qui explique le mot mill'
+  texte:
+  - cap:what do you say to the people
+  - cap:that think you guys are just taking a bunch
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: things are numbers rather than
+  camera: punch
+  intensite: 2
+  raison: le reproche, repris par John à la fin
+  texte:
+  - it:things are numbers
+  - cap:rather than
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: what i would say is people say a lot of shit
+  camera: punch
+  intensite: 2
+  raison: le ton de John
+  texte:
+  - cap:what i would say is people say
+  - it:a lot of shit
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: to make themselves feel better
+  camera: poussee
+  intensite: 1
+  raison: la suite de la phrase
+  texte:
+  - cap:to make themselves feel better
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: you can't listen to that
+  camera: punch
+  intensite: 2
+  raison: sa règle
+  texte:
+  - it:you can't listen to that
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: here's the truth
+  camera: poussee
+  intensite: 1
+  raison: il annonce
+  fx:
+    type: arc
+  animation: mots en arc derrière la tête (Ref 1)
+  image_ia: —
+- phrase: our law firm is on a docket 100 to 150 times a week every week
+  camera: poussee
+  intensite: 2
+  raison: le chiffre dit s'affiche sur sa carte, présenté comme son propos
+  texte:
+  - cap:our law firm is on a docket
+  - it:100 to 150
+  - cap:times a week every week
+  animation: carte en verre, courbe lumineuse qui monte (Ref 2)
+  image_ia: —
+  y: 1020
+  carte:
+    titre: Times a week
+    valeurs:
+    - texte: '100'
+      mot: '100'
+    - texte: '150'
+      mot: '150'
+- phrase: we try more cases
+  camera: punch
+  intensite: 2
+  raison: l'affirmation, sur John
+  texte:
+  - cap:we try
+  - it:more cases
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: than any other firm in the country
+  camera: aucune
+  intensite: 2
+  raison: on quitte le plateau pour voir la masse
+  fx:
+    type: panneau
+    grille: hundreds
+    etendre: 1
+  texte:
+  - cap:than any other firm
+  - cap:in the country
+  son: transition
+  animation: panneau strié, nuée de points par vagues
+  image_ia: —
+  y: 170
+- phrase: by hundreds and hundreds and hundreds of cases
+  camera: aucune
+  intensite: 2
+  raison: une vague de points à chaque hundreds
+  texte:
+  - it:by hundreds and hundreds
+  - it:and hundreds of cases
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 1425
+- phrase: our results are gigantic
+  camera: punch
+  intensite: 2
+  raison: le mot prend tout le haut de l'image
+  fx:
+    type: derriere
+    mot: GIGANTIC
+    couleur: or
+  texte:
+  - cap:our results are
+  - xl:gigantic
+  animation: GIGANTIC géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: we are the opposite of a mill
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:we are the
+  - it:opposite of a mill
+  son: payoff
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: the numbers don't lie
+  camera: punch
+  intensite: 2
+  raison: montée finale
+  texte:
+  - cap:the
+  - xl:numbers
+  - cap:don't lie
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: and it's not bragging if it's a fact
+  camera: punch
+  intensite: 3
+  raison: la chute sur le mot le plus fort
+  fx:
+    type: derriere
+    mot: FACT
+    style: chrome
+  texte:
+  - cap:and it's not bragging
+  - it:if it's a fact
+  son: end
+  animation: FACT chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —

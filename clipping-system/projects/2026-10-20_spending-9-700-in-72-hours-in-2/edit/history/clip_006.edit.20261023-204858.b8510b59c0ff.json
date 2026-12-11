@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_006",
+  "analysis": {
+    "types": [
+      "narrative",
+      "educational"
+    ],
+    "emotion": "inspiring",
+    "pace": "medium",
+    "summary": "La gratification différée : le succès ne vient pas du jour au lendemain, il faut échouer beaucoup plus qu'on ne réussit, vouloir aller vite garde fauché.",
+    "moments": [
+      {
+        "at": "w_003470",
+        "kind": "hook",
+        "note": "la thèse"
+      },
+      {
+        "at": "w_003499",
+        "kind": "claim",
+        "note": "le premier argument"
+      },
+      {
+        "at": "w_003521",
+        "kind": "claim",
+        "note": "le deuxième argument"
+      },
+      {
+        "at": "w_003626",
+        "kind": "payoff",
+        "note": "la conclusion"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "STORYTELLING",
+    "profile": "CLEAN",
+    "reason": "Style 1 en version posée : monologue au crépuscule, trois règles en liste animée, route pour l'effort"
+  },
+  "structure": {
+    "start": "w_003470",
+    "end": "w_003636:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003614",
+      "end": "w_003636:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_003566",
+      "end": "w_003569",
+      "reason": "répétition rhétorique raccourcie",
+      "transition": "cut"
+    },
+    {
+      "type": "words",
+      "start": "w_003593",
+      "end": "w_003613",
+      "reason": "répète la thèse d'ouverture",
+      "transition": "cut"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.5,
+    "keep_s": 0.25,
+    "keep_after": [],
+    "reason": "aucun silence long ; rythme de la voix conservé"
+  },
+  "reframe": {
+    "layout": "fit_blur",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003554",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la chute du raisonnement"
+    },
+    {
+      "at": "w_003626",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "slow",
+      "reason": "conclusion"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "emphasis": [
+      "w_003470",
+      "w_003471",
+      "w_003484",
+      "w_003527",
+      "w_003528",
+      "w_003555",
+      "w_003635",
+      "w_003636"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_003553": "gold."
+    },
+    "tones": {
+      "w_003552": "red",
+      "w_003553": "red"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Get rich quick keeps you broke",
+      "at": "@start",
+      "until": "@end",
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003479",
+      "until": "w_003484:end",
+      "reason": "règle 1",
+      "suggestion": "juvon_006_rules_a",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_006_rules_a"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003521",
+      "until": "w_003532:end",
+      "reason": "règle 2",
+      "suggestion": "juvon_006_rules_b",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_006_rules_b"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003550",
+      "until": "w_003555:end",
+      "reason": "l'or des fous en image",
+      "suggestion": "halo_pyrite",
+      "source": {
+        "kind": "asset",
+        "asset": "halo_pyrite"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003614",
+      "until": "w_003625:end",
+      "reason": "la route difficile",
+      "suggestion": "forest_road_pov",
+      "source": {
+        "kind": "asset",
+        "asset": "forest_road_pov"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003479",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "entrée de la liste"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "motions": [
+    {
+      "type": "pull_back_reveal",
+      "at": "w_003470",
+      "until": "w_003478:end",
+      "beat": "hook",
+      "params": {
+        "on_face": true,
+        "at": "w_003470",
+        "factor": 1.4,
+        "hold_s": 1.6
+      },
+      "sfx": "auto",
+      "reason": "ouverture : l'idée centrale arrive en reculant",
+      "priority": 2,
+      "confidence": 0.8
+    },
+    {
+      "type": "glass_type",
+      "at": "w_003593",
+      "until": "w_003601:end",
+      "beat": "quote",
+      "params": {
+        "kicker": "Remember this",
+        "text": "Not wanting instant success will be your best friend",
+        "highlight": [
+          "friend"
+        ]
+      },
+      "sfx": "auto",
+      "reason": "la thèse du clip, dite en une phrase",
+      "priority": 2,
+      "confidence": 0.8
+    }
+  ],
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres blancs mot par mot, deux règles en liste animée et l'or des fous en image à halo vert, B-roll de route, zooms lents, effet discret ; motions : pull_back_reveal, glass_type, sons calés sur les animations"
+  }
+}

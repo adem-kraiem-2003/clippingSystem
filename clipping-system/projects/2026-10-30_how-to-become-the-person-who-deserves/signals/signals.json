@@ -1,0 +1,896 @@
+{
+  "window_s": 10.0,
+  "duration_s": 773.248,
+  "sources": {
+    "replay": false,
+    "comments": null,
+    "energy": true,
+    "chat": false
+  },
+  "weights": {
+    "replay": 0.5,
+    "comments": 0.3,
+    "energy": 0.2,
+    "chat": 0.3
+  },
+  "windows": [
+    {
+      "start": 0.0,
+      "end": 10.0,
+      "heat": 0.312,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.12,
+      "words": 32,
+      "chat": null
+    },
+    {
+      "start": 10.0,
+      "end": 20.0,
+      "heat": 0.779,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.0,
+      "words": 42,
+      "chat": null
+    },
+    {
+      "start": 20.0,
+      "end": 30.0,
+      "heat": 0.857,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.65,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 30.0,
+      "end": 40.0,
+      "heat": 0.825,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.89,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 40.0,
+      "end": 50.0,
+      "heat": 0.792,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.93,
+      "words": 43,
+      "chat": null
+    },
+    {
+      "start": 50.0,
+      "end": 60.0,
+      "heat": 0.883,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.44,
+      "words": 42,
+      "chat": null
+    },
+    {
+      "start": 60.0,
+      "end": 70.0,
+      "heat": 1.0,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -16.27,
+      "words": 43,
+      "chat": null
+    },
+    {
+      "start": 70.0,
+      "end": 80.0,
+      "heat": 0.636,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.57,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 80.0,
+      "end": 90.0,
+      "heat": 0.974,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -16.92,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 90.0,
+      "end": 100.0,
+      "heat": 0.221,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.45,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 100.0,
+      "end": 110.0,
+      "heat": 0.065,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -22.27,
+      "words": 31,
+      "chat": null
+    },
+    {
+      "start": 110.0,
+      "end": 120.0,
+      "heat": 0.117,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -21.29,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 120.0,
+      "end": 130.0,
+      "heat": 0.39,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.58,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 130.0,
+      "end": 140.0,
+      "heat": 0.701,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.45,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 140.0,
+      "end": 150.0,
+      "heat": 0.455,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.12,
+      "words": 41,
+      "chat": null
+    },
+    {
+      "start": 150.0,
+      "end": 160.0,
+      "heat": 0.364,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.76,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 160.0,
+      "end": 170.0,
+      "heat": 0.805,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.91,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 170.0,
+      "end": 180.0,
+      "heat": 0.247,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.39,
+      "words": 32,
+      "chat": null
+    },
+    {
+      "start": 180.0,
+      "end": 190.0,
+      "heat": 0.682,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.5,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 190.0,
+      "end": 200.0,
+      "heat": 0.091,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -22.0,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 200.0,
+      "end": 210.0,
+      "heat": 0.26,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.26,
+      "words": 32,
+      "chat": null
+    },
+    {
+      "start": 210.0,
+      "end": 220.0,
+      "heat": 0.026,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -25.8,
+      "words": 44,
+      "chat": null
+    },
+    {
+      "start": 220.0,
+      "end": 230.0,
+      "heat": 0.013,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -25.95,
+      "words": 42,
+      "chat": null
+    },
+    {
+      "start": 230.0,
+      "end": 240.0,
+      "heat": 0.052,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -24.61,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 240.0,
+      "end": 250.0,
+      "heat": 0.039,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -25.35,
+      "words": 31,
+      "chat": null
+    },
+    {
+      "start": 250.0,
+      "end": 260.0,
+      "heat": 0.169,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.92,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 260.0,
+      "end": 270.0,
+      "heat": 0.558,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.88,
+      "words": 30,
+      "chat": null
+    },
+    {
+      "start": 270.0,
+      "end": 280.0,
+      "heat": 0.506,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.98,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 280.0,
+      "end": 290.0,
+      "heat": 0.078,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -22.05,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 290.0,
+      "end": 300.0,
+      "heat": 0.182,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.85,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 300.0,
+      "end": 310.0,
+      "heat": 0.682,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.5,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 310.0,
+      "end": 320.0,
+      "heat": 0.208,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.51,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 320.0,
+      "end": 330.0,
+      "heat": 0.494,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.05,
+      "words": 35,
+      "chat": null
+    },
+    {
+      "start": 330.0,
+      "end": 340.0,
+      "heat": 0.468,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.09,
+      "words": 29,
+      "chat": null
+    },
+    {
+      "start": 340.0,
+      "end": 350.0,
+      "heat": 0.286,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.23,
+      "words": 35,
+      "chat": null
+    },
+    {
+      "start": 350.0,
+      "end": 360.0,
+      "heat": 0.234,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.42,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 360.0,
+      "end": 370.0,
+      "heat": 0.195,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.7,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 370.0,
+      "end": 380.0,
+      "heat": 0.351,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.91,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 380.0,
+      "end": 390.0,
+      "heat": 0.104,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -21.48,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 390.0,
+      "end": 400.0,
+      "heat": 0.156,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.97,
+      "words": 42,
+      "chat": null
+    },
+    {
+      "start": 400.0,
+      "end": 410.0,
+      "heat": 0.13,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -21.17,
+      "words": 31,
+      "chat": null
+    },
+    {
+      "start": 410.0,
+      "end": 420.0,
+      "heat": 0.656,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.56,
+      "words": 43,
+      "chat": null
+    },
+    {
+      "start": 420.0,
+      "end": 430.0,
+      "heat": 0.377,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.67,
+      "words": 28,
+      "chat": null
+    },
+    {
+      "start": 430.0,
+      "end": 440.0,
+      "heat": 0.299,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.21,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 440.0,
+      "end": 450.0,
+      "heat": 0.714,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.44,
+      "words": 32,
+      "chat": null
+    },
+    {
+      "start": 450.0,
+      "end": 460.0,
+      "heat": 0.727,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.31,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 460.0,
+      "end": 470.0,
+      "heat": 0.481,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.08,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 470.0,
+      "end": 480.0,
+      "heat": 0.987,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -16.88,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 480.0,
+      "end": 490.0,
+      "heat": 0.76,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.04,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 490.0,
+      "end": 500.0,
+      "heat": 0.825,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.89,
+      "words": 29,
+      "chat": null
+    },
+    {
+      "start": 500.0,
+      "end": 510.0,
+      "heat": 0.74,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.16,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 510.0,
+      "end": 520.0,
+      "heat": 0.571,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.78,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 520.0,
+      "end": 530.0,
+      "heat": 0.903,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.41,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 530.0,
+      "end": 540.0,
+      "heat": 0.922,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.4,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 540.0,
+      "end": 550.0,
+      "heat": 0.948,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.22,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 550.0,
+      "end": 560.0,
+      "heat": 0.961,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.15,
+      "words": 41,
+      "chat": null
+    },
+    {
+      "start": 560.0,
+      "end": 570.0,
+      "heat": 0.604,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.66,
+      "words": 34,
+      "chat": null
+    },
+    {
+      "start": 570.0,
+      "end": 580.0,
+      "heat": 0.584,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.67,
+      "words": 35,
+      "chat": null
+    },
+    {
+      "start": 580.0,
+      "end": 590.0,
+      "heat": 0.403,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.48,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 590.0,
+      "end": 600.0,
+      "heat": 0.338,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.97,
+      "words": 35,
+      "chat": null
+    },
+    {
+      "start": 600.0,
+      "end": 610.0,
+      "heat": 0.429,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.25,
+      "words": 31,
+      "chat": null
+    },
+    {
+      "start": 610.0,
+      "end": 620.0,
+      "heat": 0.604,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.66,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 620.0,
+      "end": 630.0,
+      "heat": 0.545,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.92,
+      "words": 41,
+      "chat": null
+    },
+    {
+      "start": 630.0,
+      "end": 640.0,
+      "heat": 0.143,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -21.01,
+      "words": 40,
+      "chat": null
+    },
+    {
+      "start": 640.0,
+      "end": 650.0,
+      "heat": 0.325,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.99,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 650.0,
+      "end": 660.0,
+      "heat": 0.416,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.29,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 660.0,
+      "end": 670.0,
+      "heat": 0.935,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.28,
+      "words": 37,
+      "chat": null
+    },
+    {
+      "start": 670.0,
+      "end": 680.0,
+      "heat": 0.87,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.57,
+      "words": 41,
+      "chat": null
+    },
+    {
+      "start": 680.0,
+      "end": 690.0,
+      "heat": 0.532,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.94,
+      "words": 36,
+      "chat": null
+    },
+    {
+      "start": 690.0,
+      "end": 700.0,
+      "heat": 0.903,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.41,
+      "words": 35,
+      "chat": null
+    },
+    {
+      "start": 700.0,
+      "end": 710.0,
+      "heat": 0.76,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.04,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 710.0,
+      "end": 720.0,
+      "heat": 0.623,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.59,
+      "words": 38,
+      "chat": null
+    },
+    {
+      "start": 720.0,
+      "end": 730.0,
+      "heat": 0.442,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -19.13,
+      "words": 34,
+      "chat": null
+    },
+    {
+      "start": 730.0,
+      "end": 740.0,
+      "heat": 0.519,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.96,
+      "words": 33,
+      "chat": null
+    },
+    {
+      "start": 740.0,
+      "end": 750.0,
+      "heat": 0.844,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -17.79,
+      "words": 34,
+      "chat": null
+    },
+    {
+      "start": 750.0,
+      "end": 760.0,
+      "heat": 0.656,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -18.56,
+      "words": 39,
+      "chat": null
+    },
+    {
+      "start": 760.0,
+      "end": 770.0,
+      "heat": 0.273,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -20.24,
+      "words": 34,
+      "chat": null
+    },
+    {
+      "start": 770.0,
+      "end": 773.248,
+      "heat": 0.0,
+      "replay": null,
+      "mentions": null,
+      "energy_db": -28.13,
+      "words": 11,
+      "chat": null
+    }
+  ],
+  "hot_zones": [
+    {
+      "rank": 1,
+      "start": 60.0,
+      "end": 70.0,
+      "windows": [
+        6,
+        6
+      ],
+      "heat": 1.0,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -16.27,
+      "words": 43,
+      "low_speech": false,
+      "excerpt": "me that YouTube I don't even know if you remember like that we were supposed to start it together and he literally backed out so if I would have never"
+    },
+    {
+      "rank": 2,
+      "start": 470.0,
+      "end": 480.0,
+      "windows": [
+        47,
+        47
+      ],
+      "heat": 0.987,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -16.88,
+      "words": 40,
+      "low_speech": false,
+      "excerpt": "information so if you want to learn something faster just like school right you're going to school you're paying to go to school in exchange for information don't go try"
+    },
+    {
+      "rank": 3,
+      "start": 80.0,
+      "end": 90.0,
+      "windows": [
+        8,
+        8
+      ],
+      "heat": 0.974,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -16.92,
+      "words": 40,
+      "low_speech": false,
+      "excerpt": "it would never happen so I say that to say whatever that you're thinking of right if you want to do content and you think you need somebody else to"
+    },
+    {
+      "rank": 4,
+      "start": 520.0,
+      "end": 560.0,
+      "windows": [
+        52,
+        55
+      ],
+      "heat": 0.961,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -17.15,
+      "words": 148,
+      "low_speech": false,
+      "excerpt": "up every day and go get it like anything you want to happen you got to go make it happen no handouts like no excuses no it like nobody's gonna"
+    },
+    {
+      "rank": 5,
+      "start": 660.0,
+      "end": 670.0,
+      "windows": [
+        66,
+        66
+      ],
+      "heat": 0.935,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -17.28,
+      "words": 37,
+      "low_speech": false,
+      "excerpt": "do you honestly believe that you think you can't be a millionaire when that's all you see every day when that's all that's around you all that's around you is"
+    },
+    {
+      "rank": 6,
+      "start": 690.0,
+      "end": 700.0,
+      "windows": [
+        69,
+        69
+      ],
+      "heat": 0.903,
+      "replay_max": null,
+      "comment_mentions": null,
+      "energy_max_db": -17.41,
+      "words": 35,
+      "low_speech": false,
+      "excerpt": "bringing your confidence level down to believe in yourself that you can actually achieve it so this is what you have to do if that is around you people that"
+    }
+  ]
+}

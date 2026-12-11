@@ -1,0 +1,89 @@
+# Listes animées du style 1 (Cinematic Podcast Shorts, scène de lampe sur fond bleu-nuit de la référence jj15,
+# texte en style Pop : capitales, numéros et détails en vert (gagne) ou rouge (perd)) :
+# `clipper assets motion-list <ce fichier> --replace`. Demi-bande (top_half) pour garder le visage à l'écran.
+# Chaque liste est une fenêtre de B-roll `top_half` de specs.yaml ; at_s est compté depuis le début de la fenêtre
+# (premier mot de la phrase `at` du B-roll), d'après les mots de edit/<clip>.render.json.
+# Les textes reprennent les mots de Juvon, sans rien ajouter.
+lists:
+- id: juvon_001_detour
+  description: 'Liste animée : sortie ratée, +7 minutes, 37 minutes de route (clip_001)'
+  duration_s: 4.6
+  layout: top_half
+  items:
+  - {label: '1.', title: Missed the exit, at_s: 0.45, tone: red}
+  - {label: '2.', title: +7 minutes, at_s: 1.95, tone: red}
+  - {label: '3.', title: 37 min away, at_s: 2.99, tone: red}
+- id: juvon_002_pina
+  description: Note animée de la piña colada, 6,5 sur 10 (clip_002)
+  duration_s: 2.3
+  layout: top_half
+  items:
+  - {label: '6.5', title: Smooth, detail: but not the best, score: 6.5, score_text: / 10, at_s: 0.5, tone: green}
+- id: juvon_003_start_a
+  description: 'Liste animée « How it started », étape 1 : des clips sur YouTube (clip_003)'
+  duration_s: 4.3
+  layout: top_half
+  items:
+  - {label: '1.', title: Clips on YouTube, detail: senior year of high school, at_s: 0.2, tone: green}
+- id: juvon_003_start_b
+  description: 'Liste animée « How it started », étape 2 : des vues, pas d''argent (clip_003)'
+  duration_s: 3.5
+  layout: top_half
+  intro: false
+  items:
+  - {label: '1.', title: Clips on YouTube, detail: senior year of high school, tone: green}
+  - {label: '2.', title: 'Views, no money', detail: not like that, at_s: 0.35, tone: red}
+- id: juvon_003_start_c
+  description: 'Liste animée « How it started », étape 3 : un modèle économique (clip_003)'
+  duration_s: 3.6
+  layout: top_half
+  intro: false
+  items:
+  - {label: '1.', title: Clips on YouTube, detail: senior year of high school, tone: green}
+  - {label: '2.', title: 'Views, no money', detail: not like that, tone: red}
+  - {label: '3.', title: A business model, detail: people actually live off of, at_s: 1.12, tone: green}
+- id: juvon_004_scores
+  description: 'Tableau de notes animé : 6/10, 7/10, 3/10 (clip_004)'
+  duration_s: 7.7
+  layout: top_half
+  items:
+  - {label: '1.', title: Overall, score: 6, score_text: 6/10, at_s: 0.3, tone: green}
+  - {label: '2.', title: Oxtail, score: 7, score_text: 7/10, at_s: 3.34, tone: green}
+  - {label: '3.', title: The rest, score: 3, score_text: 3/10, at_s: 6.06, tone: red}
+- id: juvon_005_timeline_a
+  description: 'Frise animée, à 16 ans : le rêve de millionnaire, après l''image NBA (clip_005)'
+  duration_s: 3.5
+  layout: top_half
+  items:
+  - {label: '16', title: 'Dream: millionaire', detail: before graduating college, at_s: 1.7, tone: green}
+- id: juvon_005_timeline_b
+  description: 'Frise animée, à 21 ans : abandon de la fac et premier million, selon ses mots (clip_005)'
+  duration_s: 6.4
+  layout: top_half
+  intro: false
+  items:
+  - {label: '16', title: 'Dream: the NBA', tone: green}
+  - {label: '16', title: 'Dream: millionaire', detail: before graduating college, tone: green}
+  - {label: '21', title: Dropped out, detail: of college, at_s: 0.7, tone: red}
+  - {label: '21', title: Millionaire, at_s: 4.8, tone: green}
+- id: juvon_006_rules_a
+  description: 'Liste animée « The rules », 1 : pas de succès du jour au lendemain (clip_006)'
+  duration_s: 2.9
+  layout: top_half
+  items:
+  - {label: '1.', title: No overnight success, at_s: 0.25, tone: red}
+- id: juvon_006_rules_b
+  description: 'Liste animée « The rules », 2 : échouer mille fois plus (clip_006)'
+  duration_s: 3.5
+  layout: top_half
+  intro: false
+  items:
+  - {label: '1.', title: No overnight success, tone: red}
+  - {label: '2.', title: 'Fail 1,000x more', detail: than you succeed, at_s: 1.5, tone: red}
+- id: juvon_007_breakfast
+  description: 'Tableau animé : chocolat chaud imbuvable, pain perdu 10/10 (clip_007)'
+  duration_s: 2.9
+  layout: top_half
+  items:
+  - {label: '1.', title: Hot chocolate, score_text: Undrinkable, at_s: 0.3, tone: red}
+  - {label: '2.', title: French toast, score: 10, score_text: 10/10, at_s: 0.86, tone: green}

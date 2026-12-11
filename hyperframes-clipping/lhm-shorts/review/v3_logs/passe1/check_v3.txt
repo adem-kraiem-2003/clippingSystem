@@ -1,0 +1,143 @@
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at D:\hyperframes-clipping\lhm-shorts\assets\models\wav2vec2-base-960h and are newly initialized: ['wav2vec2.masked_spec_embed']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+== lhm_01a3 : 14 alerte(s)
+    2.93 s  absent   « and »
+    3.06 s  absent   « say, »
+    8.52 s  absent   « you, »
+    8.48 s  en trop  « UCE » (avant « do »)
+   10.54 s  absent   « know, »
+   11.62 s  absent   « You »
+   18.08 s  absent   « you »
+   18.26 s  en trop  « A SLU » (avant « to, »)
+   19.49 s  absent   « but »
+   19.56 s  absent   « we're »
+   20.13 s  absent   « I »
+   20.62 s  absent   « said, »
+   20.10 s  en trop  « TE » (avant « if »)
+   23.72 s  en trop  « DON'T » (avant « Don't »)
+== lhm_01b3 : 5 alerte(s)
+    2.20 s  absent   « just »
+    6.46 s  absent   « yeah »
+   12.84 s  absent   « yeah »
+   14.40 s  absent   « said »
+   19.92 s  en trop  « OTI » (avant « and »)
+== lhm_01c3 : 12 alerte(s)
+    2.25 s  absent   « it'll »
+    4.13 s  absent   « when »
+    4.34 s  absent   « you »
+    4.49 s  absent   « pull »
+    4.70 s  absent   « up »
+    3.68 s  en trop  « ATA OT » (avant « to »)
+    4.97 s  absent   « a »
+   15.96 s  en trop  « AH » (avant « But »)
+   20.76 s  absent   « you »
+   21.05 s  absent   « know. »
+   24.32 s  en trop  « AH » (avant « I »)
+   27.00 s  absent   « you »
+== lhm_01d3 : 9 alerte(s)
+    5.28 s  en trop  « A M » (avant « a »)
+   14.10 s  absent   « of »
+   28.04 s  absent   « of »
+   32.44 s  en trop  « THAT » (avant « mean »)
+   33.28 s  en trop  « WOULD » (avant « would »)
+   34.56 s  absent   « you »
+   46.86 s  en trop  « AY » (avant « there »)
+   47.64 s  absent   « to »
+   50.26 s  en trop  « A A » (avant « communication »)
+== lhm_01e3 : 3 alerte(s)
+   10.55 s  absent   « just »
+   13.12 s  absent   « find »
+   37.09 s  absent   « I »
+== lhm_01f3 : 9 alerte(s)
+    6.36 s  en trop  « SOM » (avant « the »)
+    7.34 s  en trop  « NETY FIVE PER CENT » (avant « are »)
+   10.17 s  absent   « a »
+   10.43 s  absent   « lot »
+   10.61 s  absent   « of »
+   19.85 s  absent   « they're »
+   21.90 s  en trop  « SURGER » (avant « whereas »)
+   24.14 s  en trop  « VE PER CENTI » (avant « men »)
+   39.78 s  en trop  « FIVE PER CENT » (avant « 5%. »)
+== lhm_01g3 : 12 alerte(s)
+    2.96 s  absent   « because »
+    3.17 s  absent   « it »
+    2.04 s  en trop  « OLY » (avant « matters »)
+    7.78 s  en trop  « ENT » (avant « women »)
+   18.66 s  en trop  « IRTIES » (avant « why »)
+   23.08 s  en trop  « D THIRTY THOUSAND » (avant « a »)
+   32.98 s  en trop  « AND » (avant « and »)
+   34.99 s  absent   « yeah »
+   35.08 s  en trop  « NOW PT » (avant « we »)
+   36.98 s  en trop  « DRED PERCENT » (avant « so »)
+   42.33 s  absent   « it's »
+   42.87 s  absent   « it »
+== lhm_01h3 : 3 alerte(s)
+    5.95 s  absent   « See, »
+   20.77 s  absent   « going »
+   39.92 s  en trop  « IT IS » (avant « the »)
+== lhm_01i3 : 12 alerte(s)
+    4.22 s  en trop  « YOU » (avant « women »)
+    9.89 s  absent   « the »
+   10.50 s  en trop  « YOUN » (avant « going »)
+   12.86 s  en trop  « N'T » (avant « put »)
+   16.18 s  en trop  « YOU KNOW A » (avant « a »)
+   18.56 s  en trop  « YOU » (avant « It »)
+   34.02 s  en trop  « NO » (avant « But »)
+   34.94 s  en trop  « THAT'S » (avant « a »)
+   37.32 s  en trop  « ISON » (avant « Who »)
+   48.02 s  en trop  « A THE » (avant « saying, »)
+   50.26 s  en trop  « Y FIVE PER CENT » (avant « attrition »)
+   53.92 s  en trop  « TEEN PERCENT » (avant « conversion »)
+== lhm_01j3 : 3 alerte(s)
+    6.72 s  en trop  « EVENTY » (avant « years »)
+   23.19 s  absent   « and »
+   49.29 s  absent   « well, »
+== lhm_01k13 : 2 alerte(s)
+   10.25 s  absent   « okay »
+   36.60 s  en trop  « ITY ONE » (avant « woman »)
+== lhm_01k23 : 2 alerte(s)
+   27.36 s  absent   « just »
+   27.55 s  absent   « you »
+== lhm_01l3 : 11 alerte(s)
+    5.00 s  en trop  « IF IF » (avant « passion »)
+   10.10 s  en trop  « THE » (avant « the »)
+   13.58 s  en trop  « IT » (avant « to »)
+   20.32 s  absent   « right »
+   20.02 s  en trop  « TERAC » (avant « there »)
+   21.66 s  absent   « on »
+   32.52 s  absent   « sure »
+   42.07 s  absent   « get »
+   42.15 s  absent   « anywhere. »
+   43.25 s  absent   « A »
+   42.40 s  en trop  « E A » (avant « lot »)
+== lhm_01m3 : 9 alerte(s)
+    3.90 s  en trop  « HAVE NOTHING TO SAY F OR THE'LL COMBES » (avant « they'll »)
+   12.28 s  en trop  « YO » (avant « had »)
+   17.67 s  absent   « that? »
+   24.24 s  en trop  « THI » (avant « think »)
+   25.46 s  en trop  « NO » (avant « so »)
+   31.73 s  absent   « Yeah, »
+   32.24 s  en trop  « IN » (avant « and »)
+   34.56 s  en trop  « WHIT » (avant « people »)
+   38.87 s  absent   « know, »
+== lhm_01n3 : 4 alerte(s)
+    5.97 s  absent   « you »
+   13.73 s  absent   « and »
+   19.73 s  absent   « yeah. »
+   19.58 s  en trop  « NO » (avant « Dating »)
+== lhm_01o3 : 3 alerte(s)
+    3.60 s  en trop  « AND » (avant « so »)
+   12.22 s  absent   « yeah »
+   13.92 s  en trop  « HH » (fin du clip)
+== lhm_01p3 : 0 alerte(s)
+
+== lhm_01q3 : 7 alerte(s)
+    4.76 s  en trop  « AH » (avant « Never »)
+   12.68 s  en trop  « AH » (avant « just »)
+   19.22 s  absent   « of »
+   20.88 s  absent   « it »
+   25.26 s  absent   « love »
+   25.56 s  absent   « isn't »
+   25.26 s  en trop  « TO » (avant « practical »)
+== lhm_01r3 : 0 alerte(s)
+

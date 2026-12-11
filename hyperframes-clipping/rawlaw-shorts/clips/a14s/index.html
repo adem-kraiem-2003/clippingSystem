@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>a14s</title>
+<style>
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("assets/fonts/segoeuib.ttf"); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; color: #fff; }
+#base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.layer { position: absolute; inset: 0; }
+#mark { position: absolute; left: 90px; top: 300px; padding: 12px 14px 10px; border-radius: 12px; background: rgba(0,0,0,.4);
+  opacity: 0.9; }
+#mark img { display: block; width: 138px; height: auto; }
+#mark span { display: block; margin-top: 6px; font: 700 23px "UI"; color: #fff; }
+.cap { position: absolute; left: 60px; right: 150px; top: 985px; text-align: center; }
+.cap .w { display: inline-block; margin: 0 7px; font: 900 76px/1.06 "Black"; color: #fff; -webkit-text-stroke: 9px #000;
+  paint-order: stroke fill; text-shadow: 0 6px 0 rgba(0,0,0,.5); animation: word-in .14s ease-out var(--a) both; }
+.cap .w.key { color: #F6B90F; }
+@keyframes word-in { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
+.hook { position: absolute; left: 60px; right: 60px; top: 120px; text-align: center; text-wrap: balance; animation: hook-in .3s ease-out both; }
+.hook b { display: block; font: 900 58px/1.08 "Black"; color: #fff; -webkit-text-stroke: 7px #000; paint-order: stroke fill; }
+.hook i { display: inline-block; margin-top: 10px; padding: 5px 20px; background: #F6B90F; color: #000;
+  font: 900 26px/1.3 "Black"; font-style: normal; letter-spacing: .03em; }
+@keyframes hook-in { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+.tag { position: absolute; left: 60px; padding: 8px 18px; background: rgba(0,0,0,.72); border-left: 7px solid #F6B90F;
+  font: 700 34px/1.2 "UI"; color: #fff; animation: tag-in .25s ease-out both; }
+@keyframes tag-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+.credit { position: absolute; left: 60px; right: 150px; top: 1500px; text-align: center; font: 700 36px/1.25 "UI";
+  color: #fff; text-shadow: 0 2px 10px #000, 0 0 4px #000; animation: tag-in .25s ease-out both; }
+
+@font-face { font-family: "Serif"; src: url("assets/fonts/georgiaz.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Mono"; src: url("assets/fonts/consolab.ttf"); font-weight: 700; }
+#grade { position: absolute; inset: 0; z-index: 3;
+  background: radial-gradient(ellipse at 50% 42%, transparent 48%, rgba(18,9,2,.5) 100%),
+              linear-gradient(180deg, transparent 58%, rgba(10,5,0,.42) 100%); }
+.stk { position: absolute; left: 60px; right: 150px; text-align: center; }
+.stk.paper { left: 70px; right: auto; width: 500px; text-align: left; color: #fff; }
+.stk.paper .vert { color: #C04074; }
+.stk .ln { display: block; margin: 0; }
+.stk .w { display: inline-block; opacity: 0; animation: w-in .17s ease-out var(--a) forwards; }
+.stk .sm { font: 900 60px/1.14 "Black"; }
+.stk .md { font: 900 80px/1.12 "Black"; }
+.stk .xl { font: italic 700 var(--fs, 150px)/1.04 "Serif"; }
+.stk .vert { font: italic 700 var(--fs, 150px)/1.04 "Serif"; color: #2FA866; }
+.stk.real { color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 6px 26px rgba(0,0,0,.72); }
+.stk.real .key { color: #F6B90F; }
+@keyframes w-in { from { opacity: 0; filter: blur(7px); transform: translateY(12px); } to { opacity: 1; filter: none; transform: none; } }
+.big { position: absolute; left: 0; right: 0; text-align: center; font: italic 700 var(--fs)/1 "Serif"; color: var(--c);
+  animation: big-in .22s ease-out both; text-shadow: 0 10px 50px rgba(0,0,0,.35); }
+@keyframes big-in { from { opacity: 0; transform: scale(1.1); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+.inverted { mix-blend-mode: difference; }
+.arcw { position: absolute; left: 0; top: 0; font: 900 52px/1 "Black"; color: #fff; white-space: nowrap;
+  text-shadow: 0 3px 16px rgba(0,0,0,.7); offset-rotate: auto; offset-anchor: 50% 50%; opacity: 0;
+  animation: arc-go .5s cubic-bezier(.2,.7,.2,1) var(--a) forwards; }
+@keyframes arc-go { 0% { offset-distance: var(--from); opacity: 0; filter: blur(6px); } 18% { opacity: 1; filter: none; }
+  100% { offset-distance: var(--to); opacity: 1; } }
+.paperbg { position: absolute; inset: 0; background: var(--paper, #EFE8DA); animation: paper-in .13s steps(1, end) both; }
+@keyframes paper-in { 0% { background: #000; } 100% { background: var(--paper, #EFE8DA); } }
+.fullimg { position: absolute; left: 0; width: 1080px; height: auto; animation: img-push 4s linear both; transform-origin: 50% 60%; }
+@keyframes img-push { from { transform: scale(1); } to { transform: scale(1.05); } }
+.reveal { position: absolute; inset: 0; animation: reveal-in .75s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes reveal-in { from { clip-path: inset(0 0 44% 0); } to { clip-path: inset(0 0 0 0); } }
+.fadein { position: absolute; inset: 0; animation: fade-in .25s ease-out both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.credit2 { position: absolute; left: 90px; top: 492px; font: 700 30px/1.2 "UI"; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.85); }
+.person { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.person.sil { filter: brightness(0); animation: sil-in .13s steps(1, end) both; transform-origin: 100% 100%; transform: scale(.72); }
+@keyframes sil-in { 0% { filter: brightness(0) invert(1); } 100% { filter: brightness(0); } }
+.person.pop { animation: pop-in .13s steps(1, end) both; }
+@keyframes pop-in { 0% { filter: brightness(0) invert(1); } 100% { filter: none; } }
+.draw { position: absolute; inset: 0; animation: draw-in var(--d) cubic-bezier(.3,.7,.2,1) both; }
+@keyframes draw-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.down { position: absolute; inset: 0; animation: down-in .8s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes down-in { from { clip-path: inset(0 0 72% 0); } to { clip-path: inset(0 0 0 0); } }
+.hud { position: absolute; left: 0; top: 0; width: var(--w); height: var(--h); margin: calc(var(--h) / -2) 0 0 calc(var(--w) / -2); }
+.hud i { position: absolute; width: 64px; height: 64px; border: 0 solid #F6B90F; filter: drop-shadow(0 0 5px rgba(0,0,0,.7)); }
+.hud i:nth-child(1) { left: 0; top: 0; border-width: 8px 0 0 8px; }
+.hud i:nth-child(2) { right: 0; top: 0; border-width: 8px 8px 0 0; }
+.hud i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 8px 8px; }
+.hud i:nth-child(4) { right: 0; bottom: 0; border-width: 0 8px 8px 0; }
+.hud.under b { top: auto; bottom: -62px; }
+.hud b { position: absolute; left: 0; top: -62px; font: 700 48px/1 "Mono"; color: #F6B90F; white-space: nowrap;
+  text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+@keyframes hud5-path {
+0.00% { transform: translate(623.7px, 978.0px); }
+0.00% { transform: translate(657.6px, 1001.3px); }
+14.57% { transform: translate(634.1px, 982.5px); }
+32.23% { transform: translate(648.3px, 1338.7px); }
+50.00% { transform: translate(658.1px, 910.3px); }
+67.77% { transform: translate(602.0px, 993.7px); }
+85.43% { transform: translate(655.4px, 920.6px); }
+100.00% { transform: translate(686.4px, 961.6px); }
+100.00% { transform: translate(716.9px, 986.0px); }
+}
+@keyframes hud6-path {
+0.00% { transform: translate(716.9px, 593.9px); }
+9.43% { transform: translate(755.7px, 685.3px); }
+28.41% { transform: translate(689.6px, 663.4px); }
+47.39% { transform: translate(755.7px, 666.9px); }
+66.25% { transform: translate(755.7px, 663.7px); }
+85.23% { transform: translate(734.5px, 847.7px); }
+100.00% { transform: translate(721.9px, 593.9px); }
+}
+@keyframes hud7-path {
+0.00% { transform: translate(705.4px, 648.3px); }
+18.31% { transform: translate(705.4px, 813.7px); }
+41.83% { transform: translate(705.4px, 816.6px); }
+65.21% { transform: translate(705.4px, 788.8px); }
+88.73% { transform: translate(705.4px, 731.7px); }
+100.00% { transform: translate(691.8px, 648.3px); }
+}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="rl-a14s" data-start="0" data-width="1080" data-height="1920" data-duration="30.700" data-no-timeline>
+<video id="base" class="clip" src="assets/video/base.mp4" muted playsinline data-start="0" data-duration="30.700" data-media-start="0" data-track-index="0" data-volume="0"></video>
+<div id="grade"></div>
+<div id="hud5" class="clip layer" data-start="11.530" data-duration="0.940" data-track-index="40" style="z-index:30"><div class="hud under" style="--w:484px;--h:235px;animation:hud5-path 0.940s linear both"><i></i><i></i><i></i><i></i><b>DOUBLE CHIN</b></div></div>
+<div id="hud6" class="clip layer" data-start="12.750" data-duration="0.880" data-track-index="41" style="z-index:30"><div class="hud" style="--w:569px;--h:728px;animation:hud6-path 0.880s linear both"><i></i><i></i><i></i><i></i><b>FAT FACE</b></div></div>
+<div id="hud7" class="clip layer" data-start="13.870" data-duration="0.710" data-track-index="42" style="z-index:30"><div class="hud" style="--w:669px;--h:837px;animation:hud7-path 0.710s linear both"><i></i><i></i><i></i><i></i><b>BIG HEAD</b></div></div>
+<video id="person0" class="clip person pop" src="assets/video/person_0.webm" muted playsinline data-start="0.000" data-duration="2.400" data-media-start="0" data-track-index="43" data-volume="0" style="z-index:20"></video>
+<div id="big0" class="clip layer" data-start="0.000" data-duration="2.400" data-track-index="44" style="z-index:10"><div class="big" style="top:92px;--fs:215px;--c:#F6B90F">MONEY</div></div>
+<video id="person1" class="clip person " src="assets/video/person_1.webm" muted playsinline data-start="2.400" data-duration="1.720" data-media-start="0" data-track-index="45" data-volume="0" style="z-index:20"></video>
+<div id="arc1" class="clip layer" data-start="2.400" data-duration="1.720" data-track-index="46" style="z-index:10"><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:0.050s;--from:97%;--to:30.8%">See,</span><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:0.390s;--from:97%;--to:42.1%">nobody</span><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:0.710s;--from:97%;--to:54.4%">knows</span><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:0.990s;--from:97%;--to:65.7%">about</span><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:1.230s;--from:97%;--to:76.1%">this</span><span class="arcw" style="offset-path:path('M 40 520 A 500 370 0 0 1 1040 520');--a:1.430s;--from:97%;--to:87.4%">stuff,</span></div>
+<video id="person3" class="clip person sil" src="assets/video/person_3.webm" muted playsinline data-start="6.990" data-duration="1.550" data-media-start="0" data-track-index="47" data-volume="0" style="z-index:20"></video>
+<div id="paper3" class="clip layer" data-start="6.990" data-duration="1.550" data-track-index="48" style="z-index:5"><div class="paperbg" style="--paper:#f1e4ce"></div></div>
+<div id="draw3" class="clip layer" data-start="6.990" data-duration="1.550" data-track-index="49" style="z-index:10"><div class="reveal"><img class="fullimg" src="assets/img/iceberg.jpg" alt="" style="top:130px"></div></div>
+<video id="person4" class="clip person " src="assets/video/person_4.webm" muted playsinline data-start="8.540" data-duration="1.780" data-media-start="0" data-track-index="50" data-volume="0" style="z-index:20"></video>
+<div id="big4" class="clip layer" data-start="8.540" data-duration="1.780" data-track-index="51" style="z-index:10"><div class="big" style="top:92px;--fs:215px;--c:#E5392F">HATE</div></div>
+<div id="paper8" class="clip layer" data-start="14.580" data-duration="3.160" data-track-index="52" style="z-index:5"><div class="paperbg" style="--paper:#f9e9d0"></div></div>
+<div id="draw8" class="clip layer" data-start="14.580" data-duration="3.160" data-track-index="53" style="z-index:10"><div class="fadein"><img class="fullimg" src="assets/img/silhouette_ecran.jpg" alt="" style="top:-180px"></div></div>
+<video id="person13" class="clip person " src="assets/video/person_13.webm" muted playsinline data-start="20.340" data-duration="1.920" data-media-start="0" data-track-index="54" data-volume="0" style="z-index:20"></video>
+<div id="rib13b" class="clip layer" data-start="20.390" data-duration="1.870" data-track-index="55" style="z-index:10"><div class="draw" style="--d:.55s"><svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><path d="M -60 1006 C 310 406, 990 306, 1150 706" fill="none" stroke="#8A5A2B" stroke-width="58" stroke-linecap="round"/></svg></div></div>
+<div id="rib13f" class="clip layer" data-start="20.390" data-duration="1.870" data-track-index="56" style="z-index:30"><div class="draw" style="--d:.75s;transform:scaleX(-1);animation-delay:.25s"><svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><path d="M 1150 706 C 1290 1126, 490 1126, -80 1386" fill="none" stroke="#8A5A2B" stroke-width="58" stroke-linecap="round"/></svg></div></div>
+<video id="person15" class="clip person pop" src="assets/video/person_15.webm" muted playsinline data-start="24.320" data-duration="0.520" data-media-start="0" data-track-index="57" data-volume="0" style="z-index:20"></video>
+<div id="big15" class="clip layer" data-start="24.320" data-duration="0.520" data-track-index="58" style="z-index:10"><div class="big" style="top:92px;--fs:215px;--c:#F6B90F">MONEY</div></div>
+<video id="person16" class="clip person sil" src="assets/video/person_16.webm" muted playsinline data-start="26.040" data-duration="2.390" data-media-start="0" data-track-index="59" data-volume="0" style="z-index:20"></video>
+<div id="paper16" class="clip layer" data-start="26.040" data-duration="2.390" data-track-index="60" style="z-index:5"><div class="paperbg" style="--paper:#EFE8DA"></div></div>
+<div id="rib16b" class="clip layer" data-start="26.090" data-duration="2.340" data-track-index="62" style="z-index:10"><div class="draw" style="--d:.55s"><svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><path d="M -60 1188 C 421 588, 1101 488, 1261 888" fill="none" stroke="#2FA866" stroke-width="58" stroke-linecap="round"/></svg></div></div>
+<div id="rib16f" class="clip layer" data-start="26.090" data-duration="2.340" data-track-index="63" style="z-index:30"><div class="draw" style="--d:.75s;transform:scaleX(-1);animation-delay:.25s"><svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><path d="M 1261 888 C 1401 1308, 601 1308, -80 1568" fill="none" stroke="#2FA866" stroke-width="58" stroke-linecap="round"/></svg></div></div>
+<video id="person18" class="clip person " src="assets/video/person_18.webm" muted playsinline data-start="29.140" data-duration="0.940" data-media-start="0" data-track-index="63" data-volume="0" style="z-index:20"></video>
+<div id="tx0" class="clip layer" data-start="0.050" data-duration="2.350" data-track-index="20" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w key" style="--a:0.000s">money</span> <span class="w" style="--a:0.420s">makes</span></span><span class="ln md"><span class="w" style="--a:0.800s">the</span> <span class="w" style="--a:0.980s">skin</span></span><span class="ln xl" style="--fs:97px"><span class="w key" style="--a:1.440s">thick</span> <span class="w" style="--a:1.800s">and</span> <span class="w key" style="--a:1.960s">green</span></span></div></div>
+<div id="tx2_0" class="clip layer" data-start="4.170" data-duration="0.540" data-track-index="21" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">the</span> <span class="w" style="--a:0.120s">stuff</span> <span class="w" style="--a:0.360s">you</span></span></div></div>
+<div id="tx2_1" class="clip layer" data-start="4.710" data-duration="0.580" data-track-index="22" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">deal</span> <span class="w" style="--a:0.260s">with</span> <span class="w" style="--a:0.460s">on</span></span></div></div>
+<div id="tx2_2" class="clip layer" data-start="5.290" data-duration="0.380" data-track-index="23" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">the</span> <span class="w" style="--a:0.140s">back</span> <span class="w" style="--a:0.420s">end</span></span></div></div>
+<div id="tx2_3" class="clip layer" data-start="5.850" data-duration="0.320" data-track-index="24" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">of</span> <span class="w" style="--a:0.100s">all</span> <span class="w" style="--a:0.220s">the</span></span></div></div>
+<div id="tx2_4" class="clip layer" data-start="6.170" data-duration="0.500" data-track-index="25" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">marketing,</span></span></div></div>
+<div id="tx2_5" class="clip layer" data-start="6.670" data-duration="0.120" data-track-index="26" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">too.</span></span></div></div>
+<div id="tx2_6" class="clip layer" data-start="6.790" data-duration="0.200" data-track-index="27" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">right?</span></span></div></div>
+<div id="tx3" class="clip layer inverted" data-start="7.010" data-duration="1.530" data-track-index="28" style="z-index:40"><div class="stk paper" style="top:500px"><span class="ln sm"><span class="w" style="--a:0.000s">everyone</span> <span class="w" style="--a:0.380s">sees</span></span><span class="ln xl" style="--fs:111px"><span class="w" style="--a:0.640s">the</span> <span class="w" style="--a:0.760s">tip</span></span><span class="ln sm"><span class="w" style="--a:0.940s">of</span> <span class="w" style="--a:1.020s">the</span> <span class="w" style="--a:1.220s">iceberg</span></span></div></div>
+<div id="tx4" class="clip layer" data-start="8.570" data-duration="1.750" data-track-index="29" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">listen,</span> <span class="w" style="--a:0.440s">the</span></span><span class="ln xl" style="--fs:170px"><span class="w key" style="--a:0.640s">hate</span></span><span class="ln md"><span class="w" style="--a:1.020s">that</span> <span class="w" style="--a:1.240s">comes</span></span></div></div>
+<div id="tx5" class="clip layer" data-start="10.370" data-duration="2.100" data-track-index="30" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">they&#x27;re</span> <span class="w" style="--a:0.180s">dissecting</span></span><span class="ln md"><span class="w" style="--a:0.860s">your</span> <span class="w" style="--a:1.160s">double</span> <span class="w" style="--a:1.640s">chin</span></span></div></div>
+<div id="tx6" class="clip layer" data-start="12.470" data-duration="1.160" data-track-index="31" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln xl" style="--fs:110px"><span class="w" style="--a:0.000s">your</span> <span class="w" style="--a:0.280s">fat</span> <span class="w" style="--a:0.680s">face</span></span></div></div>
+<div id="tx7" class="clip layer" data-start="13.630" data-duration="0.950" data-track-index="32" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln xl" style="--fs:110px"><span class="w" style="--a:0.000s">your</span> <span class="w" style="--a:0.240s">big</span> <span class="w" style="--a:0.560s">head</span></span></div></div>
+<div id="tx8" class="clip layer inverted" data-start="14.630" data-duration="2.410" data-track-index="33" style="z-index:40"><div class="stk paper" style="top:1330px"><span class="ln sm"><span class="w" style="--a:0.000s">people</span> <span class="w" style="--a:0.320s">that</span> <span class="w" style="--a:0.600s">get</span> <span class="w" style="--a:0.780s">to</span> <span class="w" style="--a:0.900s">be</span></span><span class="ln xl" style="--fs:127px"><span class="w" style="--a:1.080s">behind</span></span><span class="ln md"><span class="w" style="--a:1.740s">a</span> <span class="w" style="--a:1.880s">screen</span></span></div></div>
+<div id="tx9" class="clip layer inverted" data-start="17.090" data-duration="0.680" data-track-index="34" style="z-index:40"><div class="stk paper" style="top:1330px"><span class="ln sm"><span class="w" style="--a:0.000s">and</span></span><span class="ln xl" style="--fs:89px"><span class="w" style="--a:0.140s">anonymous</span></span></div></div>
+<div id="tx10" class="clip layer" data-start="17.770" data-duration="1.050" data-track-index="35" style="z-index:40"><div class="stk real" style="top:985px"><span class="ln md"><span class="w" style="--a:0.000s">they</span> <span class="w" style="--a:0.140s">can</span> <span class="w" style="--a:0.300s">be</span> <span class="w" style="--a:0.480s">very</span></span><span class="ln xl" style="--fs:170px"><span class="w key" style="--a:0.760s">mean</span></span></div></div>
+<div id="tx11_0" class="clip layer" data-start="18.870" data-duration="0.330" data-track-index="36" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">Oh</span> <span class="w" style="--a:0.120s">yeah.</span></span></div></div>
+<div id="tx12_0" class="clip layer" data-start="19.250" data-duration="0.182" data-track-index="37" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">And</span> <span class="w" style="--a:0.300s">over</span> <span class="w" style="--a:0.500s">the</span></span></div></div>
+<div id="tx12_1" class="clip layer" data-start="19.890" data-duration="0.450" data-track-index="38" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">years,</span></span></div></div>
+<div id="tx13" class="clip layer" data-start="20.390" data-duration="1.870" data-track-index="39" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">i&#x27;ve</span> <span class="w" style="--a:0.180s">developed</span> <span class="w" style="--a:0.680s">a</span> <span class="w" style="--a:0.780s">very</span></span><span class="ln xl" style="--fs:141px"><span class="w key" style="--a:1.160s">thick</span> <span class="w" style="--a:1.460s">skin</span></span></div></div>
+<div id="tx14" class="clip layer" data-start="22.310" data-duration="2.010" data-track-index="40" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">and</span> <span class="w" style="--a:0.120s">i&#x27;ll</span> <span class="w" style="--a:0.300s">tell</span> <span class="w" style="--a:0.440s">you</span></span><span class="ln md"><span class="w" style="--a:0.560s">what</span> <span class="w" style="--a:0.820s">makes</span> <span class="w" style="--a:1.060s">the</span> <span class="w" style="--a:1.200s">skin</span></span><span class="ln xl" style="--fs:170px"><span class="w key" style="--a:1.580s">thicker</span></span></div></div>
+<div id="tx16" class="clip layer inverted" data-start="26.090" data-duration="2.340" data-track-index="41" style="z-index:40"><div class="stk paper" style="top:500px"><span class="ln sm"><span class="w key" style="--a:0.000s">money</span> <span class="w" style="--a:0.420s">makes</span> <span class="w" style="--a:0.800s">the</span> <span class="w" style="--a:0.980s">skin</span></span><span class="ln xl" style="--fs:148px"><span class="w key" style="--a:1.440s">thick</span></span><span class="ln sm"><span class="w" style="--a:1.800s">and</span></span><span class="ln vert" style="--fs:148px"><span class="w key" style="--a:1.960s">green</span></span></div></div>
+<div id="tx17_0" class="clip layer" data-start="28.470" data-duration="0.290" data-track-index="42" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">yeah</span> <span class="w" style="--a:0.340s">yeah</span></span></div></div>
+<div id="tx18" class="clip layer" data-start="29.210" data-duration="0.870" data-track-index="43" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">like</span> <span class="w" style="--a:0.180s">an</span></span><span class="ln xl" style="--fs:155px"><span class="w" style="--a:0.320s">alligator</span></span></div></div>
+<div id="tx19_0" class="clip layer" data-start="30.130" data-duration="0.570" data-track-index="44" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln md"><span class="w" style="--a:0.000s">damn</span> <span class="w" style="--a:0.260s">man</span></span></div></div>
+<div id="tag0" class="clip layer" data-start="0.150" data-duration="2.200" data-track-index="90" style="z-index:45"><div class="tag" style="top:1040px">John Morgan</div></div>
+<div id="tag1" class="clip layer" data-start="2.550" data-duration="1.600" data-track-index="91" style="z-index:45"><div class="tag" style="top:1040px">Raw Law Media podcast host</div></div>
+<div id="credit" class="clip layer" data-start="28.700" data-duration="2.000" data-track-index="95" style="z-index:45"><div class="credit2">From the Raw Law Media podcast</div></div>
+<div id="wm" class="clip layer" data-start="0.000" data-duration="30.700" data-track-index="97" style="z-index:50"><div id="mark"><img src="assets/img/logo.png" alt="Raw Law Media"><span>@rawlawmedia</span></div></div>
+<audio id="voice" src="assets/sfx/voice.wav" data-start="0" data-duration="30.700" data-media-start="0" data-track-index="9" data-volume="1" data-audio-group="master"></audio>
+<hf-audio-group id="master" data-label="Mix final" data-volume="1"></hf-audio-group>
+<audio id="sfx00" src="assets/sfx/lhm2_sub_hit.wav" data-start="0.000" data-duration="0.700" data-track-index="5" data-volume="0.7079" data-audio-group="master"></audio>
+<audio id="sfx01" src="assets/sfx/lhm2_smooth_whoosh.wav" data-start="2.154" data-duration="0.550" data-track-index="6" data-volume="0.5135" data-audio-group="master"></audio>
+<audio id="sfx02" src="assets/sfx/lhm2_comic_pop.wav" data-start="13.623" data-duration="0.120" data-track-index="7" data-volume="0.4613" data-audio-group="master"></audio>
+<audio id="sfx03" src="assets/sfx/lhm2_short_riser.wav" data-start="22.196" data-duration="0.520" data-track-index="5" data-volume="0.2328" data-audio-group="master"></audio>
+<audio id="sfx04" src="assets/sfx/lhm2_reveal_impact.wav" data-start="24.345" data-duration="0.431" data-track-index="6" data-volume="0.6397" data-audio-group="master"></audio>
+<audio id="sfx05" src="assets/sfx/lhm2_scratch.wav" data-start="29.181" data-duration="0.350" data-track-index="7" data-volume="0.6046" data-audio-group="master"></audio>
+</div>
+</body>
+</html>

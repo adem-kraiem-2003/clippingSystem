@@ -1,0 +1,1948 @@
+{
+  "clip_id": "clip_003",
+  "duration_s": 31.7,
+  "events": [
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.0,
+      "end": 0.4166666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I started"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "bar",
+      "start": 0.0,
+      "end": 31.7,
+      "layer": "bar_top",
+      "segment": {
+        "text": "How I started faceless YouTube"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "hook",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.4166666666666667,
+      "end": 1.2566666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "like recording"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.2566666666666666,
+      "end": 1.9766666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "clips."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.9766666666666666,
+      "end": 2.0966666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "This is"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.0966666666666667,
+      "end": 2.216666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "when I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.216666666666667,
+      "end": 2.4966666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "was like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.4966666666666666,
+      "end": 2.9766666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "probably like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.9766666666666666,
+      "end": 3.3366666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "my senior"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.3366666666666664,
+      "end": 3.876666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "high school."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b01",
+      "kind": "broll",
+      "type": "video",
+      "start": 3.876666666666667,
+      "end": 7.736666666666666,
+      "layer": "top_half",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "juvon_003_start_a",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "étape 1",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.876666666666667,
+      "end": 4.016666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I was"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "whoosh",
+      "start": 3.876666666666667,
+      "end": 4.177,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "whoosh_soft",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "entrée de la liste",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.016666666666667,
+      "end": 4.476666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "recording"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.476666666666667,
+      "end": 5.236666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "clips and"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.236666666666666,
+      "end": 5.776666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "just posting"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.776666666666666,
+      "end": 6.276666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "it on"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.276666666666666,
+      "end": 6.8966666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "YouTube just"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.8966666666666665,
+      "end": 7.4366666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "putting clips"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "pop",
+      "start": 7.4366666666666665,
+      "end": 8.036666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "together."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.036666666666667,
+      "end": 8.316666666666668,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "that's"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m01",
+      "kind": "motion",
+      "type": "glass_type",
+      "start": 8.037,
+      "end": 11.497,
+      "layer": "half",
+      "segment": {
+        "text": "that's technically faceless YouTube because it's not your face showing,"
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\d48f41ab0e134809f301.webm",
+        "hash": "d48f41ab0e134809f301",
+        "license": "original"
+      },
+      "params": {
+        "kicker": "Faceless YouTube",
+        "text": "It's not your face showing",
+        "highlight": [
+          "face"
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "definition : la définition de « faceless YouTube »",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.316666666666668,
+      "end": 8.696666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "technically"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 8.316666666666668,
+      "end": 10.616666666666667,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le concept",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.696666666666667,
+      "end": 9.236666666666668,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "faceless"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.236666666666668,
+      "end": 9.556666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "YouTube"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.556666666666667,
+      "end": 10.516666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "because it's"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.516666666666667,
+      "end": 10.836666666666668,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "not your"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.836666666666668,
+      "end": 11.656666666666668,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "face showing,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.656666666666668,
+      "end": 11.836666666666668,
+      "layer": "box_lower",
+      "segment": {
+        "text": "right?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b02",
+      "kind": "broll",
+      "type": "video",
+      "start": 11.836666666666668,
+      "end": 14.956666666666667,
+      "layer": "top_half",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "juvon_003_start_b",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "étape 2",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.836666666666668,
+      "end": 12.036666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "So I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s02",
+      "kind": "sfx",
+      "type": "pop",
+      "start": 11.836666666666668,
+      "end": 12.137,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "pop_bubble",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "étape 2",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.036666666666667,
+      "end": 12.316666666666668,
+      "layer": "box_lower",
+      "segment": {
+        "text": "was getting"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.316666666666668,
+      "end": 13.136666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "views, but"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.136666666666667,
+      "end": 13.456666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I wasn't"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c30",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.456666666666667,
+      "end": 13.816666666666668,
+      "layer": "box_lower",
+      "segment": {
+        "text": "really making"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c31",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.816666666666668,
+      "end": 14.356666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "money like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c32",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.356666666666667,
+      "end": 14.856666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "that, you"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c33",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.856666666666667,
+      "end": 15.116666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "know?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c34",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.116666666666667,
+      "end": 15.596666666666668,
+      "layer": "box_lower",
+      "segment": {
+        "text": "So then"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c35",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.596666666666668,
+      "end": 16.196666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I seen"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c36",
+      "kind": "caption",
+      "type": "pop",
+      "start": 16.196666666666665,
+      "end": 16.536666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "something"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c37",
+      "kind": "caption",
+      "type": "pop",
+      "start": 16.536666666666665,
+      "end": 17.256666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "about people"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c38",
+      "kind": "caption",
+      "type": "pop",
+      "start": 17.256666666666664,
+      "end": 18.276666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "doing similar"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c39",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.276666666666667,
+      "end": 18.656666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "things to"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c40",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.656666666666666,
+      "end": 18.896666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "what I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c41",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.896666666666665,
+      "end": 19.456666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "was doing,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c42",
+      "kind": "caption",
+      "type": "pop",
+      "start": 19.456666666666667,
+      "end": 19.836666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "but like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c43",
+      "kind": "caption",
+      "type": "pop",
+      "start": 19.836666666666666,
+      "end": 20.136666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "at a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c44",
+      "kind": "caption",
+      "type": "pop",
+      "start": 20.136666666666667,
+      "end": 20.736666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "way higher"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c45",
+      "kind": "caption",
+      "type": "pop",
+      "start": 20.736666666666665,
+      "end": 21.396666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "level in"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c46",
+      "kind": "caption",
+      "type": "pop",
+      "start": 21.396666666666665,
+      "end": 21.936666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "scale."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b03",
+      "kind": "broll",
+      "type": "video",
+      "start": 21.936666666666667,
+      "end": 25.176666666666666,
+      "layer": "top_half",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "juvon_003_start_c",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "étape 3",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c47",
+      "kind": "caption",
+      "type": "pop",
+      "start": 21.936666666666667,
+      "end": 22.476666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "And I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c48",
+      "kind": "caption",
+      "type": "pop",
+      "start": 22.476666666666667,
+      "end": 22.776666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "found out"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c49",
+      "kind": "caption",
+      "type": "pop",
+      "start": 22.776666666666667,
+      "end": 22.916666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "it was"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c50",
+      "kind": "caption",
+      "type": "pop",
+      "start": 22.916666666666664,
+      "end": 23.436666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a business"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s03",
+      "kind": "sfx",
+      "type": "pop",
+      "start": 23.056666666666665,
+      "end": 23.357,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "pop_bubble",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "étape 3",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 23.056666666666665,
+      "end": 25.876666666666665,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la découverte",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c51",
+      "kind": "caption",
+      "type": "pop",
+      "start": 23.436666666666667,
+      "end": 23.916666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "model that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c52",
+      "kind": "caption",
+      "type": "pop",
+      "start": 23.916666666666664,
+      "end": 24.156666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "people"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c53",
+      "kind": "caption",
+      "type": "pop",
+      "start": 24.156666666666666,
+      "end": 24.716666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "actually live"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c54",
+      "kind": "caption",
+      "type": "pop",
+      "start": 24.716666666666665,
+      "end": 25.296666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "off of."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c55",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.296666666666667,
+      "end": 25.536666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "And I'm"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c56",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.536666666666665,
+      "end": 25.816666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "like, damn,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c57",
+      "kind": "caption",
+      "type": "pop",
+      "start": 25.816666666666666,
+      "end": 26.176666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I'm already"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c58",
+      "kind": "caption",
+      "type": "pop",
+      "start": 26.176666666666666,
+      "end": 26.776666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "doing this."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c59",
+      "kind": "caption",
+      "type": "pop",
+      "start": 26.776666666666667,
+      "end": 26.936666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "And then I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c60",
+      "kind": "caption",
+      "type": "pop",
+      "start": 26.936666666666667,
+      "end": 27.676666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "just dove"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c61",
+      "kind": "caption",
+      "type": "pop",
+      "start": 27.676666666666666,
+      "end": 28.476666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "into it,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c62",
+      "kind": "caption",
+      "type": "pop",
+      "start": 28.476666666666667,
+      "end": 28.836666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "found out"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c63",
+      "kind": "caption",
+      "type": "pop",
+      "start": 28.836666666666666,
+      "end": 29.356666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "more about"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c64",
+      "kind": "caption",
+      "type": "pop",
+      "start": 29.356666666666666,
+      "end": 29.716666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "it and"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c65",
+      "kind": "caption",
+      "type": "pop",
+      "start": 29.716666666666665,
+      "end": 30.536666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "then you're"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m02",
+      "kind": "motion",
+      "type": "doodle_boil",
+      "start": 29.957,
+      "end": 31.577,
+      "layer": "band",
+      "segment": {
+        "text": "you're stuck with it ever since."
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\1d250dbf7da264178327.webm",
+        "hash": "1d250dbf7da264178327",
+        "license": "original"
+      },
+      "params": {
+        "marks": [
+          {
+            "shape": "circle",
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at_s": 0.0,
+            "x": 0.5,
+            "y": 0.2526
+          },
+          {
+            "shape": "arrow",
+            "w": 0.1,
+            "h": 0.1,
+            "color": "yellow",
+            "label": "Stuck with it",
+            "at_s": 0.58,
+            "x": 0.7,
+            "y": 0.3849
+          }
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "claim : la chute : il est resté dedans",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c66",
+      "kind": "caption",
+      "type": "pop",
+      "start": 30.536666666666665,
+      "end": 30.936666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "stuck with"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c67",
+      "kind": "caption",
+      "type": "pop",
+      "start": 30.936666666666667,
+      "end": 31.236666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "it ever"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c68",
+      "kind": "caption",
+      "type": "pop",
+      "start": 31.236666666666665,
+      "end": 31.7,
+      "layer": "box_lower",
+      "segment": {
+        "text": "since."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

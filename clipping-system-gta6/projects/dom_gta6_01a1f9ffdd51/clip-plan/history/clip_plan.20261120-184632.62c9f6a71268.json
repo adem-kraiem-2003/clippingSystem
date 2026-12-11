@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f9ff-dd51-74c9-acba-eab858010947.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 7.0,
+      "end": 55.8,
+      "duration": 48.24,
+      "hook": "Bigfoot jumps Dasgas Dom in the woods",
+      "topic": "A Bigfoot-like creature appears in the woods, knocks Jason out and drags him; he wakes up by his car",
+      "reason": "Rare, surprising GTA 6 moment with a clear payoff line: 'Bigfoot just took my fucking butt'.",
+      "context_needed": "none",
+      "estimated_quality": 8,
+      "title": "Dasgas Dom got taken by Bigfoot in GTA 6",
+      "caption": "Bigfoot is real in GTA 6 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 7.85,
+        "end": 56.09,
+        "first_word": "w_000001",
+        "last_word": "w_000023",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "What the fuck? Shit. Oh, fuck. What the fuck is",
+        "last_words": "the fuck? Nigga, Bigfoot just took my fucking butt. Dude"
+      },
+      "evidence": null
+    }
+  ]
+}

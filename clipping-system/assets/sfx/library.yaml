@@ -1,0 +1,83 @@
+# Effets sonores. Chaque fichier déclare sa licence : original (généré ici), cc0, public-domain,
+# cc-by (attribution obligatoire), licensed (licence achetée, préciser la source), user-owned.
+# source « generated:<recette> » : fichier synthétisé par `clipper assets init` (aucun droit tiers).
+# roles : rôles sonores de config/motions.yaml ; intensity : subtle | normal | strong ; character : airy, digital,
+# organic, cartoon, cinematic ; impact_s : instant de l'attaque dans le fichier (aligné sur l'événement visuel) ;
+# priority : 1 l'emporte sur 3 quand deux sons se gênent.
+sounds:
+  - {id: whoosh_soft, category: whoosh, file: whoosh_soft.wav, license: original, source: "generated:whoosh",
+     roles: [transition.whoosh], intensity: subtle, character: [airy], impact_s: 0.30, priority: 2}
+  - {id: transition_swoosh, category: transition, file: transition_swoosh.wav, license: original,
+     source: "generated:transition", roles: [transition.whoosh, transition.swipe], intensity: subtle,
+     character: [airy], impact_s: 0.28, priority: 2}
+  - {id: pop_bubble, category: pop, file: pop_bubble.wav, license: original, source: "generated:pop",
+     roles: [text.pop, comedy.pop], intensity: subtle, character: [cartoon], priority: 3}
+  - {id: click_tick, category: click, file: click_tick.wav, license: original, source: "generated:click",
+     roles: [text.click, text.tick, ui.click, data.tick], intensity: subtle, character: [digital], priority: 3}
+  - {id: hit_punch, category: hit, file: hit_punch.wav, license: original, source: "generated:hit",
+     roles: [accent.short_impact, transition.hit, comedy.impact], intensity: normal, character: [organic],
+     priority: 2}
+  - {id: impact_boom, category: impact, file: impact_boom.wav, license: original, source: "generated:impact",
+     roles: [accent.cinematic_hit, accent.bass_impact], intensity: strong, character: [cinematic], priority: 1}
+  - {id: riser_build, category: riser, file: riser_build.wav, license: original, source: "generated:riser",
+     roles: [transition.riser], intensity: normal, character: [cinematic], impact_s: 1.8, priority: 2}
+  - {id: notification_ding, category: notification, file: notification_ding.wav, license: original,
+     source: "generated:notification", roles: [ui.notification, accent.reveal_chime], intensity: subtle,
+     character: [digital], priority: 2}
+  - {id: cash_register, category: notification, file: cash_register.wav, license: original, source: "generated:cash",
+     roles: [data.success], intensity: normal, character: [organic], context: money, priority: 1}
+  - {id: whoosh_reverse, category: whoosh, file: whoosh_reverse.wav, license: original, source: "generated:reverse_whoosh",
+     roles: [transition.reverse_whoosh], intensity: normal, character: [airy], impact_s: 0.56, priority: 2}
+  - {id: swell_reverse, category: riser, file: swell_reverse.wav, license: original, source: "generated:reverse_swell",
+     roles: [accent.reverse_swell], intensity: normal, character: [cinematic], impact_s: 1.2, priority: 2}
+  - {id: typewriter_keys, category: click, file: typewriter_keys.wav, license: original, source: "generated:typewriter",
+     roles: [text.typewriter], intensity: subtle, character: [organic], priority: 3}
+  - {id: record_scratch, category: comedy, file: record_scratch.wav, license: original,
+     source: "generated:record_scratch", roles: [comedy.record_scratch], intensity: normal, character: [cartoon],
+     priority: 1}
+  - {id: cartoon_boing, category: comedy, file: cartoon_boing.wav, license: original, source: "generated:cartoon_boing",
+     roles: [comedy.cartoon], intensity: subtle, character: [cartoon], priority: 2}
+  - {id: ambience_light, category: ambience, file: ambience_light.wav, license: original,
+     source: "generated:ambience_light", roles: [ambience.light], intensity: subtle, character: [airy], priority: 3}
+  - {id: "ui_confirm_a", category: "notification", file: "ui_confirm_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/confirmation_001.ogg", roles: ["ui.confirm"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "ui_confirm_b", category: "notification", file: "ui_confirm_b.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/confirmation_002.ogg", roles: ["ui.confirm", "data.success"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "ui_beep_a", category: "notification", file: "ui_beep_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/question_001.ogg", roles: ["ui.beep"], intensity: "subtle", character: ["digital"], impact_s: 0.083, priority: 2}
+  - {id: "ui_beep_b", category: "notification", file: "ui_beep_b.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/question_002.ogg", roles: ["ui.beep"], intensity: "subtle", character: ["digital"], impact_s: 0.024, priority: 2}
+  - {id: "ui_select_a", category: "click", file: "ui_select_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/select_001.ogg", roles: ["ui.click", "text.click"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 3}
+  - {id: "ui_select_b", category: "click", file: "ui_select_b.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/select_003.ogg", roles: ["ui.beep", "text.blip"], intensity: "subtle", character: ["digital"], impact_s: 0.016, priority: 2}
+  - {id: "ui_click_a", category: "click", file: "ui_click_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/click_001.ogg", roles: ["ui.click", "text.click"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 3}
+  - {id: "ui_switch", category: "click", file: "ui_switch.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/switch_001.ogg", roles: ["ui.click"], intensity: "subtle", character: ["digital"], impact_s: 0.107, priority: 3}
+  - {id: "ui_tick_a", category: "click", file: "ui_tick_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/tick_001.ogg", roles: ["text.tick", "data.tick"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 3}
+  - {id: "ui_tick_b", category: "click", file: "ui_tick_b.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/tick_002.ogg", roles: ["text.tick", "data.tick"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 3}
+  - {id: "ui_count_a", category: "click", file: "ui_count_a.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/scroll_001.ogg", roles: ["data.count"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "ui_count_b", category: "click", file: "ui_count_b.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/scroll_003.ogg", roles: ["data.count"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "ui_pluck", category: "pop", file: "ui_pluck.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/pluck_001.ogg", roles: ["ui.notification", "text.pop"], intensity: "subtle", character: ["organic"], impact_s: 0.0, priority: 2}
+  - {id: "ui_swipe_in", category: "transition", file: "ui_swipe_in.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/maximize_001.ogg", roles: ["transition.swipe"], intensity: "subtle", character: ["digital"], impact_s: 0.146, priority: 2}
+  - {id: "ui_swipe_out", category: "transition", file: "ui_swipe_out.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/minimize_001.ogg", roles: ["transition.swipe"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "ui_error", category: "notification", file: "ui_error.wav", license: "cc0", source: "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/error_004.ogg", roles: ["ui.beep"], intensity: "subtle", character: ["digital"], impact_s: 0.0, context: "loss", priority: 2}
+  - {id: "blip_pep_a", category: "click", file: "blip_pep_a.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/pepSound1.ogg", roles: ["text.blip"], intensity: "subtle", character: ["digital"], impact_s: 0.12, priority: 2}
+  - {id: "blip_pep_b", category: "click", file: "blip_pep_b.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/pepSound2.ogg", roles: ["text.blip"], intensity: "subtle", character: ["digital"], impact_s: 0.182, priority: 2}
+  - {id: "blip_tone", category: "click", file: "blip_tone.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/tone1.ogg", roles: ["text.blip", "ui.beep"], intensity: "subtle", character: ["digital"], impact_s: 0.089, priority: 2}
+  - {id: "rise_power_a", category: "riser", file: "rise_power_a.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/powerUp1.ogg", roles: ["data.ascending"], intensity: "normal", character: ["digital"], impact_s: 0.097, priority: 2}
+  - {id: "rise_power_b", category: "riser", file: "rise_power_b.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/powerUp4.ogg", roles: ["data.ascending", "data.success"], intensity: "subtle", character: ["digital"], impact_s: 0.14, priority: 2}
+  - {id: "rise_power_c", category: "riser", file: "rise_power_c.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/powerUp7.ogg", roles: ["data.ascending"], intensity: "subtle", character: ["digital"], impact_s: 0.108, priority: 2}
+  - {id: "rise_phaser", category: "riser", file: "rise_phaser.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/phaserUp1.ogg", roles: ["data.ascending"], intensity: "subtle", character: ["digital"], impact_s: 0.095, priority: 2}
+  - {id: "rise_high", category: "riser", file: "rise_high.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/highUp.ogg", roles: ["data.ascending"], intensity: "subtle", character: ["digital"], impact_s: 0.151, priority: 2}
+  - {id: "chime_three", category: "notification", file: "chime_three.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/threeTone1.ogg", roles: ["data.success", "accent.reveal_chime"], intensity: "subtle", character: ["digital"], impact_s: 0.087, priority: 2}
+  - {id: "chime_two", category: "notification", file: "chime_two.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/twoTone1.ogg", roles: ["data.success", "ui.notification"], intensity: "subtle", character: ["digital"], impact_s: 0.113, priority: 2}
+  - {id: "glitch_zap", category: "transition", file: "glitch_zap.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/zap1.ogg", roles: ["ui.glitch"], intensity: "normal", character: ["digital"], impact_s: 0.115, priority: 2}
+  - {id: "glitch_trash", category: "transition", file: "glitch_trash.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/spaceTrash1.ogg, extrait de 0 s sur 0.6 s", roles: ["ui.glitch"], intensity: "subtle", character: ["digital"], impact_s: 0.091, priority: 2}
+  - {id: "fall_phaser", category: "notification", file: "fall_phaser.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/phaserDown1.ogg", roles: ["data.descending"], intensity: "subtle", character: ["digital"], impact_s: 0.117, context: "loss", priority: 2}
+  - {id: "fall_high", category: "notification", file: "fall_high.wav", license: "cc0", source: "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/highDown.ogg", roles: ["data.descending"], intensity: "subtle", character: ["digital"], impact_s: 0.112, context: "loss", priority: 2}
+  - {id: "hit_punch_medium", category: "hit", file: "hit_punch_medium.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactPunch_medium_000.ogg", roles: ["accent.short_impact", "comedy.impact"], intensity: "normal", character: ["organic"], impact_s: 0.018, priority: 2}
+  - {id: "hit_punch_heavy", category: "hit", file: "hit_punch_heavy.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactPunch_heavy_000.ogg", roles: ["comedy.impact", "accent.short_impact"], intensity: "strong", character: ["organic"], impact_s: 0.023, priority: 2}
+  - {id: "hit_light", category: "hit", file: "hit_light.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactGeneric_light_000.ogg", roles: ["transition.hit", "text.click"], intensity: "subtle", character: ["organic"], impact_s: 0.0, priority: 3}
+  - {id: "hit_soft", category: "hit", file: "hit_soft.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactSoft_heavy_000.ogg", roles: ["transition.hit"], intensity: "normal", character: ["organic"], impact_s: 0.001, priority: 2}
+  - {id: "bell_heavy", category: "notification", file: "bell_heavy.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactBell_heavy_000.ogg", roles: ["accent.reveal_chime"], intensity: "normal", character: ["organic"], impact_s: 0.0, priority: 2}
+  - {id: "hit_plate", category: "impact", file: "hit_plate.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactPlate_heavy_000.ogg", roles: ["accent.short_impact"], intensity: "normal", character: ["organic"], impact_s: 0.0, priority: 2}
+  - {id: "tink_glass", category: "pop", file: "tink_glass.wav", license: "cc0", source: "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactGlass_light_000.ogg", roles: ["text.tick", "text.pop"], intensity: "subtle", character: ["organic"], impact_s: 0.0, priority: 3}
+  - {id: "glitch_computer_a", category: "transition", file: "glitch_computer_a.wav", license: "cc0", source: "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/computerNoise_000.ogg, extrait de 0 s sur 0.4 s", roles: ["ui.glitch"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "glitch_computer_b", category: "transition", file: "glitch_computer_b.wav", license: "cc0", source: "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/computerNoise_001.ogg, extrait de 1 s sur 0.4 s", roles: ["ui.glitch"], intensity: "subtle", character: ["digital"], impact_s: 0.0, priority: 2}
+  - {id: "boom_low", category: "impact", file: "boom_low.wav", license: "cc0", source: "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/lowFrequency_explosion_000.ogg, extrait de 0 s sur 1.4 s", roles: ["accent.bass_impact", "accent.cinematic_hit"], intensity: "strong", character: ["cinematic"], impact_s: 0.148, priority: 1}
+  - {id: "crunch_hit", category: "impact", file: "crunch_hit.wav", license: "cc0", source: "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/explosionCrunch_000.ogg", roles: ["accent.cinematic_hit"], intensity: "strong", character: ["cinematic"], impact_s: 0.0, priority: 2}
+  - {id: "whoosh_field", category: "whoosh", file: "whoosh_field.wav", license: "cc0", source: "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/forceField_000.ogg", roles: ["transition.whoosh"], intensity: "normal", character: ["digital"], impact_s: 0.058, priority: 2}

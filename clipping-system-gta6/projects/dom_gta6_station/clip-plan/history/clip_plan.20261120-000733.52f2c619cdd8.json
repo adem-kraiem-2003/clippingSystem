@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f0ee-f0be-7025-8099-c1cc6b4ec819.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 40.4,
+      "duration": 40.09,
+      "hook": "Dasgas Dom vs GTA 6 gas prices",
+      "topic": "Dom is shocked by the price of gas in GTA 6, then robs the convenience store",
+      "reason": "Self-contained: the complaint about the $44 fill-up, then the hold-up of the cashier, with Dom's voice all the way. Quiet stretches while walking are tightened.",
+      "context_needed": "none",
+      "estimated_quality": 5,
+      "title": "Dasgas Dom is shocked by GTA 6 gas prices then robs the store",
+      "caption": "$44 to fill up?? 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 40.09,
+        "first_word": "w_000001",
+        "last_word": "w_000056",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "Easy. Wait, wait, wait, but like, where do I cash",
+        "last_words": "the fucking money. Give me everything. Give me fucking everything."
+      },
+      "evidence": null
+    }
+  ]
+}

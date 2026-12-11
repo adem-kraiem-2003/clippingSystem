@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny", "reaction"],
+    "emotion": "shocked",
+    "pace": "slow",
+    "summary": "Dom conduit, lit le message de Lucia, puis regarde sur le téléphone du jeu une bagarre devant le 24/7 et réagit.",
+    "moments": [
+      {"at": "w_000001", "kind": "hook", "note": "il lit le message de Lucia au volant"},
+      {"at": "w_000019", "kind": "payoff", "note": "« And he's on the floor »"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "réaction de Dom à une vidéo du jeu : sous-titres sobres, ni zoom ni effet ; longs silences raccourcis sans couper la vidéo du téléphone"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "t=17.9",
+    "teaser": null,
+    "payoff": {"start": "w_000019", "end": "t=17.9"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": {"tighten_over_s": 3, "keep_s": 1.5, "reason": "Dom regarde la vidéo du téléphone sans parler : garder un peu de la vidéo, pas tout"},
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": ["w_000013", "w_000023"],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Watched A Fight On His Phone While Driving In GTA 6", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu cadré sur le téléphone, titre-phrase fixe, silences raccourcis, sous-titres, insulte bipée, gros mots masqués par des astérisques, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"}
+  ]
+}

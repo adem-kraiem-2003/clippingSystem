@@ -1,0 +1,43 @@
+# Notation lhm_01i3
+
+Durée 55.0 s ; typographie conforme ; niveau -14.4 LUFS
+
+| Critère | Poids | Proposée (indicateurs) | Retenue | Source |
+|---|---|---|---|---|
+| Zooms et cadrages | 20 % | 7.5 | 7.5 | indicateurs, plafond 8 |
+| Sound design et synchronisation | 20 % | 8.0 | 8.0 | indicateurs, plafond 8 |
+| Hook et structure narrative | 20 % | 8.0 | 8.0 | indicateurs, plafond 8 |
+| Rythme et fluidité | 15 % | 7.5 | 7.5 | indicateurs, plafond 8 |
+| Pertinence des images et motions | 15 % | 6.5 | 6.5 | indicateurs, plafond 8 |
+| Cohérence générale | 10 % | 8.0 | 8.0 | indicateurs, plafond 8 |
+| **Note pondérée** | | | **7.6** | |
+
+## Indicateurs
+
+- clip : lhm_01i3
+- dur : 55.01339999999999
+- cold : 2.9196000000000026
+- rep : 16.3924
+- snaps : 5
+- snaps_at_cam : 2
+- moves : 75
+- static : 15.810467311399998
+- max_scale : 1.2147
+- flashes : 0
+- hook_spoken : 1.0
+- last_ok : True
+- sfx : 6
+- sfx_per_min : 6.543860223145634
+- sfx_on_cuts : 0
+- signature : False
+- roles : ['end', 'payoff', 'riser', 'statement', 'transition']
+- min_margin : 6.0
+- graphics : 1
+- wide : 0
+- cuts_per_min : 4.36257348209709
+- lufs : -14.4
+- typo : True
+
+## Défauts relevés
+
+- 16 s sans changement de cadre

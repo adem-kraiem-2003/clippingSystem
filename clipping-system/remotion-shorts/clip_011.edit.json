@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_011",
+  "analysis": {
+    "types": [
+      "story",
+      "funny"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Trae et MPJ racontent leur dispute de colocataires : la lumière éteinte, rallumée, éteinte, rallumée, jusqu'à ce que ça chauffe.",
+    "moments": [
+      {
+        "at": "w_003385",
+        "kind": "hook",
+        "note": "MPJ relance le récit"
+      },
+      {
+        "at": "w_003431",
+        "kind": "claim",
+        "note": "l'origine du conflit"
+      },
+      {
+        "at": "w_003500",
+        "kind": "payoff",
+        "note": "la chute : ça a chauffé"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "DEFAULT",
+    "reason": "Anecdote drôle à deux voix : rythme serré, sous-titres qui claquent"
+  },
+  "structure": {
+    "start": "w_003350",
+    "end": "w_003505:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003500",
+      "end": "w_003505:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_003370",
+      "end": "w_003370",
+      "reason": "hésitation répétée",
+      "transition": "cut"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.45,
+    "keep_s": 0.18,
+    "keep_after": [],
+    "reason": "resserrer les respirations"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": [
+      {
+        "at": "t=10.7607",
+        "layout": "fit_blur",
+        "reason": "plan large : les deux personnes à l'image"
+      },
+      {
+        "at": "t=23.2733",
+        "layout": "track_face",
+        "reason": "retour au gros plan"
+      }
+    ]
+  },
+  "zooms": [
+    {
+      "at": "w_003465",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "MPJ accuse : tu as attendu que je me recouche"
+    },
+    {
+      "at": "w_003500",
+      "until": "@end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "la chute"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003360",
+      "w_003361",
+      "w_003362",
+      "w_003366",
+      "w_003403",
+      "w_003423",
+      "w_003433",
+      "w_003434",
+      "w_003505"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_003474": "turned",
+      "w_003491": "turned the"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "THE LIGHT SWITCH WAR",
+      "at": "@start",
+      "until": "w_003362:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "campagne : audio du podcast seul, sans musique"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du podcast Curious Mike (épisode avec Trae Young), publié dans le cadre de la campagne ClipFarm x Curious Mike ; droits : autorisation de campagne uniquement",
+    "added_value": "accroche écrite, sous-titres mot par mot corrigés, recadrage vertical, pauses resserrées, filigrane de campagne"
+  }
+}

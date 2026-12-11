@@ -1,0 +1,74 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+*.iml
+.vscode/
+.playwright-mcp/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Node / build outputs
+node_modules/
+.next/
+.gradle/
+build/
+dist/
+out/
+coverage/
+.npm/
+.local/
+
+# Media (large — keep out of git)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.opus
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# ML models / weights
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+*.pkl
+*.joblib
+
+# Logs / temp
+*.log
+*.tmp
+tmp_obj_*

@@ -1,0 +1,14 @@
+{
+ "whoosh_simple": {
+  "mean_db": -19.1,
+  "duration": 0.575
+ },
+ "whoosh_soft": {
+  "mean_db": -18.0,
+  "duration": 0.55
+ },
+ "ov_air_swoosh": {
+  "mean_db": -22.1,
+  "duration": 0.49
+ }
+}

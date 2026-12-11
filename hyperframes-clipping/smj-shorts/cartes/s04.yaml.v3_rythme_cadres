@@ -1,0 +1,86 @@
+clip: s04
+sujet: CADRANS
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [522.58, 525.36]
+source: [513.74, 571.68]
+queue: 1.0
+sons_animations: true
+hote:
+- [566.72, 571.68]
+retirer:
+- [532.44, 536.86, "« or get more users or make more money like those are the dials and so »"]
+- [539.34, 560.18, "passage sur la publicité et les élections"]
+- [561.16, 566.72, "pause et « and return on investments… »"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, a: 3.05, duree: 2.2}
+mots_cles: []
+lignes:
+- phrase: what you don't notice is a dial that says be healthy for your kids
+  camera: aucune
+  cadre: solo_cu
+  pastilles:
+  - {mot: dial, texte: a dial that says}
+  - {mot: healthy, texte: healthy for your kids, pointille: true}
+  texte:
+  - cap:what you don't notice
+  - cap:is a dial that says be
+  - gros:healthy for your kids
+- phrase: i remember there's a point in the movie where he talks about zuck wanting three dials
+  camera: aucune
+  cadre: solo_ms
+  texte:
+  - cap:i remember there's a point
+  - cap:in the movie where he talks
+  - cap:about zuck wanting
+  - gros:three dials
+- phrase: and it was make more money get more users and more time on site
+  sans_texte: true
+  liste:
+    etendre: 1
+    etiquette: {mot: and, texte: and it was}
+    elements:
+    - {mot: more, n: 1, texte: more money, anim: money-with-wings}
+    - {mot: more, n: 2, texte: more users, anim: eyes}
+    - {mot: more, n: 3, texte: more time on site, anim: hourglass}
+    - {mot: healthy, texte: healthy for your kids, anim: question-mark, boite: pointille}
+    fin: {mot: kids}
+- phrase: and what you don't notice is a dial that says be healthy for your kids
+  sans_texte: true
+- phrase: so you're sitting there and you're
+  cadre: solo_ms
+- phrase: cranking their revenue number you're cranking the time on site like get them addicted keep them on the site
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  cles: [addicted]
+- phrase: they don't do it because it doesn't make you more money to do that
+  camera: poussee
+  intensite: 2
+  cadre: solo_ms
+- phrase: and so in the end it's about money
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  animations:
+  - {nom: money-with-wings, mot: money, boucle: true}
+  texte:
+  - cap:and so in the end
+  - cap:it's about
+  - gros:money
+- phrase: ironically a lot of these executives don't let their kids
+  camera: poussee
+  intensite: 2
+  cadre: solo_ms
+  cles: [their, kids]
+  animations:
+  - {nom: red-heart, mot: kids, boucle: true, reste: true}
+- phrase: on social media because they know what's happening
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+- phrase: on the back end
+  camera: punch
+  intensite: 3
+  cadre: solo_cu

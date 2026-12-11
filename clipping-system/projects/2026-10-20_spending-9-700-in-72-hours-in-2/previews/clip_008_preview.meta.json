@@ -1,0 +1,36 @@
+{
+  "key": {
+    "render": "030286f9828966edd531afaaf8fea5d9933505e6e1d852a404fc836461a7af32",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_008",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "campagne juvon : gros mot prononcé à 13.1 s (w_003923, « shit ») : audible même si masqué à l'écran"
+  ],
+  "qc": "ok",
+  "duration": 15.900000000000002,
+  "raw": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_008_source.mp4",
+  "created_at": "2026-10-23T20:20:20+00:00",
+  "elapsed_s": 31.0
+}

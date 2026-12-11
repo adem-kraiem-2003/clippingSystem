@@ -1,0 +1,14 @@
+{
+ "chime_two": {
+  "mean_db": -14.5,
+  "duration": 0.721
+ },
+ "tink_glass": {
+  "mean_db": -21.8,
+  "duration": 0.231
+ },
+ "whoosh_soft": {
+  "mean_db": -18.0,
+  "duration": 0.55
+ }
+}

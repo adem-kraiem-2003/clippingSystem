@@ -1,0 +1,35 @@
+{
+  "key": {
+    "format_version": 2,
+    "media_size": 122250477,
+    "media_modified_ns": 1795200415745877200,
+    "whisper": {
+      "model": "large-v3-turbo",
+      "language": "en",
+      "device": "cuda",
+      "compute_type": "int8_float16",
+      "vad_filter": true,
+      "condition_on_previous_text": false
+    },
+    "transcript": {
+      "paragraph_gap_s": 1.5,
+      "max_words_per_second": 12.0,
+      "vad_min_silence_ms": 150
+    },
+    "faster_whisper": "1.2.1"
+  },
+  "details": {
+    "model": "large-v3-turbo",
+    "device": "cuda",
+    "language": "en",
+    "words": 323,
+    "segments": 58,
+    "dropped_segments": 0,
+    "compressed_segments": 0,
+    "silences": 78,
+    "elapsed_s": 11.2,
+    "speed_x_realtime": 16.3
+  },
+  "dropped": [],
+  "compressed": []
+}

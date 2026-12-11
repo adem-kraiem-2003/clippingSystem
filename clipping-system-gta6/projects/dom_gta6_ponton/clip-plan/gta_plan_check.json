@@ -1,0 +1,13 @@
+{
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "clip_score": 0.467,
+      "reason": "No gameplay window was detected; chosen on the voice only. Weak visuals, quiet stretches tightened.",
+      "errors": []
+    }
+  ],
+  "ok": true
+}

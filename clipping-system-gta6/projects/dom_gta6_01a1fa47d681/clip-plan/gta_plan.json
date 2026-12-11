@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "Show the GTA 6 pool mini-game from the aim to the scratch, with Dom's reaction.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 16.0,
+        "event_start": 22.0,
+        "payoff_end": 59.3,
+        "reaction_end": 59.6
+      },
+      "criteria": {
+        "hook": 0.6,
+        "narrative_completeness": 0.8,
+        "standalone_clarity": 0.85,
+        "payoff": 0.65,
+        "visual_readability": 0.7
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "New game feature: gameplay first, Dom's reaction second."
+    }
+  ]
+}

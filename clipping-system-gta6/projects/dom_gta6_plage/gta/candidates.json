@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "duration_s": 54.017,
+  "chat_delay": {
+    "seconds": null,
+    "events": 1,
+    "method": "default",
+    "strength": null,
+    "note": "pas assez d'événements ou de chat : 5 s par défaut"
+  },
+  "facecam": true,
+  "facecam_approved": false,
+  "candidates": [
+    {
+      "candidate_id": "gtc_0001",
+      "start": 28.25,
+      "end": 40.977,
+      "anchor": "moment",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "category": "combat_action",
+      "narrative": {
+        "setup_start": 28.25,
+        "event_start": 33.341,
+        "payoff_end": 40.977,
+        "reaction_end": null,
+        "audience_reaction_end": null
+      },
+      "scores": {
+        "gameplay_interest_score": 0.8,
+        "visual_potential_score": 0.75,
+        "moment_confidence": 0.85,
+        "streamer_reaction_score": null,
+        "collective_reaction_score": null,
+        "chat_relevance_score": null,
+        "heatmap_score": null,
+        "speech_words": 25
+      },
+      "predictions": [],
+      "correlations": [
+        {
+          "kind": "transcript",
+          "ref": "w_000072",
+          "t": 28.34,
+          "delay_s": null,
+          "evidence": "25 mots ; « Wait, hold on. »"
+        }
+      ],
+      "qualified": true,
+      "qualify_reasons": [
+        "moment de jeu fort (combat_action, intérêt 0.80, confiance 0.85)"
+      ],
+      "needs_visual_review": false
+    }
+  ],
+  "skipped": []
+}

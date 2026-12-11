@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,80,&H00FFFFFF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H00000000,&H00000000,&H260AD6FF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H000AD6FF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H000AD6FF,&H000AD6FF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: Overlay_title,Arial Black,52,&H00000000,&H00000000,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H000AD6FF,&H000AD6FF,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:18.70,Overlay_title,,0,0,0,,{\an5\pos(540,557)}Dasgas Dom Told A Happy Canoe Guy To Get A Yacht In GTA 6
+Dialogue: 10,0:00:00.11,0:00:01.07,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(320,320,\c&H00FFFFFF)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(640,640,\c&H000AD6FF)\t(960,960,\c&H00FFFFFF)}HE'S
+Dialogue: 10,0:00:01.07,0:00:01.59,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}CANOEING?
+Dialogue: 10,0:00:01.59,0:00:01.95,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(160,160,\c&H00FFFFFF)}ALRIGHT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(240,240,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}HOLD
+Dialogue: 10,0:00:01.95,0:00:02.30,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}ON
+Dialogue: 10,0:00:03.83,0:00:04.29,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(104,104,\c&H00FFFFFF)}HE'S {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(104,104,\c&H000AD6FF)\t(464,464,\c&H00FFFFFF)}CANOEING
+Dialogue: 10,0:00:04.29,0:00:04.83,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(320,320,\c&H00FFFFFF)}HAPPILY?
+Dialogue: 10,0:00:04.83,0:00:05.73,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}IS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}HE {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}HAPPY?
+Dialogue: 10,0:00:07.07,0:00:07.77,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}SHUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(360,360,\c&H000AD6FF)\t(540,540,\c&H00FFFFFF)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(540,540,\c&H000AD6FF)\t(700,700,\c&H00FFFFFF)}F***
+Dialogue: 10,0:00:07.77,0:00:08.59,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(100,100,\c&H00FFFFFF)}UP {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(160,160,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}FAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(300,300,\c&H000AD6FF)\t(500,500,\c&H00FFFFFF)}ASS
+Dialogue: 10,0:00:08.59,0:00:09.33,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}HE'S {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(300,300,\c&H000AD6FF)\t(660,660,\c&H00FFFFFF)}CANOEING?
+Dialogue: 10,0:00:09.33,0:00:09.55,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(80,80,\c&H00FFFFFF)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(100,100,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}YOU'RE
+Dialogue: 10,0:00:09.55,0:00:09.95,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}HAPPY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(220,220,\c&H000AD6FF)\t(400,400,\c&H00FFFFFF)}WITH
+Dialogue: 10,0:00:09.95,0:00:10.37,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}LIFE?
+Dialogue: 10,0:00:11.16,0:00:11.97,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(296,296,\c&H00FFFFFF)}F****** {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(296,296,\c&H000AD6FF)\t(636,636,\c&H00FFFFFF)}DIE
+Dialogue: 10,0:00:11.97,0:00:12.35,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}N****
+Dialogue: 10,0:00:13.65,0:00:13.95,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}STUPID
+Dialogue: 10,0:00:13.95,0:00:14.51,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}BASTARD
+Dialogue: 10,0:00:15.86,0:00:16.31,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(112,112,\c&H00FFFFFF)}F*** {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(252,252,\c&H000AD6FF)\t(312,312,\c&H00FFFFFF)}YOU {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(312,312,\c&H000AD6FF)\t(452,452,\c&H00FFFFFF)}AND
+Dialogue: 10,0:00:16.31,0:00:17.21,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(120,120,\c&H00FFFFFF)}YOUR {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}CANOE
+Dialogue: 10,0:00:17.21,0:00:17.67,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(228,228,\c&H00FFFFFF)}BROKE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(228,228,\c&H000AD6FF)\t(348,348,\c&H00FFFFFF)}ASS
+Dialogue: 10,0:00:17.67,0:00:17.81,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(100,100,\c&H00FFFFFF)}N****
+Dialogue: 10,0:00:17.81,0:00:18.45,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(120,120,\c&H00FFFFFF)}GET {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(120,120,\c&H000AD6FF)\t(200,200,\c&H00FFFFFF)}A {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}YACHT

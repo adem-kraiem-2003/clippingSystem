@@ -1,0 +1,189 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_003750",
+    "last": "w_003760",
+    "start": 0.0,
+    "end": 2.636,
+    "text": "That is the worst hot chocolate I ever had in my",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_003753",
+    "last": "w_003753",
+    "start": 0.616,
+    "end": 0.976,
+    "text": "worst",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003756",
+    "last": "w_003756",
+    "start": 1.596,
+    "end": 1.796,
+    "text": "I",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_003766",
+    "last": "w_003768",
+    "start": 4.376,
+    "end": 6.576,
+    "text": "bad. That's undrinkable.",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003776",
+    "last": "w_003779",
+    "start": 8.336,
+    "end": 8.956,
+    "text": "10 out of 10",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003776",
+    "last": "w_003776",
+    "start": 8.336,
+    "end": 8.516,
+    "text": "10",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003779",
+    "last": "w_003779",
+    "start": 8.776,
+    "end": 8.956,
+    "text": "10",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_003780",
+    "last": "w_003780",
+    "start": 8.956,
+    "end": 9.296,
+    "text": "French",
+    "evidence": "nom propre « French »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_003785",
+    "last": "w_003785",
+    "start": 10.316,
+    "end": 10.536,
+    "text": "French",
+    "evidence": "nom propre « French »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "question",
+    "first": "w_003791",
+    "last": "w_003792",
+    "start": 11.776,
+    "end": 12.156,
+    "text": "That shit?",
+    "evidence": "phrase interrogative",
+    "confidence": 0.6,
+    "motions": []
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003794",
+    "last": "w_003802",
+    "start": 12.676,
+    "end": 13.676,
+    "text": "not going to tell by the way it looked.",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003815",
+    "last": "w_003815",
+    "start": 15.536,
+    "end": 15.716,
+    "text": "best",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_003816",
+    "last": "w_003818",
+    "start": 15.716,
+    "end": 16.576,
+    "text": "French Toasters I",
+    "evidence": "nom propre « French Toasters I »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  }
+]

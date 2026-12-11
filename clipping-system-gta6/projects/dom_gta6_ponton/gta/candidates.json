@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "duration_s": 75.017,
+  "chat_delay": {
+    "seconds": null,
+    "events": 0,
+    "method": "default",
+    "strength": null,
+    "note": "pas assez d'événements ou de chat : 5 s par défaut"
+  },
+  "facecam": true,
+  "facecam_approved": false,
+  "candidates": [],
+  "skipped": []
+}

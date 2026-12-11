@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_004",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "Verdict sur la cuisine dominicaine : 6 sur 10 au total, 7 pour la queue de bœuf, 3 pour le reste.",
+    "moments": [
+      {
+        "at": "w_003276",
+        "kind": "hook",
+        "note": "la queue de bœuf"
+      },
+      {
+        "at": "w_003296",
+        "kind": "claim",
+        "note": "l'aveu"
+      },
+      {
+        "at": "w_003310",
+        "kind": "punchline",
+        "note": "la note globale"
+      },
+      {
+        "at": "w_003321",
+        "kind": "payoff",
+        "note": "la chute"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "DEFAULT",
+    "reason": "Trois notes qui montent puis tombent : rythme resserré, sous-titres en pop"
+  },
+  "structure": {
+    "start": "w_003272",
+    "end": "w_003328:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003315",
+      "end": "w_003328:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.5,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "resserrer le silence sur les plats, garder un temps avant la chute"
+  },
+  "reframe": {
+    "layout": "fit_blur",
+    "no_face": "fit_blur",
+    "shots": [
+      {
+        "at": "t=4.3585",
+        "layout": "track_face",
+        "reason": "retour au gros plan"
+      }
+    ]
+  },
+  "zooms": [
+    {
+      "at": "w_003310",
+      "until": null,
+      "strength": "medium",
+      "ease": "smooth",
+      "reason": "la note globale"
+    },
+    {
+      "at": "w_003326",
+      "until": "@end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "la chute"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003277",
+      "w_003310",
+      "w_003311",
+      "w_003312",
+      "w_003313",
+      "w_003320",
+      "w_003328"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "THE HONEST VERDICT",
+      "at": "@start",
+      "until": "w_003289:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait d'un vlog de voyage (fichier local, droits non précisés)",
+    "added_value": "accroche écrite, sous-titres mot par mot, plan large sur fond flou pour les plats puis recadrage vertical, silence resserré, zoom sur la chute"
+  }
+}

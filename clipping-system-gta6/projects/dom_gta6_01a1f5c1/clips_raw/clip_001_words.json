@@ -1,0 +1,66 @@
+[
+  {
+    "id": "w_000027",
+    "word": "Beautiful",
+    "start": 12.09,
+    "end": 12.57,
+    "probability": 0.988,
+    "segment": "s_00008"
+  },
+  {
+    "id": "w_000028",
+    "word": "death.",
+    "start": 12.57,
+    "end": 12.97,
+    "probability": 1.0,
+    "segment": "s_00008"
+  },
+  {
+    "id": "w_000029",
+    "word": "Hey,",
+    "start": 15.43,
+    "end": 15.69,
+    "probability": 0.735,
+    "segment": "s_00009"
+  },
+  {
+    "id": "w_000030",
+    "word": "got",
+    "start": 16.55,
+    "end": 17.13,
+    "probability": 0.594,
+    "segment": "s_00009"
+  },
+  {
+    "id": "w_000031",
+    "word": "rid",
+    "start": 17.13,
+    "end": 17.29,
+    "probability": 1.0,
+    "segment": "s_00009"
+  },
+  {
+    "id": "w_000032",
+    "word": "of",
+    "start": 17.29,
+    "end": 17.41,
+    "probability": 1.0,
+    "segment": "s_00009"
+  },
+  {
+    "id": "w_000033",
+    "word": "Donny's",
+    "start": 17.41,
+    "end": 17.69,
+    "probability": 0.808,
+    "segment": "s_00009"
+  },
+  {
+    "id": "w_000034",
+    "word": "car.",
+    "start": 17.69,
+    "end": 17.93,
+    "probability": 1.0,
+    "segment": "s_00009"
+  }
+]

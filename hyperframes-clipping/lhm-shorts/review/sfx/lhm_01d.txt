@@ -1,0 +1,10 @@
+lhm_01d : niveau de parole -36.6 dB (RMS 100 ms, 75e centile), 9 sons
+    0.23 s  pic   0.30 s  hook       ov_air_swoosh     gain  -30.8 dB  marge sous la voix  20.3 dB  (voix locale -30.8 dB, centre spectral 2014 Hz)
+    0.87 s  pic   0.88 s  jump       ui_swipe_out      gain  -39.5 dB  marge sous la voix  21.8 dB  (voix locale -33.3 dB, centre spectral 4512 Hz)
+    2.88 s  pic   3.04 s  tag        ui_swipe_in       gain  -32.4 dB  marge sous la voix  13.9 dB  (voix locale -36.8 dB, centre spectral 4382 Hz)
+   19.39 s  pic  19.39 s  jump       ui_swipe_out      gain  -39.5 dB  marge sous la voix  11.2 dB  (voix locale -43.9 dB, centre spectral 4512 Hz)
+   25.52 s  pic  25.82 s  jump       whoosh_soft       gain  -39.4 dB  marge sous la voix  19.4 dB  (voix locale -40.3 dB, centre spectral 5407 Hz)
+   27.80 s  pic  27.80 s  punch      hit_light         gain  -30.8 dB  marge sous la voix  23.2 dB  (voix locale -28.0 dB, centre spectral 873 Hz)
+   42.36 s  pic  42.36 s  punch      hit_light         gain  -30.8 dB  marge sous la voix  11.1 dB  (voix locale -40.2 dB, centre spectral 873 Hz)
+   48.35 s  pic  48.36 s  end        tink_glass        gain  -31.5 dB  marge sous la voix  15.1 dB  (voix locale -36.6 dB, centre spectral 1622 Hz)
+   47.83 s  pic  48.36 s  swell      whoosh_reverse    gain  -36.2 dB  marge sous la voix  21.4 dB  (voix locale -36.6 dB, centre spectral 4719 Hz)

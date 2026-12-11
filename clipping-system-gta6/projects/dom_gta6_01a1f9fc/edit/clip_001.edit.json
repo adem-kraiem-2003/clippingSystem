@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "excited",
+    "pace": "medium",
+    "summary": "Lucia fuit une maison en feu pendant que Dom panique devant l'argent ; sur le menu pause, il la compare à Ghost Rider.",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "la fuite de la maison en feu"
+      },
+      {
+        "at": "w_000046",
+        "kind": "punchline",
+        "note": "« this b**** ran through fire like Ghost Rider »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : la webcam passe en grand pendant le menu pause (image faible), zoom lent sur la fuite et zoom rapide sur « Ghost Rider »"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000066:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000046",
+      "end": "w_000066:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 3,
+    "keep_s": 1.2,
+    "reason": "la cinématique et le menu pause sans parole"
+  },
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": [
+      {
+        "at": "w_000037",
+        "layout": "reaction_stack",
+        "reason": "menu pause : rien à voir dans le jeu, Dom porte la blague face caméra"
+      }
+    ]
+  },
+  "zooms": [
+    {
+      "at": "w_000001",
+      "until": "w_000010:end",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "la fuite de la maison en feu"
+    },
+    {
+      "at": "w_000054",
+      "until": "w_000055:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« Ghost Rider »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000049",
+      "w_000055"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Says Lucia Ran Through Fire Like Ghost Rider In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000054",
+      "sound": "impact",
+      "variant": "impact_boom",
+      "level": "subtle",
+      "reason": "appuie « Ghost Rider »"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu (et plus grande encore pendant le menu pause), titre-phrase fixe, gros sous-titres mot par mot, silences raccourcis, zooms et effet sonore, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

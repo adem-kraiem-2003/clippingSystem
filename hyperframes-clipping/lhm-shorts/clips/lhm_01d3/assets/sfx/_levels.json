@@ -1,0 +1,22 @@
+{
+ "lhm2_end_tink": {
+  "mean_db": -25.8,
+  "duration": 0.231
+ },
+ "lhm2_fah": {
+  "mean_db": -17.4,
+  "duration": 1.25
+ },
+ "lhm2_smooth_whoosh": {
+  "mean_db": -22.2,
+  "duration": 0.55
+ },
+ "lhm2_soft_impact": {
+  "mean_db": -26.1,
+  "duration": 0.161
+ },
+ "lhm2_soft_pop": {
+  "mean_db": -20.9,
+  "duration": 0.145
+ }
+}

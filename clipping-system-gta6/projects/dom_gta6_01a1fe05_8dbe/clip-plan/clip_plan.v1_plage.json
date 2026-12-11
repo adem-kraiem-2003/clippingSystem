@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fe05-8dbe-7ca5-9944-8002b567f298.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 26.3,
+      "duration": 26.33,
+      "hook": "Dasgas Dom can't steal this supercar",
+      "topic": "Dom tries to steal a red supercar (the game offers 'Smash window'), gives up for a teal pickup and drives down Ocean Drive to the beach",
+      "reason": "Shows the car-stealing prompt and a drive through the new Vice City beachfront, ending on 'this is literally where I did the interview'. Weak on talking, strong on scenery.",
+      "context_needed": "none",
+      "estimated_quality": 5,
+      "title": "Dasgas Dom Can't Steal A Supercar In GTA 6 So He Takes A Pickup To The Beach",
+      "caption": "Not even a supercar can save him 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 26.33,
+        "first_word": "w_000001",
+        "last_word": "w_000022",
+        "start_method": "requested",
+        "end_method": "gap",
+        "first_words": "You can't even steal this bitch. Let's go to the",
+        "last_words": "is literally where I did the interview. That's so fire."
+      },
+      "evidence": null
+    }
+  ]
+}

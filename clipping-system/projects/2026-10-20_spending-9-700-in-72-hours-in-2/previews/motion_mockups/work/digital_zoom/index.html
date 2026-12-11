@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 1090px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 2.680s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 1090px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1104px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 3s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="3" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1A · 1/13</div>
+  <div class="mk-name">Digital Zoom</div>
+  <div class="mk-hyp">zoom sec de 1 à 1,35 sur le visage, avec pixellisation et lignes d&#x27;écran pendant 3 images, puis retour net</div>
+  <div class="mk-band">
+<div class="m-stage"><!-- Maquette seulement : en production, le compositeur applique ce mouvement à la vidéo, image par image. -->
+<style>
+  .m-dzoom { overflow: hidden; }
+  .m-dzoom .cam, .m-dzoom .pix, .m-dzoom .rgb { position: absolute; inset: 0; transform-origin: 540px 305px; }
+  .m-dzoom img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .m-dzoom .cam { animation: dz-snap 80ms steps(1, start) 1.000s both, dz-back 380ms var(--ease-in-out) 1.900s forwards; }
+  .m-dzoom .pix { opacity: 0; transform: scale(1.35); animation: dz-glitch 130ms steps(1, end) 1.000s forwards; }
+  .m-dzoom .rgb { opacity: 0; mix-blend-mode: screen; transform: scale(1.35);
+    animation: dz-glitch 130ms steps(1, end) 1.000s forwards; }
+  .m-dzoom .rgb .r { filter: url(#dz-red); transform: translateX(16px); }
+  .m-dzoom .rgb .b { filter: url(#dz-blue); transform: translateX(-16px); }
+  .m-dzoom .scan { position: absolute; inset: 0; opacity: 0;
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.34) 0 3px, transparent 3px 7px);
+    animation: dz-scan 260ms linear 1.000s forwards; }
+  @keyframes dz-snap { from { transform: scale(1); } to { transform: scale(1.35); } }
+  @keyframes dz-back { from { transform: scale(1.35); } to { transform: scale(1); } }
+  @keyframes dz-glitch { 0% { opacity: 1; } 55% { opacity: 0.55; } 100% { opacity: 0; } }
+  @keyframes dz-scan { 0% { opacity: 0.9; } 100% { opacity: 0; } }
+</style>
+<div class="m m-dzoom">
+  <svg width="0" height="0" style="position: absolute">
+    <filter id="dz-red"><feColorMatrix values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
+    <filter id="dz-blue"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+  </svg>
+  <div class="cam"><img src="backdrop_a.jpg" alt=""></div>
+  <div class="pix"><img src="backdrop_pix.jpg" alt=""></div>
+  <div class="rgb"><img class="r" src="backdrop_a.jpg" alt=""><img class="b" src="backdrop_a.jpg" alt=""></div>
+  <div class="scan"></div>
+</div>
+</div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : reaction, punchline, claim, energy_peak, joke<br><b>son : start → text.blip / ui.glitch</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:33.33%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:63.33%;--c:#ff8a00"><i></i><span>end</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

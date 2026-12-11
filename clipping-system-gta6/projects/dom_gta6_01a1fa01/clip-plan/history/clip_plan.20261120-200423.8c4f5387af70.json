@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fa01-cdd4-7dfe-a933-1fd8d4b717c7.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 35.6,
+      "duration": 35.152,
+      "hook": "Dasgas Dom pulls off jet ski stunts",
+      "topic": "Racing on a jet ski, Dom lands two big jumps and a 360, bragging 'I'm a natural'",
+      "reason": "Spectacular jumps over the bay with Dom hyping himself up.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "Dasgas Dom thinks he's a natural on a jet ski in GTA 6",
+      "caption": "He really landed the 360 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.81,
+        "end": 35.962,
+        "first_word": "w_000001",
+        "last_word": "w_000046",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "Swag nigga 360 oh shit snap natural bird Yeah, I'm",
+        "last_words": "dumbass pregnant wife is okay. Lou. We got this. Yeah"
+      },
+      "evidence": null
+    }
+  ]
+}

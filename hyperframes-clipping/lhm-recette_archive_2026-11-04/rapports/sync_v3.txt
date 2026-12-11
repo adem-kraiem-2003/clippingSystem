@@ -1,0 +1,26 @@
+Some weights of Wav2Vec2ForCTC were not initialized from the model checkpoint at D:\hyperframes-clipping\lhm-shorts\assets\models\wav2vec2-base-960h and are newly initialized: ['wav2vec2.masked_spec_embed']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+01a3   écart médian    4 ms | 90e centile   16 ms | mots à plus de 0,2 s  1.6 % | affichés dans un silence  3.0 %
+01b3   écart médian    6 ms | 90e centile   13 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  2.1 %
+01c3   écart médian    3 ms | 90e centile   17 ms | mots à plus de 0,2 s  1.2 % | affichés dans un silence  1.1 %
+01d3   écart médian   61 ms | 90e centile   99 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence 12.7 %
+01e3   écart médian    9 ms | 90e centile   14 ms | mots à plus de 0,2 s  0.8 % | affichés dans un silence  1.6 %
+01f3   écart médian   10 ms | 90e centile   45 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  1.5 %
+01g3   écart médian   80 ms | 90e centile   92 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  6.3 %
+01h3   écart médian    8 ms | 90e centile   14 ms | mots à plus de 0,2 s  0.6 % | affichés dans un silence  1.9 %
+01i3   écart médian    8 ms | 90e centile   15 ms | mots à plus de 0,2 s  0.7 % | affichés dans un silence  0.7 %
+01j3   écart médian    6 ms | 90e centile   14 ms | mots à plus de 0,2 s  0.6 % | affichés dans un silence  0.0 %
+01k13  écart médian   81 ms | 90e centile  128 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  9.5 %
+01k23  écart médian   40 ms | 90e centile   52 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  2.1 %
+01l3   écart médian   36 ms | 90e centile   56 ms | mots à plus de 0,2 s  1.7 % | affichés dans un silence  2.5 %
+01m3   écart médian   34 ms | 90e centile   54 ms | mots à plus de 0,2 s  1.4 % | affichés dans un silence  4.1 %
+01n3   écart médian   51 ms | 90e centile   51 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence 10.4 %
+01o3   écart médian    1 ms | 90e centile   19 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  0.0 %
+01p3   écart médian    0 ms | 90e centile   20 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  1.6 %
+01q3   écart médian    5 ms | 90e centile   17 ms | mots à plus de 0,2 s  0.0 % | affichés dans un silence  3.8 %
+01r3   écart médian   32 ms | 90e centile   94 ms | mots à plus de 0,2 s  0.9 % | affichés dans un silence  4.3 %
+C:\Users\Gigabyte\AppData\Local\Programs\Python\Python39\lib\site-packages\numpy\_core\fromnumeric.py:3596: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+C:\Users\Gigabyte\AppData\Local\Programs\Python\Python39\lib\site-packages\numpy\_core\_methods.py:138: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+moyenne des v2 : écart médian nan ms, mots à plus de 0,2 s nan %, affichés dans un silence nan %

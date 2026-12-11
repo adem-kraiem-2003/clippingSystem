@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "Show the GTA 6 barbershop from the menu to the purchase.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 4.0,
+        "payoff_end": 36.6,
+        "reaction_end": 36.8
+      },
+      "criteria": {
+        "hook": 0.65,
+        "narrative_completeness": 0.75,
+        "standalone_clarity": 0.85,
+        "payoff": 0.65,
+        "visual_readability": 0.85
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "New feature, clear UI, Dom's genuine reactions."
+    }
+  ]
+}

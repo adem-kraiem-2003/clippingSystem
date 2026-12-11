@@ -1,0 +1,200 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/humor_candidate.json",
+  "$defs": {
+    "CandidateSignals": {
+      "additionalProperties": false,
+      "properties": {
+        "hot_zone_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Hot Zone Score"
+        },
+        "audience_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Audience Score"
+        },
+        "audio_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Audio Score"
+        },
+        "laughter_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Laughter Score"
+        }
+      },
+      "required": [
+        "hot_zone_score",
+        "audience_score",
+        "audio_score",
+        "laughter_score"
+      ],
+      "title": "CandidateSignals",
+      "type": "object"
+    },
+    "TranscriptLine": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "minimum": 0,
+          "title": "End",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "text"
+      ],
+      "title": "TranscriptLine",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "candidate_id": {
+      "pattern": "^cand_\\d{4}$",
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "poi_ids": {
+      "items": {
+        "pattern": "^poi_\\d{4}$",
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Poi Ids",
+      "type": "array"
+    },
+    "start": {
+      "minimum": 0,
+      "title": "Start",
+      "type": "number"
+    },
+    "end": {
+      "minimum": 0,
+      "title": "End",
+      "type": "number"
+    },
+    "focus_start": {
+      "minimum": 0,
+      "title": "Focus Start",
+      "type": "number"
+    },
+    "focus_end": {
+      "minimum": 0,
+      "title": "Focus End",
+      "type": "number"
+    },
+    "context_truncated": {
+      "title": "Context Truncated",
+      "type": "boolean"
+    },
+    "truncated_s": {
+      "minimum": 0,
+      "title": "Truncated S",
+      "type": "number"
+    },
+    "categories": {
+      "items": {
+        "enum": [
+          "hot_zone",
+          "audience",
+          "audio",
+          "laughter",
+          "humor_marker",
+          "business_marker",
+          "story_marker",
+          "question_marker"
+        ],
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Categories",
+      "type": "array"
+    },
+    "agents": {
+      "items": {
+        "enum": [
+          "humor",
+          "business",
+          "story"
+        ],
+        "type": "string"
+      },
+      "title": "Agents",
+      "type": "array"
+    },
+    "signals": {
+      "$ref": "#/$defs/CandidateSignals"
+    },
+    "transcript": {
+      "items": {
+        "$ref": "#/$defs/TranscriptLine"
+      },
+      "minItems": 1,
+      "title": "Transcript",
+      "type": "array"
+    }
+  },
+  "required": [
+    "candidate_id",
+    "poi_ids",
+    "start",
+    "end",
+    "focus_start",
+    "focus_end",
+    "context_truncated",
+    "truncated_s",
+    "categories",
+    "agents",
+    "signals",
+    "transcript"
+  ],
+  "title": "Candidat (POI + contexte) soumis aux agents d'analyse",
+  "type": "object"
+}

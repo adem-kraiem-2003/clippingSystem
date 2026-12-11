@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f9fe-0fe2-798e-9767-67d528506df9.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 21.5,
+      "duration": 21.5,
+      "hook": "Dasgas Dom promises to land the plane",
+      "topic": "Wanted by the police, Dom flies a plane between downtown towers repeating 'we gonna land it', then crashes: WASTED",
+      "reason": "Confident promise, then the crash: a clean setup and payoff in 21 s.",
+      "context_needed": "none",
+      "estimated_quality": 8,
+      "title": "Dasgas Dom promised to land the plane in GTA 6",
+      "caption": "\"We gonna land it\" 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 21.5,
+        "first_word": "w_000001",
+        "last_word": "w_000025",
+        "start_method": "margin",
+        "end_method": "requested",
+        "first_words": "We gonna land it. We gonna land it. We gonna",
+        "last_words": "it. I got you. Let's go. Let's go. Let's go."
+      },
+      "evidence": null
+    }
+  ]
+}

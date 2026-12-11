@@ -1,0 +1,64 @@
+clip: s08s2
+sujet: VERDICT
+histoire: dossier_s08
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [717.52, 719.88]
+source: [702.96, 736.00]
+queue: 1.0
+retirer:
+- [704.86, 705.02, « um »]
+- [708.00, 711.82, « where they settled for six million dollars »]
+- [713.16, 714.00, « uh »]
+- [716.74, 717.22, pause]
+- [721.70, 722.80, pause]
+- [724.22, 727.36, « like the the person's compensatory is like your actual injuries »]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 2.5, duree: 2.2}
+lignes:
+- phrase: youtube and meta went to court and lost
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  fx: {type: derriere, mot: LOST, style: affiche}
+  affiche: {mot: LOST, couleur: rouge, depuis: lost, sortie: ligne}
+- phrase: and they started doing some trials
+  cadre: solo_ms
+- phrase: one just happened a few months ago in la
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  texte: [cap:one just happened a few months ago, gros:in la]
+- phrase: snapchat and tick tock actually settled before court
+  cadre: solo_ms
+- phrase: so those aren't disclosed
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER}
+- phrase: and then youtube and meta went to court
+  cadre: solo_ms
+- phrase: and lost and
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  cles: [lost]
+- phrase: they had to pay six million three million was for the actual damages and then three million was because the evidence was so bad
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER}
+- phrase: they were like we want to punish facebook
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  cles: [punish]
+  texte: [cap:they were like we want to, gros:punish, cap:facebook]
+- phrase: and actually added another $3 million
+  cadre: solo_ms
+- phrase: just to deter them from doing it more
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: wow
+  cadre: solo_cu

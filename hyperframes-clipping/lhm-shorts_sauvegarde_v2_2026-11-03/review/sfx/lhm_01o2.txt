@@ -1,0 +1,4 @@
+lhm_01o2 : niveau de parole -28.1 dB, crête de parole -15.7 dB, 3 sons (v2)
+    0.00 s  pic   0.30 s  transition smooth_whoosh     gain  -17.7 dB  marge sous la voix  14.2 dB  (voix locale -23.7 dB, crête locale -10.8 dB)
+    4.43 s  pic   4.71 s  statement  sub_hit           gain  -16.0 dB  marge sous la voix   6.0 dB  (voix locale -26.3 dB, crête locale -9.6 dB)
+   12.74 s  pic  12.75 s  humor      comic_pop         gain  -25.8 dB  marge sous la voix   6.0 dB  (voix locale -33.5 dB, crête locale -15.9 dB)

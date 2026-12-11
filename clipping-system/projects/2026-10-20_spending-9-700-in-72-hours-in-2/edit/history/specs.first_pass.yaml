@@ -1,0 +1,245 @@
+# Spécifications d'édition du lot « Spending $9,700 in 72 hours » (vlog de voyage Porto Rico / République dominicaine).
+# Pas de campagne : musique et effets non utilisés dans cette première passe (à ajouter après les aperçus si besoin).
+clips:
+  clip_001:
+    types: [funny, story]
+    emotion: funny
+    pace: fast
+    summary: "Il se vante d'être un pilote de F1, rate la sortie une seconde plus tard, perd sept minutes, puis veut quand même emménager à Porto Rico."
+    strategy: FAST_PACED
+    profile: ENERGETIC
+    reason: "Humour d'accumulation : vantardise, sortie ratée, minutes qui s'ajoutent, rythme serré et accent vert"
+    moments:
+      - {phrase: i might be the best driver in the world, kind: hook, note: la vantardise}
+      - {phrase: just missed the exit, kind: punchline, note: la sortie ratée}
+      - {phrase: just added seven minutes, kind: reaction, note: le coût}
+      - {phrase: thinking about moving out here, kind: payoff, note: la chute}
+    payoff: [nah i aint gonna lie, "@end"]
+    pauses: [0.8, 0.3]
+    pauses_reason: "garder le silence avant « Oh, fuck » : c'est le temps comique"
+    zooms:
+      - {at: just missed the exit, strength: medium, ease: snap, reason: la sortie ratée}
+      - {at: 37 minutes away now, strength: medium, ease: snap, reason: le total}
+      - {at: i dont agree as fuck, until: i dont agree as fuck, strength: subtle, ease: snap, reason: la faim comme excuse}
+    captions:
+      preset: bold_highlight
+      corrections:
+        "i dont agree": "I'm|hungry"
+      emphasis: [best driver, F1, exit, seven minutes, "37", moving]
+      hide:
+        - {phrase: "fuck@6.8", reason: "probablement non prononcé (p = 0,17 ; absent de la seconde passe)"}
+    overlays:
+      - {text: WAIT FOR THE EXIT, until: wanted to}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres mot par mot corrigés, recadrage vertical avec plans larges sur fond flou, zooms sur la chute"
+
+  clip_002:
+    types: [funny, story]
+    emotion: funny
+    pace: fast
+    summary: "Il note une piña colada 6,5 sur 10 puis glisse vers une leçon de vie : parfois il faut sauter dans le vide."
+    strategy: MEME
+    profile: DEFAULT
+    reason: "Ironie : la note tiède puis la morale grandiloquente, zooms secs sur les mots-clés"
+    moments:
+      - {phrase: if they got pina coladas, kind: hook, note: l'envie}
+      - {phrase: like a six and a half, kind: punchline, note: la note tiède}
+      - {phrase: just jump off the ledge, kind: claim, note: la morale}
+      - {phrase: know where lifes gonna take you, kind: payoff, note: la conclusion}
+    payoff: [sometimes you gotta take that, "@end"]
+    pauses: [0.45, 0.25]
+    pauses_reason: "resserrer le silence avant la morale"
+    cuts:
+      - {phrase: like you know, reason: remplissage avant la morale, transition: punch_in}
+    zooms:
+      - {at: six and a half, strength: medium, ease: snap, reason: la note}
+      - {at: fuck it, strength: medium, ease: snap, reason: le déclic}
+      - {at: know where lifes gonna take you, until: "@end", strength: subtle, ease: smooth, reason: la conclusion}
+    captions:
+      preset: karaoke
+      corrections:
+        "little@15": "leap of"
+        "i dont know": "I don't||know"
+      emphasis: [coladas, six and a half, jump, faith]
+    overlays:
+      - {text: LOST IN PUERTO RICO, until: not the best, position: middle}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres mot par mot (« leap of faith » corrigé), recadrage vertical, remplissage coupé, zooms sur la note et la morale"
+
+  clip_003:
+    types: [story, educational]
+    emotion: calm
+    pace: fast
+    summary: "Il raconte comment ses clips postés au lycée, sans montrer son visage, sont devenus un vrai modèle économique."
+    strategy: EDUCATIONAL
+    profile: EDUCATIONAL
+    reason: "Explication d'un modèle (faceless YouTube) : sous-titres lisibles, accent bleu qui ressort sur l'éclairage rouge"
+    start: i started like
+    moments:
+      - {phrase: i started like recording clips, kind: hook, note: le point de départ}
+      - {phrase: technically faceless youtube, kind: claim, note: le concept}
+      - {phrase: business model that people actually live off of, kind: payoff, note: la découverte}
+      - {phrase: damn im already doing this, kind: reaction, note: le déclic}
+    payoff: [and i found out it was a business model, "@end"]
+    pauses: [0.5, 0.3]
+    pauses_reason: "aucun silence long à resserrer"
+    zooms:
+      - {at: technically faceless youtube, strength: subtle, ease: smooth, reason: le concept}
+      - {at: business model, until: live off of, strength: medium, ease: smooth, reason: la découverte}
+    captions:
+      preset: clean
+      corrections:
+        "and then": "|And then"
+      emphasis: [faceless youtube, business model, live off of, damn]
+      hide:
+        - {phrase: "so@8", reason: mot doublé (« So So »)}
+    overlays:
+      - {text: FROM CLIPS TO A BUSINESS, until: senior high school}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "ouverture resserrée sur la première phrase, accroche écrite, sous-titres sobres, recadrage vertical, zooms sur le concept"
+
+  clip_004:
+    types: [funny, reaction]
+    emotion: funny
+    pace: medium
+    summary: "Verdict sur la cuisine dominicaine : 6 sur 10 au total, 7 pour la queue de bœuf, 3 pour le reste."
+    strategy: FAST_PACED
+    profile: DEFAULT
+    reason: "Trois notes qui montent puis tombent : rythme resserré, sous-titres en pop"
+    moments:
+      - {phrase: real oxtails gang, kind: hook, note: la queue de bœuf}
+      - {phrase: im not a dominican food type of guy, kind: claim, note: l'aveu}
+      - {phrase: six out of 10 overall, kind: punchline, note: la note globale}
+      - {phrase: the other shit was probably like a three, kind: payoff, note: la chute}
+    payoff: [oxtail was probably like a seven, "@end"]
+    pauses: [0.5, 0.35]
+    pauses_reason: "resserrer le silence sur les plats, garder un temps avant la chute"
+    zooms:
+      - {at: six out of 10 overall, strength: medium, ease: smooth, reason: la note globale}
+      - {at: like a three, until: "@end", strength: medium, ease: snap, reason: la chute}
+    captions:
+      preset: bold_highlight
+      emphasis: [oxtails, six out of 10, seven, three]
+    overlays:
+      - {text: THE HONEST VERDICT, until: part of traveling}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres mot par mot, plan large sur fond flou pour les plats puis recadrage vertical, silence resserré, zoom sur la chute"
+
+  clip_005:
+    types: [narrative, emotional]
+    emotion: inspiring
+    pace: medium
+    summary: "À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt aurait échoué."
+    strategy: STORYTELLING
+    profile: DEFAULT
+    reason: "Récit personnel en voix off : peu de zooms, sous-titres karaoké, une chute sur la dernière phrase"
+    moments:
+      - {phrase: its easy to stay focused on what happens next, kind: hook, note: la pensée d'ouverture}
+      - {phrase: i had a dream to go to the nba, kind: context, note: le rêve}
+      - {phrase: became a millionaire at 21, kind: claim, note: le résultat}
+      - {phrase: i most likely wouldnt have been a millionaire at 21, kind: payoff, note: le retournement}
+    payoff: [if i would have start trying, "@end"]
+    pauses: [0.7, 0.35]
+    pauses_reason: "resserrer la seule hésitation longue (« if I… »)"
+    zooms:
+      - {at: became a millionaire at 21, strength: medium, ease: smooth, reason: le résultat}
+      - {at: i most likely wouldnt have been a millionaire at 21, until: "@end", strength: medium, ease: smooth, reason: le retournement final}
+    captions:
+      preset: karaoke
+      emphasis: [nba, "16", dropping out, wouldnt, became a millionaire]
+    overlays:
+      - {text: "MILLIONAIRE AT 21, NOT 19", until: already came, position: middle}
+      - {text: "WOULD YOU WAIT?", at: i most likely wouldnt, until: "@end", style: question, purpose: question}
+    original: "Extrait d'un vlog de voyage, passage en voix off (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres karaoké, recadrage vertical, zooms sur le résultat et la chute, question finale"
+
+  clip_006:
+    types: [narrative, educational]
+    emotion: inspiring
+    pace: medium
+    summary: "La gratification différée : le succès ne vient pas du jour au lendemain, il faut échouer beaucoup plus qu'on ne réussit, vouloir aller vite garde fauché."
+    strategy: STORYTELLING
+    profile: DARK
+    reason: "Monologue en voix off sur plan large nocturne : sous-titres sobres, pas de zoom (le cadrage reste en image entière)"
+    moments:
+      - {phrase: delayed gratification is going to be your best friend, kind: hook, note: la thèse}
+      - {phrase: a get rich quick scheme is not real, kind: claim, note: le premier argument}
+      - {phrase: you have to fail more, kind: claim, note: le deuxième argument}
+      - {phrase: but trying to get success fast will keep you broke forever, kind: payoff, note: la conclusion}
+    payoff: [success is not easy, "@end"]
+    pauses: [0.7, 0.35]
+    pauses_reason: "aucun silence long ; rythme de la voix conservé"
+    cuts:
+      - {phrase: this this this this, reason: répétition rhétorique raccourcie, transition: cut}
+    captions:
+      preset: clean
+      corrections:
+        "goal@22": "gold."
+      emphasis: [delayed gratification, overnight, thousand times, luck, "broke forever@45"]
+    overlays:
+      - {text: NO SHORTCUTS TO GETTING RICH, until: overnight}
+      - {text: "DO YOU AGREE?", at: but trying to get success fast, until: "@end", style: question, purpose: question}
+    original: "Extrait d'un vlog de voyage, passage en voix off (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres sobres (« fool's gold » corrigé), image entière sur fond flou, répétition raccourcie, question finale"
+
+  clip_007:
+    types: [funny, reaction]
+    emotion: funny
+    pace: fast
+    summary: "Petit-déjeuner : pire chocolat chaud de sa vie, puis un désaccord sur le pain perdu qu'il juge le meilleur qu'il ait goûté."
+    strategy: MEME
+    profile: ENERGETIC
+    reason: "Retournement comique (chocolat détesté, pain perdu adoré) : coupes franches et zooms secs"
+    moments:
+      - {phrase: that is the worst hot chocolate, kind: hook, note: le verdict}
+      - {phrase: thats undrinkable, kind: reaction, note: l'exagération}
+      - {phrase: that was a 10 out of 10 french toast, kind: punchline, note: le retournement}
+      - {phrase: it was the best french toasters, kind: payoff, note: la chute}
+    payoff: [it was the best french toasters, "@end"]
+    pauses: [0.4, 0.15]
+    pauses_reason: "enchaîner les répliques sans temps mort"
+    cuts:
+      - {phrase: breakfast probably like a, reason: phrase inachevée, transition: punch_in}
+    zooms:
+      - {at: worst hot chocolate, strength: medium, ease: snap, reason: le verdict}
+      - {at: 10 out of 10 french toast, strength: medium, ease: snap, reason: le retournement}
+      - {at: best french toasters, until: "@end", strength: subtle, ease: smooth, reason: la chute}
+    captions:
+      preset: bold_highlight
+      corrections:
+        "toasters i": "toast sticks|I've"
+        "the way it": "the way||it"
+        "it was the best": "|It was|the|best"
+      emphasis: [worst, undrinkable, 10 out of 10, french toast]
+    overlays:
+      - {text: BREAKFAST WARS, until: that shit was bad, position: middle}
+      - {text: "WHO'S RIGHT?", at: it was the best french toasters, until: "@end", style: question, purpose: question}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "accroche écrite, sous-titres mot par mot corrigés, phrase inachevée coupée, zooms sur le retournement, question finale"
+
+  clip_008:
+    types: [story, funny]
+    emotion: wholesome
+    pace: medium
+    summary: "Il aurait voulu nager avec les dauphins et jouer avec les singes, n'a fait ni l'un ni l'autre et promet de mieux planifier."
+    strategy: STORYTELLING
+    profile: CLEAN
+    reason: "Confidence légère à l'aéroport : sous-titres sobres, un seul zoom, silences gardés ; début coupé avant l'écran noir et le flash de la source"
+    start: i wanted to swim
+    moments:
+      - {phrase: i wanted to swim with the dolphins, kind: hook, note: le premier regret}
+      - {phrase: i aint do neither one of them, kind: punchline, note: l'aveu}
+      - {phrase: i gotta organize better, kind: claim, note: la résolution}
+      - {phrase: i promise yall, kind: payoff, note: la promesse}
+    payoff: [i gotta organize better, "@end"]
+    pauses: [0.9, 0.35]
+    pauses_reason: "garder le temps avant « I ain't do neither one of them »"
+    zooms:
+      - {at: i aint do neither one of them, strength: subtle, ease: smooth, reason: l'aveu}
+    captions:
+      preset: clean
+      emphasis: [dolphins, monkeys, neither, planned out]
+    overlays:
+      - {text: TWO THINGS I MISSED, until: monkeys}
+    original: "Extrait d'un vlog de voyage (fichier local, droits non précisés)"
+    added_value: "ouverture resserrée (écran noir et transition de la source retirés), accroche écrite, sous-titres sobres, recadrage vertical au visage, un zoom sur l'aveu"

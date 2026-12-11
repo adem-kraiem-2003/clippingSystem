@@ -1,0 +1,808 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_01a1fa01\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 35.167,
+  "edit_hash": "b9420d76e9b40bd2b221aa22605325fb4dc69be43fe385ff8c7e74a7a70285a4",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 26.0,
+    "keep_methods": [
+      "margin",
+      "gap"
+    ],
+    "removals": [
+      {
+        "start": 10.066666666666666,
+        "end": 12.1,
+        "origin": "pause après w_000013 (la conduite sans parole entre les deux sauts)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 10.066666666666666,
+        "out_start": 0.0,
+        "out_end": 10.066666666666666,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 12.1,
+        "src_end": 26.0,
+        "out_start": 10.066666666666666,
+        "out_end": 23.96666666666666,
+        "transition": "cut"
+      }
+    ],
+    "duration": 23.96666666666666
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 23.96666666666666,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 18.076666666666668,
+      "peak_start": 21.076666666666668,
+      "peak_end": 21.076666666666668,
+      "end": 21.776666666666667,
+      "factor": 1.16,
+      "reason": "le deuxième saut : piqué et 360"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.15,
+        "end": 1.1300000000000001,
+        "words": [
+          {
+            "id": "w_000001",
+            "text": "Swag",
+            "start": 0.15,
+            "end": 0.63,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000002",
+            "text": "n****",
+            "start": 0.63,
+            "end": 0.93,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.71,
+        "end": 5.65,
+        "words": [
+          {
+            "id": "w_000003",
+            "text": "360",
+            "start": 3.71,
+            "end": 4.35,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000004",
+            "text": "oh",
+            "start": 4.35,
+            "end": 4.99,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000005",
+            "text": "s***",
+            "start": 4.99,
+            "end": 5.65,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.65,
+        "end": 6.71,
+        "words": [
+          {
+            "id": "w_000006",
+            "text": "snap",
+            "start": 5.65,
+            "end": 6.17,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000007",
+            "text": "natural",
+            "start": 6.17,
+            "end": 6.71,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.71,
+        "end": 7.3500000000000005,
+        "words": [
+          {
+            "id": "w_000008",
+            "text": "bird",
+            "start": 6.71,
+            "end": 7.15,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.374,
+        "end": 8.71,
+        "words": [
+          {
+            "id": "w_000009",
+            "text": "Yeah,",
+            "start": 8.374,
+            "end": 8.55,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000010",
+            "text": "I'm a",
+            "start": 8.57,
+            "end": 8.71,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.71,
+        "end": 9.469999999999999,
+        "words": [
+          {
+            "id": "w_000012",
+            "text": "natural",
+            "start": 8.71,
+            "end": 9.05,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000013",
+            "text": "yeah,",
+            "start": 9.05,
+            "end": 9.27,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.896666666666667,
+        "end": 11.316666666666665,
+        "words": [
+          {
+            "id": "w_000014",
+            "text": "I'm",
+            "start": 10.896666666666667,
+            "end": 11.056666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000015",
+            "text": "a",
+            "start": 11.056666666666667,
+            "end": 11.096666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000016",
+            "text": "natural",
+            "start": 11.096666666666666,
+            "end": 11.316666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.316666666666665,
+        "end": 11.816666666666668,
+        "words": [
+          {
+            "id": "w_000017",
+            "text": "baby",
+            "start": 11.316666666666665,
+            "end": 11.616666666666669,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.828666666666663,
+        "end": 18.71666666666667,
+        "words": [
+          {
+            "id": "w_000018",
+            "text": "Yeah,",
+            "start": 17.828666666666663,
+            "end": 18.076666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000019",
+            "text": "nose",
+            "start": 18.076666666666668,
+            "end": 18.71666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.71666666666667,
+        "end": 19.216666666666665,
+        "words": [
+          {
+            "id": "w_000020",
+            "text": "dive",
+            "start": 18.71666666666667,
+            "end": 19.016666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.84466666666667,
+        "end": 20.37666666666667,
+        "words": [
+          {
+            "id": "w_000021",
+            "text": "360",
+            "start": 19.84466666666667,
+            "end": 20.17666666666667,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.628666666666668,
+        "end": 23.06666666666667,
+        "words": [
+          {
+            "id": "w_000022",
+            "text": "three",
+            "start": 22.628666666666668,
+            "end": 22.68666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000023",
+            "text": "f******",
+            "start": 22.68666666666666,
+            "end": 23.06666666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.06666666666667,
+        "end": 23.706666666666667,
+        "words": [
+          {
+            "id": "w_000024",
+            "text": "60",
+            "start": 23.06666666666667,
+            "end": 23.506666666666668,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Dasgas Dom Thinks He's A Natural On A Jet Ski In GTA 6",
+      "start": 0.0,
+      "end": 23.96666666666666,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 18.076666666666668,
+      "category": "whoosh",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "reason": "accompagne le deuxième saut",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.15,
+      0.93
+    ],
+    [
+      3.71,
+      7.15
+    ],
+    [
+      8.374,
+      9.27
+    ],
+    [
+      10.897,
+      11.617
+    ],
+    [
+      17.829,
+      19.017
+    ],
+    [
+      19.845,
+      20.177
+    ],
+    [
+      22.629,
+      23.507
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 35.2 s bruts → 24.0 s (2.0 s retirés en 1 coupe(s))",
+    "13 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "1 zoom(s), 0 punch-in, 0 flash",
+    "1 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zoom et effet sonore sur le saut, conduite raccourcie, insulte bipée, gros mots masqués, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.275,
+      "h": 0.3889
+    },
+    "gameplay": {
+      "x": 0.275,
+      "y": 0.0,
+      "w": 0.725,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 0.19,
+        "x": 0.3139,
+        "y": 0.7564
+      },
+      {
+        "t": 0.44,
+        "x": 0.3206,
+        "y": 0.7614
+      },
+      {
+        "t": 0.69,
+        "x": 0.3573,
+        "y": 0.7605
+      },
+      {
+        "t": 0.94,
+        "x": 0.4174,
+        "y": 0.7494
+      },
+      {
+        "t": 1.19,
+        "x": 0.484,
+        "y": 0.7339
+      },
+      {
+        "t": 1.44,
+        "x": 0.5489,
+        "y": 0.7156
+      },
+      {
+        "t": 1.69,
+        "x": 0.6056,
+        "y": 0.6938
+      },
+      {
+        "t": 1.94,
+        "x": 0.6133,
+        "y": 0.6445
+      },
+      {
+        "t": 2.19,
+        "x": 0.5919,
+        "y": 0.5959
+      },
+      {
+        "t": 7.19,
+        "x": 0.559,
+        "y": 0.6672
+      },
+      {
+        "t": 7.44,
+        "x": 0.5343,
+        "y": 0.6543
+      },
+      {
+        "t": 7.69,
+        "x": 0.5095,
+        "y": 0.6314
+      },
+      {
+        "t": 7.94,
+        "x": 0.4929,
+        "y": 0.6294
+      },
+      {
+        "t": 8.19,
+        "x": 0.4773,
+        "y": 0.6358
+      },
+      {
+        "t": 8.44,
+        "x": 0.4569,
+        "y": 0.6309
+      },
+      {
+        "t": 8.69,
+        "x": 0.4714,
+        "y": 0.6421
+      },
+      {
+        "t": 8.94,
+        "x": 0.4879,
+        "y": 0.6527
+      },
+      {
+        "t": 9.19,
+        "x": 0.489,
+        "y": 0.6515
+      },
+      {
+        "t": 9.44,
+        "x": 0.5006,
+        "y": 0.6576
+      },
+      {
+        "t": 9.69,
+        "x": 0.515,
+        "y": 0.6694
+      },
+      {
+        "t": 9.94,
+        "x": 0.5038,
+        "y": 0.6734
+      },
+      {
+        "t": 10.157,
+        "x": 0.4766,
+        "y": 0.635
+      },
+      {
+        "t": 10.407,
+        "x": 0.4809,
+        "y": 0.649
+      },
+      {
+        "t": 10.657,
+        "x": 0.4929,
+        "y": 0.6628
+      },
+      {
+        "t": 10.907,
+        "x": 0.5074,
+        "y": 0.6614
+      },
+      {
+        "t": 11.157,
+        "x": 0.5125,
+        "y": 0.6657
+      },
+      {
+        "t": 11.407,
+        "x": 0.5063,
+        "y": 0.6683
+      },
+      {
+        "t": 11.657,
+        "x": 0.4902,
+        "y": 0.6728
+      },
+      {
+        "t": 11.907,
+        "x": 0.4913,
+        "y": 0.6639
+      },
+      {
+        "t": 12.157,
+        "x": 0.4835,
+        "y": 0.661
+      },
+      {
+        "t": 12.407,
+        "x": 0.4746,
+        "y": 0.6554
+      },
+      {
+        "t": 12.657,
+        "x": 0.4779,
+        "y": 0.6513
+      },
+      {
+        "t": 12.907,
+        "x": 0.4879,
+        "y": 0.6545
+      },
+      {
+        "t": 13.157,
+        "x": 0.4996,
+        "y": 0.6771
+      },
+      {
+        "t": 13.407,
+        "x": 0.5349,
+        "y": 0.681
+      },
+      {
+        "t": 13.657,
+        "x": 0.5845,
+        "y": 0.677
+      },
+      {
+        "t": 13.907,
+        "x": 0.6158,
+        "y": 0.6778
+      },
+      {
+        "t": 14.157,
+        "x": 0.6228,
+        "y": 0.6674
+      },
+      {
+        "t": 14.407,
+        "x": 0.6203,
+        "y": 0.647
+      },
+      {
+        "t": 14.657,
+        "x": 0.6029,
+        "y": 0.6441
+      },
+      {
+        "t": 14.907,
+        "x": 0.5827,
+        "y": 0.6394
+      },
+      {
+        "t": 15.157,
+        "x": 0.5817,
+        "y": 0.62
+      },
+      {
+        "t": 15.407,
+        "x": 0.5964,
+        "y": 0.6106
+      },
+      {
+        "t": 15.657,
+        "x": 0.5804,
+        "y": 0.5897
+      },
+      {
+        "t": 15.907,
+        "x": 0.5392,
+        "y": 0.5907
+      },
+      {
+        "t": 16.157,
+        "x": 0.5058,
+        "y": 0.5935
+      },
+      {
+        "t": 20.657,
+        "x": 0.3971,
+        "y": 0.6158
+      },
+      {
+        "t": 20.907,
+        "x": 0.3591,
+        "y": 0.6061
+      },
+      {
+        "t": 21.157,
+        "x": 0.3668,
+        "y": 0.6117
+      },
+      {
+        "t": 21.407,
+        "x": 0.3789,
+        "y": 0.6126
+      },
+      {
+        "t": 21.657,
+        "x": 0.3976,
+        "y": 0.6093
+      },
+      {
+        "t": 21.907,
+        "x": 0.4098,
+        "y": 0.6048
+      },
+      {
+        "t": 22.157,
+        "x": 0.4322,
+        "y": 0.5923
+      },
+      {
+        "t": 22.407,
+        "x": 0.4511,
+        "y": 0.5791
+      },
+      {
+        "t": 22.657,
+        "x": 0.4671,
+        "y": 0.5617
+      },
+      {
+        "t": 22.907,
+        "x": 0.4913,
+        "y": 0.5478
+      },
+      {
+        "t": 23.157,
+        "x": 0.5024,
+        "y": 0.5762
+      },
+      {
+        "t": 23.407,
+        "x": 0.5108,
+        "y": 0.5923
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000002",
+        "start": 0.55,
+        "end": 1.01,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000002",
+      "w_000005",
+      "w_000023"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.1417,
+      0.1965
+    ]
+  }
+}

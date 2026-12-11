@@ -1,0 +1,222 @@
+clip: f12
+sujet: BEING SMART ENOUGH TO HIRE SMARTER PEOPLE
+source:
+- 2090.65
+- 2145.65
+ouverture:
+- 2130.6
+- 2134.95
+hote:
+- - 2090.65
+  - 2096.6
+- - 2109.1
+  - 2109.7
+retirer:
+- - 2095.4
+  - 2096.6
+  - « On the, on social? Yeah. »
+- - 2104.3
+  - 2106.95
+  - faux départ
+- - 2109.72
+  - 2110.4
+  - faux départ
+- - 2111.5
+  - 2114.8
+  - répétitions
+- - 2114.81
+  - 2115.0
+  - bégaiement
+- - 2117.7
+  - 2118.45
+  - faux départ
+mots_cles:
+- smart
+- dangerous
+- street
+lignes:
+- phrase: smart enough to go find people who are
+  camera: punch
+  intensite: 2
+  raison: sa recette en une phrase
+  fx:
+    type: derriere
+    mot: SMART
+    style: decoupe
+  texte:
+  - cap:smart enough to
+  - cap:go find people who are
+  son: statement
+  animation: SMART en lettres découpées façon coupure de journal, derrière la tête (famille D)
+  image_ia: —
+- phrase: and when did you guys figure out like man this is a real player and we need to jump on this right now
+  camera: aucune
+  intensite: 2
+  raison: l'hôte pose la question
+  son: transition
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: well listen
+  camera: poussee
+  intensite: 1
+  raison: il va chercher dans son livre
+  texte:
+  - cap:well listen
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: in my book
+  camera: aucune
+  intensite: 2
+  raison: le livre s'ouvre
+  fx:
+    type: panneau
+    dessin: livre
+    etendre: 1
+  texte:
+  - cap:in my book
+  animation: panneau strié, livre ouvert sans titre
+  image_ia: —
+  y: 1290
+- phrase: one of the most important things i write is this
+  camera: aucune
+  intensite: 2
+  raison: le surligneur balaie la ligne
+  texte:
+  - cap:one of the most important things
+  - cap:i write is this
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+  y: 1290
+- phrase: i'm not a smart person
+  camera: punch
+  intensite: 2
+  raison: l'aveu
+  texte:
+  - cap:i'm not a
+  - cap:smart person
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: bullshit
+  camera: humour
+  intensite: 2
+  raison: la réaction de l'hôte
+  son: humor
+  animation: l'hôte en plein cadre, BULLSHIT tamponné en rouge (famille F)
+  image_ia: —
+  cadre: host
+  sans_texte: true
+  mot_geant:
+    mot: bullshit
+    style: tampon
+    y: 1180
+    tenir: 0.0
+- phrase: i'm a different smart
+  camera: poussee
+  intensite: 1
+  raison: il se corrige
+  texte:
+  - cap:i'm a
+  - cap:different smart
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: i'm a street smart person
+  camera: punch
+  intensite: 2
+  raison: la deuxième définition
+  texte:
+  - cap:i'm a
+  - gros:street smart person
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: the line goes like this
+  camera: aucune
+  intensite: 2
+  raison: il va citer sa phrase
+  fx:
+    type: arc
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i'm not smart smart but i'm smart enough to know that i'm not smart
+  camera: poussee
+  intensite: 2
+  raison: sa phrase de livre, sur sa carte
+  texte:
+  - cap:i'm not smart smart
+  - cap:but i'm smart enough
+  - cap:to know that
+  - gros:i'm not smart
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: and what i'm not smart about
+  camera: poussee
+  intensite: 1
+  raison: retour sur John en plan serré
+  texte:
+  - cap:and what i'm not smart about
+  animation: « not smart » écrit au feutre rouge sur l'image, posé sur not
+  mot_geant:
+    mot: not
+    texte: not smart
+    style: feutre
+    y: 930
+    tenir: 0.0
+  image_ia: —
+- phrase: and smart enough to go find people who are
+  camera: punch
+  intensite: 3
+  raison: le chemin en trois étapes
+  texte:
+  - cap:and smart enough to go find
+  - gros:people who are
+  son: payoff
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: the most dangerous person in the world
+  camera: poussee
+  intensite: 3
+  raison: la montée
+  fx:
+    type: derriere
+    mot: DANGEROUS
+    style: tampon
+  texte:
+  - cap:the most
+  - cap:dangerous person in the world
+  son: riser
+  animation: DANGEROUS tamponné en rouge derrière la tête
+  image_ia: —
+- phrase: is a dumb fuck who thinks they're smart
+  camera: punch
+  intensite: 3
+  raison: la chute
+  texte:
+  - cap:is a
+  - xl:dumb fuck
+  - cap:who thinks they're smart
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and we are full of those people
+  camera: poussee
+  intensite: 2
+  raison: il élargit
+  texte:
+  - cap:and we are
+  - cap:full of those people
+  animation: sous-titres a14s_v1, emphase en capitales condensées couleur d'accent
+  image_ia: —
+- phrase: i know what i don't know
+  camera: punch
+  intensite: 3
+  raison: la fin
+  texte:
+  - it:i know what i don't know
+  animation: petites capitales et serif italique
+  image_ia: —
+  plein: true
+mixte: true
+titre: false
+accent: rouge
+transition: flash
+famille:
+- D
+- F

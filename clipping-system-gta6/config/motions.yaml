@@ -1,0 +1,734 @@
+# Bibliothèque des techniques de motion design et des rôles sonores. Le code n'invente aucune technique : tout est ici.
+# Les noms des 16 motions de référence sont des intentions visuelles ; `hypothesis` dit comment chacune est comprise tant
+# que l'utilisateur n'a pas validé sa maquette (`clipper motion mockups`).
+#
+# status : planned (pas encore utilisable) | partial (gabarit prêt mais jamais validé par un rendu réel)
+#          | available (branchée dans le moteur, non vérifiée) | verified (rendu réel + signature + lisibilité
+#          contrôlés par `clipper motion verify`, avec sa date dans `verified_at`).
+# version : version des paramètres de référence de la motion ; si elle change, les vérifications passées sont
+#           invalidées et `clipper motion verify` doit être relancé.
+# prerequisites : ce que la motion exige avant tout rendu (modèle, gabarit, droits). Une motion sans son prérequis
+#                 ne peut pas passer verified.
+# limits : garde-fous d'usage constatés pendant la vérification.
+# engine : compositor (Python, image par image, coût de rendu nul) | hyperframes (gabarit rendu en vidéo, mis en cache)
+#          | ass (texte des sous-titres) | library (fichier de la bibliothèque B-roll).
+# family : camera | graphic | text | mask (demande le détourage de la personne, lot 2).
+# face_cover : none (le visage reste visible) | partial (moitié de la bande) | full (compte comme visage caché, règle des 75 %).
+# zone : partie de l'image occupée. top = barre noire du haut ; upper = moitié haute de la bande (gabarit de 1080x545,
+#        le présentateur recadré passe dans la moitié basse, comme un B-roll top_half) ; band = toute la bande, la motion
+#        se pose autour du visage sans le couvrir ; lower = bas de la bande, là où vivent les sous-titres.
+#        Une motion ne couvre jamais la position des sous-titres.
+# energy : niveaux d'énergie du passage pour lesquels la technique convient (un passage calme reste calme).
+# sfx.probability : part des usages qui reçoivent un son ; 0 = toujours muette. cues.at : moment interne de l'animation.
+
+beat_kinds:
+  hook: accroche ou promesse du début
+  punchline: chute d'une blague ou d'une histoire
+  claim: affirmation forte
+  question: question posée au spectateur ou à soi
+  reaction: réaction visible ou audible (rire, cri, surprise)
+  topic_change: passage à un autre sujet
+  payoff: moment final qui justifie le clip
+  context: le spectateur manque d'une information (qui, où, quand)
+  number: chiffre, montant, pourcentage, durée
+  comparison: deux valeurs ou deux choses comparées
+  enumeration: liste orale (first, second, number one, three things)
+  app_mention: appli, site, réseau social, téléphone, message
+  money: argent gagné, dépensé, prix
+  loss: perte, échec, danger
+  person: personne nommée
+  place: lieu nommé
+  event: événement daté ou nommé
+  quote: citation ou phrase à retenir
+  definition: explication d'un mot ou d'une notion
+  explanation: raisonnement en plusieurs étapes
+  joke: passage drôle (blague, ironie, absurde)
+  reveal: révélation, retournement
+  energy_peak: pic d'énergie de la voix
+
+energies: [calm, medium, high]
+
+sound_roles:
+  transition.whoosh: souffle d'un mouvement rapide
+  transition.swipe: glissement court d'un élément qui balaie l'écran
+  transition.reverse_whoosh: souffle inversé qui aspire vers une coupe
+  transition.riser: montée qui prépare un moment fort
+  transition.hit: impact léger qui ponctue une transition
+  text.pop: apparition ronde d'un mot ou d'une bulle
+  text.click: clic sec d'un élément de texte
+  text.typewriter: frappe de machine à écrire, lettre par lettre
+  text.tick: tic discret
+  text.blip: bip numérique très court
+  accent.cinematic_hit: coup grave et large de film
+  accent.bass_impact: impact de basse sourd
+  accent.short_impact: impact bref et sec
+  accent.reverse_swell: souffle inversé qui gonfle jusqu'au moment fort
+  accent.reveal_chime: tintement clair d'une révélation
+  ui.click: clic d'interface
+  ui.notification: notification douce de téléphone
+  ui.beep: bip d'appareil
+  ui.confirm: confirmation d'interface (validation, envoi)
+  ui.glitch: grésillement numérique, avec modération
+  data.tick: tic d'une barre ou d'un compteur qui avance
+  data.ascending: notes qui montent avec un graphique
+  data.count: comptage rapide de chiffres
+  data.success: accent court de réussite
+  data.descending: notes qui descendent avec une perte ou une chute
+  comedy.record_scratch: disque rayé qui coupe net
+  comedy.pop: pop comique
+  comedy.cartoon: accent de dessin animé (boing, sifflet)
+  comedy.impact: impact comique exagéré
+  ambience.light: ambiance légère pour une séquence immersive
+
+# Techniques inspirées des créateurs : hypothèses tirées de connaissances générales sur leurs styles, rien n'a été
+# observé sur leurs vidéos. Elles orientent les recettes, jamais une copie d'un style.
+creators:
+  abdaal: "explications visuelles : annotations dessinées, graphiques, listes, B-roll illustratif"
+  hormozi: "rythme : punch zooms sur le mot clé, mots accentués, ruptures de rythme fréquentes"
+  schiffer: "transitions cinématiques motivées, mouvement et son synchronisés, risers vers les révélations"
+  colin_samir: "motion graphics éditorial : titres, couvertures, données visualisées au service du récit"
+  hillier_smith: "rythme narratif, retenue, silence avant la chute, plans qui respirent sur l'émotion"
+
+recipes:
+  explainer:
+    description: "Explication claire : on montre ce qui est dit (chiffres, listes, annotations)"
+    inspiration: [abdaal, colin_samir]
+    prefer: [chart_grow, checklist, doodle_boil, glass_type, headline_wipe, phone_mockup]
+  punchy:
+    description: "Rythme serré : zooms secs sur les mots forts, titres qui claquent"
+    inspiration: [hormozi]
+    prefer: [digital_zoom, headline_wipe, punch_in, doodle_boil, checklist]
+  cinematic:
+    description: "Récit cinématique : mouvements motivés, révélations préparées, respirations"
+    inspiration: [schiffer, hillier_smith]
+    prefer: [zoom_through, pull_back_reveal, paper_cut, cover_story, glass_type]
+
+motions:
+  # ---- Lot 1a -------------------------------------------------------------------------------------------------
+  digital_zoom:
+    name: Digital Zoom
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:40:24+00:00"
+    prerequisites: []
+    limits: ["plafond de zoom du moteur (1,45), factor intégré est ramené sous ce plafond",
+             "retour net en 0,38 s après le hold, refusé si le clip est plus court"]
+    lot: 1a
+    family: camera
+    engine: compositor
+    hypothesis: "zoom sec de 1 à 1,35 sur le visage, avec pixellisation et lignes d'écran pendant 3 images, puis retour net"
+    purpose: souligner une réaction ou un mot choc
+    good_for: [reaction, punchline, claim, energy_peak, joke]
+    avoid: [passage calme, visage absent, plan large à plusieurs personnes]
+    inputs: []
+    energy: [medium, high]
+    min_s: 0.4
+    max_s: 1.5
+    cooldown_s: 12
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.6, cues: [{at: start, roles: [text.blip, ui.glitch], level: subtle}]}
+    fallback: punch_in
+    inspiration: [hormozi]
+  zoom_through:
+    name: Zoom-Through Cut
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:40:30+00:00"
+    prerequisites: []
+    limits: ["le pic doit tomber sur une coupe réelle du plan, jamais au milieu d'un segment",
+             "plafond de zoom du moteur (1,45)"]
+    lot: 1a
+    family: camera
+    engine: compositor
+    hypothesis: "à une coupe, l'image part en zoom avant flou (jusqu'à 1,45, le plafond de zoom) et la suivante arrive de 1,25 à 1 en se précisant"
+    purpose: relier deux sujets par un mouvement au lieu d'une coupe sèche
+    good_for: [topic_change, hook, reveal]
+    avoid: [milieu d'une phrase, passage calme, deux zooms rapprochés]
+    inputs: []
+    energy: [medium, high]
+    min_s: 0.3
+    max_s: 1.2
+    cooldown_s: 15
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.9, cues: [{at: peak, roles: [transition.whoosh, transition.reverse_whoosh], level: normal}]}
+    fallback: cut
+    inspiration: [schiffer]
+  pull_back_reveal:
+    name: Pull-Back Reveal
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:40:34+00:00"
+    prerequisites: []
+    limits: ["plafond de zoom du moteur (1,45), factor intégré est ramené sous ce plafond",
+             "durée minimale d'une seconde, recul freiné sur hold_s"]
+    lot: 1a
+    family: camera
+    engine: compositor
+    hypothesis: "départ serré (jusqu'à 1,45, le plafond de zoom) sur un détail, puis recul freiné jusqu'au cadre normal, qui révèle la scène"
+    purpose: révéler le contexte ou la chute après une attente
+    good_for: [reveal, payoff, context, hook]
+    avoid: [visage déjà serré, plan large, durée de moins de 1 s]
+    inputs: []
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 3.0
+    cooldown_s: 20
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.7, cues: [{at: start, roles: [accent.reverse_swell], level: subtle},
+                                  {at: end, roles: [accent.cinematic_hit, transition.hit], level: normal}]}
+    fallback: zoom_smooth
+    inspiration: [schiffer, colin_samir]
+  checklist:
+    name: Checklist
+    status: verified
+    version: "step4-1"
+    verified_at: "2026-10-25T20:05:12+00:00"
+    prerequisites: []
+    limits: ["1 à 5 éléments du gabarit, dans l'ordre d'apparition", "libellés de 1 à 26 caractères",
+             "carte claire papier : libellés sombres lissés sur fond clair, coche verte inchangée"]
+    lot: 1a
+    family: graphic
+    engine: hyperframes
+    hypothesis: "carte de liste claire style papier, chaque élément entre sur le mot prononcé et se coche (coche verte dessinée)"
+    purpose: rendre visible une énumération orale
+    good_for: [enumeration, explanation]
+    avoid: [un seul élément, plus de 5 éléments]
+    inputs: [items]
+    energy: [calm, medium, high]
+    min_s: 2.0
+    max_s: 12.0
+    cooldown_s: 20
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.8, cues: [{at: item, roles: [text.tick, data.tick], level: subtle},
+                                  {at: end, roles: [data.success], level: subtle}]}
+    fallback: list_scene
+    inspiration: [abdaal]
+  chart_grow:
+    name: Chart Grow
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:42:03+00:00"
+    prerequisites: []
+    limits: ["2 à 4 barres du gabarit, au moins une valeur positive", "libellés de 1 à 12 caractères"]
+    lot: 1a
+    family: graphic
+    engine: hyperframes
+    hypothesis: "barres qui poussent du bas avec un compteur qui monte jusqu'à la valeur, la dernière barre en vert"
+    purpose: faire sentir un chiffre ou une comparaison
+    good_for: [number, comparison, money, payoff]
+    avoid: [chiffre approximatif ou inventé, plus de 4 valeurs]
+    inputs: [values]
+    energy: [medium, high]
+    min_s: 2.0
+    max_s: 6.0
+    cooldown_s: 20
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.8, cues: [{at: item, roles: [data.tick, data.ascending], level: subtle},
+                                  {at: end, roles: [data.success], level: normal}]}
+    fallback: stat_text
+    inspiration: [abdaal, colin_samir]
+  headline_wipe:
+    name: Headline Wipe
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:42:32+00:00"
+    prerequisites: []
+    limits: ["1 à 2 lignes de 1 à 18 caractères", "besoin de couleurs (green/red) du style"]
+    lot: 1a
+    family: text
+    engine: hyperframes
+    hypothesis: "un bandeau de couleur balaie l'écran de gauche à droite et laisse un titre éditorial en capitales"
+    purpose: poser une accroche ou une révélation comme un titre de journal
+    good_for: [hook, reveal, claim, topic_change]
+    avoid: [texte de plus de 28 caractères, répétition des sous-titres]
+    inputs: [text]
+    energy: [medium, high]
+    min_s: 1.2
+    max_s: 4.0
+    cooldown_s: 15
+    face_cover: none
+    zone: upper
+    sfx: {probability: 0.8, cues: [{at: start, roles: [transition.swipe], level: subtle},
+                                  {at: peak, roles: [accent.short_impact], level: subtle}]}
+    fallback: headline_text
+    inspiration: [colin_samir, hormozi]
+  doodle_boil:
+    name: Doodle Boil
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:42:59+00:00"
+    prerequisites: []
+    limits: ["formes du gabarit (cercle, flèche, soulignement, étoiles), au plus une annotation à la fois"]
+    lot: 1a
+    family: graphic
+    engine: hyperframes
+    hypothesis: "annotations dessinées à la main (flèche, cercle, soulignement, étoiles) qui se tracent puis tremblent"
+    purpose: pointer, insister ou commenter avec humour
+    good_for: [joke, claim, reaction, punchline]
+    avoid: [passage grave, plus d'une annotation à la fois]
+    inputs: [shape]
+    energy: [calm, medium, high]
+    min_s: 0.8
+    max_s: 3.0
+    cooldown_s: 10
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.4, cues: [{at: start, roles: [comedy.pop, text.pop], level: subtle}]}
+    fallback: none
+    inspiration: [abdaal]
+
+  # ---- Lot 1b -------------------------------------------------------------------------------------------------
+  phone_mockup:
+    name: Phone Mockup
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:43:36+00:00"
+    prerequisites: []
+    limits: ["écran générique (notifications ou messages), jamais une vraie marque reproduite",
+             "montants et textes d'écran en illustration, jamais des chiffres non vérifiés"]
+    lot: 1b
+    family: graphic
+    engine: hyperframes
+    hypothesis: "téléphone qui monte du bas sur le côté opposé au visage, l'écran montre une appli simple (notifications ou messages) qui s'anime"
+    purpose: montrer une appli, un site, un message ou un réseau dont on parle
+    good_for: [app_mention, money, event]
+    avoid: [marque déposée reproduite à l'identique, capture d'écran réelle sans droits, visage au bord du cadre]
+    inputs: [screen]
+    energy: [medium, high]
+    min_s: 2.0
+    max_s: 6.0
+    cooldown_s: 25
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.8, cues: [{at: start, roles: [transition.whoosh], level: subtle},
+                                  {at: item, roles: [ui.click, ui.notification], level: subtle}]}
+    fallback: headline_wipe
+    inspiration: [abdaal]
+  glass_type:
+    name: Glass Type
+    status: verified
+    version: "step4-1"
+    verified_at: "2026-10-25T20:06:17+00:00"
+    prerequisites: []
+    limits: ["texte de 1 à 70 caractères du gabarit, réparti en cascade de mots",
+             "besoin de couleurs (green/red) du style",
+             "texte jamais plus petit que la taille de la preset karaoke des sous-titres (68 px)"]
+    lot: 1b
+    family: text
+    engine: hyperframes
+    hypothesis: "panneau de verre givré (l'image floutée derrière) qui porte une citation ou une définition, mots en cascade"
+    purpose: faire retenir une phrase clé ou une définition
+    good_for: [quote, definition, claim]
+    avoid: [phrase de plus de 60 caractères, passage très rapide]
+    inputs: [text]
+    energy: [calm, medium]
+    min_s: 1.5
+    max_s: 5.0
+    cooldown_s: 20
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.4, cues: [{at: start, roles: [text.tick], level: subtle}]}
+    fallback: bar_text
+    inspiration: [colin_samir]
+  orbit:
+    name: Orbit
+    status: verified
+    version: "step4-2"
+    verified_at: "2026-10-26T00:15:42+00:00"
+    prerequisites: []
+    limits: ["3 à 6 pastilles du gabarit", "colonne de pastilles à gauche du visage, jamais au-dessus (texte de 1 à 14 caractères)", "bague décorative repoussée hors de la zone du visage (échelle 1,6)"]
+    lot: 1b
+    family: graphic
+    engine: hyperframes
+    hypothesis: "3 à 6 pastilles qui basculent une à une en 3D sur leurs places fixes, en colonne à gauche du visage, sans tourner autour de lui"
+    purpose: montrer plusieurs choses liées à la personne ou à une idée centrale
+    good_for: [enumeration, explanation, person]
+    avoid: [éléments sans lien, plus de 6 pastilles]
+    inputs: [items]
+    energy: [medium, high]
+    min_s: 2.0
+    max_s: 6.0
+    cooldown_s: 25
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.5, cues: [{at: start, roles: [transition.whoosh], level: subtle}]}
+    fallback: checklist
+    inspiration: [colin_samir]
+  ui_world:
+    name: UI World
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:45:24+00:00"
+    prerequisites: []
+    limits: ["1 à 4 cartes du gabarit sur des places distinctes", "textes de 1 à 18 caractères"]
+    lot: 1b
+    family: graphic
+    engine: hyperframes
+    hypothesis: "cartes d'interface (notifications, likes, paiement reçu) qui surgissent et flottent autour du présentateur"
+    purpose: montrer un monde numérique (réseaux, ventes, abonnés)
+    good_for: [app_mention, money, number, reaction]
+    avoid: [passage calme, plus de 4 cartes]
+    inputs: [cards]
+    energy: [medium, high]
+    min_s: 1.5
+    max_s: 5.0
+    cooldown_s: 25
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.7, cues: [{at: item, roles: [ui.notification, ui.click], level: subtle}]}
+    fallback: phone_mockup
+    inspiration: [hormozi]
+  cover_story:
+    name: Cover Story
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:45:58+00:00"
+    prerequisites: []
+    limits: ["imaginaire de une : jamais le nom réel d'un magazine existant",
+             "masthead de 2 à 10 caractères, au plus 3 sous-lignes"]
+    lot: 1b
+    family: graphic
+    engine: hyperframes
+    hypothesis: "une couverture de magazine (titre, accroches, numéro, cadre) se pose sur l'image, qui continue de bouger"
+    purpose: présenter une personne ou un événement comme une une de magazine
+    good_for: [person, event, hook, payoff]
+    avoid: [nom réel d'un magazine, plus d'une fois par clip]
+    inputs: [title, lines]
+    energy: [medium, high]
+    min_s: 1.5
+    max_s: 4.0
+    cooldown_s: 60
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.8, cues: [{at: start, roles: [accent.cinematic_hit, text.click], level: normal},
+                                  {at: peak, roles: [accent.reveal_chime], level: subtle}]}
+    fallback: headline_wipe
+    inspiration: [colin_samir]
+  paper_cut:
+    name: Paper Cut
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-25T18:46:40+00:00"
+    prerequisites: []
+    limits: ["titre de 1 à 14 caractères, sous-titre de 0 à 26", "tremblement des lettres tiré par un germe fixe (seed)"]
+    lot: 1b
+    family: graphic
+    engine: hyperframes
+    hypothesis: "une feuille de papier déchirée s'ouvre et révèle un titre en lettres découpées, ombres portées"
+    purpose: ouvrir une anecdote ou un souvenir avec un aspect fait main
+    good_for: [topic_change, event, context, explanation]
+    avoid: [passage très rapide, ton grave]
+    inputs: [text]
+    energy: [calm, medium]
+    min_s: 1.5
+    max_s: 4.0
+    cooldown_s: 30
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.7, cues: [{at: start, roles: [transition.swipe], level: subtle}]}
+    fallback: headline_wipe
+    inspiration: [abdaal]
+
+  # ---- Lot 2 : détourage de la personne (modèle u2net, téléchargé seulement avec accord) ------------------------
+  frame_break:
+    name: Frame Break
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-26T23:54:57+00:00"
+    prerequisites: ["détourage de la personne par modèle (u2net ou équivalent, téléchargé seulement avec accord du lot 2)",
+                    "chemin de rendu du compositeur qui accepte un masque par image"]
+    limits: ["une seule fois par clip, pic sur le moment le plus fort", "ne laisse jamais le visage hors + fenêtres des barres"]
+    lot: "2"
+    family: mask
+    engine: compositor
+    hypothesis: "la personne détourée déborde du cadre et passe par-dessus les barres noires pendant un moment fort"
+    purpose: casser le cadre sur le moment le plus fort du clip
+    good_for: [payoff, reaction, energy_peak]
+    avoid: [visage absent, plus d'une fois par clip]
+    inputs: [mask]
+    energy: [high]
+    min_s: 0.8
+    max_s: 2.5
+    cooldown_s: 60
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.7, cues: [{at: start, roles: [accent.bass_impact], level: normal}]}
+    fallback: zoom_strong
+    inspiration: [schiffer]
+  green_screen:
+    name: Green Screen
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-26T23:55:16+00:00"
+    prerequisites: ["détourage de la personne par modèle (u2net ou équivalent, téléchargé seulement avec accord du lot 2)",
+                    "image de fond libre de droits, licence vérifiée dans la bibliothèque B-roll"]
+    limits: ["fond illustré qui ne ressemble à aucune vraie marque", "durée de la section broll en écran, pas du gabarit"]
+    lot: "2"
+    family: mask
+    engine: compositor
+    hypothesis: "la personne détourée parle devant un fond illustré (lieu évoqué, image libre de droits)"
+    purpose: emmener le spectateur dans le lieu dont on parle
+    good_for: [place, event, context]
+    avoid: [visage absent, image sans licence vérifiée]
+    inputs: [mask, image]
+    energy: [calm, medium, high]
+    min_s: 2.0
+    max_s: 6.0
+    cooldown_s: 30
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.3, cues: [{at: start, roles: [ambience.light], level: subtle}]}
+    fallback: broll_top_half
+    inspiration: [colin_samir]
+  couch_wall:
+    name: Couch Wall
+    status: verified
+    version: "mockups-1"
+    verified_at: "2026-10-26T23:55:41+00:00"
+    prerequisites: ["détourage de la personne par modèle (u2net ou équivalent, téléchargé seulement avec accord du lot 2)",
+                    "détection d'une zone de mur assez unie dans le décor (analyse du plan)"]
+    limits: ["texte court accroché au mur, jamais devant le visage", "peinture du mur fidèle, pas d'ajout d'objets inventés"]
+    lot: "2"
+    family: mask
+    engine: compositor
+    hypothesis: "un mot ou une phrase posé sur le mur du décor, derrière la personne qui passe devant"
+    purpose: installer une idée clé qui reste dans le décor
+    good_for: [claim, quote, hook]
+    avoid: [mur absent ou très chargé, texte long]
+    inputs: [mask, text]
+    energy: [calm, medium]
+    min_s: 2.0
+    max_s: 8.0
+    cooldown_s: 30
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.0, cues: []}
+    fallback: bar_text
+    inspiration: [colin_samir, hillier_smith]
+
+  # ---- Déjà disponibles dans le moteur (utilisées aussi comme replis) ------------------------------------------
+  list_scene:
+    name: Liste animée (scène de lampe)
+    status: available
+    lot: existing
+    family: graphic
+    engine: hyperframes
+    hypothesis: "clipper assets motion-list : liste numérotée sur fond bleu-nuit, éléments en fondu-flou sur le mot"
+    purpose: énumérer avec une scène qui remplace un instant le présentateur
+    good_for: [enumeration, explanation]
+    avoid: [règle des 75 % de visage déjà tendue]
+    inputs: [items]
+    energy: [calm, medium, high]
+    min_s: 2.0
+    max_s: 20.0
+    cooldown_s: 15
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.5, cues: [{at: item, roles: [text.pop], level: subtle}]}
+    fallback: none
+    inspiration: [abdaal]
+  halo_image:
+    name: Image à halo vert
+    status: available
+    lot: existing
+    family: graphic
+    engine: hyperframes
+    hypothesis: "clipper assets motion-image : photo libre de droits en carte à contour et lueur verts"
+    purpose: montrer une chose, un lieu ou une personne que la vidéo ne montre pas
+    good_for: [person, place, event, context]
+    avoid: [image sans licence vérifiée]
+    inputs: [image]
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 6.0
+    cooldown_s: 6
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.4, cues: [{at: start, roles: [text.pop], level: subtle}]}
+    fallback: none
+    inspiration: [abdaal]
+  money_burst:
+    name: Effet argent
+    status: available
+    lot: existing
+    family: graphic
+    engine: hyperframes
+    hypothesis: "clipper assets motion-money : billets et pièces qui jaillissent, posés en mode écran sur le présentateur"
+    purpose: faire sentir un gros montant
+    good_for: [money, number]
+    avoid: [perte d'argent, plus d'une fois toutes les 8 s]
+    inputs: []
+    energy: [medium, high]
+    min_s: 1.0
+    max_s: 3.0
+    cooldown_s: 8
+    face_cover: none
+    zone: band
+    sfx: {probability: 1.0, cues: [{at: start, roles: [data.success], level: normal}]}
+    fallback: none
+    inspiration: [hormozi]
+  punch_in:
+    name: Punch-in
+    status: available
+    lot: existing
+    family: camera
+    engine: compositor
+    hypothesis: "transition punch_in : recadrage plus serré d'un coup pour masquer une coupe"
+    purpose: masquer une coupe ou appuyer un mot
+    good_for: [claim, reaction, punchline]
+    avoid: []
+    inputs: []
+    energy: [medium, high]
+    min_s: 0.1
+    max_s: 30.0
+    cooldown_s: 2
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.0, cues: []}
+    fallback: none
+    inspiration: [hormozi]
+  zoom_smooth:
+    name: Zoom doux
+    status: available
+    lot: existing
+    family: camera
+    engine: compositor
+    hypothesis: "zoom de la section zooms (strength medium, ease smooth)"
+    purpose: appuyer un moment sans rupture
+    good_for: [claim, payoff, reveal]
+    avoid: []
+    inputs: []
+    energy: [calm, medium, high]
+    min_s: 0.5
+    max_s: 30.0
+    cooldown_s: 3
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.0, cues: []}
+    fallback: none
+    inspiration: [hillier_smith]
+  zoom_strong:
+    name: Zoom fort
+    status: available
+    lot: existing
+    family: camera
+    engine: compositor
+    hypothesis: "zoom de la section zooms (strength strong, ease snap)"
+    purpose: frapper un moment fort
+    good_for: [reaction, punchline, payoff]
+    avoid: [passage calme]
+    inputs: []
+    energy: [high]
+    min_s: 0.5
+    max_s: 30.0
+    cooldown_s: 3
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.3, cues: [{at: start, roles: [accent.short_impact], level: subtle}]}
+    fallback: none
+    inspiration: [hormozi]
+  cut:
+    name: Coupe franche
+    status: available
+    lot: existing
+    family: camera
+    engine: compositor
+    hypothesis: "coupe sèche, sans effet"
+    purpose: passer d'un plan à l'autre sans rien ajouter
+    good_for: [topic_change]
+    avoid: []
+    inputs: []
+    energy: [calm, medium, high]
+    min_s: 0.0
+    max_s: 30.0
+    cooldown_s: 0
+    face_cover: none
+    zone: band
+    sfx: {probability: 0.0, cues: []}
+    fallback: none
+    inspiration: [hillier_smith]
+  stat_text:
+    name: Texte chiffre
+    status: available
+    lot: existing
+    family: text
+    engine: ass
+    hypothesis: "texte à l'écran style stat (chiffre en très gros, couleur d'accent)"
+    purpose: écrire un chiffre clé
+    good_for: [number, money, comparison]
+    avoid: [répétition des sous-titres]
+    inputs: [text]
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 6.0
+    cooldown_s: 6
+    face_cover: none
+    zone: upper
+    sfx: {probability: 0.4, cues: [{at: start, roles: [text.pop], level: subtle}]}
+    fallback: none
+    inspiration: [hormozi]
+  headline_text:
+    name: Titre texte
+    status: available
+    lot: existing
+    family: text
+    engine: ass
+    hypothesis: "texte à l'écran style headline, apparition pop"
+    purpose: poser une accroche ou un titre
+    good_for: [hook, claim, reveal]
+    avoid: [répétition des sous-titres]
+    inputs: [text]
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 6.0
+    cooldown_s: 6
+    face_cover: none
+    zone: upper
+    sfx: {probability: 0.4, cues: [{at: start, roles: [text.pop], level: subtle}]}
+    fallback: none
+    inspiration: [colin_samir]
+  bar_text:
+    name: Texte de barre
+    status: available
+    lot: existing
+    family: text
+    engine: ass
+    hypothesis: "texte d'une ligne dans la barre noire du haut (style bar, mots clés en vert ou rouge)"
+    purpose: garder une phrase repère au-dessus de l'image
+    good_for: [hook, claim, quote, context]
+    avoid: []
+    inputs: [text]
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 90.0
+    cooldown_s: 0
+    face_cover: none
+    zone: top
+    sfx: {probability: 0.0, cues: []}
+    fallback: none
+    inspiration: [hillier_smith]
+  broll_top_half:
+    name: B-roll en demi-bande
+    status: available
+    lot: existing
+    family: graphic
+    engine: library
+    hypothesis: "B-roll de la bibliothèque en layout top_half"
+    purpose: montrer ce dont on parle en gardant le visage
+    good_for: [place, event, context, person]
+    avoid: [fichier sans licence vérifiée]
+    inputs: [asset]
+    energy: [calm, medium, high]
+    min_s: 1.0
+    max_s: 10.0
+    cooldown_s: 4
+    face_cover: partial
+    zone: upper
+    sfx: {probability: 0.3, cues: [{at: start, roles: [transition.whoosh], level: subtle}]}
+    fallback: none
+    inspiration: [abdaal]

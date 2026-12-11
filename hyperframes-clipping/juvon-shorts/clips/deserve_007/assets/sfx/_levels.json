@@ -1,0 +1,26 @@
+{
+ "hit_soft": {
+  "mean_db": -17.4,
+  "duration": 0.527
+ },
+ "swoosh_fast": {
+  "mean_db": -21.7,
+  "duration": 1.056
+ },
+ "whoosh_cinematic": {
+  "mean_db": -22.7,
+  "duration": 2.116
+ },
+ "whoosh_simple": {
+  "mean_db": -19.1,
+  "duration": 0.575
+ },
+ "impact_boom": {
+  "mean_db": -15.1,
+  "duration": 1.2
+ },
+ "riser_build": {
+  "mean_db": -16.7,
+  "duration": 1.8
+ }
+}

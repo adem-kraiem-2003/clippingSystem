@@ -1,0 +1,148 @@
+clip: f15
+sujet: MONEY, HOBBIES AND FAMILY
+source:
+- 3303.8
+- 3367.3
+ouverture:
+- 3321.5
+- 3323.6
+hote:
+- - 3320.05
+  - 3321.05
+retirer:
+- - 3313.85
+  - 3315.7
+  - « you know, catch and release is like, »
+- - 3328.4
+  - 3338.65
+  - noms de projets et répétition
+- - 3346.45
+  - 3358.45
+  - projet du jour de l'interview
+mots_cles:
+- money
+- hobby
+- family
+- life
+- shit
+- joy
+lignes:
+- phrase: i hunt money is my hobby
+  camera: punch
+  intensite: 2
+  raison: la phrase qui surprend
+  fx:
+    type: derriere
+    mot: MONEY
+    couleur: or
+  texte:
+  - xl:i hunt money
+  - sm:is my hobby
+  son: statement
+  animation: MONEY géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: hunting i never understood hunting
+  camera: aucune
+  intensite: 2
+  raison: on repart au début
+  texte:
+  - md:hunting
+  - sm:i never understood hunting
+  son: transition
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: i can smell the fur
+  camera: humour
+  intensite: 2
+  raison: il joue la scène
+  texte:
+  - xl:i can smell the fur
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: why would we eat this shit
+  camera: humour
+  intensite: 2
+  raison: le rire
+  fx:
+    type: arc
+  son: humor
+  animation: mots en arc qui sortent de derrière la tête
+  graphique: —
+  image_ia: —
+- phrase: and fishing fun to me is not ripping a fish's eye out of its head and throwing it back in the water
+  camera: aucune
+  intensite: 2
+  raison: l'image qu'il décrit
+  fx:
+    type: papier
+    image: poisson
+    decalage: 0
+    sans_personne: true
+  texte:
+  - md:and fishing
+  - sm:fun to me is not
+  - xl:ripping a fish's eye
+  - sm:out of its head and throwing it back in the water
+  son: transition
+  animation: monde papier, image poisson
+  graphique: —
+  image_ia: poisson
+  y: 1330
+- phrase: yeah yeah
+  camera: aucune
+  intensite: 2
+  raison: l'hôte réagit
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: so i hunt money is my hobby
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - sm:so i
+  - xl:hunt money
+  - sm:is my hobby
+  son: payoff
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: my hobby is not collecting stamps
+  camera: humour
+  intensite: 2
+  raison: le contraste
+  texte:
+  - sm:my hobby is not
+  - xl:collecting stamps
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: and then my big joy is i've got these grandchildren
+  camera: poussee
+  intensite: 2
+  raison: le ton change
+  fx:
+    type: ruban
+  texte:
+  - sm:and then my
+  - xl:big joy
+  - sm:is i've got these grandchildren
+  animation: ruban qui s'enroule autour de la personne
+  graphique: —
+  image_ia: —
+- phrase: the purpose of life is providing and being with your family as far as i'm concerned
+  camera: poussee
+  intensite: 3
+  raison: la vraie réponse
+  texte:
+  - sm:the purpose of life is
+  - md:providing and being with
+  - xl:your family
+  - sm:as far as i'm concerned
+  son: end
+  animation: texte animé
+  graphique: —
+  image_ia: —

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "w_000001",
+    "word": "Good",
+    "start": 0.0,
+    "end": 0.12,
+    "probability": 0.394,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000002",
+    "word": "one.",
+    "start": 0.12,
+    "end": 0.34,
+    "probability": 0.957,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000003",
+    "word": "Oh",
+    "start": 0.78,
+    "end": 1.22,
+    "probability": 0.814,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000004",
+    "word": "shit.",
+    "start": 1.22,
+    "end": 1.58,
+    "probability": 0.778,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000005",
+    "word": "We",
+    "start": 2.08,
+    "end": 2.48,
+    "probability": 0.99,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000006",
+    "word": "can",
+    "start": 2.48,
+    "end": 2.62,
+    "probability": 0.947,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000007",
+    "word": "fly",
+    "start": 2.62,
+    "end": 3.0,
+    "probability": 0.997,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000008",
+    "word": "fucking",
+    "start": 3.0,
+    "end": 3.44,
+    "probability": 0.938,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000009",
+    "word": "public",
+    "start": 3.44,
+    "end": 3.92,
+    "probability": 0.99,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000010",
+    "word": "airplanes.",
+    "start": 3.92,
+    "end": 4.54,
+    "probability": 0.988,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000011",
+    "word": "Holy",
+    "start": 6.56,
+    "end": 7.0,
+    "probability": 0.827,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000012",
+    "word": "shit.",
+    "start": 7.0,
+    "end": 7.92,
+    "probability": 0.994,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000013",
+    "word": "We",
+    "start": 8.68,
+    "end": 9.12,
+    "probability": 0.996,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000014",
+    "word": "have",
+    "start": 9.12,
+    "end": 9.34,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000015",
+    "word": "made",
+    "start": 9.34,
+    "end": 9.58,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000016",
+    "word": "it.",
+    "start": 9.58,
+    "end": 9.8,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000017",
+    "word": "And",
+    "start": 10.5,
+    "end": 10.94,
+    "probability": 0.996,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000018",
+    "word": "they're",
+    "start": 10.94,
+    "end": 11.1,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000019",
+    "word": "shooting",
+    "start": 11.1,
+    "end": 11.32,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000020",
+    "word": "the",
+    "start": 11.32,
+    "end": 11.46,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000021",
+    "word": "fuck",
+    "start": 11.46,
+    "end": 11.66,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000022",
+    "word": "out",
+    "start": 11.66,
+    "end": 11.84,
+    "probability": 0.994,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000023",
+    "word": "of",
+    "start": 11.84,
+    "end": 11.92,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000024",
+    "word": "it.",
+    "start": 11.92,
+    "end": 12.06,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000025",
+    "word": "Dude,",
+    "start": 15.99,
+    "end": 16.37,
+    "probability": 0.992,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000026",
+    "word": "we",
+    "start": 16.47,
+    "end": 16.51,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000027",
+    "word": "can",
+    "start": 16.51,
+    "end": 16.63,
+    "probability": 0.96,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000028",
+    "word": "fly",
+    "start": 16.63,
+    "end": 16.93,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000029",
+    "word": "a",
+    "start": 16.93,
+    "end": 17.27,
+    "probability": 0.989,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000030",
+    "word": "fucking",
+    "start": 17.27,
+    "end": 17.61,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000031",
+    "word": "airplane.",
+    "start": 17.61,
+    "end": 18.07,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000032",
+    "word": "We",
+    "start": 19.67,
+    "end": 20.11,
+    "probability": 0.997,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000033",
+    "word": "are",
+    "start": 20.11,
+    "end": 20.25,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000034",
+    "word": "taking",
+    "start": 20.25,
+    "end": 20.53,
+    "probability": 0.942,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000035",
+    "word": "off.",
+    "start": 20.53,
+    "end": 20.89,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000036",
+    "word": "Oh",
+    "start": 23.35,
+    "end": 23.79,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000037",
+    "word": "shit.",
+    "start": 23.79,
+    "end": 23.99,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000038",
+    "word": "Oh",
+    "start": 24.75,
+    "end": 25.09,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000039",
+    "word": "shit.",
+    "start": 25.09,
+    "end": 25.29,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000040",
+    "word": "Oh",
+    "start": 25.37,
+    "end": 25.49,
+    "probability": 0.97,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000041",
+    "word": "shit.",
+    "start": 25.49,
+    "end": 25.67,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000042",
+    "word": "Oh",
+    "start": 25.75,
+    "end": 25.85,
+    "probability": 0.972,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000043",
+    "word": "shit.",
+    "start": 25.85,
+    "end": 26.05,
+    "probability": 0.996,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000044",
+    "word": "Oh",
+    "start": 26.17,
+    "end": 26.25,
+    "probability": 0.93,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000045",
+    "word": "shit.",
+    "start": 26.25,
+    "end": 26.41,
+    "probability": 0.994,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000046",
+    "word": "Wait,",
+    "start": 26.51,
+    "end": 26.61,
+    "probability": 0.589,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000047",
+    "word": "wait,",
+    "start": 26.71,
+    "end": 26.77,
+    "probability": 0.996,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000048",
+    "word": "wait,",
+    "start": 26.91,
+    "end": 26.99,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000049",
+    "word": "wait,",
+    "start": 27.03,
+    "end": 27.11,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000050",
+    "word": "wait.",
+    "start": 27.13,
+    "end": 27.23,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000051",
+    "word": "Oh",
+    "start": 27.79,
+    "end": 28.23,
+    "probability": 0.989,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000052",
+    "word": "shit.",
+    "start": 28.23,
+    "end": 28.45,
+    "probability": 1.0,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000053",
+    "word": "We're",
+    "start": 29.09,
+    "end": 29.53,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000054",
+    "word": "out.",
+    "start": 29.53,
+    "end": 29.67,
+    "probability": 1.0,
+    "segment": "s_00001"
+  }
+]

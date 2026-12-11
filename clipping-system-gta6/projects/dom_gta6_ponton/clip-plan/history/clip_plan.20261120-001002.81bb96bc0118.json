@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f0f1-3881-7e43-a277-af8b1b9faa6c.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 12.0,
+      "end": 71.4,
+      "duration": 58.0,
+      "hook": "Dasgas Dom goes off on the dock",
+      "topic": "Dom curses out an NPC on a dock in GTA 6 until she is told to get out",
+      "reason": "No strong gameplay moment: the clip rests on Dom's voice cursing at the NPCs on the dock, with his facecam on top. Modest candidate, kept for volume.",
+      "context_needed": "none",
+      "estimated_quality": 4,
+      "title": "Dasgas Dom goes off on everyone on the dock in GTA 6",
+      "caption": "Dom had enough on the dock 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 13.258,
+        "end": 71.258,
+        "first_word": "w_000001",
+        "last_word": "w_000063",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "Bitch, who the fuck is you, bitch? I don't give",
+        "last_words": "fucking lay a hand on me get out Get out!"
+      },
+      "evidence": null
+    }
+  ]
+}

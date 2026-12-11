@@ -1,0 +1,112 @@
+# Exemple de spécifications pour `clipper edit build <projet> specs.yaml` (extrait du lot Trae Young).
+# Les phrases sont cherchées dans la transcription du clip (casse et ponctuation ignorées) ; `mot@12` = première
+# occurrence après 12 s, `mot*` = toutes les occurrences. `start`/`end` : phrase ou @start/@end (défaut : tout le clip).
+# Une correction `a b: X|Y` remplace mot par mot ; moins de parties que de mots : le reste est masqué.
+# Les plans larges sont calculés par `clipper edit prepare` (ancres t= à l'image près) : `reframe: center` les ignore.
+clips:
+  clip_048:
+    types:
+    - story
+    - funny
+    emotion: funny
+    pace: medium
+    summary: 'Trae raconte avoir simplement posé la main sur SGA : il a réagi comme si une main d''Iron Man lui
+      avait traversé la poitrine.'
+    strategy: FAST_PACED
+    profile: ENERGETIC
+    reason: 'Anecdote comique : rythme serré, accent vert'
+    pauses:
+    - 0.45
+    - 0.18
+    pauses_reason: resserrer les respirations
+    added_value: accroche écrite, sous-titres mot par mot corrigés, recadrage vertical, pauses resserrées, filigrane
+      de campagne, phrase inachevée coupée
+    payoff:
+    - it was like it knew to move
+    - '@end'
+    moments:
+    - phrase: and he did a little step back
+      kind: context
+      note: l'action
+    - phrase: an iron man hand
+      kind: punchline
+      note: l'image
+    - phrase: it was like it knew to move
+      kind: payoff
+      note: la chute
+    cuts:
+    - phrase: in like the time like the
+      reason: phrase inachevée
+      transition: punch_in
+    zooms:
+    - at: an iron man hand
+      strength: medium
+      ease: snap
+      reason: l'image d'Iron Man
+    - at: it was like it knew to move
+      until: '@end'
+      strength: medium
+      ease: smooth
+      reason: la chute
+    captions:
+      preset: bold_highlight
+      corrections: {}
+      emphasis:
+      - thunder
+      - step back
+      - my hand
+      - iron man hand
+      - flopped
+      - knew to move
+    overlays:
+    - text: AN IRON MAN HAND?!
+      until: hawks
+    original: 'Extrait du podcast Curious Mike (épisode avec Trae Young), publié dans le cadre de la campagne ClipFarm
+      x Curious Mike ; droits : autorisation de campagne uniquement'
+  clip_023:
+    types:
+    - podcast
+    - emotional
+    emotion: calm
+    pace: medium
+    summary: 'Trae explique pourquoi il est critiqué : la jalousie, c''est de l''amour et de la haine en même temps.'
+    strategy: CLEAN_PODCAST
+    profile: DEFAULT
+    reason: 'Prise de position posée et citable : cadrage stable, karaoké'
+    pauses:
+    - 0.6
+    - 0.25
+    pauses_reason: resserrer les respirations sans presser la réflexion
+    added_value: accroche écrite, sous-titres mot par mot corrigés, recadrage vertical, pauses resserrées, filigrane
+      de campagne, silence d'ouverture retiré
+    payoff:
+    - they can relate more to me
+    - '@end'
+    start: im very blessed
+    moments:
+    - phrase: its more of a jealousy thing
+      kind: claim
+      note: la jalousie
+    - phrase: they can relate more to me
+      kind: payoff
+      note: il est plus accessible
+    zooms:
+    - at: more of a jealousy thing
+      strength: subtle
+      ease: smooth
+      reason: 'le mot clé : la jalousie'
+    captions:
+      preset: karaoke
+      corrections: {}
+      emphasis:
+      - blessed
+      - hated on
+      - jealousy thing
+      - love and hate
+      - stature
+      - height
+    overlays:
+    - text: WHY TRAE GETS HATED ON
+      until: where im at
+    original: 'Extrait du podcast Curious Mike (épisode avec Trae Young), publié dans le cadre de la campagne ClipFarm
+      x Curious Mike ; droits : autorisation de campagne uniquement'

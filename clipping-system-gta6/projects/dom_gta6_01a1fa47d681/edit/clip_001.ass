@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,80,&H00FFFFFF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H00000000,&H00000000,&H260AD6FF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H000AD6FF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H000AD6FF,&H000AD6FF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: Overlay_title,Arial Black,52,&H00000000,&H00000000,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H000AD6FF,&H000AD6FF,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:43.57,Overlay_title,,0,0,0,,{\an5\pos(540,557)}How Pool Works In GTA 6 And Dasgas Dom Already Hates It
+Dialogue: 10,0:00:15.60,0:00:16.14,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}THE {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}CONTROLS
+Dialogue: 10,0:00:16.14,0:00:16.66,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}THIS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(340,340,\c&H00FFFFFF)}YEAR {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(340,340,\c&H000AD6FF)\t(520,520,\c&H00FFFFFF)}ARE
+Dialogue: 10,0:00:16.66,0:00:17.26,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}SO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(600,600,\c&H00FFFFFF)}F******
+Dialogue: 10,0:00:17.26,0:00:18.06,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(500,500,\c&H00FFFFFF)}CONFUSING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(700,700,\c&H000AD6FF)\t(800,800,\c&H00FFFFFF)}NOT
+Dialogue: 10,0:00:18.06,0:00:18.41,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(120,120,\c&H00FFFFFF)}EVEN
+Dialogue: 10,0:00:20.58,0:00:21.18,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(600,600,\c&H00FFFFFF)}DEAD-ASS
+Dialogue: 10,0:00:21.18,0:00:22.02,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(340,340,\c&H00FFFFFF)}ANNOYING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(340,340,\c&H000AD6FF)\t(420,420,\c&H00FFFFFF)}AS
+Dialogue: 10,0:00:22.02,0:00:22.44,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(224,224,\c&H00FFFFFF)}F***
+Dialogue: 10,0:00:25.43,0:00:26.82,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(360,360,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(522,522,\c&H000AD6FF)\t(760,760,\c&H00FFFFFF)}RAN
+Dialogue: 10,0:00:26.82,0:00:27.15,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(134,134,\c&H00FFFFFF)}N**** {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(174,174,\c&H000AD6FF)\t(214,214,\c&H00FFFFFF)}THIS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(214,214,\c&H000AD6FF)\t(334,334,\c&H00FFFFFF)}IS
+Dialogue: 10,0:00:27.15,0:00:27.69,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(540,540,\c&H00FFFFFF)}FLEXICO'S
+Dialogue: 10,0:00:27.69,0:00:28.07,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}SONG {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(260,260,\c&H00FFFFFF)}WHAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(260,260,\c&H000AD6FF)\t(380,380,\c&H00FFFFFF)}THE
+Dialogue: 10,0:00:28.07,0:00:28.51,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(240,240,\c&H00FFFFFF)}F***?
+Dialogue: 10,0:00:34.72,0:00:35.30,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(40,40,\c&H00FFFFFF)}F*** {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(160,160,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(220,220,\c&H000AD6FF)\t(580,580,\c&H00FFFFFF)}MISSED
+Dialogue: 10,0:00:35.30,0:00:35.88,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(380,380,\c&H00FFFFFF)}THAT?
+Dialogue: 10,0:00:39.42,0:00:40.16,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(192,192,\c&H00FFFFFF)}FUCKIN' {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(516,516,\c&H000AD6FF)\t(536,536,\c&H00FFFFFF)}IT
+Dialogue: 10,0:00:41.73,0:00:42.08,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(100,100,\c&H00FFFFFF)}GO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(100,100,\c&H000AD6FF)\t(320,320,\c&H00FFFFFF)}F***
+Dialogue: 10,0:00:42.08,0:00:42.43,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(190,190,\c&H00FFFFFF)}ALREADY?
+Dialogue: 10,0:00:42.43,0:00:43.03,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}SHUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(140,140,\c&H000AD6FF)\t(320,320,\c&H00FFFFFF)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(320,320,\c&H000AD6FF)\t(600,600,\c&H00FFFFFF)}F***
+Dialogue: 10,0:00:43.03,0:00:43.49,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}UP

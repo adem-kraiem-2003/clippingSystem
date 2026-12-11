@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/clip_plan.json",
+  "$defs": {
+    "Clip": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^clip_\\d{3}$",
+          "title": "Id",
+          "type": "string"
+        },
+        "status": {
+          "default": "proposed",
+          "enum": [
+            "proposed",
+            "approved",
+            "rejected"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "number"
+        },
+        "duration": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration"
+        },
+        "hook": {
+          "minLength": 1,
+          "title": "Hook",
+          "type": "string"
+        },
+        "topic": {
+          "minLength": 1,
+          "title": "Topic",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "context_needed": {
+          "title": "Context Needed",
+          "type": "string"
+        },
+        "estimated_quality": {
+          "maximum": 10,
+          "minimum": 1,
+          "title": "Estimated Quality",
+          "type": "integer"
+        },
+        "title": {
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "caption": {
+          "title": "Caption",
+          "type": "string"
+        },
+        "text_overlay": {
+          "title": "Text Overlay",
+          "type": "string"
+        },
+        "snapped": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/SnappedBounds"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        }
+      },
+      "required": [
+        "id",
+        "start",
+        "end",
+        "hook",
+        "topic",
+        "reason",
+        "context_needed",
+        "estimated_quality",
+        "title",
+        "caption",
+        "text_overlay"
+      ],
+      "title": "Clip",
+      "type": "object"
+    },
+    "SnappedBounds": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "title": "End",
+          "type": "number"
+        },
+        "first_word": {
+          "title": "First Word",
+          "type": "string"
+        },
+        "last_word": {
+          "title": "Last Word",
+          "type": "string"
+        },
+        "start_method": {
+          "enum": [
+            "gap",
+            "margin",
+            "requested"
+          ],
+          "title": "Start Method",
+          "type": "string"
+        },
+        "end_method": {
+          "enum": [
+            "gap",
+            "margin",
+            "requested"
+          ],
+          "title": "End Method",
+          "type": "string"
+        },
+        "first_words": {
+          "title": "First Words",
+          "type": "string"
+        },
+        "last_words": {
+          "title": "Last Words",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "first_word",
+        "last_word",
+        "start_method",
+        "end_method",
+        "first_words",
+        "last_words"
+      ],
+      "title": "SnappedBounds",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "clips": {
+      "items": {
+        "$ref": "#/$defs/Clip"
+      },
+      "title": "Clips",
+      "type": "array"
+    }
+  },
+  "required": [
+    "source",
+    "clips"
+  ],
+  "title": "Plan de clips (clip-plan/clip_plan.json), format du pipeline existant",
+  "type": "object"
+}

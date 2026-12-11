@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "story"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Il se vante d'être un pilote de F1, rate la sortie une seconde plus tard, perd sept minutes, puis veut quand même emménager à Porto Rico.",
+    "moments": [
+      {
+        "at": "w_000409",
+        "kind": "hook",
+        "note": "la vantardise"
+      },
+      {
+        "at": "w_000433",
+        "kind": "punchline",
+        "note": "la sortie ratée"
+      },
+      {
+        "at": "w_000442",
+        "kind": "reaction",
+        "note": "le coût"
+      },
+      {
+        "at": "w_000479",
+        "kind": "payoff",
+        "note": "la chute"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : humour d'accumulation, sous-titres blancs cinétiques, zooms légers, un B-roll de route pour la sortie ratée"
+  },
+  "structure": {
+    "start": "w_000409",
+    "end": "w_000483:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000470",
+      "end": "w_000483:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_000438",
+      "end": "w_000441",
+      "reason": "aparté redondant avec « 37 minutes away »; plan sans visage",
+      "transition": "cut"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.8,
+    "keep_s": 0.3,
+    "keep_after": [],
+    "reason": "garder le silence avant « Oh, fuck » : c'est le temps comique"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": [
+      {
+        "at": "t=9.1967",
+        "layout": "fit_blur",
+        "reason": "plan large : les deux personnes à l'image"
+      },
+      {
+        "at": "t=12.1580",
+        "layout": "track_face",
+        "reason": "retour au gros plan"
+      },
+      {
+        "at": "t=18.2474",
+        "layout": "fit_blur",
+        "reason": "plan large : les deux personnes à l'image"
+      }
+    ]
+  },
+  "zooms": [
+    {
+      "at": "w_000433",
+      "until": null,
+      "strength": "subtle",
+      "ease": "snap",
+      "reason": "la sortie ratée"
+    },
+    {
+      "at": "w_000446",
+      "until": null,
+      "strength": "subtle",
+      "ease": "snap",
+      "reason": "le total"
+    },
+    {
+      "at": "w_000465",
+      "until": "w_000469:end",
+      "strength": "subtle",
+      "ease": "snap",
+      "reason": "la faim comme excuse"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000413",
+      "w_000414",
+      "w_000423",
+      "w_000436",
+      "w_000444",
+      "w_000445",
+      "w_000446",
+      "w_000481"
+    ],
+    "hide": [
+      {
+        "start": "w_000467",
+        "end": "w_000467",
+        "reason": "mot remplacé dans « I'm|hungry »"
+      },
+      {
+        "start": "w_000432",
+        "end": "w_000432",
+        "reason": "probablement non prononcé (p = 0,17 ; absent de la seconde passe)"
+      }
+    ],
+    "corrections": {
+      "w_000465": "I'm",
+      "w_000466": "hungry",
+      "w_000431": "f***",
+      "w_000432": "f***",
+      "w_000469": "f***",
+      "w_000477": "dead",
+      "w_000478": "a**"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "WAIT FOR THE EXIT",
+      "at": "@start",
+      "until": "w_000429:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_000433",
+      "until": "w_000443:end",
+      "reason": "la route qu'il vient de rater",
+      "suggestion": "pr_street_drive",
+      "source": {
+        "kind": "asset",
+        "asset": "pr_street_drive"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_000433",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "entrée du B-roll"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres cinétiques blancs corrigés (gros mots masqués), zooms légers, B-roll de route, effet sonore discret, aparté coupé"
+  }
+}

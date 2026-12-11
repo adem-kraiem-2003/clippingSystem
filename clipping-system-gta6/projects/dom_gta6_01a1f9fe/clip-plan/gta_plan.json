@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "The promise, the crash and the WASTED screen.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 14.0,
+        "payoff_end": 18.5,
+        "reaction_end": 21.5
+      },
+      "criteria": {
+        "hook": 0.8,
+        "narrative_completeness": 0.85,
+        "standalone_clarity": 0.8,
+        "payoff": 0.85,
+        "visual_readability": 0.8
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Spectacular visuals and an ironic payoff."
+    }
+  ]
+}

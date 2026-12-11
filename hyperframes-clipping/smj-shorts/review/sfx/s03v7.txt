@@ -1,0 +1,8 @@
+s03v7 : niveau de parole -28.9 dB, crête de parole -16.6 dB, 7 sons (v2)
+    2.50 s  pic   2.51 s  tic        tic_0             gain  -20.1 dB  marge sous la voix   9.1 dB  (voix locale -30.3 dB, crête locale -10.4 dB)
+    4.48 s  pic   4.77 s  mot        sub_hit_0         gain  -20.8 dB  marge sous la voix   6.0 dB  (voix locale -31.2 dB, crête locale -16.2 dB)
+    9.22 s  pic   9.23 s  tic        tic_1             gain  -22.3 dB  marge sous la voix  12.1 dB  (voix locale -29.5 dB, crête locale -12.6 dB)
+   17.78 s  pic  17.79 s  tic        tic_2             gain  -24.5 dB  marge sous la voix  15.0 dB  (voix locale -28.7 dB, crête locale -14.8 dB)
+   19.11 s  pic  19.27 s  scene      wipe_simple_0     gain  -22.3 dB  marge sous la voix  10.8 dB  (voix locale -25.8 dB, crête locale -12.3 dB)
+   27.28 s  pic  27.29 s  mot        word_plate_0      gain  -15.5 dB  marge sous la voix   8.1 dB  (voix locale -29.5 dB, crête locale -15.9 dB)
+   32.12 s  pic  32.13 s  end        end_tink          gain  -21.6 dB  marge sous la voix  12.9 dB  (voix locale -28.9 dB, crête locale -16.6 dB)

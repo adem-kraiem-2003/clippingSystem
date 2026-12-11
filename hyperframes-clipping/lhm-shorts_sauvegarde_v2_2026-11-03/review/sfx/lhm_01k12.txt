@@ -1,0 +1,6 @@
+lhm_01k12 : niveau de parole -27.6 dB, crête de parole -15.8 dB, 5 sons (v2)
+    3.17 s  pic   3.46 s  transition smooth_whoosh     gain  -13.4 dB  marge sous la voix   8.2 dB  (voix locale -25.5 dB, crête locale -6.6 dB)
+   19.65 s  pic  19.66 s  payoff     soft_impact       gain  -21.5 dB  marge sous la voix  12.0 dB  (voix locale -29.9 dB, crête locale -18.2 dB)
+   34.13 s  pic  34.41 s  statement  sub_hit           gain  -11.1 dB  marge sous la voix   6.0 dB  (voix locale -21.5 dB, crête locale -4.4 dB)
+   43.44 s  pic  43.47 s  payoff     reveal_impact     gain  -17.1 dB  marge sous la voix   6.0 dB  (voix locale -26.8 dB, crête locale -6.1 dB)
+   49.21 s  pic  49.32 s  riser      short_riser       gain  -14.8 dB  marge sous la voix  11.1 dB  (voix locale -19.1 dB, crête locale -4.6 dB)

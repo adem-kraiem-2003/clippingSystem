@@ -1,0 +1,38 @@
+{
+  "key": {
+    "render": "f14e5d6fa7269625d9145ec72f30b0c9030cc7addc8f1e31bedaa2a420ac9a46",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_002",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "texte « Sometimes you gotta just jump » : répète les sous-titres au lieu d'apporter une info",
+    "motion m02 (glass_type) : finit à moins de 0.5 s de la fin du clip",
+    "campagne juvon : gros mot prononcé à 11.7 s (w_000676, « fuck ») : audible même si masqué à l'écran"
+  ],
+  "qc": "ok",
+  "duration": 16.5,
+  "raw": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_002_source.mp4",
+  "created_at": "2026-10-27T00:23:26+00:00",
+  "elapsed_s": 56.2
+}

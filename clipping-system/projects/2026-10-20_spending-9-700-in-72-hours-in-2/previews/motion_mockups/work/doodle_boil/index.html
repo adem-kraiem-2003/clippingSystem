@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 1090px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 2.880s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3.2s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 1090px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3.2s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1104px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 3.2s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="3.2" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1A · 7/13</div>
+  <div class="mk-name">Doodle Boil</div>
+  <div class="mk-hyp">annotations dessinées à la main (flèche, cercle, soulignement, étoiles) qui se tracent puis tremblent</div>
+  <div class="mk-band">
+<img class="mk-backdrop" src="backdrop_a.jpg" alt=""><div class="m-stage"><style>
+  .m-doodle svg { position: absolute; inset: 0; width: 1080px; height: 1090px; overflow: visible; }
+  .m-doodle path {
+    fill: none; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round;
+    stroke-dasharray: var(--len); stroke-dashoffset: var(--len);
+    filter: drop-shadow(0 5px 0 rgba(0, 0, 0, 0.45));
+    animation: dd-draw var(--draw) var(--ease-out) var(--t) both;
+  }
+  .m-doodle .v { opacity: 0; animation: dd-boil 250ms steps(1, end) var(--phase) 13 forwards; }
+  .m-doodle .label {
+    position: absolute; transform: translate(-50%, -50%) rotate(-6deg);
+    font: 700 64px "Hand"; white-space: nowrap; color: var(--c);
+    text-shadow: 0 5px 0 rgba(0, 0, 0, 0.5), 0 0 3px #000;
+    animation: dd-label 360ms var(--spring) var(--t) both;
+  }
+  @keyframes dd-draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+  @keyframes dd-boil { 0% { opacity: 1; } 33.34% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes dd-label { from { opacity: 0; transform: translate(-50%, -50%) rotate(-6deg) scale(0.5); }
+                        to { opacity: 1; transform: translate(-50%, -50%) rotate(-6deg) scale(1); } }
+</style>
+<div class="m m-doodle exit">
+  <svg viewBox="0 0 1080 1090"><g class="v" style="--phase:200ms"><path d="M456.1 136.2 L485.8 120.9 L518.6 107.9 L545.4 112.8 L578.8 114.2 L614.6 129.4 L640.6 149.4 L662.6 172.6 L681.6 209.0 L694.4 242.4 L703.4 273.7 L705.8 315.6 L697.6 348.4 L691.5 387.3 L674.0 422.6 L652.6 450.6 L624.4 471.8 L595.8 488.8 L568.1 491.1 L529.9 493.8 L504.6 490.0 L471.3 476.4 L442.3 458.0 L416.8 434.7 L398.9 407.6 L385.3 374.4 L378.3 339.1 L374.6 295.7 L380.3 265.6 L391.0 227.7 L405.7 193.2 L428.1 168.7 L449.6 142.6 L483.4 134.0 L508.9 123.2 L544.2 115.8 L575.9 125.6" style="--len:1256;--t:0.200s;--draw:700ms;stroke:var(--marker)"/></g><g class="v" style="--phase:283ms"><path d="M461.2 132.2 L487.8 116.4 L519.4 110.1 L552.3 114.0 L580.7 120.3 L609.1 126.2 L638.7 145.8 L659.1 174.7 L681.4 203.3 L690.6 243.4 L700.6 280.9 L706.9 313.9 L698.9 352.3 L689.8 388.2 L672.8 420.5 L654.4 447.3 L624.7 471.2 L594.1 483.7 L568.9 494.5 L533.2 492.1 L500.2 491.2 L466.4 478.9 L443.3 455.4 L419.0 433.8 L399.7 403.2 L385.5 372.9 L371.6 331.7 L374.7 302.1 L375.4 261.5 L388.6 225.7 L402.9 194.0 L424.4 168.9 L449.7 145.1 L482.8 126.3 L512.7 122.7 L543.4 116.4 L580.0 121.4" style="--len:1254;--t:0.200s;--draw:700ms;stroke:var(--marker)"/></g><g class="v" style="--phase:367ms"><path d="M455.7 135.3 L488.5 116.9 L516.2 110.1 L552.0 109.6 L583.5 113.6 L609.3 130.8 L640.9 149.2 L659.3 172.4 L680.7 203.6 L696.7 243.2 L699.5 275.4 L706.2 316.0 L701.7 350.9 L685.6 385.8 L674.6 417.7 L649.7 446.6 L624.6 468.7 L599.6 482.6 L561.1 497.8 L535.9 499.9 L500.3 494.1 L473.7 475.8 L444.2 461.6 L419.2 434.2 L396.5 403.1 L381.7 367.5 L376.1 333.5 L375.7 294.7 L380.7 263.4 L391.2 230.4 L407.2 196.2 L421.6 170.1 L448.7 144.5 L481.9 130.3 L511.5 124.4 L545.8 117.3 L575.6 126.4" style="--len:1255;--t:0.200s;--draw:700ms;stroke:var(--marker)"/></g><g class="v" style="--phase:900ms"><path d="M907.0 503.7 L896.3 484.5 L887.5 475.6 L873.8 462.2 L868.5 449.9 L855.9 431.7 L842.0 427.4 L824.6 412.2 L812.9 404.5 L800.3 394.9 L788.7 382.7 L768.0 376.0 L753.1 368.4 L743.9 368.3 L720.3 359.7" style="--len:250;--t:0.900s;--draw:356ms;stroke:var(--marker)"/><path d="M767.7 351.7 L722.4 360.9 L754.4 393.4" style="--len:96;--t:0.900s;--draw:356ms;stroke:var(--marker)"/></g><g class="v" style="--phase:983ms"><path d="M904.7 500.0 L894.5 487.3 L888.9 472.1 L873.1 457.3 L864.1 448.3 L855.6 434.7 L843.4 425.5 L827.6 413.0 L814.7 405.9 L800.2 396.7 L786.2 384.7 L771.8 380.5 L752.6 371.2 L739.5 368.5 L727.1 358.7" style="--len:238;--t:0.900s;--draw:356ms;stroke:var(--marker)"/><path d="M772.3 355.5 L721.7 359.4 L750.7 397.0" style="--len:102;--t:0.900s;--draw:356ms;stroke:var(--marker)"/></g><g class="v" style="--phase:1067ms"><path d="M908.5 504.5 L899.8 488.2 L889.1 473.6 L873.3 460.6 L861.2 444.6 L855.5 432.0 L837.7 421.3 L831.2 411.5 L811.0 407.0 L797.9 397.9 L787.9 389.4 L775.2 379.6 L758.5 368.1 L742.2 365.5 L725.3 356.6" style="--len:249;--t:0.900s;--draw:356ms;stroke:var(--marker)"/><path d="M771.1 356.7 L720.1 358.3 L754.2 397.1" style="--len:107;--t:0.900s;--draw:356ms;stroke:var(--marker)"/></g></svg>
+  <div class="label" style="left:840px;top:551px;--c:var(--marker);--t:1.256s">Millionaire?</div>
+</div>
+</div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : joke, claim, reaction, punchline<br><b>son : start → comedy.pop / text.pop</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:6.25%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:28.12%;--c:#ffffff"><i></i><span>start</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<style>
+  .m-orbit .ring {
+    position: absolute; left: ${ring_left}px; top: ${ring_top}px; width: ${ring_w}px; height: ${ring_h}px;
+    box-sizing: border-box; border-radius: 50%; border: 3px dashed rgba(255, 255, 255, 0.24);
+    animation: ob-ring 600ms var(--ease-expo) 0s both;
+  }
+  .m-orbit .core {
+    position: absolute; left: ${core_left}px; top: ${core_top}px; width: ${core}px; height: ${core}px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; text-align: center; box-sizing: border-box; padding: 20px;
+    background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.28), rgba(10, 14, 20, 0.86) 62%);
+    border: 3px solid var(--tone); box-shadow: 0 0 60px var(--glow), 0 24px 50px rgba(0, 0, 0, 0.5);
+    font: 900 ${core_size}px/1.02 "Pop"; text-transform: uppercase; color: #fff;
+    animation: ob-core 520ms var(--spring) 0.08s both;
+  }
+  .m-orbit .sat { position: absolute; left: 60px; }
+  .m-orbit .sat:nth-child(1) { top: 128px; }
+  .m-orbit .sat:nth-child(2) { top: 224px; }
+  .m-orbit .sat:nth-child(3) { top: 320px; }
+  .m-orbit .sat:nth-child(4) { top: 416px; }
+  .m-orbit .sat:nth-child(5) { top: 512px; }
+  .m-orbit .sat:nth-child(6) { top: 608px; }
+  .m-orbit .pill {
+    display: flex; align-items: center; gap: 10px; padding: 14px 24px 12px; border-radius: 40px; white-space: nowrap;
+    background: rgba(10, 14, 20, 0.88); border: 2px solid rgba(255, 255, 255, 0.16);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+    font: 700 32px "UI"; text-transform: uppercase; color: #fff;
+    animation: ob-flip 720ms var(--ease-out) var(--t) both;
+  }
+  .m-orbit .pill i { width: 16px; height: 16px; border-radius: 50%; background: var(--tone); box-shadow: 0 0 14px var(--tone); }
+  .m-orbit .stage3d { position: absolute; inset: 0; perspective: 900px; }
+  @keyframes ob-ring { from { opacity: 0; transform: scale(0.98) rotate(-6deg); } to { opacity: 1; transform: scale(1.6); } }
+  @keyframes ob-core { from { opacity: 0; transform: scale(0.3); } to { opacity: 1; transform: none; } }
+  @keyframes ob-flip { 0% { opacity: 0; transform: rotateX(88deg) rotateY(-30deg) translateZ(160px); filter: blur(6px); }
+                       55% { opacity: 1; transform: rotateX(-6deg) translateY(5px); filter: blur(0); }
+                       78% { transform: rotateX(2deg) translateY(-2px); }
+                       100% { opacity: 1; transform: none; filter: blur(0); } }
+</style>
+<div class="m m-orbit exit" style="--tone: var(--$tone); --glow: $glow">
+  <div class="ring"></div>
+  <div class="stage3d">$satellites</div>
+  <div class="core">$center</div>
+</div>

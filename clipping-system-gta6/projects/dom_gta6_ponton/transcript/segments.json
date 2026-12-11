@@ -1,0 +1,90 @@
+[
+  {
+    "id": "s_00001",
+    "start": 12.78,
+    "end": 15.96,
+    "text": "Bitch, who the fuck is you, bitch?",
+    "first_word": "w_000001",
+    "last_word": "w_000007",
+    "avg_logprob": -0.577,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.117
+  },
+  {
+    "id": "s_00002",
+    "start": 16.48,
+    "end": 22.4,
+    "text": "I don't give a fuck.",
+    "first_word": "w_000008",
+    "last_word": "w_000012",
+    "avg_logprob": -0.577,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.117
+  },
+  {
+    "id": "s_00003",
+    "start": 22.84,
+    "end": 24.44,
+    "text": "Fucking put your hands on me, bitch.",
+    "first_word": "w_000013",
+    "last_word": "w_000019",
+    "avg_logprob": -0.577,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.117
+  },
+  {
+    "id": "s_00004",
+    "start": 26.86,
+    "end": 28.92,
+    "text": "You're being harassed?",
+    "first_word": "w_000020",
+    "last_word": "w_000022",
+    "avg_logprob": -0.577,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.117
+  },
+  {
+    "id": "s_00005",
+    "start": 32.7,
+    "end": 35.9,
+    "text": "I'll show your ass bitch sit the fuck down",
+    "first_word": "w_000023",
+    "last_word": "w_000031",
+    "avg_logprob": -0.326,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.544
+  },
+  {
+    "id": "s_00006",
+    "start": 40.6,
+    "end": 50.09,
+    "text": "Fuck you bitch the fuck out of here stupid fucking bitch who the fuck are those whores talking to?",
+    "first_word": "w_000032",
+    "last_word": "w_000050",
+    "avg_logprob": -0.326,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.544
+  },
+  {
+    "id": "s_00007",
+    "start": 57.59,
+    "end": 68.92,
+    "text": "Stupid bitch wanna fucking lay a hand on me get out",
+    "first_word": "w_000051",
+    "last_word": "w_000061",
+    "avg_logprob": -0.326,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.544
+  },
+  {
+    "id": "s_00008",
+    "start": 70.42,
+    "end": 70.78,
+    "text": "Get out!",
+    "first_word": "w_000062",
+    "last_word": "w_000063",
+    "avg_logprob": -0.764,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 0.5
+  }
+]

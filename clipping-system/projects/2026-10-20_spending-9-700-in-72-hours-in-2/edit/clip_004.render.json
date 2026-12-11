@@ -1,0 +1,968 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_004",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_004_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 18.977,
+  "edit_hash": "15151729e41fbcb4645d6dbfb9dbc1026668b7581807732feca281a1d2a1e0fd",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "FAST_PACED",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 18.966666666666665,
+    "keep_methods": [
+      "gap",
+      "margin"
+    ],
+    "removals": [
+      {
+        "start": 2.2,
+        "end": 3.7666666666666666,
+        "origin": "pause après w_003278 (resserrer le silence sur les plats, garder un temps avant la chute)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 2.2,
+        "out_start": 0.0,
+        "out_end": 2.2,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 3.7666666666666666,
+        "src_end": 18.966666666666665,
+        "out_start": 2.2,
+        "out_end": 17.4,
+        "transition": "cut"
+      }
+    ],
+    "duration": 17.4
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 17.4,
+      "layout": "track_face",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 10.145333333333333,
+      "peak_start": 10.645333333333333,
+      "peak_end": 11.745333333333333,
+      "end": 12.445333333333332,
+      "factor": 1.08,
+      "reason": "la note globale"
+    },
+    {
+      "start": 15.365333333333332,
+      "peak_start": 15.465333333333332,
+      "peak_end": 17.4,
+      "end": 17.4,
+      "factor": 1.08,
+      "reason": "la chute"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.172,
+        "end": 0.472,
+        "words": [
+          {
+            "id": "w_003272",
+            "text": "Oh,",
+            "start": 0.172,
+            "end": 0.272,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003273",
+            "text": "y'all",
+            "start": 0.372,
+            "end": 0.472,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.472,
+        "end": 0.932,
+        "words": [
+          {
+            "id": "w_003275",
+            "text": "got",
+            "start": 0.472,
+            "end": 0.612,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003276",
+            "text": "real",
+            "start": 0.612,
+            "end": 0.932,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.932,
+        "end": 2.3913333333333338,
+        "words": [
+          {
+            "id": "w_003277",
+            "text": "oxtails,",
+            "start": 0.932,
+            "end": 1.512,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003278",
+            "text": "gang.",
+            "start": 1.692,
+            "end": 1.832,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.3913333333333338,
+        "end": 2.8853333333333335,
+        "words": [
+          {
+            "id": "w_003279",
+            "text": "Food",
+            "start": 2.3913333333333338,
+            "end": 2.525333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003280",
+            "text": "wasn't",
+            "start": 2.525333333333333,
+            "end": 2.8853333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.8853333333333335,
+        "end": 3.2253333333333334,
+        "words": [
+          {
+            "id": "w_003281",
+            "text": "all",
+            "start": 2.8853333333333335,
+            "end": 3.0453333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003282",
+            "text": "my",
+            "start": 3.0453333333333337,
+            "end": 3.2253333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.2253333333333334,
+        "end": 3.865333333333334,
+        "words": [
+          {
+            "id": "w_003283",
+            "text": "style,",
+            "start": 3.2253333333333334,
+            "end": 3.5853333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003284",
+            "text": "but",
+            "start": 3.6053333333333333,
+            "end": 3.865333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 3.865333333333334,
+        "end": 4.205333333333334,
+        "words": [
+          {
+            "id": "w_003285",
+            "text": "that's",
+            "start": 3.865333333333334,
+            "end": 4.165333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003286",
+            "text": "a",
+            "start": 4.165333333333334,
+            "end": 4.205333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 4.205333333333334,
+        "end": 4.485333333333332,
+        "words": [
+          {
+            "id": "w_003287",
+            "text": "part",
+            "start": 4.205333333333334,
+            "end": 4.365333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003288",
+            "text": "of",
+            "start": 4.365333333333335,
+            "end": 4.485333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 4.485333333333332,
+        "end": 5.185333333333333,
+        "words": [
+          {
+            "id": "w_003289",
+            "text": "traveling.",
+            "start": 4.485333333333332,
+            "end": 4.8453333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.185333333333333,
+        "end": 5.465333333333333,
+        "words": [
+          {
+            "id": "w_003290",
+            "text": "You",
+            "start": 5.185333333333333,
+            "end": 5.285333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003291",
+            "text": "gotta",
+            "start": 5.285333333333333,
+            "end": 5.465333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.465333333333333,
+        "end": 5.905333333333334,
+        "words": [
+          {
+            "id": "w_003292",
+            "text": "try",
+            "start": 5.465333333333333,
+            "end": 5.765333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003293",
+            "text": "it",
+            "start": 5.765333333333333,
+            "end": 5.905333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.905333333333334,
+        "end": 6.425333333333334,
+        "words": [
+          {
+            "id": "w_003294",
+            "text": "for",
+            "start": 5.905333333333334,
+            "end": 5.985333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003295",
+            "text": "yourself.",
+            "start": 5.985333333333332,
+            "end": 6.325333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 6.425333333333334,
+        "end": 6.785333333333333,
+        "words": [
+          {
+            "id": "w_003296",
+            "text": "I'm",
+            "start": 6.425333333333334,
+            "end": 6.585333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003297",
+            "text": "not",
+            "start": 6.585333333333334,
+            "end": 6.785333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.785333333333333,
+        "end": 7.425333333333334,
+        "words": [
+          {
+            "id": "w_003298",
+            "text": "a",
+            "start": 6.785333333333333,
+            "end": 7.045333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003299",
+            "text": "Dominican",
+            "start": 7.045333333333335,
+            "end": 7.425333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.425333333333334,
+        "end": 8.085333333333335,
+        "words": [
+          {
+            "id": "w_003300",
+            "text": "food",
+            "start": 7.425333333333334,
+            "end": 7.845333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003301",
+            "text": "type",
+            "start": 7.845333333333335,
+            "end": 8.085333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.085333333333335,
+        "end": 8.665333333333333,
+        "words": [
+          {
+            "id": "w_003302",
+            "text": "of",
+            "start": 8.085333333333335,
+            "end": 8.265333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003303",
+            "text": "guy,",
+            "start": 8.265333333333334,
+            "end": 8.505333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.665333333333333,
+        "end": 9.525333333333336,
+        "words": [
+          {
+            "id": "w_003304",
+            "text": "but",
+            "start": 8.665333333333333,
+            "end": 8.945333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003305",
+            "text": "I'd",
+            "start": 8.945333333333334,
+            "end": 9.525333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.525333333333336,
+        "end": 9.845333333333336,
+        "words": [
+          {
+            "id": "w_003306",
+            "text": "probably",
+            "start": 9.525333333333336,
+            "end": 9.665333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003307",
+            "text": "say",
+            "start": 9.665333333333333,
+            "end": 9.845333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.845333333333336,
+        "end": 10.145333333333333,
+        "words": [
+          {
+            "id": "w_003308",
+            "text": "like",
+            "start": 9.845333333333336,
+            "end": 9.985333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003309",
+            "text": "a",
+            "start": 9.985333333333333,
+            "end": 10.145333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 10.145333333333333,
+        "end": 10.605333333333334,
+        "words": [
+          {
+            "id": "w_003310",
+            "text": "six",
+            "start": 10.145333333333333,
+            "end": 10.385333333333335,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003311",
+            "text": "out",
+            "start": 10.385333333333335,
+            "end": 10.605333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 10.605333333333334,
+        "end": 11.105333333333334,
+        "words": [
+          {
+            "id": "w_003312",
+            "text": "of",
+            "start": 10.605333333333334,
+            "end": 10.785333333333334,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003313",
+            "text": "10",
+            "start": 10.785333333333334,
+            "end": 11.105333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 11.105333333333334,
+        "end": 12.325333333333333,
+        "words": [
+          {
+            "id": "w_003314",
+            "text": "overall.",
+            "start": 11.105333333333334,
+            "end": 11.805333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 12.325333333333333,
+        "end": 12.745333333333335,
+        "words": [
+          {
+            "id": "w_003315",
+            "text": "Oxtail",
+            "start": 12.325333333333333,
+            "end": 12.605333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003316",
+            "text": "was",
+            "start": 12.605333333333334,
+            "end": 12.745333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 12.745333333333335,
+        "end": 13.025333333333336,
+        "words": [
+          {
+            "id": "w_003317",
+            "text": "probably",
+            "start": 12.745333333333335,
+            "end": 12.865333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003318",
+            "text": "like",
+            "start": 12.865333333333336,
+            "end": 13.025333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 13.025333333333336,
+        "end": 14.199333333333335,
+        "words": [
+          {
+            "id": "w_003319",
+            "text": "a",
+            "start": 13.025333333333336,
+            "end": 13.185333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003320",
+            "text": "seven.",
+            "start": 13.185333333333336,
+            "end": 13.445333333333334,
+            "emphasized": true,
+            "tone": "green"
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 14.199333333333335,
+        "end": 14.465333333333334,
+        "words": [
+          {
+            "id": "w_003321",
+            "text": "The",
+            "start": 14.199333333333335,
+            "end": 14.305333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003322",
+            "text": "other",
+            "start": 14.305333333333333,
+            "end": 14.465333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 14.465333333333334,
+        "end": 15.045333333333332,
+        "words": [
+          {
+            "id": "w_003323",
+            "text": "sh*t",
+            "start": 14.465333333333334,
+            "end": 14.765333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003324",
+            "text": "was",
+            "start": 14.765333333333334,
+            "end": 15.045333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 15.045333333333332,
+        "end": 15.645333333333333,
+        "words": [
+          {
+            "id": "w_003325",
+            "text": "probably",
+            "start": 15.045333333333332,
+            "end": 15.365333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003326",
+            "text": "like",
+            "start": 15.365333333333332,
+            "end": 15.645333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 15.645333333333333,
+        "end": 17.4,
+        "words": [
+          {
+            "id": "w_003327",
+            "text": "a",
+            "start": 15.645333333333333,
+            "end": 15.905333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003328",
+            "text": "three.",
+            "start": 15.905333333333335,
+            "end": 17.305333333333333,
+            "emphasized": true,
+            "tone": "red"
+          }
+        ],
+        "position": "band_bottom"
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Honest review: Dominican food",
+      "start": 0.0,
+      "end": 17.4,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 0.0,
+      "end": 2.8853333333333335,
+      "layout": "full",
+      "kind": "video",
+      "asset": {
+        "asset_id": "dr_food_tray",
+        "file": "D:\\clipping-system\\assets\\broll\\dr_food_tray.mp4",
+        "license": "licensed",
+        "source": "Spending $9,700 in 72 hours in 2 different countries (juvon, droits permission) 1160.6-1164.4 s",
+        "attribution": null
+      },
+      "reason": "le plateau d'oxtail arrive : ouverture cinématique"
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "chart_grow",
+      "start": 10.145,
+      "end": 17.4,
+      "layer": "half",
+      "params": {
+        "title": "Dominican food",
+        "suffix": "/10",
+        "bars": [
+          {
+            "label": "OVERALL",
+            "value": 6,
+            "at_s": 0.96,
+            "tone": "white"
+          },
+          {
+            "label": "OXTAIL",
+            "value": 7,
+            "at_s": 3.04,
+            "tone": "green"
+          },
+          {
+            "label": "OTHER",
+            "value": 3,
+            "at_s": 5.76,
+            "tone": "red"
+          }
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 10.145
+        },
+        {
+          "at": "item",
+          "t": 11.105
+        },
+        {
+          "at": "item",
+          "t": 13.185
+        },
+        {
+          "at": "item",
+          "t": 15.905
+        },
+        {
+          "at": "end",
+          "t": 16.725
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\cbd21d301aed1825d301.webm",
+      "asset_hash": "cbd21d301aed1825d301",
+      "width": 1080,
+      "height": 545,
+      "beat": "number",
+      "reason": "les trois notes dites (6, 7 et 3 sur 10), chaque barre monte sur le mot",
+      "priority": 1,
+      "confidence": 0.9,
+      "face_cover": "partial",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "glass_type",
+      "start": 3.605,
+      "end": 6.325,
+      "layer": "half",
+      "params": {
+        "kicker": "Honest review",
+        "text": "That's a part of traveling",
+        "highlight": [
+          "traveling"
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 3.605
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\faea45c45d7eaa826b2e.webm",
+      "asset_hash": "faea45c45d7eaa826b2e",
+      "width": 1080,
+      "height": 545,
+      "beat": "quote",
+      "reason": "son avis sur la nourriture, à retenir",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 15.765,
+      "category": "riser",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "rise_power_b",
+        "file": "D:\\clipping-system\\assets\\sfx\\rise_power_b.wav",
+        "license": "cc0",
+        "source": "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/powerUp4.ogg",
+        "attribution": null
+      },
+      "reason": "",
+      "impact_s": 0.14,
+      "duration_s": 0.5456875,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "data.ascending",
+      "origin": "motion:m01",
+      "priority": 1
+    },
+    {
+      "at": 16.725,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "ui_confirm_b",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_confirm_b.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/confirmation_002.ogg",
+        "attribution": null
+      },
+      "reason": "",
+      "impact_s": 0.0,
+      "duration_s": 0.5390208333333333,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "data.success",
+      "origin": "motion:m01",
+      "priority": 1
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.172,
+      1.832
+    ],
+    [
+      2.391,
+      11.805
+    ],
+    [
+      12.325,
+      13.445
+    ],
+    [
+      14.199,
+      17.305
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : suivi du visage 100 %",
+    "Montage : 19.0 s bruts → 17.4 s (1.6 s retirés en 1 coupe(s))",
+    "29 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "2 effet(s) sonore(s)",
+    "Pas de musique",
+    "2 motion(s) : chart_grow 10.1-17.4 s, glass_type 3.6-6.3 s",
+    "1 B-roll : dr_food_tray (licensed)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres blancs mot par mot (gros mot masqué), graphique animé des notes (6/10, 7/10, 3/10), zooms légers ; motions : chart_grow, glass_type, sons calés sur les animations",
+  "campaign": "juvon",
+  "watermark": null
+}

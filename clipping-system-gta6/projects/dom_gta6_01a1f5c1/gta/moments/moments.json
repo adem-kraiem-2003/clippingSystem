@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "946a76f356e8849f0370f37f",
+  "duration_s": 63.008,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 2,
+  "shortlisted": [
+    "gtw_0002"
+  ],
+  "pending": [
+    "gtw_0002"
+  ],
+  "rejected": [],
+  "moments": [
+    {
+      "moment_id": "gtam_0001",
+      "window_id": "gtw_0002",
+      "rank": 1,
+      "start_time": 29.75,
+      "end_time": 46.75,
+      "category": "unclassified",
+      "description": "Signaux concordants (mouvement dans le jeu, changement de plan), pic à 38.8 s. Pas encore regardé.",
+      "visual_evidence": [],
+      "signal_evidence": [
+        {
+          "signal": "local_motion",
+          "t": 38.75,
+          "value": 53.168,
+          "z": 4.92
+        },
+        {
+          "signal": "cut",
+          "t": 38.75,
+          "value": 53.67,
+          "z": 5.33
+        },
+        {
+          "signal": "camera_motion",
+          "t": 41.25,
+          "value": 0.0077,
+          "z": null
+        }
+      ],
+      "gameplay_interest_score": 0.766,
+      "visual_potential_score": 0.5,
+      "confidence": 0.4,
+      "ranking_factors": {
+        "unexpectedness": 0.533,
+        "visual_clarity": 0.5,
+        "intensity": 1.0,
+        "narrative_completeness": 0.3,
+        "standalone_value": 0.3,
+        "rarity": 1.0
+      },
+      "narrative_context": {
+        "setup_start": 29.75,
+        "event_start": 37.75,
+        "peak_time": 38.75,
+        "resolution_end": 46.75,
+        "before": "",
+        "after": ""
+      },
+      "recommended_clip_format": null,
+      "reason": "Fenêtre retenue par les signaux seuls ; catégorie à confirmer sur les images.",
+      "assessor": "none"
+    }
+  ]
+}

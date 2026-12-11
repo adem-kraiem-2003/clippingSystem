@@ -1,0 +1,46 @@
+clip: s05v7
+sujet: FAULT
+histoire: faute_v7
+reglages: {voix_y: 330, voix_taille: 92, grille: [540, 285], maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [1063.42, 1064.06]
+source: [965.00, 1064.06]
+queue: 1.0
+tenir: [[1062.56, 1063.42]]
+retirer:
+- [970.70, 971.22, pause]
+- [976.38, 977.28, "« you » et « kids » (le premier)"]
+- [980.46, 982.70, "« like i've got i've got three children like it's »"]
+- [987.48, 1060.58, "suite de l'interview et question de l'hôte"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 1.1, duree: 2.2}
+lignes:
+- phrase: it's not your fault
+  camera: aucune
+  cadre: solo_cu
+  sans_texte: true
+- phrase: if you're a parent i would say there's been a lot of struggle with some parents
+  cadre: solo_ms
+- phrase: blaming themselves for the behavior
+  cadre: solo_cu
+  cles: [blaming, themselves]
+- phrase: but we've seen over and over
+  cadre: solo_ms
+- phrase: that this technology is not really something you can parent around
+  camera: poussee
+  intensite: 1
+  cadre: solo_cu
+- phrase: kids are undefeated you know like they if they want something they get it
+  camera: humour
+  intensite: 1
+  cadre: solo_ms
+  texte: [cap:kids are, gros:undefeated, cap:you know like they, cap:if they want something they get it]
+- phrase: it's very hard to like to work against
+  cadre: solo_cu
+- phrase: like their whole friend groups on snapchat like what are you gonna do about it
+- phrase: i would say that at this point that
+  cadre: solo_cu
+- phrase: it's not your fault
+  sans_texte: true

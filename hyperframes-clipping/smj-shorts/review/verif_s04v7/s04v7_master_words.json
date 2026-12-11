@@ -1,0 +1,647 @@
+[
+{
+"text": "What",
+"start": 0.0,
+"end": 0.18
+},
+{
+"text": "you",
+"start": 0.18,
+"end": 0.3
+},
+{
+"text": "don't",
+"start": 0.3,
+"end": 0.5
+},
+{
+"text": "notice",
+"start": 0.5,
+"end": 0.74
+},
+{
+"text": "is",
+"start": 0.74,
+"end": 0.92
+},
+{
+"text": "a",
+"start": 0.92,
+"end": 1.02
+},
+{
+"text": "dial",
+"start": 1.02,
+"end": 1.18
+},
+{
+"text": "that",
+"start": 1.18,
+"end": 1.36
+},
+{
+"text": "says,",
+"start": 1.36,
+"end": 1.58
+},
+{
+"text": "be",
+"start": 1.74,
+"end": 1.76
+},
+{
+"text": "healthy",
+"start": 1.76,
+"end": 2.02
+},
+{
+"text": "for",
+"start": 2.02,
+"end": 2.2
+},
+{
+"text": "your",
+"start": 2.2,
+"end": 2.32
+},
+{
+"text": "kids.",
+"start": 2.32,
+"end": 2.78
+},
+{
+"text": "I",
+"start": 2.92,
+"end": 3.02
+},
+{
+"text": "remember",
+"start": 3.02,
+"end": 3.24
+},
+{
+"text": "there's",
+"start": 3.24,
+"end": 3.62
+},
+{
+"text": "a",
+"start": 3.62,
+"end": 3.66
+},
+{
+"text": "point",
+"start": 3.66,
+"end": 3.78
+},
+{
+"text": "in",
+"start": 3.78,
+"end": 3.86
+},
+{
+"text": "the",
+"start": 3.86,
+"end": 3.94
+},
+{
+"text": "movie",
+"start": 3.94,
+"end": 4.12
+},
+{
+"text": "where",
+"start": 4.12,
+"end": 4.28
+},
+{
+"text": "he",
+"start": 4.28,
+"end": 4.36
+},
+{
+"text": "talks",
+"start": 4.36,
+"end": 4.56
+},
+{
+"text": "about",
+"start": 4.56,
+"end": 4.82
+},
+{
+"text": "Zuck",
+"start": 4.82,
+"end": 5.22
+},
+{
+"text": "wanting",
+"start": 5.22,
+"end": 5.5
+},
+{
+"text": "three",
+"start": 5.5,
+"end": 5.7
+},
+{
+"text": "dials",
+"start": 5.7,
+"end": 6.2
+},
+{
+"text": "and",
+"start": 6.2,
+"end": 6.36
+},
+{
+"text": "it",
+"start": 6.36,
+"end": 6.46
+},
+{
+"text": "was",
+"start": 6.46,
+"end": 6.66
+},
+{
+"text": "make",
+"start": 6.66,
+"end": 6.88
+},
+{
+"text": "more",
+"start": 6.88,
+"end": 7.04
+},
+{
+"text": "money,",
+"start": 7.04,
+"end": 7.32
+},
+{
+"text": "get",
+"start": 7.46,
+"end": 7.58
+},
+{
+"text": "more",
+"start": 7.58,
+"end": 7.74
+},
+{
+"text": "users",
+"start": 7.74,
+"end": 8.08
+},
+{
+"text": "and",
+"start": 8.08,
+"end": 8.38
+},
+{
+"text": "more",
+"start": 8.38,
+"end": 8.54
+},
+{
+"text": "time",
+"start": 8.54,
+"end": 8.72
+},
+{
+"text": "on",
+"start": 8.72,
+"end": 8.9
+},
+{
+"text": "site.",
+"start": 8.9,
+"end": 9.08
+},
+{
+"text": "And",
+"start": 9.26,
+"end": 9.42
+},
+{
+"text": "what",
+"start": 9.42,
+"end": 9.68
+},
+{
+"text": "you",
+"start": 9.68,
+"end": 9.8
+},
+{
+"text": "don't",
+"start": 9.8,
+"end": 10.0
+},
+{
+"text": "notice",
+"start": 10.0,
+"end": 10.24
+},
+{
+"text": "is",
+"start": 10.24,
+"end": 10.42
+},
+{
+"text": "a",
+"start": 10.42,
+"end": 10.5
+},
+{
+"text": "dial",
+"start": 10.5,
+"end": 10.68
+},
+{
+"text": "that",
+"start": 10.68,
+"end": 10.86
+},
+{
+"text": "says,",
+"start": 10.86,
+"end": 11.08
+},
+{
+"text": "be",
+"start": 11.24,
+"end": 11.28
+},
+{
+"text": "healthy",
+"start": 11.28,
+"end": 11.52
+},
+{
+"text": "for",
+"start": 11.52,
+"end": 11.7
+},
+{
+"text": "your",
+"start": 11.7,
+"end": 11.82
+},
+{
+"text": "kids.",
+"start": 11.82,
+"end": 12.3
+},
+{
+"text": "So",
+"start": 12.46,
+"end": 12.56
+},
+{
+"text": "you're",
+"start": 12.56,
+"end": 12.7
+},
+{
+"text": "sitting",
+"start": 12.7,
+"end": 12.86
+},
+{
+"text": "there",
+"start": 12.86,
+"end": 13.02
+},
+{
+"text": "and",
+"start": 13.02,
+"end": 13.14
+},
+{
+"text": "you're",
+"start": 13.14,
+"end": 13.26
+},
+{
+"text": "cranking",
+"start": 13.26,
+"end": 13.6
+},
+{
+"text": "their",
+"start": 13.6,
+"end": 13.74
+},
+{
+"text": "revenue",
+"start": 13.74,
+"end": 14.06
+},
+{
+"text": "number",
+"start": 14.06,
+"end": 14.36
+},
+{
+"text": "or",
+"start": 14.36,
+"end": 14.56
+},
+{
+"text": "you're",
+"start": 14.56,
+"end": 14.64
+},
+{
+"text": "cranking",
+"start": 14.64,
+"end": 14.88
+},
+{
+"text": "the",
+"start": 14.88,
+"end": 14.96
+},
+{
+"text": "time",
+"start": 14.96,
+"end": 15.16
+},
+{
+"text": "on",
+"start": 15.16,
+"end": 15.3
+},
+{
+"text": "site,",
+"start": 15.3,
+"end": 15.48
+},
+{
+"text": "like",
+"start": 15.6,
+"end": 15.68
+},
+{
+"text": "get",
+"start": 15.68,
+"end": 15.94
+},
+{
+"text": "them",
+"start": 15.94,
+"end": 16.06
+},
+{
+"text": "addicted,",
+"start": 16.06,
+"end": 16.3
+},
+{
+"text": "keep",
+"start": 16.44,
+"end": 16.54
+},
+{
+"text": "them",
+"start": 16.54,
+"end": 16.66
+},
+{
+"text": "on",
+"start": 16.66,
+"end": 16.78
+},
+{
+"text": "the",
+"start": 16.78,
+"end": 16.9
+},
+{
+"text": "site.",
+"start": 16.9,
+"end": 17.08
+},
+{
+"text": "They",
+"start": 17.24,
+"end": 17.36
+},
+{
+"text": "don't",
+"start": 17.36,
+"end": 17.6
+},
+{
+"text": "do",
+"start": 17.6,
+"end": 17.72
+},
+{
+"text": "it",
+"start": 17.72,
+"end": 17.86
+},
+{
+"text": "because",
+"start": 17.86,
+"end": 18.1
+},
+{
+"text": "it",
+"start": 18.1,
+"end": 18.4
+},
+{
+"text": "doesn't",
+"start": 18.4,
+"end": 18.6
+},
+{
+"text": "make",
+"start": 18.6,
+"end": 18.74
+},
+{
+"text": "you",
+"start": 18.74,
+"end": 18.82
+},
+{
+"text": "more",
+"start": 18.82,
+"end": 18.96
+},
+{
+"text": "money",
+"start": 18.96,
+"end": 19.16
+},
+{
+"text": "to",
+"start": 19.16,
+"end": 19.32
+},
+{
+"text": "do",
+"start": 19.32,
+"end": 19.42
+},
+{
+"text": "that.",
+"start": 19.42,
+"end": 19.62
+},
+{
+"text": "And",
+"start": 19.8,
+"end": 19.84
+},
+{
+"text": "so",
+"start": 19.84,
+"end": 19.94
+},
+{
+"text": "in",
+"start": 19.94,
+"end": 20.06
+},
+{
+"text": "the",
+"start": 20.06,
+"end": 20.1
+},
+{
+"text": "end,",
+"start": 20.1,
+"end": 20.2
+},
+{
+"text": "it's",
+"start": 20.3,
+"end": 20.32
+},
+{
+"text": "about",
+"start": 20.32,
+"end": 20.48
+},
+{
+"text": "money.",
+"start": 20.48,
+"end": 20.7
+},
+{
+"text": "Ironically,",
+"start": 20.98,
+"end": 21.3
+},
+{
+"text": "a",
+"start": 21.44,
+"end": 21.52
+},
+{
+"text": "lot",
+"start": 21.52,
+"end": 21.6
+},
+{
+"text": "of",
+"start": 21.6,
+"end": 21.72
+},
+{
+"text": "these",
+"start": 21.72,
+"end": 21.96
+},
+{
+"text": "executives",
+"start": 21.96,
+"end": 22.46
+},
+{
+"text": "don't",
+"start": 22.46,
+"end": 23.08
+},
+{
+"text": "let",
+"start": 23.08,
+"end": 23.2
+},
+{
+"text": "their",
+"start": 23.2,
+"end": 23.34
+},
+{
+"text": "kids",
+"start": 23.34,
+"end": 23.56
+},
+{
+"text": "on",
+"start": 23.56,
+"end": 23.7
+},
+{
+"text": "social",
+"start": 23.7,
+"end": 23.92
+},
+{
+"text": "media",
+"start": 23.92,
+"end": 24.2
+},
+{
+"text": "because",
+"start": 24.2,
+"end": 24.46
+},
+{
+"text": "they",
+"start": 24.46,
+"end": 24.58
+},
+{
+"text": "know",
+"start": 24.58,
+"end": 24.7
+},
+{
+"text": "what's",
+"start": 24.7,
+"end": 24.88
+},
+{
+"text": "happening",
+"start": 24.88,
+"end": 25.08
+},
+{
+"text": "on",
+"start": 25.08,
+"end": 25.2
+},
+{
+"text": "the",
+"start": 25.2,
+"end": 25.28
+},
+{
+"text": "back",
+"start": 25.28,
+"end": 25.52
+},
+{
+"text": "end.",
+"start": 25.52,
+"end": 25.7
+}
+]

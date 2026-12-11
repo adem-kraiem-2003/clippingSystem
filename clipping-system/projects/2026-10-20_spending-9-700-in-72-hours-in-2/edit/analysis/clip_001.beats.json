@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_000409",
+    "last": "w_000417",
+    "start": 0.0,
+    "end": 1.712,
+    "text": "I might be the best driver in the world.",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_000413",
+    "last": "w_000413",
+    "start": 0.592,
+    "end": 0.832,
+    "text": "best",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "event",
+    "first": "w_000423",
+    "last": "w_000423",
+    "start": 2.732,
+    "end": 3.052,
+    "text": "F1",
+    "evidence": "nom propre « F1 »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "paper_cut"
+    ]
+  },
+  {
+    "kind": "topic_change",
+    "first": "w_000430",
+    "last": "w_000433",
+    "start": 6.072,
+    "end": 7.832,
+    "text": "Oh, fuck. Fuck. Just",
+    "evidence": "pause de 1.6 s",
+    "confidence": 0.4,
+    "motions": [
+      "cut",
+      "headline_wipe",
+      "paper_cut",
+      "zoom_through"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_000434",
+    "last": "w_000434",
+    "start": 7.832,
+    "end": 8.052,
+    "text": "missed",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  },
+  {
+    "kind": "comparison",
+    "first": "w_000438",
+    "last": "w_000447",
+    "start": 9.292,
+    "end": 12.972,
+    "text": "30, oh my God. Just added seven minutes. 37 minutes",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_000438",
+    "last": "w_000438",
+    "start": 9.292,
+    "end": 9.612,
+    "text": "30,",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_000441",
+    "last": "w_000442",
+    "start": 10.152,
+    "end": 10.952,
+    "text": "God. Just",
+    "evidence": "nom propre « God. Just »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_000444",
+    "last": "w_000447",
+    "start": 11.192,
+    "end": 12.972,
+    "text": "seven minutes. 37 minutes",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "claim",
+    "first": "w_000450",
+    "last": "w_000464",
+    "start": 13.772,
+    "end": 17.032,
+    "text": "Puerto Rico, don't tell me y 'all like Miami for real with the exits, bruh.",
+    "evidence": "marqueur « for real »",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "digital_zoom",
+      "doodle_boil",
+      "glass_type"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_000450",
+    "last": "w_000451",
+    "start": 13.772,
+    "end": 14.092,
+    "text": "Puerto Rico,",
+    "evidence": "lieu « puerto rico »",
+    "confidence": 0.6,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_000451",
+    "last": "w_000451",
+    "start": 13.872,
+    "end": 14.092,
+    "text": "Rico,",
+    "evidence": "nom propre « Rico »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_000458",
+    "last": "w_000458",
+    "start": 15.132,
+    "end": 15.472,
+    "text": "Miami",
+    "evidence": "nom propre « Miami »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_000477",
+    "last": "w_000477",
+    "start": 19.732,
+    "end": 19.912,
+    "text": "dead",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  }
+]

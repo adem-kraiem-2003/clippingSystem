@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 1090px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 4.080s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.4s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 1090px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.4s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1104px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 4.4s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="4.4" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1B · 8/13</div>
+  <div class="mk-name">Phone Mockup</div>
+  <div class="mk-hyp">téléphone qui monte du bas sur le côté opposé au visage, l&#x27;écran montre une appli simple (notifications ou messages) qui s&#x27;anime</div>
+  <div class="mk-band">
+<img class="mk-backdrop" src="backdrop_a.jpg" alt=""><div class="m-stage"><!-- Le téléphone (420x860) est réduit pour finir au-dessus de la ligne des sous-titres. -->
+<style>
+  .m-phone .holder {
+    position: absolute; top: 40px; right: 56px; width: 420px; height: 860px;
+    transform: scale(0.7); transform-origin: top right;
+  }
+  .m-phone .wrap {
+    position: absolute; inset: 0;
+    transform-origin: 50% 100%;
+    animation: ph-in 680ms var(--ease-expo) 0s both;
+  }
+  .m-phone .phone {
+    position: absolute; inset: 0; box-sizing: border-box; padding: 14px; border-radius: 68px;
+    background: #0b0b0e;
+    box-shadow: 0 40px 90px rgba(0, 0, 0, 0.6), inset 0 0 0 2px #2c2c33, inset 0 0 0 6px #0b0b0e, inset 0 0 0 7px #3d3d46;
+    animation: ph-float 2.4s ease-in-out 0.68s 1 alternate both;
+  }
+  .m-phone .screen {
+    position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 55px;
+    background: radial-gradient(120% 80% at 20% 0%, #2a4058 0%, #142233 46%, #0a111b 100%);
+  }
+  .m-phone .island { position: absolute; top: 16px; left: 50%; width: 118px; height: 34px; margin-left: -59px;
+    border-radius: 20px; background: #000; z-index: 3; }
+  .m-phone .status { position: absolute; top: 20px; left: 40px; right: 40px; display: flex; justify-content: space-between;
+    font: 700 24px "UI"; color: #fff; z-index: 2; }
+  .m-phone .status b { display: inline-block; width: 40px; height: 18px; border: 2px solid #fff; border-radius: 6px;
+    box-sizing: border-box; background: linear-gradient(90deg, #fff 70%, transparent 70%); }
+  .m-phone .clock { position: absolute; top: 96px; left: 0; right: 0; text-align: center;
+    font: 400 116px/1 "UIR"; color: rgba(255, 255, 255, 0.95); letter-spacing: -0.02em; }
+  .m-phone .date { position: absolute; top: 222px; left: 0; right: 0; text-align: center;
+    font: 700 26px "UI"; color: rgba(255, 255, 255, 0.7); }
+  .m-phone .stack { position: absolute; top: 290px; left: 20px; right: 20px; display: flex; flex-direction: column; gap: 14px; }
+  .m-phone .note {
+    display: grid; grid-template-columns: 60px 1fr; column-gap: 16px; padding: 18px 20px; border-radius: 28px;
+    background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+    animation: ph-drop 520ms var(--spring) var(--t) both;
+  }
+  .m-phone .icon { width: 60px; height: 60px; border-radius: 16px; background: var(--tone);
+    display: flex; align-items: center; justify-content: center; }
+  .m-phone .icon svg { width: 34px; height: 34px; }
+  .m-phone .app { display: flex; justify-content: space-between; font: 700 24px "UI"; color: rgba(255, 255, 255, 0.65);
+    text-transform: uppercase; letter-spacing: 0.05em; }
+  .m-phone .ntitle { font: 700 34px/1.2 "UI"; color: #fff; margin-top: 2px; }
+  .m-phone .ntext { font: 400 30px/1.25 "UIR"; color: rgba(255, 255, 255, 0.86); }
+  .m-phone .ntitle.big { font: 900 54px/1.1 "Pop"; color: var(--tone); }
+  .m-phone .head { position: absolute; top: 64px; left: 0; right: 0; height: 120px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 8px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.2); }
+  .m-phone .avatar { width: 58px; height: 58px; border-radius: 50%; background: linear-gradient(135deg, #7d8ea3, #44525f);
+    display: flex; align-items: center; justify-content: center; font: 700 26px "UI"; color: #fff; }
+  .m-phone .who { font: 700 22px "UI"; color: #fff; }
+  .m-phone .thread { position: absolute; top: 204px; left: 22px; right: 22px; display: flex; flex-direction: column; gap: 12px; }
+  .m-phone .bubble { max-width: 78%; padding: 16px 22px; border-radius: 30px; font: 400 34px/1.28 "UIR"; color: #fff;
+    animation: ph-bubble 380ms var(--spring) var(--t) both; }
+  .m-phone .bubble.left { align-self: flex-start; background: #30323a; border-bottom-left-radius: 10px; transform-origin: 0 100%; }
+  .m-phone .bubble.right { align-self: flex-end; background: var(--tone); color: #03140a; border-bottom-right-radius: 10px;
+    transform-origin: 100% 100%; font-family: "UI"; }
+  .m-phone .typing { align-self: flex-start; display: flex; gap: 8px; padding: 20px 24px; border-radius: 30px;
+    background: #30323a; animation: ph-typing var(--d) linear var(--t) both; }
+  .m-phone .typing i { width: 13px; height: 13px; border-radius: 50%; background: rgba(255, 255, 255, 0.7); }
+  @keyframes ph-in { from { opacity: 0; transform: translateY(640px) rotate(-7deg); } to { opacity: 1; transform: rotate(-2deg); } }
+  @keyframes ph-float { from { transform: translateY(0); } to { transform: translateY(-14px); } }
+  @keyframes ph-drop { from { opacity: 0; transform: translateY(-40px) scale(0.92); } to { opacity: 1; transform: none; } }
+  @keyframes ph-bubble { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+  @keyframes ph-typing { 0% { opacity: 0; max-height: 80px; } 10% { opacity: 1; } 90% { opacity: 1; }
+                         100% { opacity: 0; max-height: 0; padding-top: 0; padding-bottom: 0; } }
+</style>
+<div class="m m-phone exit" style="--tone: var(--green)">
+  <div class="holder">
+    <div class="wrap">
+      <div class="phone">
+        <div class="screen">
+          <div class="island"></div>
+          <div class="status"><span>9:41</span><b></b></div>
+          <div class="clock">9:41</div><div class="date">Saturday</div><div class="stack"><div class="note" style="--t:1.000s"><div class="icon"><svg viewBox="0 0 34 34"><rect x="4" y="9" width="26" height="18" rx="4" fill="none" stroke="#031109" stroke-width="3.5"/><path d="M4 15h26" stroke="#031109" stroke-width="3.5"/></svg></div><div><div class="app"><span>Wallet</span><span>now</span></div><div class="ntitle big">-$9,700.00</div><div class="ntext">Puerto Rico · 72 hours</div></div></div><div class="note" style="--t:2.300s"><div class="icon"><svg viewBox="0 0 34 34"><rect x="4" y="9" width="26" height="18" rx="4" fill="none" stroke="#031109" stroke-width="3.5"/><path d="M4 15h26" stroke="#031109" stroke-width="3.5"/></svg></div><div><div class="app"><span>Wallet</span><span>now</span></div><div class="ntitle">Reminder</div><div class="ntext">Plan the whole trip before you go</div></div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : app_mention, money, event<br><b>son : start → transition.whoosh · item → ui.click / ui.notification</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:22.73%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:52.27%;--c:#2bff6b"><i></i><span>item</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

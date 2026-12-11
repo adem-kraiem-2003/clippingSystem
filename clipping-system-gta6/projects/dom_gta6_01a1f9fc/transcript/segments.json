@@ -1,0 +1,68 @@
+[
+  {
+    "id": "s_00001",
+    "start": 1.1,
+    "end": 1.72,
+    "text": "Fuck",
+    "first_word": "w_000001",
+    "last_word": "w_000001",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  },
+  {
+    "id": "s_00002",
+    "start": 3.28,
+    "end": 7.24,
+    "text": "The money bitch you trying to grab some money. Oh, you crazy",
+    "first_word": "w_000002",
+    "last_word": "w_000013",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  },
+  {
+    "id": "s_00003",
+    "start": 8.84,
+    "end": 13.04,
+    "text": "Okay, okay, nevermind. I can't grab the money. I can't grab the money. Oh my god. Oh, what am I doing?",
+    "first_word": "w_000014",
+    "last_word": "w_000034",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  },
+  {
+    "id": "s_00004",
+    "start": 14.56,
+    "end": 15.36,
+    "text": "Fuck oh",
+    "first_word": "w_000035",
+    "last_word": "w_000036",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  },
+  {
+    "id": "s_00005",
+    "start": 25.16,
+    "end": 34.08,
+    "text": "You telling me I'm supposed to believe that this bitches ran through fire",
+    "first_word": "w_000037",
+    "last_word": "w_000049",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  },
+  {
+    "id": "s_00006",
+    "start": 34.48,
+    "end": 40.14,
+    "text": "Like like like the ghost rider and just jumped out that motherfucker like the metro booming album",
+    "first_word": "w_000050",
+    "last_word": "w_000066",
+    "avg_logprob": -0.3,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.611
+  }
+]

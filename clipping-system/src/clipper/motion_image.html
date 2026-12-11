@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=$width, height=$height" />
+    <title>$title</title>
+    <style>
+      :root {
+        --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+        --halo: $color;
+        --halo-rgb: $rgb;
+      }
+      body {
+        margin: 0;
+        background: #040b07;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #040b07;
+      }
+      .layer {
+        position: absolute;
+        inset: 0;
+      }
+      .backdrop {
+        position: absolute;
+        left: -10%;
+        top: -10%;
+        width: 120%;
+        height: 120%;
+        background: url("$photo") center / cover no-repeat;
+        filter: blur(34px) brightness(0.3) saturate(1.25);
+      }
+      .tint {
+        background: radial-gradient(62% 58% at 50% 50%, rgba(var(--halo-rgb), 0.2), rgba(var(--halo-rgb), 0) 72%);
+      }
+      .vignette {
+        background: radial-gradient(90% 85% at 50% 50%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.6) 100%);
+      }
+      .card {
+        position: absolute;
+        left: ${card_x}px;
+        top: ${card_y}px;
+        width: ${card_w}px;
+        height: ${card_h}px;
+        border-radius: 28px;
+        animation: pop 520ms var(--ease-out) both;
+      }
+      .glow {
+        position: absolute;
+        inset: 0;
+        border-radius: 28px;
+        box-shadow:
+          0 0 34px 8px rgba(var(--halo-rgb), 0.6),
+          0 0 90px 26px rgba(var(--halo-rgb), 0.3);
+        animation: glow ${duration}s ease-in-out 1 both;
+      }
+      .frame {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        border-radius: 28px;
+        background: #000;
+      }
+      .photo {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        animation: drift ${duration}s linear 1 both;
+      }
+      .rim {
+        position: absolute;
+        inset: 0;
+        box-sizing: border-box;
+        border: 5px solid var(--halo);
+        border-radius: 28px;
+      }
+      @keyframes pop {
+        from { opacity: 0; transform: scale(0.92); filter: blur(10px); }
+        to { opacity: 1; transform: scale(1); filter: blur(0); }
+      }
+      @keyframes glow {
+        0% { opacity: 0; }
+        14% { opacity: 1; }
+        58% { opacity: 0.7; }
+        100% { opacity: 1; }
+      }
+      @keyframes drift {
+        from { transform: scale(1); }
+        to { transform: scale(1.07); }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" class="$layout" data-composition-id="halo-image" data-start="0" data-width="$width"
+         data-height="$height" data-duration="$duration" data-no-timeline>
+      <div class="backdrop"></div>
+      <div class="layer tint"></div>
+      <div class="card">
+        <div class="glow"></div>
+        <div class="frame"><img class="photo" src="$photo" alt="" /></div>
+        <div class="rim"></div>
+      </div>
+      <div class="layer vignette"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+clip: s06v7
+sujet: FILLES
+histoire: filles_v7
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [1038.90, 1042.86]
+source: [997.74, 1049.42]
+queue: 1.0
+retirer:
+- [998.88, 1000.92, « yeah it was interesting » ; « so you know full grown adult uh »]
+- [1003.58, 1010.92, « and my first girl you know … okay this is like you know »]
+- [1018.18, 1018.92, pause]
+- [1022.92, 1023.86, « and didn't really » (garde le « in » de « sucked in »)]
+- [1026.48, 1027.62, pause]
+- [1029.20, 1030.32, « like we don't really »]
+- [1033.50, 1037.76, « you know we they don't have you know most of these social platforms »]
+- [1038.68, 1039.28, « uh »]
+- [1042.86, 1045.98, « yeah it's just a very »]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 3.4, duree: 2.2}
+lignes:
+- phrase: even at 12 and 13 which all their friends do but we still are holding out
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  cles: [holding, out]
+  texte: [cap:even at 12 and 13, cap:which all their friends do, cap:but we still are, gros:holding out]
+- phrase: i have a 19 year old three girls and then i have a 12 and a 13 year old
+  cadre: solo_ms
+- phrase: before we knew a lot of these things i was like well it's better to get her like used to it
+  camera: poussee
+  intensite: 1
+  cadre: solo_cu
+- phrase: like so she can like defend against herself and like so i got her on the platform early
+  cadre: solo_ms
+  cles: [early]
+- phrase: and i let her use it and luckily with her personality she just didn't really get sucked in
+- phrase: but you know i had my other two kids that are very different
+  cadre: solo_ms
+- phrase: but we now see it totally different like we try to delay as long as possible to get them on the on the platform
+  cadre: solo_cu
+- phrase: they don't have accounts on even at 12 and 13 which all their friends do but we still are holding out
+  cadre: solo_ms
+  cles: [holding, out]
+- phrase: we're just much more educated now and i think parents should look at it that way
+  camera: poussee
+  cadre: solo_cu
+- phrase: like we didn't know
+  camera: aucune
+  cadre: solo_cu
+  sans_texte: true

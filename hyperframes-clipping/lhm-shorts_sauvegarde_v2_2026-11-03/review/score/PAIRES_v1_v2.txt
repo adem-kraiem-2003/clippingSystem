@@ -1,0 +1,27 @@
+v1    v2     durée v1 durée v2  note v1  note v2
+01a   01a2       33.7     33.0      6.8      7.6   aucun défaut mesuré
+01b   01b2       28.5     28.2      6.9      7.5   fin sans fin de phrase
+01c   01c2       37.0     30.6      7.1      7.4   14 s sans changement de cadre
+01d   01d2       50.8     54.6      6.8      7.5   fin sans fin de phrase
+01e   01e2       43.4     43.2      6.7      7.6   9.1 s de plan large en bandeau
+01f   01f2       54.4     43.1      6.0      7.8   aucun défaut mesuré
+01g   01g2       43.3     43.4      6.6      7.7   fin sans fin de phrase
+01h   01h2       50.5     47.6      6.8      7.6   aucun défaut mesuré
+01i   01i2       54.0     55.7      7.0      7.6   14 s sans changement de cadre
+01j   01j2       50.1     52.7      7.3      7.4   17 s sans changement de cadre
+01k1  01k12      40.8     53.1      7.0      7.6   aucun défaut mesuré
+01k2  01k22      45.0     52.9      6.8      7.6   aucun défaut mesuré
+01l   01l2       41.6     45.7      6.9      7.5   bord : 1210.71 : « um » coupé (0.39 s perdus)
+01m   01m2       37.8     44.5      7.0      7.6   aucun défaut mesuré
+01n   01n2       20.5     22.1      7.1      7.3   11.6 sons par minute
+01o   01o2       14.0     16.8      7.0      7.2   11.8 sons par minute | fin sans fin de phrase
+01p   01p2       25.8     24.1      6.8      7.2   13.3 sons par minute | fin sans fin de phrase
+01q   01q2       25.7     27.0      7.0      7.2   11.8 sons par minute | fin sans fin de phrase
+01r   01r2       38.0     39.6      7.0      7.4   bord : 3091.80 : « it » coupé (0.06 s perdus)
+moyenne : v1 6.88  v2 7.47
+  Zooms et cadrages                  v1 7.80  v2 7.92
+  Sound design et synchronisation    v1 5.68  v2 7.76
+  Hook et structure narrative        v1 7.34  v2 7.81
+  Rythme et fluidité                 v1 7.79  v2 7.92
+  Pertinence des images et motions   v1 5.00  v2 5.24
+  Cohérence générale                 v1 8.00  v2 8.00

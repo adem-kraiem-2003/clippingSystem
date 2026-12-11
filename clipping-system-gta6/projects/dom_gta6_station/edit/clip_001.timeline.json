@@ -1,0 +1,732 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 21.733333333333327,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "title",
+      "start": 0.0,
+      "end": 21.733333333333327,
+      "layer": "upper",
+      "segment": {
+        "text": "Dasgas Dom Saw $44 Gas Prices In GTA 6 Then Robbed The Store"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "context",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.256,
+      "end": 0.992,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Easy."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.992,
+      "end": 1.28,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Wait, wait,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 1.28,
+      "end": 1.54,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "wait, but"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 1.54,
+      "end": 2.22,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "like, where do"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 2.22,
+      "end": 3.06,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I cash this"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 3.06,
+      "end": 3.66,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "s*** out?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 3.66,
+      "end": 4.12,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "F*** all that"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 4.12,
+      "end": 4.86,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "other s***."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 5.866666666666665,
+      "end": 7.0266666666666655,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "$44 to fill"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 7.0266666666666655,
+      "end": 7.846666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "up my gas?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.838666666666665,
+      "end": 9.146666666666665,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "This game is"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 9.146666666666665,
+      "end": 9.366666666666664,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "way too"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 9.366666666666664,
+      "end": 9.946666666666662,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "realistic."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.991999999999997,
+      "end": 11.319999999999997,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I'm literally"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.319999999999997,
+      "end": 11.780000000000001,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "in New"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.780000000000001,
+      "end": 12.280000000000001,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Zealand, what"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 12.280000000000001,
+      "end": 12.599999999999994,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "are you n*****"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 12.599999999999994,
+      "end": 13.279999999999998,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "talking about?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 13.893333333333324,
+      "end": 14.673333333333325,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "How you doing,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 14.673333333333325,
+      "end": 15.033333333333335,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "sir?"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 15.681333333333335,
+      "end": 15.953333333333326,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Put the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 15.681333333333335,
+      "end": 17.253333333333334,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le braquage : « Put the f****** money »",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 15.953333333333326,
+      "end": 17.15333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "f****** money."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 17.15333333333333,
+      "end": 18.473333333333336,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Give me"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "notification",
+      "start": 17.15333333333333,
+      "end": 17.453,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "cash_register",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "« Give me everything » : la caisse",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 18.473333333333336,
+      "end": 18.973333333333333,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "everything."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 20.449333333333335,
+      "end": 20.613333333333323,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Give me"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 20.613333333333323,
+      "end": 20.873333333333328,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "f******"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 20.873333333333328,
+      "end": 21.513333333333325,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "everything."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

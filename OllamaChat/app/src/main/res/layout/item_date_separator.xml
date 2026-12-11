@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Séparateur de date (« Aujourd'hui », « Hier », « 12 nov. ») entre les messages -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="@dimen/space_sm"
+    android:paddingBottom="@dimen/space_sm">
+
+    <TextView
+        android:id="@+id/tv_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:background="@drawable/bg_pill_container"
+        android:paddingStart="@dimen/space_md"
+        android:paddingTop="2dp"
+        android:paddingEnd="@dimen/space_md"
+        android:paddingBottom="2dp"
+        android:textAppearance="@style/TextAppearance.OC.CaptionBold"
+        android:textColor="@color/color_on_surface_muted"
+        tools:text="Aujourd'hui" />
+</FrameLayout>

@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,92,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H001E1C1C,&H001E1C1C,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:17.40,Overlay_bar,,0,0,0,,{\an5\pos(540,374)\fad(180,180)}Honest review: Dominican food
+Dialogue: 10,0:00:00.17,0:00:00.47,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Y'ALL
+Dialogue: 10,0:00:00.47,0:00:00.93,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GOT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}REAL
+Dialogue: 10,0:00:00.93,0:00:02.39,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OXTAILS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GANG
+Dialogue: 10,0:00:02.39,0:00:02.89,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOOD {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WASN'T
+Dialogue: 10,0:00:02.89,0:00:03.23,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ALL {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MY
+Dialogue: 10,0:00:03.23,0:00:03.87,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STYLE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT
+Dialogue: 10,0:00:03.87,0:00:04.21,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT'S {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A
+Dialogue: 10,0:00:04.21,0:00:04.49,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PART {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF
+Dialogue: 10,0:00:04.49,0:00:05.19,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TRAVELING
+Dialogue: 10,0:00:05.19,0:00:05.47,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GOTTA
+Dialogue: 10,0:00:05.47,0:00:05.91,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TRY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT
+Dialogue: 10,0:00:05.91,0:00:06.43,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOR {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOURSELF
+Dialogue: 10,0:00:06.43,0:00:06.79,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'M {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOT
+Dialogue: 10,0:00:06.79,0:00:07.43,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOMINICAN
+Dialogue: 10,0:00:07.43,0:00:08.09,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOOD {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TYPE
+Dialogue: 10,0:00:08.09,0:00:08.67,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GUY
+Dialogue: 10,0:00:08.67,0:00:09.53,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'D
+Dialogue: 10,0:00:09.53,0:00:09.85,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROBABLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SAY
+Dialogue: 10,0:00:09.85,0:00:10.15,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A
+Dialogue: 10,0:00:10.15,0:00:10.61,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SIX {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OUT
+Dialogue: 10,0:00:10.61,0:00:11.11,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}10
+Dialogue: 10,0:00:11.11,0:00:12.33,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OVERALL
+Dialogue: 10,0:00:12.33,0:00:12.75,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OXTAIL {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS
+Dialogue: 10,0:00:12.75,0:00:13.03,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROBABLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:13.03,0:00:14.20,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H006BFF2B\fscx91\fscy91\t(0,90,\fscx114\fscy114)}SEVEN
+Dialogue: 10,0:00:14.20,0:00:14.47,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OTHER
+Dialogue: 10,0:00:14.47,0:00:15.05,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SH*T {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS
+Dialogue: 10,0:00:15.05,0:00:15.65,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROBABLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:15.65,0:00:17.40,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H003B3BFF\fscx91\fscy91\t(0,90,\fscx114\fscy114)}THREE

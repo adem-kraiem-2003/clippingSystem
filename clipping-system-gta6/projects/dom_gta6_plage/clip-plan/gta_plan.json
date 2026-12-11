@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "candidate_id": "gtc_0001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "Show Dom starting a fight with a whole group and losing it, in order.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 24.0,
+        "payoff_end": 41.0,
+        "reaction_end": 44.0
+      },
+      "criteria": {
+        "hook": 0.75,
+        "narrative_completeness": 0.85,
+        "standalone_clarity": 0.8,
+        "payoff": 0.9,
+        "visual_readability": 0.7
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Setup, escalation and an unambiguous payoff (WASTED) in 44 s; no context needed."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+ "lhm2_end_tink": {
+  "mean_db": -25.8,
+  "duration": 0.231
+ },
+ "lhm2_sub_hit_0": {
+  "mean_db": -17.9,
+  "duration": 0.7
+ },
+ "lhm2_tick_a_0": {
+  "mean_db": -35.0,
+  "duration": 0.045
+ },
+ "lhm2_tick_a_1": {
+  "mean_db": -35.0,
+  "duration": 0.045
+ },
+ "lhm2_tick_b_0": {
+  "mean_db": -25.5,
+  "duration": 0.02
+ },
+ "lhm2_tick_b_1": {
+  "mean_db": -25.5,
+  "duration": 0.02
+ },
+ "lhm2_tick_select_0": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_tick_select_1": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_wipe_simple_0": {
+  "mean_db": -19.2,
+  "duration": 0.575
+ }
+}

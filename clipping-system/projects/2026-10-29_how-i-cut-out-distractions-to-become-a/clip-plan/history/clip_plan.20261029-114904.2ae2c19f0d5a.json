@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\How I Cut out Distractions to Become a Millionaire at 21.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 25.4,
+      "duration": 25.5,
+      "hook": "Who you want to be at 25 is who you have to start acting like now",
+      "topic": "Message aux plus jeunes : qui tu veux être à 25 ans, c'est maintenant qu'il faut agir comme lui ; sa position d'aujourd'hui vient de ce qu'il a fait plus jeune.",
+      "reason": "Ouverture de la vidéo, phrase citable et complète, ton bienveillant. Risque image négative FAIBLE. Juvon face caméra 100 %.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Who you want to be at 25 starts now",
+      "caption": "@dwnengine's message to his younger self",
+      "text_overlay": "START NOW",
+      "snapped": {
+        "start": 0.0,
+        "end": 25.5,
+        "first_word": "w_000001",
+        "last_word": "w_000084",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "I want to give a message to my younger people",
+        "last_words": "when I was younger. When I was 16 I had"
+      },
+      "evidence": {
+        "heat_max": 0.667,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.87
+      }
+    },
+    {
+      "id": "clip_002",
+      "status": "proposed",
+      "start": 91.0,
+      "end": 122.1,
+      "duration": 31.22,
+      "hook": "He missed birthdays to get where he is",
+      "topic": "Des millionnaires se font chaque jour ; tête baissée, éliminer les distractions ; il a raté des anniversaires et des moments en famille ; ce ne sera pas facile.",
+      "reason": "Moment sentimental (sacrifice, famille) avec une leçon. Risque FAIBLE : le sacrifice est présenté comme un choix, pas une plainte.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "I missed so many birthdays chasing this",
+      "caption": "What @dwnengine sacrificed to get here",
+      "text_overlay": "THE SACRIFICE",
+      "snapped": {
+        "start": 90.92,
+        "end": 122.14,
+        "first_word": "w_000315",
+        "last_word": "w_000424",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "35 like new millionaires at different ages from old to",
+        "last_words": "be easy right you have to literally be a leader"
+      },
+      "evidence": {
+        "heat_max": 0.8,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.18
+      }
+    },
+    {
+      "id": "clip_003",
+      "status": "proposed",
+      "start": 133.0,
+      "end": 172.4,
+      "duration": 39.25,
+      "hook": "There's no time limit on success",
+      "topic": "Être jeune est un avantage ; pas de limite de temps ni de sablier pour réussir ; chacun son rythme ; regarder les autres pour s'inspirer, pas pour se comparer.",
+      "reason": "Zone chaude 3 (0.90). Message rassurant et positif, retournement « look at the next man for inspiration ». Risque FAIBLE.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "There's no time limit on success",
+      "caption": "@dwnengine on why there's no rush",
+      "text_overlay": "NO RUSH",
+      "snapped": {
+        "start": 132.8,
+        "end": 172.05,
+        "first_word": "w_000462",
+        "last_word": "w_000592",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "honestly right if you're young you have an advantage the",
+        "last_words": "go harder. So regardless of what age you are, right?"
+      },
+      "evidence": {
+        "heat_max": 0.9,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.93
+      }
+    },
+    {
+      "id": "clip_004",
+      "status": "proposed",
+      "start": 178.3,
+      "end": 205.1,
+      "duration": 27.56,
+      "hook": "Cut out everything that isn't benefiting you",
+      "topic": "Éliminer toutes les distractions, couper d'un coup ce qui ne t'apporte rien ; devenir riche n'est pas facile, mais la concentration crée l'abondance.",
+      "reason": "Conseil clair et fort. Risque FAIBLE à MOYEN : « anybody that tells you [it's easy] they're lying to you » est une pique générale, pas contre une personne.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Cut out everything that's not benefiting you",
+      "caption": "How @dwnengine stays locked in",
+      "text_overlay": "CUT IT OUT",
+      "snapped": {
+        "start": 177.84,
+        "end": 205.4,
+        "first_word": "w_000612",
+        "last_word": "w_000708",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "and sacrifice. You have to eliminate all distractions. You have",
+        "last_words": "that it's like it's an abundance it's an abundance so"
+      },
+      "evidence": {
+        "heat_max": 0.867,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.01
+      }
+    },
+    {
+      "id": "clip_005",
+      "status": "proposed",
+      "start": 274.0,
+      "end": 303.4,
+      "duration": 29.71,
+      "hook": "How you do anything is how you do everything",
+      "topic": "Pas besoin d'être un saint : la façon de faire une chose est la façon de tout faire ; sans négativité il ne reste que le positif ; dans cinq ans tu seras qui tu veux être.",
+      "reason": "Zone chaude 1 (1.00), fin de la vidéo, chute parfaite « in five years you will be exactly who you want to be ». Risque FAIBLE.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "How you do anything is how you do everything",
+      "caption": "@dwnengine's 5-year rule",
+      "text_overlay": "5 YEARS",
+      "snapped": {
+        "start": 273.88,
+        "end": 303.59,
+        "first_word": "w_000950",
+        "last_word": "w_001062",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "to be a saint to where you can't do anything",
+        "last_words": "years you will be exactly who you want to be."
+      },
+      "evidence": {
+        "heat_max": 1.0,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.72
+      }
+    }
+  ]
+}

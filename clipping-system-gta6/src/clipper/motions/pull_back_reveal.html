@@ -1,0 +1,16 @@
+<!-- Maquette seulement : en production, le compositeur fait ce recul sur la vidéo, image par image. -->
+<style>
+  .m-pullback { overflow: hidden; }
+  .m-pullback .cam { position: absolute; inset: 0; transform-origin: ${fx}px ${fy}px;
+    animation: pb-move ${move_ms}ms cubic-bezier(0.16, 1, 0.3, 1) ${start} both; }
+  .m-pullback img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .m-pullback .vignette { position: absolute; inset: 0;
+    background: radial-gradient(70% 60% at ${fx}px ${fy}px, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 0.75) 100%);
+    animation: pb-open ${move_ms}ms ease ${start} both; }
+  @keyframes pb-move { from { transform: scale($factor); } to { transform: scale(1); } }
+  @keyframes pb-open { from { opacity: 1; } to { opacity: 0; } }
+</style>
+<div class="m m-pullback">
+  <div class="cam"><img src="$backdrop_a" alt=""></div>
+  <div class="vignette"></div>
+</div>

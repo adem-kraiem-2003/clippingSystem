@@ -1,0 +1,946 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_bateau\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 24.6,
+  "edit_hash": "47b0cb1e6832178fe7cfbb426e34ea955de28ba66366f1c8e2df05782d0f31cd",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 5.866666666666666,
+    "keep_end": 24.566666666666666,
+    "keep_methods": [
+      "margin",
+      "gap"
+    ],
+    "removals": [],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 5.866666666666666,
+        "src_end": 24.566666666666666,
+        "out_start": 0.0,
+        "out_end": 18.7,
+        "transition": "cut"
+      }
+    ],
+    "duration": 18.7
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 18.7,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 17.813333333333333,
+      "peak_start": 17.913333333333334,
+      "peak_end": 18.253333333333334,
+      "end": 18.7,
+      "factor": 1.16,
+      "reason": "« Get a yacht » : la chute"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.11333333333333417,
+        "end": 1.0733333333333341,
+        "words": [
+          {
+            "id": "w_000026",
+            "text": "Oh,",
+            "start": 0.11333333333333417,
+            "end": 0.43333333333333357,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000027",
+            "text": "he's",
+            "start": 0.7533333333333339,
+            "end": 1.0733333333333341,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.0733333333333341,
+        "end": 1.5933333333333337,
+        "words": [
+          {
+            "id": "w_000028",
+            "text": "canoeing?",
+            "start": 1.0733333333333341,
+            "end": 1.4333333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.5933333333333337,
+        "end": 1.953333333333334,
+        "words": [
+          {
+            "id": "w_000029",
+            "text": "Alright,",
+            "start": 1.5933333333333337,
+            "end": 1.7533333333333339,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000030",
+            "text": "hold",
+            "start": 1.833333333333334,
+            "end": 1.953333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.953333333333334,
+        "end": 2.303333333333334,
+        "words": [
+          {
+            "id": "w_000031",
+            "text": "on.",
+            "start": 1.953333333333334,
+            "end": 2.0933333333333337,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.8293333333333335,
+        "end": 4.293333333333334,
+        "words": [
+          {
+            "id": "w_000032",
+            "text": "He's",
+            "start": 3.8293333333333335,
+            "end": 3.9333333333333345,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000033",
+            "text": "canoeing",
+            "start": 3.9333333333333345,
+            "end": 4.293333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.293333333333334,
+        "end": 4.833333333333333,
+        "words": [
+          {
+            "id": "w_000034",
+            "text": "happily?",
+            "start": 4.293333333333334,
+            "end": 4.613333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.833333333333333,
+        "end": 5.733333333333334,
+        "words": [
+          {
+            "id": "w_000035",
+            "text": "Is",
+            "start": 4.833333333333333,
+            "end": 5.0133333333333345,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000036",
+            "text": "he",
+            "start": 5.0133333333333345,
+            "end": 5.193333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000037",
+            "text": "happy?",
+            "start": 5.193333333333334,
+            "end": 5.533333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.073333333333333,
+        "end": 7.773333333333334,
+        "words": [
+          {
+            "id": "w_000038",
+            "text": "Shut",
+            "start": 7.073333333333333,
+            "end": 7.4333333333333345,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000039",
+            "text": "the",
+            "start": 7.4333333333333345,
+            "end": 7.613333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000040",
+            "text": "f***",
+            "start": 7.613333333333334,
+            "end": 7.773333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.773333333333334,
+        "end": 8.593333333333334,
+        "words": [
+          {
+            "id": "w_000041",
+            "text": "up,",
+            "start": 7.773333333333334,
+            "end": 7.873333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000042",
+            "text": "fat",
+            "start": 7.9333333333333345,
+            "end": 8.073333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000043",
+            "text": "ass.",
+            "start": 8.073333333333334,
+            "end": 8.273333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.593333333333334,
+        "end": 9.333333333333332,
+        "words": [
+          {
+            "id": "w_000044",
+            "text": "He's",
+            "start": 8.593333333333334,
+            "end": 8.893333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000045",
+            "text": "canoeing?",
+            "start": 8.893333333333334,
+            "end": 9.253333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.333333333333332,
+        "end": 9.553333333333335,
+        "words": [
+          {
+            "id": "w_000046",
+            "text": "Oh,",
+            "start": 9.333333333333332,
+            "end": 9.413333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000047",
+            "text": "you're",
+            "start": 9.433333333333334,
+            "end": 9.553333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.553333333333335,
+        "end": 9.953333333333333,
+        "words": [
+          {
+            "id": "w_000048",
+            "text": "happy",
+            "start": 9.553333333333335,
+            "end": 9.773333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000049",
+            "text": "with",
+            "start": 9.773333333333333,
+            "end": 9.953333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.953333333333333,
+        "end": 10.373333333333331,
+        "words": [
+          {
+            "id": "w_000050",
+            "text": "life?",
+            "start": 9.953333333333333,
+            "end": 10.173333333333332,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.157333333333334,
+        "end": 11.973333333333333,
+        "words": [
+          {
+            "id": "w_000051",
+            "text": "F******",
+            "start": 11.157333333333334,
+            "end": 11.453333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000052",
+            "text": "die,",
+            "start": 11.453333333333333,
+            "end": 11.793333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.973333333333333,
+        "end": 12.353333333333332,
+        "words": [
+          {
+            "id": "w_000053",
+            "text": "n****.",
+            "start": 11.973333333333333,
+            "end": 12.153333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.653333333333332,
+        "end": 13.953333333333333,
+        "words": [
+          {
+            "id": "w_000054",
+            "text": "Stupid",
+            "start": 13.653333333333332,
+            "end": 13.953333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.953333333333333,
+        "end": 14.513333333333332,
+        "words": [
+          {
+            "id": "w_000055",
+            "text": "bastard.",
+            "start": 13.953333333333333,
+            "end": 14.313333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.861333333333334,
+        "end": 16.313333333333333,
+        "words": [
+          {
+            "id": "w_000056",
+            "text": "F***,",
+            "start": 15.861333333333334,
+            "end": 15.973333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000057",
+            "text": "you",
+            "start": 16.113333333333333,
+            "end": 16.173333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000058",
+            "text": "and",
+            "start": 16.173333333333332,
+            "end": 16.313333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.313333333333333,
+        "end": 17.205333333333332,
+        "words": [
+          {
+            "id": "w_000059",
+            "text": "your",
+            "start": 16.313333333333333,
+            "end": 16.433333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000060",
+            "text": "canoe.",
+            "start": 16.433333333333334,
+            "end": 16.733333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.205333333333332,
+        "end": 17.673333333333332,
+        "words": [
+          {
+            "id": "w_000061",
+            "text": "Broke",
+            "start": 17.205333333333332,
+            "end": 17.433333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000062",
+            "text": "ass,",
+            "start": 17.433333333333334,
+            "end": 17.553333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.673333333333332,
+        "end": 17.813333333333333,
+        "words": [
+          {
+            "id": "w_000063",
+            "text": "n****.",
+            "start": 17.673333333333332,
+            "end": 17.773333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.813333333333333,
+        "end": 18.453333333333333,
+        "words": [
+          {
+            "id": "w_000064",
+            "text": "Get",
+            "start": 17.813333333333333,
+            "end": 17.933333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000065",
+            "text": "a",
+            "start": 17.933333333333334,
+            "end": 18.013333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000066",
+            "text": "yacht.",
+            "start": 18.013333333333332,
+            "end": 18.253333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Dasgas Dom Told A Happy Canoe Guy To Get A Yacht In GTA 6",
+      "start": 0.0,
+      "end": 18.7,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 17.813333333333333,
+      "category": "impact",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "impact_boom",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\impact_boom.wav",
+        "license": "original",
+        "source": "generated:impact",
+        "attribution": null
+      },
+      "reason": "appuie la chute « Get a yacht »",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.113,
+      2.093
+    ],
+    [
+      3.829,
+      5.533
+    ],
+    [
+      7.073,
+      10.173
+    ],
+    [
+      11.157,
+      12.153
+    ],
+    [
+      13.653,
+      14.313
+    ],
+    [
+      15.861,
+      16.733
+    ],
+    [
+      17.205,
+      18.253
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 24.6 s bruts → 18.7 s (0.0 s retirés en 0 coupe(s))",
+    "22 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "1 zoom(s), 0 punch-in, 0 flash",
+    "1 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, sous-titres, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.7188,
+      "y": 0.0,
+      "w": 0.2812,
+      "h": 0.4
+    },
+    "gameplay": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.7188,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 0.133,
+        "x": 0.424,
+        "y": 0.5349
+      },
+      {
+        "t": 0.383,
+        "x": 0.4078,
+        "y": 0.5303
+      },
+      {
+        "t": 0.633,
+        "x": 0.3994,
+        "y": 0.5454
+      },
+      {
+        "t": 0.883,
+        "x": 0.4049,
+        "y": 0.5542
+      },
+      {
+        "t": 1.133,
+        "x": 0.408,
+        "y": 0.5529
+      },
+      {
+        "t": 1.383,
+        "x": 0.4081,
+        "y": 0.5477
+      },
+      {
+        "t": 1.633,
+        "x": 0.4207,
+        "y": 0.5296
+      },
+      {
+        "t": 1.883,
+        "x": 0.426,
+        "y": 0.5234
+      },
+      {
+        "t": 2.133,
+        "x": 0.437,
+        "y": 0.5222
+      },
+      {
+        "t": 2.383,
+        "x": 0.4558,
+        "y": 0.5215
+      },
+      {
+        "t": 2.633,
+        "x": 0.4804,
+        "y": 0.5259
+      },
+      {
+        "t": 2.883,
+        "x": 0.506,
+        "y": 0.5428
+      },
+      {
+        "t": 3.133,
+        "x": 0.5357,
+        "y": 0.5555
+      },
+      {
+        "t": 3.383,
+        "x": 0.5522,
+        "y": 0.5617
+      },
+      {
+        "t": 3.633,
+        "x": 0.563,
+        "y": 0.6017
+      },
+      {
+        "t": 3.883,
+        "x": 0.5709,
+        "y": 0.6352
+      },
+      {
+        "t": 4.133,
+        "x": 0.5774,
+        "y": 0.6529
+      },
+      {
+        "t": 4.383,
+        "x": 0.57,
+        "y": 0.6539
+      },
+      {
+        "t": 4.633,
+        "x": 0.5524,
+        "y": 0.6538
+      },
+      {
+        "t": 4.883,
+        "x": 0.5371,
+        "y": 0.6202
+      },
+      {
+        "t": 5.133,
+        "x": 0.5395,
+        "y": 0.6207
+      },
+      {
+        "t": 5.383,
+        "x": 0.525,
+        "y": 0.5934
+      },
+      {
+        "t": 7.883,
+        "x": 0.4314,
+        "y": 0.6151
+      },
+      {
+        "t": 8.133,
+        "x": 0.4261,
+        "y": 0.6387
+      },
+      {
+        "t": 8.383,
+        "x": 0.4223,
+        "y": 0.6251
+      },
+      {
+        "t": 8.633,
+        "x": 0.4279,
+        "y": 0.6412
+      },
+      {
+        "t": 8.883,
+        "x": 0.4369,
+        "y": 0.6325
+      },
+      {
+        "t": 9.133,
+        "x": 0.4452,
+        "y": 0.6226
+      },
+      {
+        "t": 9.383,
+        "x": 0.459,
+        "y": 0.6142
+      },
+      {
+        "t": 9.633,
+        "x": 0.4629,
+        "y": 0.5937
+      },
+      {
+        "t": 9.883,
+        "x": 0.4617,
+        "y": 0.5907
+      },
+      {
+        "t": 10.133,
+        "x": 0.4635,
+        "y": 0.6072
+      },
+      {
+        "t": 10.383,
+        "x": 0.4698,
+        "y": 0.6319
+      },
+      {
+        "t": 14.133,
+        "x": 0.5277,
+        "y": 0.5313
+      },
+      {
+        "t": 14.383,
+        "x": 0.5261,
+        "y": 0.5484
+      },
+      {
+        "t": 14.633,
+        "x": 0.503,
+        "y": 0.5514
+      },
+      {
+        "t": 14.883,
+        "x": 0.5078,
+        "y": 0.5694
+      },
+      {
+        "t": 15.133,
+        "x": 0.5029,
+        "y": 0.5744
+      },
+      {
+        "t": 15.383,
+        "x": 0.5137,
+        "y": 0.5829
+      },
+      {
+        "t": 15.633,
+        "x": 0.509,
+        "y": 0.5513
+      },
+      {
+        "t": 15.883,
+        "x": 0.5197,
+        "y": 0.5458
+      },
+      {
+        "t": 16.133,
+        "x": 0.513,
+        "y": 0.5556
+      },
+      {
+        "t": 16.383,
+        "x": 0.5054,
+        "y": 0.5735
+      },
+      {
+        "t": 16.633,
+        "x": 0.4934,
+        "y": 0.5938
+      },
+      {
+        "t": 16.883,
+        "x": 0.4793,
+        "y": 0.6004
+      },
+      {
+        "t": 17.133,
+        "x": 0.458,
+        "y": 0.6035
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000053",
+        "start": 11.863,
+        "end": 12.263,
+        "mode": "bleep"
+      },
+      {
+        "word_id": "w_000063",
+        "start": 17.523,
+        "end": 17.923,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000040",
+      "w_000051",
+      "w_000053",
+      "w_000056",
+      "w_000063"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.8438,
+      0.2079
+    ]
+  }
+}

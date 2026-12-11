@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aperçu des animations Noto</title>
+<style>
+  body { margin: 0; background: #F4F1EA; font: 14px "Segoe UI", sans-serif; color: #0B0D0E; }
+  .row { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-bottom: 1px solid #ddd; }
+  .row b { width: 190px; font-size: 15px; }
+  .tile { width: 190px; height: 190px; background: #fff; border-radius: 10px; position: relative; flex: none; }
+  .tile i { position: absolute; left: 6px; bottom: 4px; font-style: normal; font-size: 11px; color: #8A9099; }
+</style>
+</head>
+<body>
+<div id="out"></div>
+<script src="../../assets/ouvert/lottie/lottie_svg.min.js"></script>
+<script>
+  var SETS = [
+    ["gift__1f381", "money-with-wings__1f4b8", "money-mouth-face__1f911", "mouse-trap__1faa4", "chart-increasing__1f4c8", "brain__1f9e0"],
+    ["high-voltage__26a1", "eyes__1f440", "infinity__267e", "television__1f4fa", "popcorn__1f37f", "slot-machine__1f3b0"],
+    ["coin__1fa99", "trophy__1f3c6", "chains__26d3", "hourglass__23f3", "bell__1f514", "laptop__1f4bb"]
+  ];
+  var set = parseInt(new URLSearchParams(location.search).get("set") || "0", 10);
+  var FRACTIONS = [0.05, 0.25, 0.45, 0.65, 0.85, 1.0];
+  var out = document.getElementById("out");
+  SETS[set].forEach(function (name) {
+    var row = document.createElement("div");
+    row.className = "row";
+    row.innerHTML = "<b>" + name.replace("__", "<br>U+") + "</b>";
+    out.appendChild(row);
+    fetch("../../assets/ouvert/noto/" + name + ".json").then(function (r) { return r.json(); }).then(function (data) {
+      FRACTIONS.forEach(function (fraction) {
+        var tile = document.createElement("div");
+        tile.className = "tile";
+        row.appendChild(tile);
+        var anim = lottie.loadAnimation({container: tile, renderer: "svg", loop: false, autoplay: false, animationData: JSON.parse(JSON.stringify(data))});
+        anim.goToAndStop(Math.min(fraction * anim.totalFrames, anim.totalFrames - 1), true);
+        var label = document.createElement("i");
+        label.textContent = (fraction * anim.totalFrames / anim.frameRate).toFixed(2) + " s";
+        tile.appendChild(label);
+      });
+    });
+  });
+</script>
+</body>
+</html>

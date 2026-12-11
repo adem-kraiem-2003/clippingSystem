@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f5c1-cd81-77b9-baf3-256b69277c67.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 28.6,
+      "duration": 28.826,
+      "hook": "Dasgas Dom takes a dead guy's car",
+      "topic": "After a murder, Dom takes the victim's car with a polite 'God bless' and drives off saying 'beautiful death'",
+      "reason": "Dark joke with a clean arc: the body, 'I'm gonna take your car... God bless', then 'Beautiful death' while driving away; the silent drive in between is shortened.",
+      "context_needed": "none",
+      "estimated_quality": 6,
+      "title": "Dasgas Dom took a dead guy's car and said God bless in GTA 6",
+      "caption": "Have a good one. God bless 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 28.826,
+        "first_word": "w_000001",
+        "last_word": "w_000026",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "Fucking murder, nigga. Well, fuck the urs, too. And, uh,",
+        "last_words": "a good one. God bless. Ah, it's beautiful. Beautiful death."
+      },
+      "evidence": null
+    }
+  ]
+}

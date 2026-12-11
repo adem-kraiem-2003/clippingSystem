@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Configuration du serveur Ollama - OllamaChat</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#c0c8c5",
+            "inverse-surface": "#2d3131",
+            "on-secondary-fixed-variant": "#3b4a45",
+            "on-tertiary-fixed": "#161d1c",
+            "surface-container": "#ebeeed",
+            "on-surface": "#181c1c",
+            "outline-variant": "#bdc9c2",
+            "on-primary-fixed-variant": "#00513e",
+            "surface-bright": "#f7faf9",
+            "inverse-on-surface": "#eef1f0",
+            "tertiary-container": "#6a7270",
+            "surface-container-highest": "#e0e3e2",
+            "secondary-container": "#d2e4dc",
+            "secondary": "#52625c",
+            "on-secondary-fixed": "#101e1a",
+            "outline": "#6e7a74",
+            "surface-dim": "#d7dbda",
+            "on-background": "#181c1c",
+            "background": "#f7faf9",
+            "on-error-container": "#93000a",
+            "on-tertiary-container": "#eff7f4",
+            "primary-fixed": "#95f5d3",
+            "surface-variant": "#e0e3e2",
+            "tertiary": "#525a57",
+            "on-primary-fixed": "#002117",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#f1f4f3",
+            "secondary-fixed-dim": "#b9cac3",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#78d8b7",
+            "primary-fixed-dim": "#78d8b7",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "surface": "#f7faf9",
+            "on-primary-container": "#d1ffeb",
+            "secondary-fixed": "#d5e6df",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed": "#dce4e1",
+            "on-secondary-container": "#566660",
+            "on-error": "#ffffff",
+            "surface-tint": "#006c53",
+            "surface-container-high": "#e6e9e8",
+            "on-surface-variant": "#3e4944",
+            "on-tertiary-fixed-variant": "#404846",
+            "primary-container": "#0a7f63",
+            "error": "#ba1a1a",
+            "primary": "#00644d"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "caption": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "caption-bold": ["Plus Jakarta Sans"]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex flex-col justify-between font-['Plus_Jakarta_Sans'] select-none">
+<!-- Top Bar / Back Navigation for Focused Setup Flow -->
+<header class="w-full flex items-center justify-between px-4 py-3">
+<button aria-label="Retour" class="flex items-center justify-center size-10 rounded-full hover:bg-surface-container transition-colors text-on-surface" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<div class="text-caption font-medium text-secondary">Étape 1 sur 1</div>
+<div class="size-10"></div>
+</header>
+<!-- Main Scrollable Content Container -->
+<main class="w-full max-w-[480px] mx-auto px-5 flex-1 flex flex-col items-center justify-center py-4">
+<!-- Top Identity: App Logo & Introduction -->
+<div class="flex flex-col items-center text-center mb-6">
+<div class="size-[72px] rounded-[20px] bg-primary-container shadow-sm flex items-center justify-center mb-5 text-on-primary ring-4 ring-secondary-container/40">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<h1 class="text-headline-md text-on-surface font-semibold tracking-tight pb-2">
+        Configuration du serveur Ollama
+      </h1>
+<p class="text-body-md text-secondary max-w-[310px] leading-relaxed">
+        OllamaChat discute avec un modèle exécuté sur votre ordinateur grâce à Ollama.
+      </p>
+</div>
+<!-- Configuration Card -->
+<div class="w-full bg-surface-container-lowest border border-outline-variant/60 rounded-[16px] shadow-sm p-5 space-y-4">
+<!-- Input: Server Address -->
+<div class="flex flex-col gap-1.5">
+<label class="text-body-md font-semibold text-on-surface" for="server-address">
+          Adresse du serveur
+        </label>
+<div class="relative flex items-center">
+<input class="form-input w-full h-[52px] px-3.5 rounded-xl border border-outline-variant text-on-surface bg-surface-container-lowest placeholder:text-secondary focus:border-primary-container focus:ring-1 focus:ring-primary-container text-body-md" id="server-address" placeholder="http://..." type="text" value="http://10.0.2.2:11434"/>
+</div>
+<p class="text-caption text-secondary">
+          Émulateur : 10.0.2.2 · Téléphone : adresse IP de l'ordinateur
+        </p>
+</div>
+<!-- Input: API Key (Optional) -->
+<div class="flex flex-col gap-1.5">
+<label class="text-body-md font-semibold text-on-surface" for="api-key">
+          Clé API (optionnelle)
+        </label>
+<div class="relative flex items-center">
+<input class="form-input w-full h-[52px] pl-3.5 pr-11 rounded-xl border border-outline-variant text-on-surface bg-surface-container-lowest placeholder:text-secondary focus:border-primary-container focus:ring-1 focus:ring-primary-container text-body-md" id="api-key" placeholder="Optionnelle" type="password" value="sk-ollama-local-token-99"/>
+<button aria-label="Afficher ou masquer la clé API" class="absolute right-3 text-secondary hover:text-on-surface flex items-center justify-center p-1 transition-colors" id="toggle-visibility" type="button">
+<span class="material-symbols-outlined text-[22px]" id="eye-icon">visibility_off</span>
+</button>
+</div>
+</div>
+<!-- Test Server Button -->
+<div class="pt-1">
+<button class="w-full h-11 border border-primary-container text-primary-container hover:bg-secondary-container/30 active:bg-secondary-container/50 font-medium text-body-md rounded-full flex items-center justify-center gap-2 transition-colors" id="btn-test-server" type="button">
+<span class="material-symbols-outlined text-[20px]">wifi_tethering</span>
+<span>Tester le serveur</span>
+</button>
+</div>
+</div>
+<!-- Server Verification Status Badge / Banner -->
+<div class="w-full mt-4 bg-secondary-container/50 border border-primary-container/20 rounded-xl px-4 py-3 flex items-center gap-3">
+<div class="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary-container text-on-primary">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="flex-1 text-caption-bold text-primary-container leading-tight">
+        Serveur joignable · Ollama 0.40.16 · 2 modèles trouvés
+      </div>
+</div>
+</main>
+<!-- Sticky / Anchored Bottom CTA -->
+<footer class="w-full max-w-[480px] mx-auto px-5 pb-6 pt-2">
+<button class="w-full h-[52px] bg-primary-container hover:opacity-95 active:scale-[0.99] text-on-primary font-semibold text-body-lg rounded-full flex items-center justify-center shadow-md transition-all" type="button">
+      Commencer
+    </button>
+</footer>
+<script>
+    // Password visibility toggle interaction
+    const toggleBtn = document.getElementById('toggle-visibility');
+    const apiKeyInput = document.getElementById('api-key');
+    const eyeIcon = document.getElementById('eye-icon');
+
+    if (toggleBtn && apiKeyInput && eyeIcon) {
+      toggleBtn.addEventListener('click', () => {
+        const isPassword = apiKeyInput.getAttribute('type') === 'password';
+        apiKeyInput.setAttribute('type', isPassword ? 'text' : 'password');
+        eyeIcon.textContent = isPassword ? 'visibility' : 'visibility_off';
+      });
+    }
+  </script>
+</body></html>

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "duration_s": 49.012,
+  "chat_delay": {
+    "seconds": null,
+    "events": 1,
+    "method": "default",
+    "strength": null,
+    "note": "pas assez d'événements ou de chat : 5 s par défaut"
+  },
+  "facecam": true,
+  "facecam_approved": false,
+  "candidates": [
+    {
+      "candidate_id": "gtc_0001",
+      "start": 23.25,
+      "end": 37.25,
+      "anchor": "moment",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "category": "dangerous_situation",
+      "narrative": {
+        "setup_start": 23.25,
+        "event_start": 33.432,
+        "payoff_end": 37.25,
+        "reaction_end": null,
+        "audience_reaction_end": null
+      },
+      "scores": {
+        "gameplay_interest_score": 0.45,
+        "visual_potential_score": 0.6,
+        "moment_confidence": 0.6,
+        "streamer_reaction_score": null,
+        "collective_reaction_score": null,
+        "chat_relevance_score": null,
+        "heatmap_score": null,
+        "speech_words": 11
+      },
+      "predictions": [],
+      "correlations": [
+        {
+          "kind": "transcript",
+          "ref": "w_000042",
+          "t": 32.26,
+          "delay_s": null,
+          "evidence": "11 mots ; « How you doing, sir? Put the fucking money. »"
+        }
+      ],
+      "qualified": false,
+      "qualify_reasons": [],
+      "needs_visual_review": false
+    }
+  ],
+  "skipped": []
+}

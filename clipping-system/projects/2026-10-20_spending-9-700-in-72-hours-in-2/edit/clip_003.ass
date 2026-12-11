@@ -1,0 +1,91 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,92,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H001E1C1C,&H001E1C1C,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:31.70,Overlay_bar,,0,0,0,,{\an5\pos(540,374)\fad(180,180)}How I started faceless YouTube
+Dialogue: 10,0:00:00.00,0:00:00.42,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}STARTED
+Dialogue: 10,0:00:00.42,0:00:01.26,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}RECORDING
+Dialogue: 10,0:00:01.26,0:00:01.98,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CLIPS
+Dialogue: 10,0:00:01.98,0:00:02.10,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IS
+Dialogue: 10,0:00:02.10,0:00:02.22,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHEN {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I
+Dialogue: 10,0:00:02.22,0:00:02.50,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:02.50,0:00:02.98,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROBABLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:02.98,0:00:03.34,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SENIOR
+Dialogue: 10,0:00:03.34,0:00:03.88,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIGH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SCHOOL
+Dialogue: 10,0:00:03.88,0:00:04.02,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS
+Dialogue: 10,0:00:04.02,0:00:04.48,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}RECORDING
+Dialogue: 10,0:00:04.48,0:00:05.24,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CLIPS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND
+Dialogue: 10,0:00:05.24,0:00:05.78,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}JUST {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}POSTING
+Dialogue: 10,0:00:05.78,0:00:06.28,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON
+Dialogue: 10,0:00:06.28,0:00:06.90,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUTUBE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}JUST
+Dialogue: 10,0:00:06.90,0:00:07.44,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PUTTING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CLIPS
+Dialogue: 10,0:00:07.44,0:00:08.04,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TOGETHER
+Dialogue: 10,0:00:08.04,0:00:08.32,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT'S
+Dialogue: 10,0:00:08.32,0:00:08.70,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TECHNICALLY
+Dialogue: 10,0:00:08.70,0:00:09.24,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FACELESS
+Dialogue: 10,0:00:09.24,0:00:09.56,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUTUBE
+Dialogue: 10,0:00:09.56,0:00:10.52,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BECAUSE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S
+Dialogue: 10,0:00:10.52,0:00:10.84,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR
+Dialogue: 10,0:00:10.84,0:00:11.66,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FACE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SHOWING
+Dialogue: 10,0:00:11.66,0:00:11.84,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}RIGHT?
+Dialogue: 10,0:00:11.84,0:00:12.04,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I
+Dialogue: 10,0:00:12.04,0:00:12.32,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GETTING
+Dialogue: 10,0:00:12.32,0:00:13.14,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}VIEWS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT
+Dialogue: 10,0:00:13.14,0:00:13.46,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WASN'T
+Dialogue: 10,0:00:13.46,0:00:13.82,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}REALLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MAKING
+Dialogue: 10,0:00:13.82,0:00:14.36,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H006BFF2B\fscx91\fscy91\t(0,90,\fscx114\fscy114)}MONEY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:14.36,0:00:14.86,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU
+Dialogue: 10,0:00:14.86,0:00:15.12,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}KNOW?
+Dialogue: 10,0:00:15.12,0:00:15.60,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEN
+Dialogue: 10,0:00:15.60,0:00:16.20,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SEEN
+Dialogue: 10,0:00:16.20,0:00:16.54,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SOMETHING
+Dialogue: 10,0:00:16.54,0:00:17.26,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ABOUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PEOPLE
+Dialogue: 10,0:00:17.26,0:00:18.28,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SIMILAR
+Dialogue: 10,0:00:18.28,0:00:18.66,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THINGS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO
+Dialogue: 10,0:00:18.66,0:00:18.90,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I
+Dialogue: 10,0:00:18.90,0:00:19.46,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOING
+Dialogue: 10,0:00:19.46,0:00:19.84,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE
+Dialogue: 10,0:00:19.84,0:00:20.14,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A
+Dialogue: 10,0:00:20.14,0:00:20.74,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIGHER
+Dialogue: 10,0:00:20.74,0:00:21.40,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LEVEL {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IN
+Dialogue: 10,0:00:21.40,0:00:21.94,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SCALE
+Dialogue: 10,0:00:21.94,0:00:22.48,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I
+Dialogue: 10,0:00:22.48,0:00:22.78,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOUND {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OUT
+Dialogue: 10,0:00:22.78,0:00:22.92,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS
+Dialogue: 10,0:00:22.92,0:00:23.44,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H006BFF2B\fscx91\fscy91\t(0,90,\fscx114\fscy114)}BUSINESS
+Dialogue: 10,0:00:23.44,0:00:23.92,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H006BFF2B\fscx91\fscy91\t(0,90,\fscx114\fscy114)}MODEL {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT
+Dialogue: 10,0:00:23.92,0:00:24.16,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PEOPLE
+Dialogue: 10,0:00:24.16,0:00:24.72,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ACTUALLY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIVE
+Dialogue: 10,0:00:24.72,0:00:25.30,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OFF {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF
+Dialogue: 10,0:00:25.30,0:00:25.54,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'M
+Dialogue: 10,0:00:25.54,0:00:25.82,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LIKE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DAMN
+Dialogue: 10,0:00:25.82,0:00:26.18,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'M {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ALREADY
+Dialogue: 10,0:00:26.18,0:00:26.78,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS
+Dialogue: 10,0:00:26.78,0:00:26.94,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND THEN {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I
+Dialogue: 10,0:00:26.94,0:00:27.68,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}JUST {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOVE
+Dialogue: 10,0:00:27.68,0:00:28.48,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}INTO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT
+Dialogue: 10,0:00:28.48,0:00:28.84,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOUND {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OUT
+Dialogue: 10,0:00:28.84,0:00:29.36,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MORE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ABOUT
+Dialogue: 10,0:00:29.36,0:00:29.72,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND
+Dialogue: 10,0:00:29.72,0:00:30.54,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEN {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU'RE
+Dialogue: 10,0:00:30.54,0:00:30.94,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H003B3BFF\fscx91\fscy91\t(0,90,\fscx114\fscy114)}STUCK {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH
+Dialogue: 10,0:00:30.94,0:00:31.24,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVER
+Dialogue: 10,0:00:31.24,0:00:31.70,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SINCE

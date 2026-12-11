@@ -1,0 +1,56 @@
+<!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-checklist .card {
+    position: absolute; left: 70px; right: 70px; top: 34px;
+    box-sizing: border-box; padding: 28px 44px 20px;
+    border-radius: 32px;
+    background: linear-gradient(160deg, #f8f4ec, #eae1d0);
+    border: 2px solid rgba(0, 0, 0, 0.09);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    animation: ck-card 420ms var(--ease-out) 0s both;
+  }
+  .m-checklist .head {
+    display: flex; align-items: center; gap: 16px; margin-bottom: 8px;
+    font: 900 30px "Pop"; letter-spacing: 0.06em; text-transform: uppercase; color: rgba(0, 0, 0, 0.55);
+  }
+  .m-checklist .head i { display: block; width: 52px; height: 8px; border-radius: 4px; background: var(--green); }
+  .m-checklist .row {
+    display: flex; align-items: center; gap: 24px; padding: 12px 0;
+    border-top: 2px solid rgba(0, 0, 0, 0.08);
+    animation: ck-rise 460ms var(--ease-out) var(--t) both;
+  }
+  .m-checklist.dense .row { padding: 6px 0; }
+  .m-checklist .row.first { border-top: 0; }
+  .m-checklist .box {
+    position: relative; flex: none; width: 58px; height: 58px; box-sizing: border-box;
+    border-radius: 15px; border: 5px solid rgba(19, 19, 19, 0.4);
+  }
+  .m-checklist .fill {
+    position: absolute; inset: -5px; border-radius: 15px; background: var(--tone);
+    box-shadow: 0 0 30px var(--tone);
+    animation: ck-pop 380ms var(--spring) var(--c) both;
+  }
+  .m-checklist svg { position: absolute; left: 3px; top: 3px; width: 42px; height: 42px; overflow: visible; }
+  .m-checklist path {
+    fill: none; stroke: #04130a; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round;
+    stroke-dasharray: 64; stroke-dashoffset: 64;
+    animation: ck-draw 300ms var(--ease-out) calc(var(--c) + 90ms) both;
+  }
+  .m-checklist .cross path { stroke: #fff; }
+  .m-checklist .label { font: 900 ${label_size}px/1.05 "Pop"; text-transform: uppercase; color: #131313; }
+  .m-checklist .row .label { animation: ck-settle 400ms ease calc(var(--c) + 160ms) both; }
+  @keyframes ck-card { from { opacity: 0; transform: translateY(-24px) scale(0.96); } to { opacity: 1; transform: none; } }
+  @keyframes ck-rise {
+    from { opacity: 0; transform: translateY(22px); filter: blur(8px); }
+    to { opacity: 1; transform: none; filter: blur(0); }
+  }
+  @keyframes ck-pop { from { transform: scale(0); } to { transform: scale(1); } }
+  @keyframes ck-draw { from { stroke-dashoffset: 64; } to { stroke-dashoffset: 0; } }
+  @keyframes ck-settle { from { opacity: 1; } to { opacity: 0.82; } }
+</style>
+<div class="m m-checklist exit$dense">
+  <div class="card">
+    $head
+    $rows
+  </div>
+</div>

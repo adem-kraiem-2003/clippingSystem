@@ -1,0 +1,46 @@
+[
+  {
+    "id": "s_00001",
+    "start": 3.54,
+    "end": 4.62,
+    "text": "You can't even steal this bitch.",
+    "first_word": "w_000001",
+    "last_word": "w_000006",
+    "avg_logprob": -0.321,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.229
+  },
+  {
+    "id": "s_00002",
+    "start": 4.9,
+    "end": 22.61,
+    "text": "Let's go to the beach.",
+    "first_word": "w_000007",
+    "last_word": "w_000011",
+    "avg_logprob": -0.321,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.229
+  },
+  {
+    "id": "s_00003",
+    "start": 24.15,
+    "end": 25.89,
+    "text": "This is literally where I did the interview. That's so fire.",
+    "first_word": "w_000012",
+    "last_word": "w_000022",
+    "avg_logprob": -0.321,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.229
+  },
+  {
+    "id": "s_00004",
+    "start": 29.38,
+    "end": 30.06,
+    "text": "Where did Jim at?",
+    "first_word": "w_000023",
+    "last_word": "w_000026",
+    "avg_logprob": -0.321,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.229
+  }
+]

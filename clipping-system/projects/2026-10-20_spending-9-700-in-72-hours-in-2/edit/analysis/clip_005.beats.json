@@ -1,0 +1,350 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_003342",
+    "last": "w_003352",
+    "start": 0.0,
+    "end": 2.9,
+    "text": "it's easy to stay focused on what happens next and forget",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003363",
+    "last": "w_003363",
+    "start": 5.58,
+    "end": 5.96,
+    "text": "16",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003365",
+    "last": "w_003365",
+    "start": 6.32,
+    "end": 6.46,
+    "text": "had",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003374",
+    "last": "w_003380",
+    "start": 8.0,
+    "end": 9.74,
+    "text": "i also had another dream that i",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003385",
+    "last": "w_003385",
+    "start": 10.44,
+    "end": 10.84,
+    "text": "millionaire",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_003389",
+    "last": "w_003389",
+    "start": 11.94,
+    "end": 12.32,
+    "text": "college",
+    "evidence": "lieu « college »",
+    "confidence": 0.6,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003403",
+    "last": "w_003414",
+    "start": 16.08,
+    "end": 20.26,
+    "text": "16. so i ended up dropping out of college at 21 years",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003403",
+    "last": "w_003403",
+    "start": 16.08,
+    "end": 16.68,
+    "text": "16.",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003409",
+    "last": "w_003409",
+    "start": 17.94,
+    "end": 18.12,
+    "text": "out",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_003411",
+    "last": "w_003411",
+    "start": 18.24,
+    "end": 18.62,
+    "text": "college",
+    "evidence": "lieu « college »",
+    "confidence": 0.6,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003413",
+    "last": "w_003423",
+    "start": 19.12,
+    "end": 23.24,
+    "text": "21 years old but also became a millionaire at 21 years",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003413",
+    "last": "w_003414",
+    "start": 19.12,
+    "end": 20.26,
+    "text": "21 years",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003417",
+    "last": "w_003417",
+    "start": 20.8,
+    "end": 21.02,
+    "text": "also",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003420",
+    "last": "w_003420",
+    "start": 21.76,
+    "end": 22.14,
+    "text": "millionaire",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003422",
+    "last": "w_003423",
+    "start": 22.58,
+    "end": 23.24,
+    "text": "21 years",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003432",
+    "last": "w_003435",
+    "start": 25.84,
+    "end": 26.62,
+    "text": "i would have start",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003440",
+    "last": "w_003440",
+    "start": 27.94,
+    "end": 28.26,
+    "text": "millionaire",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003442",
+    "last": "w_003444",
+    "start": 28.84,
+    "end": 30.68,
+    "text": "19 or 20",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003442",
+    "last": "w_003442",
+    "start": 28.84,
+    "end": 30.04,
+    "text": "19",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003444",
+    "last": "w_003454",
+    "start": 30.34,
+    "end": 33.12,
+    "text": "20 i most likely wouldn't have been a millionaire at 21.",
+    "evidence": "deux chiffres rapprochés",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003444",
+    "last": "w_003444",
+    "start": 30.34,
+    "end": 30.68,
+    "text": "20",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003452",
+    "last": "w_003452",
+    "start": 32.22,
+    "end": 32.54,
+    "text": "millionaire",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003454",
+    "last": "w_003454",
+    "start": 32.76,
+    "end": 33.12,
+    "text": "21.",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  }
+]

@@ -1,0 +1,396 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 23.96666666666666,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "title",
+      "start": 0.0,
+      "end": 23.96666666666666,
+      "layer": "upper",
+      "segment": {
+        "text": "Dasgas Dom Thinks He's A Natural On A Jet Ski In GTA 6"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "context",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 0.15,
+      "end": 1.1300000000000001,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Swag n****"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 3.71,
+      "end": 5.65,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "360 oh s***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 5.65,
+      "end": 6.71,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "snap natural"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 6.71,
+      "end": 7.3500000000000005,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "bird"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.374,
+      "end": 8.71,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Yeah, I'm a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 8.71,
+      "end": 9.469999999999999,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "natural yeah,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 10.896666666666667,
+      "end": 11.316666666666665,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "I'm a natural"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 11.316666666666665,
+      "end": 11.816666666666668,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "baby"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 17.828666666666663,
+      "end": 18.71666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "Yeah, nose"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "whoosh",
+      "start": 18.076666666666668,
+      "end": 18.377,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "whoosh_soft",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "accompagne le deuxième saut",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.16",
+      "start": 18.076666666666668,
+      "end": 21.776666666666667,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le deuxième saut : piqué et 360",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 18.71666666666667,
+      "end": 19.216666666666665,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "dive"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 19.84466666666667,
+      "end": 20.37666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "360"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 22.628666666666668,
+      "end": 23.06666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "three f******"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "bold_highlight",
+      "start": 23.06666666666667,
+      "end": 23.706666666666667,
+      "layer": "lower_middle",
+      "segment": {
+        "text": "60"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

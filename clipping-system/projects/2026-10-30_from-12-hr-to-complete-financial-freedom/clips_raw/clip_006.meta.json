@@ -1,0 +1,68 @@
+{
+  "key": {
+    "start": 759.0,
+    "end": 815.72,
+    "source_size": 403624928,
+    "source_modified_ns": 1793350057402376700,
+    "encoder": "h264_nvenc",
+    "config": {
+      "nvenc": {
+        "preset": "p5",
+        "cq": 17
+      },
+      "x264": {
+        "preset": "veryfast",
+        "crf": 16
+      },
+      "audio_bitrate": "192k"
+    }
+  },
+  "clip_id": "clip_006",
+  "status": "ok",
+  "problems": [],
+  "source": "C:\\Users\\Gigabyte\\Downloads\\From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+  "start": 759.0,
+  "end": 815.72,
+  "duration": 56.72,
+  "created_at": "2026-10-30T09:38:02+00:00",
+  "elapsed_s": 7.7,
+  "command": [
+    "D:\\tools\\ffmpeg\\bin\\ffmpeg.exe",
+    "-y",
+    "-hide_banner",
+    "-nostats",
+    "-loglevel",
+    "error",
+    "-ss",
+    "759.000",
+    "-i",
+    "C:\\Users\\Gigabyte\\Downloads\\From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+    "-t",
+    "56.720",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c:v",
+    "h264_nvenc",
+    "-preset",
+    "p5",
+    "-rc",
+    "vbr",
+    "-cq",
+    "17",
+    "-b:v",
+    "0",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "192k",
+    "-ar",
+    "48000",
+    "-movflags",
+    "+faststart",
+    "D:\\clipping-system\\projects\\2026-10-30_from-12-hr-to-complete-financial-freedom\\clips_raw\\clip_006_source.mp4"
+  ]
+}

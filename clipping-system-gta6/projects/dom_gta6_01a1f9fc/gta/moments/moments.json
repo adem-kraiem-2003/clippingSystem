@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "95206d29c2b4862ce8e4218c",
+  "duration_s": 44.003,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 1,
+  "shortlisted": [
+    "gtw_0001"
+  ],
+  "pending": [
+    "gtw_0001"
+  ],
+  "rejected": [],
+  "moments": [
+    {
+      "moment_id": "gtam_0001",
+      "window_id": "gtw_0001",
+      "rank": 1,
+      "start_time": 0.0,
+      "end_time": 19.25,
+      "category": "unclassified",
+      "description": "Signaux concordants (mouvement dans le jeu, flash lumineux, son fort ou soudain, changement de plan), pic à 6.8 s. Pas encore regardé.",
+      "visual_evidence": [],
+      "signal_evidence": [
+        {
+          "signal": "local_motion",
+          "t": 6.75,
+          "value": 46.586,
+          "z": 10.22
+        },
+        {
+          "signal": "warm_flash",
+          "t": 12.75,
+          "value": 49.16,
+          "z": null
+        },
+        {
+          "signal": "audio_transient",
+          "t": 1.5,
+          "value": 1.585561,
+          "z": 4.07
+        },
+        {
+          "signal": "cut",
+          "t": 6.75,
+          "value": 45.94,
+          "z": 10.73
+        },
+        {
+          "signal": "camera_motion",
+          "t": 6.25,
+          "value": 0.0088,
+          "z": null
+        }
+      ],
+      "gameplay_interest_score": 1.0,
+      "visual_potential_score": 0.5,
+      "confidence": 0.4,
+      "ranking_factors": {
+        "unexpectedness": 1.0,
+        "visual_clarity": 0.5,
+        "intensity": 1.0,
+        "narrative_completeness": 0.3,
+        "standalone_value": 0.3,
+        "rarity": 1.0
+      },
+      "narrative_context": {
+        "setup_start": 0.0,
+        "event_start": 0.0,
+        "peak_time": 6.75,
+        "resolution_end": 19.25,
+        "before": "",
+        "after": ""
+      },
+      "recommended_clip_format": null,
+      "reason": "Fenêtre retenue par les signaux seuls ; catégorie à confirmer sur les images.",
+      "assessor": "none"
+    }
+  ]
+}

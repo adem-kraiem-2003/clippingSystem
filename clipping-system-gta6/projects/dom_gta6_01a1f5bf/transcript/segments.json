@@ -1,0 +1,24 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 15.78,
+    "text": "I don't know how I get through this seen this damn damn punch that nigga in a dick",
+    "first_word": "w_000001",
+    "last_word": "w_000018",
+    "avg_logprob": -0.337,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.195
+  },
+  {
+    "id": "s_00002",
+    "start": 16.6,
+    "end": 17.66,
+    "text": "And he's on the floor",
+    "first_word": "w_000019",
+    "last_word": "w_000023",
+    "avg_logprob": -0.337,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.195
+  }
+]

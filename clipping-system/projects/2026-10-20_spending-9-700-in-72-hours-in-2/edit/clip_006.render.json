@@ -1,0 +1,2016 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_006",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_006_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 49.132,
+  "edit_hash": "5857a6e9fe7eb8c5b5e500f3c630e1bd0e61478b843c26cf274da370af92ea76",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "STORYTELLING",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 49.13333333333333,
+    "keep_methods": [
+      "margin",
+      "margin"
+    ],
+    "removals": [
+      {
+        "start": 29.066666666666666,
+        "end": 30.033333333333335,
+        "origin": "coupe w_003566-w_003569 (répétition rhétorique raccourcie)",
+        "kind": "words",
+        "method": "word_times",
+        "transition": "cut"
+      },
+      {
+        "start": 36.333333333333336,
+        "end": 42.2,
+        "origin": "coupe w_003593-w_003613 (répète la thèse d'ouverture)",
+        "kind": "words",
+        "method": "word_times",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 29.066666666666666,
+        "out_start": 0.0,
+        "out_end": 29.066666666666666,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 30.033333333333335,
+        "src_end": 36.333333333333336,
+        "out_start": 29.066666666666666,
+        "out_end": 35.366666666666674,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 42.2,
+        "src_end": 49.13333333333333,
+        "out_start": 35.36666666666667,
+        "out_end": 42.3,
+        "transition": "cut"
+      }
+    ],
+    "duration": 42.3
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 42.3,
+      "layout": "fit_blur",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "fit_blur",
+  "zooms": [
+    {
+      "start": 24.758,
+      "peak_start": 25.258,
+      "peak_end": 26.358,
+      "end": 27.058,
+      "factor": 1.08,
+      "reason": "la chute du raisonnement"
+    },
+    {
+      "start": 39.32866666666666,
+      "peak_start": 42.3,
+      "peak_end": 42.3,
+      "end": 42.3,
+      "factor": 1.08,
+      "reason": "conclusion"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.15,
+        "end": 0.282,
+        "words": [
+          {
+            "id": "w_003470",
+            "text": "delayed",
+            "start": 0.15,
+            "end": 0.282,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.282,
+        "end": 1.282,
+        "words": [
+          {
+            "id": "w_003471",
+            "text": "gratification",
+            "start": 0.282,
+            "end": 1.282,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.282,
+        "end": 1.882,
+        "words": [
+          {
+            "id": "w_003472",
+            "text": "is",
+            "start": 1.282,
+            "end": 1.702,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003473",
+            "text": "going",
+            "start": 1.702,
+            "end": 1.882,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.882,
+        "end": 2.142,
+        "words": [
+          {
+            "id": "w_003474",
+            "text": "to",
+            "start": 1.882,
+            "end": 2.002,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003475",
+            "text": "be",
+            "start": 2.002,
+            "end": 2.142,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.142,
+        "end": 2.502,
+        "words": [
+          {
+            "id": "w_003476",
+            "text": "your",
+            "start": 2.142,
+            "end": 2.262,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003477",
+            "text": "best",
+            "start": 2.262,
+            "end": 2.502,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.502,
+        "end": 3.222,
+        "words": [
+          {
+            "id": "w_003478",
+            "text": "friend",
+            "start": 2.502,
+            "end": 2.782,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003479",
+            "text": "because",
+            "start": 2.782,
+            "end": 3.222,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.222,
+        "end": 4.202,
+        "words": [
+          {
+            "id": "w_003480",
+            "text": "success",
+            "start": 3.222,
+            "end": 3.942,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_003481",
+            "text": "does",
+            "start": 3.942,
+            "end": 4.202,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.202,
+        "end": 4.662,
+        "words": [
+          {
+            "id": "w_003482",
+            "text": "not",
+            "start": 4.202,
+            "end": 4.382,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003483",
+            "text": "happen",
+            "start": 4.382,
+            "end": 4.662,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.662,
+        "end": 5.482,
+        "words": [
+          {
+            "id": "w_003484",
+            "text": "overnight",
+            "start": 4.662,
+            "end": 5.182,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003485",
+            "text": "all",
+            "start": 5.182,
+            "end": 5.482,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.482,
+        "end": 5.902,
+        "words": [
+          {
+            "id": "w_003486",
+            "text": "the",
+            "start": 5.482,
+            "end": 5.622,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003487",
+            "text": "success",
+            "start": 5.622,
+            "end": 5.902,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.902,
+        "end": 6.302,
+        "words": [
+          {
+            "id": "w_003488",
+            "text": "i",
+            "start": 5.902,
+            "end": 6.122,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003489",
+            "text": "ever",
+            "start": 6.122,
+            "end": 6.302,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.302,
+        "end": 6.862,
+        "words": [
+          {
+            "id": "w_003490",
+            "text": "achieved",
+            "start": 6.302,
+            "end": 6.682,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003491",
+            "text": "in",
+            "start": 6.682,
+            "end": 6.862,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.862,
+        "end": 7.242,
+        "words": [
+          {
+            "id": "w_003492",
+            "text": "my",
+            "start": 6.862,
+            "end": 6.982,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003493",
+            "text": "life",
+            "start": 6.982,
+            "end": 7.242,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.242,
+        "end": 7.882,
+        "words": [
+          {
+            "id": "w_003494",
+            "text": "took",
+            "start": 7.242,
+            "end": 7.642,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003495",
+            "text": "a",
+            "start": 7.642,
+            "end": 7.882,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.882,
+        "end": 8.362,
+        "words": [
+          {
+            "id": "w_003496",
+            "text": "very",
+            "start": 7.882,
+            "end": 8.142,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003497",
+            "text": "long",
+            "start": 8.142,
+            "end": 8.362,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.362,
+        "end": 8.922,
+        "words": [
+          {
+            "id": "w_003498",
+            "text": "time",
+            "start": 8.362,
+            "end": 8.702,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003499",
+            "text": "a",
+            "start": 8.702,
+            "end": 8.922,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.922,
+        "end": 9.282,
+        "words": [
+          {
+            "id": "w_003500",
+            "text": "get",
+            "start": 8.922,
+            "end": 9.102,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003501",
+            "text": "rich",
+            "start": 9.102,
+            "end": 9.282,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.282,
+        "end": 9.962,
+        "words": [
+          {
+            "id": "w_003502",
+            "text": "quick",
+            "start": 9.282,
+            "end": 9.522,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003503",
+            "text": "scheme",
+            "start": 9.522,
+            "end": 9.962,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.962,
+        "end": 10.662,
+        "words": [
+          {
+            "id": "w_003504",
+            "text": "is",
+            "start": 9.962,
+            "end": 10.442,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003505",
+            "text": "not",
+            "start": 10.442,
+            "end": 10.662,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.662,
+        "end": 11.562,
+        "words": [
+          {
+            "id": "w_003506",
+            "text": "real",
+            "start": 10.662,
+            "end": 11.042,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003507",
+            "text": "wanting",
+            "start": 11.042,
+            "end": 11.562,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.562,
+        "end": 11.962,
+        "words": [
+          {
+            "id": "w_003508",
+            "text": "to",
+            "start": 11.562,
+            "end": 11.802,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003509",
+            "text": "get",
+            "start": 11.802,
+            "end": 11.962,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.962,
+        "end": 12.362,
+        "words": [
+          {
+            "id": "w_003510",
+            "text": "rich",
+            "start": 11.962,
+            "end": 12.142,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_003511",
+            "text": "quick",
+            "start": 12.142,
+            "end": 12.362,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.362,
+        "end": 13.342,
+        "words": [
+          {
+            "id": "w_003512",
+            "text": "will",
+            "start": 12.362,
+            "end": 12.782,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003513",
+            "text": "keep",
+            "start": 12.782,
+            "end": 13.342,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.342,
+        "end": 13.722,
+        "words": [
+          {
+            "id": "w_003514",
+            "text": "you",
+            "start": 13.342,
+            "end": 13.502,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003515",
+            "text": "broke",
+            "start": 13.502,
+            "end": 13.722,
+            "emphasized": false,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.722,
+        "end": 14.142,
+        "words": [
+          {
+            "id": "w_003516",
+            "text": "forever.",
+            "start": 13.722,
+            "end": 14.022,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.142,
+        "end": 14.502,
+        "words": [
+          {
+            "id": "w_003517",
+            "text": "You",
+            "start": 14.142,
+            "end": 14.322,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003518",
+            "text": "have",
+            "start": 14.322,
+            "end": 14.502,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.502,
+        "end": 15.202,
+        "words": [
+          {
+            "id": "w_003519",
+            "text": "to",
+            "start": 14.502,
+            "end": 14.682,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003520",
+            "text": "fail.",
+            "start": 14.682,
+            "end": 15.122,
+            "emphasized": false,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.202,
+        "end": 15.542,
+        "words": [
+          {
+            "id": "w_003521",
+            "text": "You",
+            "start": 15.202,
+            "end": 15.422,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003522",
+            "text": "have",
+            "start": 15.422,
+            "end": 15.542,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.542,
+        "end": 16.042,
+        "words": [
+          {
+            "id": "w_003523",
+            "text": "to",
+            "start": 15.542,
+            "end": 15.682,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003524",
+            "text": "fail",
+            "start": 15.682,
+            "end": 16.042,
+            "emphasized": false,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.042,
+        "end": 16.782,
+        "words": [
+          {
+            "id": "w_003525",
+            "text": "more,",
+            "start": 16.042,
+            "end": 16.422,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003526",
+            "text": "a",
+            "start": 16.682,
+            "end": 16.782,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.782,
+        "end": 17.302,
+        "words": [
+          {
+            "id": "w_003527",
+            "text": "thousand",
+            "start": 16.782,
+            "end": 17.082,
+            "emphasized": true,
+            "tone": "green"
+          },
+          {
+            "id": "w_003528",
+            "text": "times",
+            "start": 17.082,
+            "end": 17.302,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.302,
+        "end": 17.682,
+        "words": [
+          {
+            "id": "w_003529",
+            "text": "more",
+            "start": 17.302,
+            "end": 17.542,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003530",
+            "text": "than",
+            "start": 17.542,
+            "end": 17.682,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.682,
+        "end": 18.322,
+        "words": [
+          {
+            "id": "w_003531",
+            "text": "you",
+            "start": 17.682,
+            "end": 17.802,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003532",
+            "text": "succeed",
+            "start": 17.802,
+            "end": 18.322,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.322,
+        "end": 18.942,
+        "words": [
+          {
+            "id": "w_003533",
+            "text": "to",
+            "start": 18.322,
+            "end": 18.702,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003534",
+            "text": "get",
+            "start": 18.702,
+            "end": 18.942,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.942,
+        "end": 19.442,
+        "words": [
+          {
+            "id": "w_003535",
+            "text": "rich.",
+            "start": 18.942,
+            "end": 19.282,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.442,
+        "end": 19.722,
+        "words": [
+          {
+            "id": "w_003536",
+            "text": "If",
+            "start": 19.442,
+            "end": 19.582,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003537",
+            "text": "you",
+            "start": 19.582,
+            "end": 19.722,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.722,
+        "end": 20.342,
+        "words": [
+          {
+            "id": "w_003538",
+            "text": "get",
+            "start": 19.722,
+            "end": 19.982,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003539",
+            "text": "rich",
+            "start": 19.982,
+            "end": 20.342,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.342,
+        "end": 20.882,
+        "words": [
+          {
+            "id": "w_003540",
+            "text": "and",
+            "start": 20.342,
+            "end": 20.562,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003541",
+            "text": "everything",
+            "start": 20.562,
+            "end": 20.882,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.882,
+        "end": 21.402,
+        "words": [
+          {
+            "id": "w_003542",
+            "text": "just",
+            "start": 20.882,
+            "end": 21.162,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003543",
+            "text": "goes",
+            "start": 21.162,
+            "end": 21.402,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.402,
+        "end": 21.802,
+        "words": [
+          {
+            "id": "w_003544",
+            "text": "well",
+            "start": 21.402,
+            "end": 21.642,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003545",
+            "text": "on",
+            "start": 21.642,
+            "end": 21.802,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.802,
+        "end": 22.302,
+        "words": [
+          {
+            "id": "w_003546",
+            "text": "your",
+            "start": 21.802,
+            "end": 21.922,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003547",
+            "text": "first",
+            "start": 21.922,
+            "end": 22.302,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.302,
+        "end": 23.242,
+        "words": [
+          {
+            "id": "w_003548",
+            "text": "go",
+            "start": 22.302,
+            "end": 22.742,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003549",
+            "text": "around,",
+            "start": 22.742,
+            "end": 23.042,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.242,
+        "end": 23.662,
+        "words": [
+          {
+            "id": "w_003550",
+            "text": "it's",
+            "start": 23.242,
+            "end": 23.482,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003551",
+            "text": "really",
+            "start": 23.482,
+            "end": 23.662,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.662,
+        "end": 24.758,
+        "words": [
+          {
+            "id": "w_003552",
+            "text": "fool's",
+            "start": 23.662,
+            "end": 24.082,
+            "emphasized": false,
+            "tone": "red"
+          },
+          {
+            "id": "w_003553",
+            "text": "gold.",
+            "start": 24.082,
+            "end": 24.362,
+            "emphasized": false,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.758,
+        "end": 25.382,
+        "words": [
+          {
+            "id": "w_003554",
+            "text": "It's",
+            "start": 24.758,
+            "end": 24.942,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003555",
+            "text": "luck",
+            "start": 24.942,
+            "end": 25.382,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.382,
+        "end": 26.302,
+        "words": [
+          {
+            "id": "w_003556",
+            "text": "because",
+            "start": 25.382,
+            "end": 25.742,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003557",
+            "text": "you",
+            "start": 25.742,
+            "end": 26.302,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.302,
+        "end": 26.962,
+        "words": [
+          {
+            "id": "w_003558",
+            "text": "don't",
+            "start": 26.302,
+            "end": 26.682,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003559",
+            "text": "know",
+            "start": 26.682,
+            "end": 26.962,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.962,
+        "end": 27.802,
+        "words": [
+          {
+            "id": "w_003560",
+            "text": "what",
+            "start": 26.962,
+            "end": 27.322,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003561",
+            "text": "actually",
+            "start": 27.322,
+            "end": 27.802,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.802,
+        "end": 28.822,
+        "words": [
+          {
+            "id": "w_003562",
+            "text": "doesn't",
+            "start": 27.802,
+            "end": 28.202,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003563",
+            "text": "work.",
+            "start": 28.202,
+            "end": 28.422,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 28.822,
+        "end": 29.07533333333333,
+        "words": [
+          {
+            "id": "w_003564",
+            "text": "I",
+            "start": 28.822,
+            "end": 28.882,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003565",
+            "text": "did",
+            "start": 28.882,
+            "end": 29.062,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.07533333333333,
+        "end": 29.49533333333333,
+        "words": [
+          {
+            "id": "w_003570",
+            "text": "this,",
+            "start": 29.07533333333333,
+            "end": 29.275333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003571",
+            "text": "this,",
+            "start": 29.29533333333333,
+            "end": 29.49533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.49533333333333,
+        "end": 30.43533333333333,
+        "words": [
+          {
+            "id": "w_003572",
+            "text": "this,",
+            "start": 29.49533333333333,
+            "end": 29.775333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003573",
+            "text": "this,",
+            "start": 29.775333333333332,
+            "end": 30.055333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.43533333333333,
+        "end": 30.63533333333333,
+        "words": [
+          {
+            "id": "w_003574",
+            "text": "and",
+            "start": 30.43533333333333,
+            "end": 30.475333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003575",
+            "text": "it",
+            "start": 30.475333333333335,
+            "end": 30.63533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.63533333333333,
+        "end": 31.155333333333328,
+        "words": [
+          {
+            "id": "w_003576",
+            "text": "all",
+            "start": 30.63533333333333,
+            "end": 30.875333333333327,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003577",
+            "text": "didn't",
+            "start": 30.875333333333327,
+            "end": 31.155333333333328,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.155333333333328,
+        "end": 31.663333333333338,
+        "words": [
+          {
+            "id": "w_003578",
+            "text": "work.",
+            "start": 31.155333333333328,
+            "end": 31.395333333333337,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.663333333333338,
+        "end": 32.15533333333333,
+        "words": [
+          {
+            "id": "w_003579",
+            "text": "So",
+            "start": 31.663333333333338,
+            "end": 31.835333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003580",
+            "text": "now",
+            "start": 31.835333333333335,
+            "end": 32.15533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.15533333333333,
+        "end": 32.57533333333333,
+        "words": [
+          {
+            "id": "w_003581",
+            "text": "all",
+            "start": 32.15533333333333,
+            "end": 32.45533333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003582",
+            "text": "I",
+            "start": 32.45533333333333,
+            "end": 32.57533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.57533333333333,
+        "end": 32.89533333333334,
+        "words": [
+          {
+            "id": "w_003583",
+            "text": "have",
+            "start": 32.57533333333333,
+            "end": 32.73533333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003584",
+            "text": "is",
+            "start": 32.73533333333333,
+            "end": 32.89533333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.89533333333334,
+        "end": 33.79533333333333,
+        "words": [
+          {
+            "id": "w_003585",
+            "text": "this",
+            "start": 32.89533333333334,
+            "end": 33.17533333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003586",
+            "text": "left",
+            "start": 33.17533333333334,
+            "end": 33.79533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 33.79533333333333,
+        "end": 34.23533333333333,
+        "words": [
+          {
+            "id": "w_003587",
+            "text": "to",
+            "start": 33.79533333333333,
+            "end": 33.97533333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003588",
+            "text": "try",
+            "start": 33.97533333333334,
+            "end": 34.23533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 34.23533333333333,
+        "end": 34.73533333333333,
+        "words": [
+          {
+            "id": "w_003589",
+            "text": "and",
+            "start": 34.23533333333333,
+            "end": 34.43533333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003590",
+            "text": "that's",
+            "start": 34.43533333333333,
+            "end": 34.73533333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 34.73533333333333,
+        "end": 35.40866666666666,
+        "words": [
+          {
+            "id": "w_003591",
+            "text": "what",
+            "start": 34.73533333333333,
+            "end": 34.89533333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003592",
+            "text": "works.",
+            "start": 34.89533333333334,
+            "end": 35.25533333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 35.40866666666666,
+        "end": 36.028666666666666,
+        "words": [
+          {
+            "id": "w_003614",
+            "text": "Success",
+            "start": 35.40866666666666,
+            "end": 35.78866666666666,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_003615",
+            "text": "is",
+            "start": 35.78866666666666,
+            "end": 36.028666666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 36.028666666666666,
+        "end": 36.82866666666666,
+        "words": [
+          {
+            "id": "w_003616",
+            "text": "not",
+            "start": 36.028666666666666,
+            "end": 36.20866666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003617",
+            "text": "easy.",
+            "start": 36.20866666666667,
+            "end": 36.66866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 36.82866666666666,
+        "end": 37.28866666666666,
+        "words": [
+          {
+            "id": "w_003618",
+            "text": "It",
+            "start": 36.82866666666666,
+            "end": 37.06866666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003619",
+            "text": "will",
+            "start": 37.06866666666666,
+            "end": 37.28866666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 37.28866666666666,
+        "end": 37.92866666666667,
+        "words": [
+          {
+            "id": "w_003620",
+            "text": "be",
+            "start": 37.28866666666666,
+            "end": 37.448666666666654,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003621",
+            "text": "hard.",
+            "start": 37.448666666666654,
+            "end": 37.78866666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 37.92866666666667,
+        "end": 38.228666666666655,
+        "words": [
+          {
+            "id": "w_003622",
+            "text": "It",
+            "start": 37.92866666666667,
+            "end": 38.04866666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003623",
+            "text": "does",
+            "start": 38.04866666666666,
+            "end": 38.228666666666655,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 38.228666666666655,
+        "end": 38.42866666666667,
+        "words": [
+          {
+            "id": "w_003624",
+            "text": "take",
+            "start": 38.228666666666655,
+            "end": 38.42866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 38.42866666666667,
+        "end": 39.32866666666666,
+        "words": [
+          {
+            "id": "w_003625",
+            "text": "sacrifice.",
+            "start": 38.42866666666667,
+            "end": 38.968666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 39.32866666666666,
+        "end": 39.56866666666666,
+        "words": [
+          {
+            "id": "w_003626",
+            "text": "But",
+            "start": 39.32866666666666,
+            "end": 39.36866666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003627",
+            "text": "trying",
+            "start": 39.36866666666667,
+            "end": 39.56866666666666,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 39.56866666666666,
+        "end": 39.80866666666667,
+        "words": [
+          {
+            "id": "w_003628",
+            "text": "to",
+            "start": 39.56866666666666,
+            "end": 39.70866666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003629",
+            "text": "get",
+            "start": 39.70866666666667,
+            "end": 39.80866666666667,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 39.80866666666667,
+        "end": 40.488666666666674,
+        "words": [
+          {
+            "id": "w_003630",
+            "text": "success",
+            "start": 39.80866666666667,
+            "end": 40.06866666666666,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_003631",
+            "text": "fast",
+            "start": 40.06866666666666,
+            "end": 40.488666666666674,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 40.488666666666674,
+        "end": 41.228666666666655,
+        "words": [
+          {
+            "id": "w_003632",
+            "text": "will",
+            "start": 40.488666666666674,
+            "end": 41.06866666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003633",
+            "text": "keep",
+            "start": 41.06866666666666,
+            "end": 41.228666666666655,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 41.228666666666655,
+        "end": 41.728666666666655,
+        "words": [
+          {
+            "id": "w_003634",
+            "text": "you",
+            "start": 41.228666666666655,
+            "end": 41.42866666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003635",
+            "text": "broke",
+            "start": 41.42866666666667,
+            "end": 41.728666666666655,
+            "emphasized": true,
+            "tone": "red"
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 41.728666666666655,
+        "end": 42.3,
+        "words": [
+          {
+            "id": "w_003636",
+            "text": "forever.",
+            "start": 41.728666666666655,
+            "end": 42.16866666666667,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Get rich quick keeps you broke",
+      "start": 0.0,
+      "end": 42.3,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 2.782,
+      "end": 5.182,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_006_rules_a",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_006_rules_a.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_006_rules_a/index.html)",
+        "attribution": null
+      },
+      "reason": "règle 1"
+    },
+    {
+      "start": 15.202,
+      "end": 18.322,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "juvon_006_rules_b",
+        "file": "D:\\clipping-system\\assets\\broll\\juvon_006_rules_b.mp4",
+        "license": "original",
+        "source": "Liste animée générée (HyperFrames, .motion/juvon_006_rules_b/index.html)",
+        "attribution": null
+      },
+      "reason": "règle 2"
+    },
+    {
+      "start": 23.242,
+      "end": 25.382,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "halo_pyrite",
+        "file": "D:\\clipping-system\\assets\\broll\\halo_pyrite.mp4",
+        "license": "cc0",
+        "source": "Halo vert (HyperFrames, .motion/halo_pyrite/index.html) sur « web_pyrite » : Wikimedia Commons, version réduite à 1280 px de large, téléchargée le 2026-10-21 avec l'accord de l'utilisateur : File:Pyrite (GeoDIL number - 936).jpg (CC0)",
+        "attribution": null
+      },
+      "reason": "l'or des fous en image"
+    },
+    {
+      "start": 35.40866666666666,
+      "end": 38.968666666666664,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "forest_road_pov",
+        "file": "D:\\clipping-system\\assets\\broll\\forest_road_pov.mp4",
+        "license": "licensed",
+        "source": "Spending $9,700 in 72 hours in 2 different countries (juvon, droits permission) 268.0-273.8 s",
+        "attribution": null
+      },
+      "reason": "la route difficile"
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "pull_back_reveal",
+      "start": 0.15,
+      "end": 2.782,
+      "layer": "camera",
+      "params": {
+        "at_s": 0.0,
+        "factor": 1.4,
+        "hold_s": 1.6
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 0.15
+        },
+        {
+          "at": "end",
+          "t": 1.03
+        }
+      ],
+      "asset": null,
+      "asset_hash": null,
+      "width": 1080,
+      "height": 1090,
+      "beat": "hook",
+      "reason": "ouverture : l'idée centrale arrive en reculant",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "glass_type",
+      "start": 39.369,
+      "end": 42.169,
+      "layer": "half",
+      "params": {
+        "kicker": "The trap",
+        "text": "Trying to get success fast will keep you broke forever",
+        "highlight": [
+          "broke"
+        ],
+        "tone": "red"
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 39.369
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\e4736ba5555182ab735b.webm",
+      "asset_hash": "e4736ba5555182ab735b",
+      "width": 1080,
+      "height": 545,
+      "beat": "quote",
+      "reason": "la conclusion : vouloir réussir vite garde fauché",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 0.0,
+      "category": "riser",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "swell_reverse",
+        "file": "D:\\clipping-system\\assets\\sfx\\swell_reverse.wav",
+        "license": "original",
+        "source": "generated:reverse_swell",
+        "attribution": null
+      },
+      "reason": "",
+      "impact_s": 1.2,
+      "duration_s": 1.2,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -10.0,
+      "role": "accent.reverse_swell",
+      "origin": "motion:m01",
+      "priority": 2
+    },
+    {
+      "at": 1.029,
+      "category": "hit",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "hit_soft",
+        "file": "D:\\clipping-system\\assets\\sfx\\hit_soft.wav",
+        "license": "cc0",
+        "source": "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactSoft_heavy_000.ogg",
+        "attribution": null
+      },
+      "reason": "",
+      "impact_s": 0.001,
+      "duration_s": 0.5268125,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "transition.hit",
+      "origin": "motion:m01",
+      "priority": 2
+    },
+    {
+      "at": 2.782,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clipping-system\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "reason": "entrée de la liste",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.15,
+      42.169
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : image entière sur fond flou 100 %",
+    "Montage : 49.1 s bruts → 42.3 s (6.8 s retirés en 2 coupe(s))",
+    "75 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "3 effet(s) sonore(s)",
+    "Pas de musique",
+    "2 motion(s) : pull_back_reveal 0.1-2.8 s, glass_type 39.4-42.2 s",
+    "4 B-roll : juvon_006_rules_a (original), juvon_006_rules_b (original), halo_pyrite (cc0), forest_road_pov (licensed)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres blancs mot par mot, deux règles en liste animée et l'or des fous en image à halo vert, B-roll de route, zooms lents, effet discret ; motions : pull_back_reveal, glass_type, sons calés sur les animations",
+  "campaign": "juvon",
+  "watermark": null
+}

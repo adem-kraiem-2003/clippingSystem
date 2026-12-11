@@ -1,0 +1,6 @@
+lhm_01m3 : niveau de parole -30.3 dB, crête de parole -18.3 dB, 5 sons (v2)
+    2.54 s  pic   2.84 s  transition smooth_whoosh     gain  -27.5 dB  marge sous la voix  12.7 dB  (voix locale -35.1 dB, crête locale -20.7 dB)
+    5.34 s  pic   5.37 s  tag        soft_pop          gain  -22.7 dB  marge sous la voix   8.9 dB  (voix locale -31.8 dB, crête locale -15.9 dB)
+   35.22 s  pic  35.23 s  humor      comic_pop         gain  -30.1 dB  marge sous la voix   6.0 dB  (voix locale -37.9 dB, crête locale -21.2 dB)
+   41.73 s  pic  41.85 s  riser      short_riser       gain  -28.2 dB  marge sous la voix  11.9 dB  (voix locale -31.7 dB, crête locale -18.1 dB)
+   41.88 s  pic  41.89 s  payoff     soft_impact       gain  -21.3 dB  marge sous la voix  10.0 dB  (voix locale -31.7 dB, crête locale -18.1 dB)

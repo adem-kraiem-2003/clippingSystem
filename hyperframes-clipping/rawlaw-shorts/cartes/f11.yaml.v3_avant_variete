@@ -1,0 +1,241 @@
+clip: f11
+sujet: WOULD YOU HIRE YOUR OWN EMPLOYEES AGAIN?
+source:
+- 1813.85
+- 1899.1
+ouverture:
+- 1844.05
+- 1846.1
+hote:
+- - 1879.75
+  - 1882.1
+retirer:
+- - 1846.75
+  - 1855.85
+  - salariée nommée et mention de l'événement
+- - 1859.95
+  - 1861.55
+  - répétition
+- - 1872.6
+  - 1874.1
+  - transition
+- - 1882.2
+  - 1889.7
+  - répétitions et salariée nommée
+- - 1890.4
+  - 1893.45
+  - répétition
+mots_cles:
+- hire
+- devastation
+lignes:
+- phrase: not would you fire them would you hire them
+  camera: punch
+  intensite: 2
+  raison: la question qui pique, en premier
+  fx:
+    type: derriere
+    mot: HIRE
+    style: chrome
+  texte:
+  - cap:not would you fire them
+  - it:would you hire them
+  son: statement
+  animation: HIRE chromé derrière la tête
+  image_ia: —
+- phrase: i'm going to ask everybody to
+  camera: poussee
+  intensite: 1
+  raison: on repart au début
+  texte:
+  - cap:i'm going to ask everybody to
+  son: transition
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: make a list of every employee that works in their firm
+  camera: aucune
+  intensite: 2
+  raison: la liste se remplit de noms
+  fx:
+    type: panneau
+    dessin: liste_noms
+    etendre: 1
+  texte:
+  - it:make a list
+  - cap:of every employee that works in their firm
+  son: transition
+  animation: panneau strié, presse-papiers, les lignes se remplissent
+  image_ia: —
+  y: 1290
+- phrase: every employee front desk
+  camera: aucune
+  intensite: 2
+  raison: la liste continue
+  texte:
+  - cap:every employee front desk
+  animation: petites capitales et serif italique
+  image_ia: —
+  y: 1290
+- phrase: everybody put their name down
+  camera: punch
+  intensite: 1
+  raison: retour sur John
+  texte:
+  - it:everybody
+  - cap:put their name down
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and then next to the name you're going to put a yes or a no
+  camera: aucune
+  intensite: 2
+  raison: un oui puis un non tombent sur la liste
+  fx:
+    type: panneau
+    dessin: liste_marques_noto
+    etendre: 0
+  texte:
+  - cap:and then next to the name
+  - cap:you're going to put
+  - it:a yes or a no
+  animation: liste dessinée, coches et croix animées Noto (Google, CC BY 4.0), telles quelles
+  image_ia: —
+  y: 1290
+- phrase: and the question is this
+  camera: punch
+  intensite: 1
+  raison: il pose la question
+  texte:
+  - it:and the question is this
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: what would you do if that person knowing everything you know applied for a job at your firm
+  camera: poussee
+  intensite: 2
+  raison: la mise en situation
+  texte:
+  - cap:what would you do if that person
+  - cap:knowing everything you know
+  - it:applied for a job at your firm
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: would you hire them yes or no
+  camera: aucune
+  intensite: 2
+  raison: la question tourne autour de lui
+  fx:
+    type: arc
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: not would you fire them would you hire them
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:not would you fire them
+  - xl:would you hire them
+  son: payoff
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and then what you're going to do as a lawyer you're going to look at that list
+  camera: poussee
+  intensite: 1
+  raison: ce qu'on fait de la liste
+  texte:
+  - cap:and then what you're going to do
+  - cap:as a lawyer
+  - it:you're going to look at that list
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and if there's a lot of
+  camera: poussee
+  intensite: 2
+  raison: la montée avant l'image
+  texte:
+  - cap:and if there's a lot of
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: no's and a few yes's you're going to get to see it in black and white
+  camera: poussee
+  intensite: 3
+  raison: beaucoup de non, peu de oui, puis la liste passe en noir et blanc
+  fx:
+    type: panneau
+    dessin: liste_bilan_noto
+    etendre: 0
+  texte:
+  - it:no's and a few yes's
+  - cap:you're going to get to see it
+  - it:in black and white
+  son: riser
+  animation: liste dessinée, coches et croix animées Noto (Google, CC BY 4.0), telles quelles
+  image_ia: —
+  y: 1290
+- phrase: i do this every year for myself
+  camera: punch
+  intensite: 2
+  raison: ce n'est pas qu'un conseil
+  texte:
+  - cap:i do this every year
+  - it:for myself
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: same names
+  camera: poussee
+  intensite: 1
+  raison: les mêmes noms
+  texte:
+  - cap:same names
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: are they an a a b or a c
+  camera: aucune
+  intensite: 2
+  raison: trois cartes, une par lettre
+  fx:
+    type: panneau
+    dessin: notes_debut
+    etendre: 0
+  texte:
+  - cap:are they
+  - it:an a a b or a c
+  animation: trois cartes A, B, C arrivent chacune sur sa lettre
+  image_ia: —
+  y: 1290
+- phrase: got it you're talking about player level right
+  camera: aucune
+  intensite: 2
+  raison: l'hôte reprend, il est à l'écran
+  animation: petites capitales et serif italique
+  image_ia: —
+  cadre: host
+- phrase: the c's got to go and the a's can never go
+  camera: aucune
+  intensite: 2
+  raison: le C part, le A reste sous cadenas
+  fx:
+    type: panneau
+    dessin: notes_choix
+    etendre: 0
+  texte:
+  - cap:the c's got to go
+  - it:and the a's can never go
+  son: transition
+  animation: la carte C tombe, un halo et un cadenas sur le A
+  image_ia: —
+  y: 1290
+- phrase: if you lose an a it's devastation
+  camera: poussee
+  intensite: 3
+  raison: la chute
+  fx:
+    type: derriere
+    mot: DEVASTATION
+    style: chrome
+    teinte: rouge
+  texte:
+  - cap:if you lose an a
+  - it:it's devastation
+  animation: DEVASTATION chromé rouge derrière la tête
+  image_ia: —
+  plein: true
+mixte: true

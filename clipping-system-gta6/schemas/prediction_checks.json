@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/prediction_checks.json",
+  "$defs": {
+    "Check": {
+      "additionalProperties": false,
+      "properties": {
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "detail": {
+          "maxLength": 300,
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "passed",
+        "detail"
+      ],
+      "title": "Check",
+      "type": "object"
+    },
+    "PredictionCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "message_id": {
+          "pattern": "^c_\\d{6}$",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "t": {
+          "title": "T",
+          "type": "number"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "actions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Actions",
+          "type": "array"
+        },
+        "verdict": {
+          "enum": [
+            "confirmed",
+            "unconfirmed",
+            "contradicted",
+            "ambiguous"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "checks": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Check"
+          },
+          "propertyNames": {
+            "enum": [
+              "anteriority",
+              "same_thing",
+              "specificity",
+              "independent",
+              "window"
+            ]
+          },
+          "title": "Checks",
+          "type": "object"
+        },
+        "event": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PredictionEvent"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "message_id",
+        "t",
+        "text",
+        "actions",
+        "verdict",
+        "checks",
+        "event"
+      ],
+      "title": "PredictionCheck",
+      "type": "object"
+    },
+    "PredictionEvent": {
+      "additionalProperties": false,
+      "properties": {
+        "moment_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Moment Id"
+        },
+        "event_start": {
+          "title": "Event Start",
+          "type": "number"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Category"
+        },
+        "source": {
+          "enum": [
+            "visual",
+            "transcript"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "evidence": {
+          "maxLength": 300,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "moment_id",
+        "event_start",
+        "category",
+        "source",
+        "evidence"
+      ],
+      "title": "PredictionEvent",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "available": {
+      "title": "Available",
+      "type": "boolean"
+    },
+    "reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reason"
+    },
+    "checks": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/PredictionCheck"
+      },
+      "title": "Checks",
+      "type": "array"
+    }
+  },
+  "required": [
+    "available"
+  ],
+  "title": "Vérification sémantique des prédictions du chat (R4)",
+  "type": "object"
+}

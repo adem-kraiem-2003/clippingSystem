@@ -1,0 +1,156 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 1.88,
+    "text": "Fucking murder, nigga.",
+    "first_word": "w_000001",
+    "last_word": "w_000003",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00002",
+    "start": 3.8,
+    "end": 5.2,
+    "text": "Well, fuck the urs, too.",
+    "first_word": "w_000004",
+    "last_word": "w_000008",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00003",
+    "start": 5.76,
+    "end": 11.62,
+    "text": "And, uh, I'm gonna take your car.",
+    "first_word": "w_000009",
+    "last_word": "w_000015",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00004",
+    "start": 14.44,
+    "end": 15.24,
+    "text": "Have a good one.",
+    "first_word": "w_000016",
+    "last_word": "w_000019",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00005",
+    "start": 16.24,
+    "end": 17.02,
+    "text": "God bless.",
+    "first_word": "w_000020",
+    "last_word": "w_000021",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00006",
+    "start": 25.89,
+    "end": 26.91,
+    "text": "Ah, it's beautiful.",
+    "first_word": "w_000022",
+    "last_word": "w_000024",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00007",
+    "start": 27.53,
+    "end": 28.33,
+    "text": "Beautiful death.",
+    "first_word": "w_000025",
+    "last_word": "w_000026",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00008",
+    "start": 41.89,
+    "end": 42.77,
+    "text": "Beautiful death.",
+    "first_word": "w_000027",
+    "last_word": "w_000028",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00009",
+    "start": 45.23,
+    "end": 47.73,
+    "text": "Hey, got rid of Donny's car.",
+    "first_word": "w_000029",
+    "last_word": "w_000034",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00010",
+    "start": 48.51,
+    "end": 50.97,
+    "text": "Anyone's paying attention will think he left, but...",
+    "first_word": "w_000035",
+    "last_word": "w_000042",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00011",
+    "start": 50.97,
+    "end": 52.47,
+    "text": "This guy's got a lot of shit.",
+    "first_word": "w_000043",
+    "last_word": "w_000049",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00012",
+    "start": 53.35,
+    "end": 54.73,
+    "text": "Still got that bag with me.",
+    "first_word": "w_000050",
+    "last_word": "w_000055",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00013",
+    "start": 54.89,
+    "end": 57.07,
+    "text": "Jason, I said use your head, son.",
+    "first_word": "w_000056",
+    "last_word": "w_000062",
+    "avg_logprob": -0.345,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.511
+  },
+  {
+    "id": "s_00014",
+    "start": 57.07,
+    "end": 59.99,
+    "text": "You're supposed to get rid of his stuff along with his car.",
+    "first_word": "w_000063",
+    "last_word": "w_000074",
+    "avg_logprob": -0.34,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 0.922
+  }
+]

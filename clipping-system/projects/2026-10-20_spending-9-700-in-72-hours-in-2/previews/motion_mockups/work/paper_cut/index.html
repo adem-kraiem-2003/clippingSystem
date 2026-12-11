@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 545px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 3.280s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3.6s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 545px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 545px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 3.6s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1390px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 3.6s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="3.6" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1B · 13/13</div>
+  <div class="mk-name">Paper Cut</div>
+  <div class="mk-hyp">une feuille de papier déchirée s&#x27;ouvre et révèle un titre en lettres découpées, ombres portées</div>
+  <div class="mk-band">
+<div class="mk-upper"><img class="mk-blurred" src="backdrop_a.jpg" alt=""><div class="m-stage"><!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-paper .sheet {
+    position: absolute; left: 90px; right: 90px; top: 64px; height: 360px;
+    transform-origin: 50% 0%;
+    filter: drop-shadow(0 22px 26px rgba(0, 0, 0, 0.45));
+    animation: pc-drop 620ms var(--ease-expo) 0s both;
+  }
+  .m-paper .paper {
+    position: absolute; inset: 0; clip-path: polygon(0.0% 2.8%, 4.0% 2.4%, 8.0% 0.1%, 12.0% 3.4%, 16.0% 3.4%, 20.0% 2.3%, 24.0% 2.2%, 28.0% 0.6%, 32.0% 0.1%, 36.0% 1.8%, 40.0% 0.2%, 44.0% 0.7%, 48.0% 0.8%, 52.0% 0.1%, 56.0% 1.6%, 60.0% 1.5%, 64.0% 2.9%, 68.0% 1.8%, 72.0% 2.2%, 76.0% 1.7%, 80.0% 2.3%, 84.0% 1.6%, 88.0% 1.0%, 92.0% 3.5%, 96.0% 3.5%, 100.0% 2.9%, 99.1% 4.0%, 97.9% 12.0%, 97.7% 20.0%, 97.9% 28.0%, 97.2% 36.0%, 99.3% 44.0%, 98.2% 52.0%, 99.5% 60.0%, 98.2% 68.0%, 99.9% 76.0%, 99.5% 84.0%, 97.0% 92.0%, 100.0% 96.8%, 97.0% 99.6%, 94.0% 97.9%, 91.0% 99.9%, 88.0% 97.6%, 85.0% 96.3%, 82.0% 98.5%, 79.0% 99.1%, 76.0% 97.1%, 73.0% 96.3%, 70.0% 97.3%, 67.0% 99.9%, 64.0% 99.0%, 61.0% 96.5%, 58.0% 97.0%, 55.0% 96.4%, 52.0% 96.2%, 49.0% 99.2%, 46.0% 96.7%, 43.0% 98.2%, 40.0% 97.8%, 37.0% 96.8%, 34.0% 98.9%, 31.0% 96.5%, 28.0% 98.6%, 25.0% 96.5%, 22.0% 97.7%, 19.0% 96.9%, 16.0% 97.1%, 13.0% 99.9%, 10.0% 99.2%, 7.0% 97.2%, 4.0% 99.5%, 1.0% 96.8%, 1.0% 96.0%, 2.1% 88.0%, 1.6% 80.0%, 0.3% 72.0%, 2.5% 64.0%, 0.5% 56.0%, 0.6% 48.0%, 1.9% 40.0%, 0.8% 32.0%, 0.7% 24.0%, 0.2% 16.0%, 0.2% 8.0%);
+    background-color: #f2ece0;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.35 0'/></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>"),
+      linear-gradient(170deg, #f7f2e8, #e9e0cf);
+  }
+  .m-paper .tape { position: absolute; top: -26px; left: 50%; width: 200px; height: 56px; margin-left: -100px;
+    background: rgba(236, 222, 180, 0.72); transform: rotate(-3deg);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
+  .m-paper .title { position: absolute; left: 0; right: 0; top: 56px; display: flex; justify-content: center;
+    gap: 8px; flex-wrap: wrap; }
+  .m-paper .ch {
+    display: inline-block; padding: 6px 14px 2px; font: 900 118px/1 var(--f); color: var(--fg); background: var(--bg);
+    transform: rotate(var(--r)) translateY(var(--y));
+    box-shadow: 2px 4px 0 rgba(0, 0, 0, 0.25);
+    animation: pc-ch 300ms var(--spring) var(--t) both;
+  }
+  .m-paper .ch.gap { background: none; box-shadow: none; width: 22px; }
+  .m-paper .sub { position: absolute; left: 0; right: 0; top: 224px; text-align: center;
+    font: 700 40px "Mono"; letter-spacing: 0.08em; text-transform: uppercase; color: #2a241c; }
+  .m-paper .sub span { opacity: 0; animation: pc-type 1ms linear var(--t) both; }
+  @keyframes pc-drop { from { opacity: 0; transform: translateY(-90px) rotate(-8deg) scale(1.05); }
+                       to { opacity: 1; transform: rotate(-2deg); } }
+  @keyframes pc-ch { from { opacity: 0; transform: rotate(var(--r)) translateY(var(--y)) scale(0.2); }
+                     to { opacity: 1; transform: rotate(var(--r)) translateY(var(--y)); } }
+  @keyframes pc-type { to { opacity: 1; } }
+</style>
+<div class="m m-paper exit">
+  <div class="sheet">
+    <div class="paper"></div>
+    <div class="tape"></div>
+    <div class="title"><span class="ch" style="--t:0.380s;--r:5.1deg;--y:6px;--bg:#111111;--fg:#ffe14d;--f:'Pop'">D</span><span class="ch" style="--t:0.440s;--r:0.1deg;--y:1px;--bg:#111111;--fg:#ffe14d;--f:'Serif'">A</span><span class="ch" style="--t:0.500s;--r:-0.3deg;--y:2px;--bg:#f6f1e6;--fg:#0f7a37;--f:'Serif'">Y</span><span class="ch gap"></span><span class="ch" style="--t:0.560s;--r:-0.7deg;--y:-6px;--bg:#111111;--fg:#f6f1e6;--f:'SerifI'">1</span></div>
+    <div class="sub"><span style="--t:0.770s">P</span><span style="--t:0.815s">u</span><span style="--t:0.860s">e</span><span style="--t:0.905s">r</span><span style="--t:0.950s">t</span><span style="--t:0.995s">o</span><span style="--t:1.040s"> </span><span style="--t:1.085s">R</span><span style="--t:1.130s">i</span><span style="--t:1.175s">c</span><span style="--t:1.220s">o</span></div>
+  </div>
+</div>
+</div></div><div class="mk-lower"><img src="backdrop_low.jpg" alt=""></div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : topic_change, event, context, explanation<br><b>son : start → transition.swipe</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

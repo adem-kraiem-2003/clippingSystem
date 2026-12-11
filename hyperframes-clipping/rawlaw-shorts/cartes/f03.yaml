@@ -1,0 +1,316 @@
+clip: f03
+sujet: THE CHANCE MEETING THAT CHANGED HIS LIFE
+source:
+- 379.8
+- 471.6
+ouverture:
+- 388.3
+- 392.1
+hote:
+- - 393.7
+  - 394.75
+retirer:
+- - 409.7
+  - 413.75
+  - aparté répété
+- - 413.76
+  - 421.2
+  - répétition
+- - 423.9
+  - 425.45
+  - hésitation
+- - 433.85
+  - 434.4
+  - « You know, »
+- - 436.45
+  - 440.6
+  - remarque sur son physique, retirée par prudence
+- - 393.0
+  - 393.7
+  - « Everything. »
+- - 394.8
+  - 396.2
+  - « Explain it like this. Okay, »
+- - 421.2
+  - 422.7
+  - « five o'clock mass »
+- - 433.85
+  - 436.45
+  - reste de la réaction
+- - 464.6
+  - 465.9
+  - « And by the way, »
+- - 441.3
+  - 443.5
+  - « And so I go out and get her name and number. »
+corriger:
+  427.28: terry-cloth
+mots_cles:
+- wednesday
+- ultima
+- date
+- chance
+- go
+lignes:
+- phrase: one different turn
+  camera: aucune
+  intensite: 2
+  raison: 'le master est noir ici : le mot chromé porte l''ouverture'
+  fx:
+    type: derriere
+    mot: TURN
+    style: feutre
+    vide: true
+  texte:
+  - cap:one different
+  - cap:turn
+  son: statement
+  animation: TURN chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: changes everything
+  camera: punch
+  intensite: 2
+  raison: la promesse de l'histoire
+  texte:
+  - cap:changes
+  - gros:everything
+  animation: EVERYTHING géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: and what i know is that there were
+  camera: poussee
+  intensite: 1
+  raison: il prépare le chiffre
+  texte:
+  - cap:and what i know is
+  - cap:that there were
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: 1,000 left turns 1,000 right turns 1,000 u-turns and
+  camera: aucune
+  intensite: 2
+  raison: chaque 1,000 fait pousser ses chemins
+  fx:
+    type: panneau
+    dessin: branches
+    etendre: 1
+  texte:
+  - cap:1,000 left turns
+  - cap:1,000 right turns
+  - cap:1,000 u-turns
+  - cap:and
+  animation: panneau strié, chemins qui se séparent à chaque 1,000
+  image_ia: —
+  y: 170
+- phrase: one turn one different turn
+  camera: aucune
+  intensite: 2
+  raison: un seul chemin s'allume en or
+  texte:
+  - it:one turn
+  - it:one different turn
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 1440
+- phrase: changes everything
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:changes
+  - gros:everything
+  son: payoff
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: explain that to me please
+  camera: aucune
+  intensite: 2
+  raison: l'hôte relance l'histoire
+  texte:
+  - cap:explain that to me please
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: i'm in law school
+  camera: punch
+  intensite: 1
+  raison: le décor
+  texte:
+  - cap:i'm in
+  - cap:law school
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: i go to church every sunday
+  camera: poussee
+  intensite: 1
+  raison: sa routine
+  texte:
+  - cap:i go to church
+  - cap:every sunday
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+- phrase: but i'm not a daily mass guy
+  camera: punch
+  intensite: 1
+  raison: ce qu'il n'est pas
+  texte:
+  - cap:but i'm not a
+  - cap:daily mass guy
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+- phrase: but one day i decided to go to mass on a wednesday just to clear my head
+  camera: aucune
+  intensite: 2
+  raison: une seule case de la semaine s'allume, le dessin couvre le noir du master
+  fx:
+    type: papier
+    dessin: eglise
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:but one day i decided to go to mass
+  - cap:on a wednesday
+  - cap:just to clear my head
+  animation: monde papier, église et semaine, mercredi s'allume
+  image_ia: —
+  y: 1290
+- phrase: i get in the communion line
+  camera: poussee
+  intensite: 1
+  raison: retour sur John
+  texte:
+  - cap:i get in the communion line
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: and there's this girl
+  camera: aucune
+  intensite: 2
+  raison: les mots tournent autour de lui comme son regard
+  animation: mots en arc derrière la tête (Ref 1)
+  image_ia: —
+- phrase: in a pair of terry-cloth shorts and a spaghetti top
+  camera: poussee
+  intensite: 1
+  raison: il la décrit
+  texte:
+  - cap:in a pair of terry-cloth shorts
+  - cap:and a spaghetti top
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: and i'm like shit
+  camera: humour
+  intensite: 2
+  raison: sa réaction, drôle
+  texte:
+  - cap:and i'm like
+  - brut:shit
+  son: humor
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: it turns out her name is ultima
+  camera: punch
+  intensite: 2
+  raison: son nom, en grand
+  fx:
+    type: derriere
+    mot: ULTIMA
+    style: aplat
+  texte:
+  - cap:it turns out her name is
+  - cap:ultima
+  animation: ULTIMA géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: it turns out she's already graduated law school it turns out she's teaching legal writing at the law school
+  camera: poussee
+  intensite: 2
+  raison: deux puces, une par découverte
+  texte:
+  - cap:it turns out she's already graduated law school
+  - cap:it turns out she's teaching legal writing
+  - cap:at the law school
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+- phrase: and i get a date
+  camera: punch
+  intensite: 2
+  raison: petite victoire
+  texte:
+  - cap:and i get
+  - cap:a date
+  son: payoff
+  animation: DATE chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: if i don't go by chance to church that day
+  camera: aucune
+  intensite: 3
+  raison: le tournant, sur le noir du master
+  fx:
+    type: derriere
+    mot: CHANCE
+    style: contour
+    vide: true
+  texte:
+  - cap:if i don't go
+  - cap:by chance
+  - cap:to church that day
+  son: riser
+  animation: CHANCE chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: i don't marry her i don't have my kids i don't have my grandkids
+  camera: aucune
+  intensite: 2
+  raison: toute sa vie, de nœud en nœud
+  fx:
+    type: panneau
+    noeuds:
+    - mot: marry
+      label: Marry her
+    - mot: kids
+      label: My kids
+    - mot: grandkids
+      label: My grandkids
+  texte:
+  - cap:i don't marry her
+  - cap:i don't have my kids
+  - cap:i don't have my grandkids
+  animation: panneau strié, chemin lumineux de nœud en nœud (Ref 2)
+  image_ia: —
+  y: 170
+- phrase: she's been one of the big supporters of me in this whole journey
+  camera: poussee
+  intensite: 2
+  raison: le ton s'adoucit
+  texte:
+  - cap:she's been one of the
+  - cap:big supporters
+  - cap:of me in this whole journey
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: she's the one that would always say go
+  camera: punch
+  intensite: 3
+  raison: la fin touchante
+  texte:
+  - cap:she's the one that would always say
+  - cap:go
+  son: end
+  animation: GO géant derrière la tête (Ref 1)
+  image_ia: —
+  plein: true
+  mot_geant:
+    mot: would
+    texte: go
+    style: feutre
+    couleur: ''
+    y: 1380
+    tenir: 0.5
+    taille: 320
+mixte: true
+coupes:
+  394.242: 394.2
+  448.084: 448.042
+titre: false
+accent: rose
+transition: flash
+famille:
+- G
+- A

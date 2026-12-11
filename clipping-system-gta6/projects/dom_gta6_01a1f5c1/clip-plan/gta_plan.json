@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "The joyride in the stolen jeep, up to Brian's call.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 29.8,
+        "event_start": 32.0,
+        "payoff_end": 47.7,
+        "reaction_end": 47.9
+      },
+      "criteria": {
+        "hook": 0.5,
+        "narrative_completeness": 0.55,
+        "standalone_clarity": 0.5,
+        "payoff": 0.5,
+        "visual_readability": 0.7
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Passage chosen by the user after the first plan was refused."
+    }
+  ]
+}

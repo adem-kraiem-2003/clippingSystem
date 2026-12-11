@@ -1,0 +1,202 @@
+[
+  {
+    "id": "w_000001",
+    "word": "We",
+    "start": 0.0,
+    "end": 0.24,
+    "probability": 0.229,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000002",
+    "word": "gonna",
+    "start": 0.24,
+    "end": 0.24,
+    "probability": 0.512,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000003",
+    "word": "land",
+    "start": 0.24,
+    "end": 0.24,
+    "probability": 0.982,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000004",
+    "word": "it.",
+    "start": 0.24,
+    "end": 0.38,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000005",
+    "word": "We",
+    "start": 2.18,
+    "end": 2.66,
+    "probability": 0.924,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000006",
+    "word": "gonna",
+    "start": 2.66,
+    "end": 2.82,
+    "probability": 0.952,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000007",
+    "word": "land",
+    "start": 2.82,
+    "end": 3.08,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000008",
+    "word": "it.",
+    "start": 3.08,
+    "end": 3.24,
+    "probability": 0.998,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000009",
+    "word": "We",
+    "start": 4.9,
+    "end": 5.38,
+    "probability": 0.899,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000010",
+    "word": "gonna",
+    "start": 5.38,
+    "end": 5.52,
+    "probability": 0.968,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000011",
+    "word": "land",
+    "start": 5.52,
+    "end": 5.76,
+    "probability": 0.996,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000012",
+    "word": "it.",
+    "start": 5.76,
+    "end": 5.92,
+    "probability": 0.998,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000013",
+    "word": "We",
+    "start": 8.26,
+    "end": 8.74,
+    "probability": 0.534,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000014",
+    "word": "gonna",
+    "start": 8.74,
+    "end": 8.88,
+    "probability": 0.971,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000015",
+    "word": "land",
+    "start": 8.88,
+    "end": 9.12,
+    "probability": 0.998,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000016",
+    "word": "it.",
+    "start": 9.12,
+    "end": 9.28,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000017",
+    "word": "I",
+    "start": 9.6,
+    "end": 10.08,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000018",
+    "word": "got",
+    "start": 10.08,
+    "end": 10.26,
+    "probability": 0.994,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000019",
+    "word": "you.",
+    "start": 10.26,
+    "end": 10.46,
+    "probability": 0.921,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000020",
+    "word": "Let's",
+    "start": 11.08,
+    "end": 11.5,
+    "probability": 0.985,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000021",
+    "word": "go.",
+    "start": 11.5,
+    "end": 11.68,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000022",
+    "word": "Let's",
+    "start": 12.12,
+    "end": 12.56,
+    "probability": 0.993,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000023",
+    "word": "go.",
+    "start": 12.56,
+    "end": 12.74,
+    "probability": 0.999,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000024",
+    "word": "Let's",
+    "start": 13.06,
+    "end": 13.48,
+    "probability": 0.962,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000025",
+    "word": "go.",
+    "start": 13.48,
+    "end": 13.68,
+    "probability": 0.993,
+    "segment": "s_00001"
+  }
+]

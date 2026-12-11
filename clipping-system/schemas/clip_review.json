@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/clip_review.json",
+  "$defs": {
+    "CriticProblem": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "weak_hook",
+            "late_hook",
+            "cut_payoff",
+            "needs_context",
+            "bad_boundaries",
+            "distorted_claim",
+            "redundant",
+            "no_standalone_value",
+            "editorial_violation"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "detail": {
+          "maxLength": 200,
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "detail"
+      ],
+      "title": "CriticProblem",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "selection_id": {
+      "pattern": "^sel_\\d{4}$",
+      "title": "Selection Id",
+      "type": "string"
+    },
+    "round": {
+      "minimum": 1,
+      "title": "Round",
+      "type": "integer"
+    },
+    "decision": {
+      "enum": [
+        "APPROVE",
+        "REVISE",
+        "REJECT"
+      ],
+      "title": "Decision",
+      "type": "string"
+    },
+    "problems": {
+      "items": {
+        "$ref": "#/$defs/CriticProblem"
+      },
+      "title": "Problems",
+      "type": "array"
+    },
+    "applied": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Applied",
+      "type": "array"
+    }
+  },
+  "required": [
+    "selection_id",
+    "round",
+    "decision",
+    "problems",
+    "applied"
+  ],
+  "title": "Décision du Clip Critic sur une sélection",
+  "type": "object"
+}

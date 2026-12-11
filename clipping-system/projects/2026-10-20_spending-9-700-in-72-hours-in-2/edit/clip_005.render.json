@@ -1,0 +1,1876 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_005",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_005_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 33.283,
+  "edit_hash": "2f6869229f98d246c8794e4ee53e541961741e04007b7e4ad9f664154554a121",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "FAST_PACED",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 33.266666666666666,
+    "keep_methods": [
+      "margin",
+      "margin"
+    ],
+    "removals": [
+      {
+        "start": 24.266666666666666,
+        "end": 24.633333333333333,
+        "origin": "pause après w_003426 (resserrer la seule hésitation longue (« if I… »))",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 24.266666666666666,
+        "out_start": 0.0,
+        "out_end": 24.266666666666666,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 24.633333333333333,
+        "src_end": 33.266666666666666,
+        "out_start": 24.266666666666666,
+        "out_end": 32.9,
+        "transition": "cut"
+      }
+    ],
+    "duration": 32.9
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 32.9,
+      "layout": "track_face",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "fit_blur",
+  "zooms": [
+    {
+      "start": 21.02,
+      "peak_start": 21.52,
+      "peak_end": 22.62,
+      "end": 23.32,
+      "factor": 1.08,
+      "reason": "le résultat"
+    },
+    {
+      "start": 30.313333333333333,
+      "peak_start": 30.813333333333333,
+      "peak_end": 32.9,
+      "end": 32.9,
+      "factor": 1.08,
+      "reason": "le retournement final"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.0,
+        "end": 0.52,
+        "words": [
+          {
+            "id": "w_003342",
+            "text": "it's",
+            "start": 0.0,
+            "end": 0.3,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003343",
+            "text": "easy",
+            "start": 0.3,
+            "end": 0.52,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 0.52,
+        "end": 0.84,
+        "words": [
+          {
+            "id": "w_003344",
+            "text": "to",
+            "start": 0.52,
+            "end": 0.68,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003345",
+            "text": "stay",
+            "start": 0.68,
+            "end": 0.84,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 0.84,
+        "end": 1.32,
+        "words": [
+          {
+            "id": "w_003346",
+            "text": "focused",
+            "start": 0.84,
+            "end": 1.16,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003347",
+            "text": "on",
+            "start": 1.16,
+            "end": 1.32,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 1.32,
+        "end": 1.78,
+        "words": [
+          {
+            "id": "w_003348",
+            "text": "what",
+            "start": 1.32,
+            "end": 1.46,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003349",
+            "text": "happens",
+            "start": 1.46,
+            "end": 1.78,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 1.78,
+        "end": 2.52,
+        "words": [
+          {
+            "id": "w_003350",
+            "text": "next",
+            "start": 1.78,
+            "end": 2.08,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003351",
+            "text": "and",
+            "start": 2.08,
+            "end": 2.52,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 2.52,
+        "end": 3.24,
+        "words": [
+          {
+            "id": "w_003352",
+            "text": "forget",
+            "start": 2.52,
+            "end": 2.9,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003353",
+            "text": "to",
+            "start": 2.9,
+            "end": 3.24,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 3.24,
+        "end": 4.08,
+        "words": [
+          {
+            "id": "w_003354",
+            "text": "appreciate",
+            "start": 3.24,
+            "end": 3.76,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003355",
+            "text": "how",
+            "start": 3.76,
+            "end": 4.08,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 4.08,
+        "end": 4.62,
+        "words": [
+          {
+            "id": "w_003356",
+            "text": "far",
+            "start": 4.08,
+            "end": 4.3,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003357",
+            "text": "you've",
+            "start": 4.3,
+            "end": 4.62,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 4.62,
+        "end": 5.08,
+        "words": [
+          {
+            "id": "w_003358",
+            "text": "already",
+            "start": 4.62,
+            "end": 4.78,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003359",
+            "text": "came",
+            "start": 4.78,
+            "end": 5.08,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.08,
+        "end": 5.42,
+        "words": [
+          {
+            "id": "w_003360",
+            "text": "when",
+            "start": 5.08,
+            "end": 5.32,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003361",
+            "text": "i",
+            "start": 5.32,
+            "end": 5.42,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.42,
+        "end": 5.96,
+        "words": [
+          {
+            "id": "w_003362",
+            "text": "was",
+            "start": 5.42,
+            "end": 5.58,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003363",
+            "text": "16",
+            "start": 5.58,
+            "end": 5.96,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.96,
+        "end": 6.46,
+        "words": [
+          {
+            "id": "w_003364",
+            "text": "i",
+            "start": 5.96,
+            "end": 6.32,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003365",
+            "text": "had",
+            "start": 6.32,
+            "end": 6.46,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.46,
+        "end": 6.8,
+        "words": [
+          {
+            "id": "w_003366",
+            "text": "a",
+            "start": 6.46,
+            "end": 6.56,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003367",
+            "text": "dream",
+            "start": 6.56,
+            "end": 6.8,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.8,
+        "end": 7.04,
+        "words": [
+          {
+            "id": "w_003368",
+            "text": "to",
+            "start": 6.8,
+            "end": 6.94,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003369",
+            "text": "go",
+            "start": 6.94,
+            "end": 7.04,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.04,
+        "end": 7.32,
+        "words": [
+          {
+            "id": "w_003370",
+            "text": "to",
+            "start": 7.04,
+            "end": 7.18,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003371",
+            "text": "the",
+            "start": 7.18,
+            "end": 7.32,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.32,
+        "end": 8.0,
+        "words": [
+          {
+            "id": "w_003372",
+            "text": "nba",
+            "start": 7.32,
+            "end": 7.64,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003373",
+            "text": "but",
+            "start": 7.64,
+            "end": 8.0,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.0,
+        "end": 8.3,
+        "words": [
+          {
+            "id": "w_003374",
+            "text": "i",
+            "start": 8.0,
+            "end": 8.08,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003375",
+            "text": "also",
+            "start": 8.08,
+            "end": 8.3,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.3,
+        "end": 8.86,
+        "words": [
+          {
+            "id": "w_003376",
+            "text": "had",
+            "start": 8.3,
+            "end": 8.56,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003377",
+            "text": "another",
+            "start": 8.56,
+            "end": 8.86,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.86,
+        "end": 9.6,
+        "words": [
+          {
+            "id": "w_003378",
+            "text": "dream",
+            "start": 8.86,
+            "end": 9.26,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003379",
+            "text": "that",
+            "start": 9.26,
+            "end": 9.6,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.6,
+        "end": 9.98,
+        "words": [
+          {
+            "id": "w_003380",
+            "text": "i",
+            "start": 9.6,
+            "end": 9.74,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003381",
+            "text": "wanted",
+            "start": 9.74,
+            "end": 9.98,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.98,
+        "end": 10.28,
+        "words": [
+          {
+            "id": "w_003382",
+            "text": "to",
+            "start": 9.98,
+            "end": 10.14,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003383",
+            "text": "be",
+            "start": 10.14,
+            "end": 10.28,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.28,
+        "end": 10.84,
+        "words": [
+          {
+            "id": "w_003384",
+            "text": "a",
+            "start": 10.28,
+            "end": 10.44,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003385",
+            "text": "millionaire",
+            "start": 10.44,
+            "end": 10.84,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.84,
+        "end": 11.46,
+        "words": [
+          {
+            "id": "w_003386",
+            "text": "before",
+            "start": 10.84,
+            "end": 11.26,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003387",
+            "text": "i",
+            "start": 11.26,
+            "end": 11.46,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.46,
+        "end": 11.94,
+        "words": [
+          {
+            "id": "w_003388",
+            "text": "graduated",
+            "start": 11.46,
+            "end": 11.94,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.94,
+        "end": 12.74,
+        "words": [
+          {
+            "id": "w_003389",
+            "text": "college",
+            "start": 11.94,
+            "end": 12.32,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003390",
+            "text": "i",
+            "start": 12.32,
+            "end": 12.74,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.74,
+        "end": 13.18,
+        "words": [
+          {
+            "id": "w_003391",
+            "text": "put",
+            "start": 12.74,
+            "end": 13.02,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003392",
+            "text": "in",
+            "start": 13.02,
+            "end": 13.18,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.18,
+        "end": 14.02,
+        "words": [
+          {
+            "id": "w_003393",
+            "text": "work",
+            "start": 13.18,
+            "end": 13.52,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003394",
+            "text": "towards",
+            "start": 13.52,
+            "end": 14.02,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.02,
+        "end": 14.68,
+        "words": [
+          {
+            "id": "w_003395",
+            "text": "that",
+            "start": 14.02,
+            "end": 14.32,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003396",
+            "text": "every",
+            "start": 14.32,
+            "end": 14.68,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.68,
+        "end": 15.12,
+        "words": [
+          {
+            "id": "w_003397",
+            "text": "single",
+            "start": 14.68,
+            "end": 14.92,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003398",
+            "text": "day",
+            "start": 14.92,
+            "end": 15.12,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.12,
+        "end": 15.54,
+        "words": [
+          {
+            "id": "w_003399",
+            "text": "since",
+            "start": 15.12,
+            "end": 15.36,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003400",
+            "text": "the",
+            "start": 15.36,
+            "end": 15.54,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.54,
+        "end": 16.08,
+        "words": [
+          {
+            "id": "w_003401",
+            "text": "age",
+            "start": 15.54,
+            "end": 15.78,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003402",
+            "text": "of",
+            "start": 15.78,
+            "end": 16.08,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.08,
+        "end": 16.96,
+        "words": [
+          {
+            "id": "w_003403",
+            "text": "16.",
+            "start": 16.08,
+            "end": 16.68,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.96,
+        "end": 17.38,
+        "words": [
+          {
+            "id": "w_003404",
+            "text": "so",
+            "start": 16.96,
+            "end": 17.12,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003405",
+            "text": "i",
+            "start": 17.12,
+            "end": 17.38,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.38,
+        "end": 17.66,
+        "words": [
+          {
+            "id": "w_003406",
+            "text": "ended",
+            "start": 17.38,
+            "end": 17.54,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003407",
+            "text": "up",
+            "start": 17.54,
+            "end": 17.66,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.66,
+        "end": 18.12,
+        "words": [
+          {
+            "id": "w_003408",
+            "text": "dropping",
+            "start": 17.66,
+            "end": 17.94,
+            "emphasized": true,
+            "tone": "red"
+          },
+          {
+            "id": "w_003409",
+            "text": "out",
+            "start": 17.94,
+            "end": 18.12,
+            "emphasized": true,
+            "tone": "red"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.12,
+        "end": 18.62,
+        "words": [
+          {
+            "id": "w_003410",
+            "text": "of",
+            "start": 18.12,
+            "end": 18.24,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003411",
+            "text": "college",
+            "start": 18.24,
+            "end": 18.62,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.62,
+        "end": 20.02,
+        "words": [
+          {
+            "id": "w_003412",
+            "text": "at",
+            "start": 18.62,
+            "end": 19.12,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003413",
+            "text": "21",
+            "start": 19.12,
+            "end": 20.02,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.02,
+        "end": 20.58,
+        "words": [
+          {
+            "id": "w_003414",
+            "text": "years",
+            "start": 20.02,
+            "end": 20.26,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003415",
+            "text": "old",
+            "start": 20.26,
+            "end": 20.58,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.58,
+        "end": 21.02,
+        "words": [
+          {
+            "id": "w_003416",
+            "text": "but",
+            "start": 20.58,
+            "end": 20.8,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003417",
+            "text": "also",
+            "start": 20.8,
+            "end": 21.02,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 21.02,
+        "end": 21.76,
+        "words": [
+          {
+            "id": "w_003418",
+            "text": "became",
+            "start": 21.02,
+            "end": 21.36,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003419",
+            "text": "a",
+            "start": 21.36,
+            "end": 21.76,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 21.76,
+        "end": 22.58,
+        "words": [
+          {
+            "id": "w_003420",
+            "text": "millionaire",
+            "start": 21.76,
+            "end": 22.14,
+            "emphasized": true,
+            "tone": "green"
+          },
+          {
+            "id": "w_003421",
+            "text": "at",
+            "start": 22.14,
+            "end": 22.58,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 22.58,
+        "end": 23.24,
+        "words": [
+          {
+            "id": "w_003422",
+            "text": "21",
+            "start": 22.58,
+            "end": 22.98,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003423",
+            "text": "years",
+            "start": 22.98,
+            "end": 23.24,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 23.24,
+        "end": 23.78,
+        "words": [
+          {
+            "id": "w_003424",
+            "text": "old",
+            "start": 23.24,
+            "end": 23.52,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003425",
+            "text": "so",
+            "start": 23.52,
+            "end": 23.78,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 23.78,
+        "end": 24.53333333333333,
+        "words": [
+          {
+            "id": "w_003426",
+            "text": "i",
+            "start": 23.78,
+            "end": 24.022,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.53333333333333,
+        "end": 24.833333333333336,
+        "words": [
+          {
+            "id": "w_003427",
+            "text": "say",
+            "start": 24.53333333333333,
+            "end": 24.693333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003428",
+            "text": "that",
+            "start": 24.693333333333335,
+            "end": 24.833333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.833333333333336,
+        "end": 25.193333333333335,
+        "words": [
+          {
+            "id": "w_003429",
+            "text": "to",
+            "start": 24.833333333333336,
+            "end": 24.973333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003430",
+            "text": "say",
+            "start": 24.973333333333336,
+            "end": 25.193333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.193333333333335,
+        "end": 25.673333333333332,
+        "words": [
+          {
+            "id": "w_003431",
+            "text": "if",
+            "start": 25.193333333333335,
+            "end": 25.473333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003432",
+            "text": "i",
+            "start": 25.473333333333336,
+            "end": 25.673333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.673333333333332,
+        "end": 25.993333333333332,
+        "words": [
+          {
+            "id": "w_003433",
+            "text": "would",
+            "start": 25.673333333333332,
+            "end": 25.85333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003434",
+            "text": "have",
+            "start": 25.85333333333333,
+            "end": 25.993333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.993333333333332,
+        "end": 27.053333333333335,
+        "words": [
+          {
+            "id": "w_003435",
+            "text": "start",
+            "start": 25.993333333333332,
+            "end": 26.253333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003436",
+            "text": "trying",
+            "start": 26.253333333333337,
+            "end": 27.053333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.053333333333335,
+        "end": 27.413333333333334,
+        "words": [
+          {
+            "id": "w_003437",
+            "text": "to",
+            "start": 27.053333333333335,
+            "end": 27.21333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003438",
+            "text": "become",
+            "start": 27.21333333333333,
+            "end": 27.413333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.413333333333334,
+        "end": 27.893333333333338,
+        "words": [
+          {
+            "id": "w_003439",
+            "text": "a",
+            "start": 27.413333333333334,
+            "end": 27.57333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003440",
+            "text": "millionaire",
+            "start": 27.57333333333333,
+            "end": 27.893333333333338,
+            "emphasized": false,
+            "tone": "green"
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.893333333333338,
+        "end": 29.673333333333332,
+        "words": [
+          {
+            "id": "w_003441",
+            "text": "at",
+            "start": 27.893333333333338,
+            "end": 28.473333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003442",
+            "text": "19",
+            "start": 28.473333333333336,
+            "end": 29.673333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.673333333333332,
+        "end": 30.313333333333333,
+        "words": [
+          {
+            "id": "w_003443",
+            "text": "or",
+            "start": 29.673333333333332,
+            "end": 29.973333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003444",
+            "text": "20",
+            "start": 29.973333333333336,
+            "end": 30.313333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.313333333333333,
+        "end": 31.093333333333334,
+        "words": [
+          {
+            "id": "w_003445",
+            "text": "i",
+            "start": 30.313333333333333,
+            "end": 30.893333333333338,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003446",
+            "text": "most",
+            "start": 30.893333333333338,
+            "end": 31.093333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.093333333333334,
+        "end": 31.29333333333333,
+        "words": [
+          {
+            "id": "w_003447",
+            "text": "likely",
+            "start": 31.093333333333334,
+            "end": 31.29333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.29333333333333,
+        "end": 31.633333333333333,
+        "words": [
+          {
+            "id": "w_003448",
+            "text": "wouldn't",
+            "start": 31.29333333333333,
+            "end": 31.53333333333333,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003449",
+            "text": "have",
+            "start": 31.53333333333333,
+            "end": 31.633333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.633333333333333,
+        "end": 31.85333333333333,
+        "words": [
+          {
+            "id": "w_003450",
+            "text": "been",
+            "start": 31.633333333333333,
+            "end": 31.733333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003451",
+            "text": "a",
+            "start": 31.733333333333334,
+            "end": 31.85333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.85333333333333,
+        "end": 32.39333333333333,
+        "words": [
+          {
+            "id": "w_003452",
+            "text": "millionaire",
+            "start": 31.85333333333333,
+            "end": 32.17333333333333,
+            "emphasized": false,
+            "tone": "green"
+          },
+          {
+            "id": "w_003453",
+            "text": "at",
+            "start": 32.17333333333333,
+            "end": 32.39333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.39333333333333,
+        "end": 32.9,
+        "words": [
+          {
+            "id": "w_003454",
+            "text": "21.",
+            "start": 32.39333333333333,
+            "end": 32.75333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "At 16 he had two dreams",
+      "start": 0.0,
+      "end": 32.9,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 13.52,
+      "end": 16.08,
+      "layout": "full",
+      "kind": "video",
+      "asset": {
+        "asset_id": "forest_road_pov",
+        "file": "D:\\clipping-system\\assets\\broll\\forest_road_pov.mp4",
+        "license": "licensed",
+        "source": "Spending $9,700 in 72 hours in 2 different countries (juvon, droits permission) 268.0-273.8 s",
+        "attribution": null
+      }
+    },
+    {
+      "start": 10.44,
+      "end": 11.94,
+      "layout": "overlay",
+      "kind": "video",
+      "asset": {
+        "asset_id": "money_burst",
+        "file": "D:\\clipping-system\\assets\\broll\\money_burst.mp4",
+        "license": "original",
+        "source": "Effet argent généré (HyperFrames, .motion/money_burst/index.html)",
+        "attribution": null
+      }
+    },
+    {
+      "start": 21.76,
+      "end": 22.98,
+      "layout": "overlay",
+      "kind": "video",
+      "asset": {
+        "asset_id": "money_burst",
+        "file": "D:\\clipping-system\\assets\\broll\\money_burst.mp4",
+        "license": "original",
+        "source": "Effet argent généré (HyperFrames, .motion/money_burst/index.html)",
+        "attribution": null
+      }
+    },
+    {
+      "start": 27.57333333333333,
+      "end": 29.673333333333332,
+      "layout": "overlay",
+      "kind": "video",
+      "asset": {
+        "asset_id": "money_burst",
+        "file": "D:\\clipping-system\\assets\\broll\\money_burst.mp4",
+        "license": "original",
+        "source": "Effet argent généré (HyperFrames, .motion/money_burst/index.html)",
+        "attribution": null
+      }
+    },
+    {
+      "start": 31.85333333333333,
+      "end": 32.9,
+      "layout": "overlay",
+      "kind": "video",
+      "asset": {
+        "asset_id": "money_burst",
+        "file": "D:\\clipping-system\\assets\\broll\\money_burst.mp4",
+        "license": "original",
+        "source": "Effet argent généré (HyperFrames, .motion/money_burst/index.html)",
+        "attribution": null
+      }
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "glass_type",
+      "start": 0.0,
+      "end": 4.78,
+      "layer": "half",
+      "params": {
+        "kicker": "Remember this",
+        "text": "It's easy to forget how far you've already came",
+        "highlight": [
+          "far"
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 0.0
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\081ad206ff21c1274e13.webm",
+      "asset_hash": "081ad206ff21c1274e13",
+      "width": 1080,
+      "height": 545,
+      "beat": "quote",
+      "reason": "la pensée d'ouverture, à retenir",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "orbit",
+      "start": 6.8,
+      "end": 12.66,
+      "layer": "band",
+      "params": {
+        "items": [
+          {
+            "label": "NBA",
+            "at_s": 0.52
+          },
+          {
+            "label": "Millionaire",
+            "at_s": 3.48
+          },
+          {
+            "label": "College",
+            "at_s": 5.14
+          }
+        ],
+        "x": 0.5,
+        "y": 0.294
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 6.8
+        },
+        {
+          "at": "item",
+          "t": 7.32
+        },
+        {
+          "at": "item",
+          "t": 10.28
+        },
+        {
+          "at": "item",
+          "t": 11.94
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\8c48618c01a4f8881ec1.webm",
+      "asset_hash": "8c48618c01a4f8881ec1",
+      "width": 1080,
+      "height": 1090,
+      "beat": "enumeration",
+      "reason": "les deux rêves de ses 16 ans",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    },
+    {
+      "id": "m03",
+      "type": "headline_wipe",
+      "start": 20.58,
+      "end": 23.52,
+      "layer": "half",
+      "params": {
+        "kicker": "Dropped out",
+        "lines": [
+          "Millionaire",
+          "at 21"
+        ],
+        "highlight": "Millionaire"
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 20.58
+        },
+        {
+          "at": "peak",
+          "t": 20.82
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\8b27f1f1928719a96d5a.webm",
+      "asset_hash": "8b27f1f1928719a96d5a",
+      "width": 1080,
+      "height": 545,
+      "beat": "claim",
+      "reason": "le résultat, écrit comme un titre",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    },
+    {
+      "id": "m04",
+      "type": "doodle_boil",
+      "start": 30.313,
+      "end": 32.9,
+      "layer": "band",
+      "params": {
+        "marks": [
+          {
+            "shape": "circle",
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at_s": 0.0,
+            "x": 0.5,
+            "y": 0.2712
+          },
+          {
+            "shape": "arrow",
+            "w": 0.1,
+            "h": 0.1,
+            "color": "yellow",
+            "label": "Not at 19",
+            "at_s": 0.98,
+            "x": 0.7,
+            "y": 0.4176
+          }
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 30.313
+        },
+        {
+          "at": "start",
+          "t": 31.293
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\ba951ec319bc66c6ff49.webm",
+      "asset_hash": "ba951ec319bc66c6ff49",
+      "width": 1080,
+      "height": 1090,
+      "beat": "claim",
+      "reason": "la chute : plus tôt, ça n'aurait pas marché",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "none",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 0.0,
+      "category": "click",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "click_tick",
+        "file": "D:\\clipping-system\\assets\\sfx\\click_tick.wav",
+        "license": "original",
+        "source": "generated:click",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": 0.03,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "text.tick",
+      "origin": "motion:m01",
+      "priority": 2
+    },
+    {
+      "at": 6.742,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_field",
+        "file": "D:\\clipping-system\\assets\\sfx\\whoosh_field.wav",
+        "license": "cc0",
+        "source": "Kenney Sci-Fi Sounds (https://kenney.nl/assets/sci-fi-sounds), fichier Audio/forceField_000.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.058,
+      "duration_s": 0.9540208333333333,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "transition.whoosh",
+      "origin": "motion:m02",
+      "priority": 2
+    },
+    {
+      "at": 10.44,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clipping-system\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 20.434,
+      "category": "transition",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "ui_swipe_in",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_swipe_in.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/maximize_001.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.146,
+      "duration_s": 0.2583958333333333,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "transition.swipe",
+      "origin": "motion:m03",
+      "priority": 2
+    },
+    {
+      "at": 20.802,
+      "category": "hit",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "hit_punch_medium",
+        "file": "D:\\clipping-system\\assets\\sfx\\hit_punch_medium.wav",
+        "license": "cc0",
+        "source": "Kenney Impact Sounds (https://kenney.nl/assets/impact-sounds), fichier Audio/impactPunch_medium_000.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.018,
+      "duration_s": 0.4305625,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "accent.short_impact",
+      "origin": "motion:m03",
+      "priority": 2
+    },
+    {
+      "at": 21.76,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clipping-system\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 27.57333333333333,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clipping-system\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 31.85333333333333,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clipping-system\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.0,
+      24.022
+    ],
+    [
+      24.533,
+      32.753
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : suivi du visage 100 %",
+    "Montage : 33.3 s bruts → 32.9 s (0.4 s retirés en 1 coupe(s))",
+    "59 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "8 effet(s) sonore(s)",
+    "Pas de musique",
+    "4 motion(s) : glass_type 0.0-4.8 s, orbit 6.8-12.7 s, headline_wipe 20.6-23.5 s, doodle_boil 30.3-32.9 s",
+    "5 B-roll : forest_road_pov (licensed), money_burst (original), money_burst (original), money_burst (original), money_burst (original)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres Pop, citation en verre givré, rêves en orbite autour de Juvon, titre balayé « millionaire at 21 », annotation dessinée sur la chute, B-roll de route, argent et caisse enregistreuse à chaque « millionaire », zooms légers",
+  "campaign": "juvon",
+  "watermark": null
+}

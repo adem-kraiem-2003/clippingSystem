@@ -1,0 +1,13 @@
+{
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "clip_score": 0.583,
+      "reason": "Very short source (21 s); the in-game phone is readable once the gameplay crop follows it.",
+      "errors": []
+    }
+  ],
+  "ok": true
+}

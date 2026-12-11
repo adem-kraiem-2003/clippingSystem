@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/chat_assessment.json",
+  "additionalProperties": false,
+  "properties": {
+    "reaction_type": {
+      "enum": [
+        "laugh",
+        "shock",
+        "hype",
+        "fail",
+        "sympathy",
+        "disagreement",
+        "question",
+        "mixed",
+        "none"
+      ],
+      "title": "Reaction Type",
+      "type": "string"
+    },
+    "collective": {
+      "title": "Collective",
+      "type": "boolean"
+    },
+    "chat_reaction_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Chat Reaction Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "evidence_message_ids": {
+      "items": {
+        "pattern": "^c_\\d{6}$",
+        "type": "string"
+      },
+      "maxItems": 6,
+      "minItems": 1,
+      "title": "Evidence Message Ids",
+      "type": "array"
+    },
+    "summary": {
+      "maxLength": 300,
+      "title": "Summary",
+      "type": "string"
+    },
+    "assessment_id": {
+      "pattern": "^chat_\\d{4}$",
+      "title": "Assessment Id",
+      "type": "string"
+    },
+    "window_id": {
+      "pattern": "^cw_\\d{4}$",
+      "title": "Window Id",
+      "type": "string"
+    },
+    "start": {
+      "minimum": 0,
+      "title": "Start",
+      "type": "number"
+    },
+    "end": {
+      "minimum": 0,
+      "title": "End",
+      "type": "number"
+    }
+  },
+  "required": [
+    "reaction_type",
+    "collective",
+    "chat_reaction_score",
+    "confidence",
+    "evidence_message_ids",
+    "summary",
+    "assessment_id",
+    "window_id",
+    "start",
+    "end"
+  ],
+  "title": "Évaluation de l'agent chat (détection seule, sans clip_score)",
+  "type": "object"
+}

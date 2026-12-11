@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "From Lucia's text to the fight video and Dom's reaction, in order.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 4.0,
+        "payoff_end": 17.7,
+        "reaction_end": 17.9
+      },
+      "criteria": {
+        "hook": 0.55,
+        "narrative_completeness": 0.65,
+        "standalone_clarity": 0.6,
+        "payoff": 0.55,
+        "visual_readability": 0.55
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Very short source (21 s); the in-game phone is readable once the gameplay crop follows it."
+    }
+  ]
+}

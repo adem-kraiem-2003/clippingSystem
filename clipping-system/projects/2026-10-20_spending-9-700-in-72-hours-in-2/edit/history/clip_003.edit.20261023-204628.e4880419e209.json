@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_003",
+  "analysis": {
+    "types": [
+      "story",
+      "educational"
+    ],
+    "emotion": "calm",
+    "pace": "fast",
+    "summary": "Il raconte comment ses clips postés au lycée, sans montrer son visage, sont devenus un vrai modèle économique.",
+    "moments": [
+      {
+        "at": "w_001972",
+        "kind": "hook",
+        "note": "le point de départ"
+      },
+      {
+        "at": "w_002006",
+        "kind": "claim",
+        "note": "le concept"
+      },
+      {
+        "at": "w_002062",
+        "kind": "payoff",
+        "note": "la découverte"
+      },
+      {
+        "at": "w_002073",
+        "kind": "reaction",
+        "note": "le déclic"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : récit de parcours en trois étapes, liste animée qui revient trois fois, retour au présentateur entre les étapes"
+  },
+  "structure": {
+    "start": "w_001972",
+    "end": "w_002097:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_002055",
+      "end": "w_002097:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.5,
+    "keep_s": 0.3,
+    "keep_after": [],
+    "reason": "aucun silence long à resserrer"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_002006",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le concept"
+    },
+    {
+      "at": "w_002062",
+      "until": "w_002069:end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la découverte"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "emphasis": [
+      "w_002007",
+      "w_002008",
+      "w_002062",
+      "w_002063",
+      "w_002067",
+      "w_002068",
+      "w_002069",
+      "w_002073"
+    ],
+    "hide": [
+      {
+        "start": "w_002078",
+        "end": "w_002078",
+        "reason": "mot remplacé dans « |And then »"
+      },
+      {
+        "start": "w_002003",
+        "end": "w_002003",
+        "reason": "mot doublé (« So So »)"
+      }
+    ],
+    "corrections": {
+      "w_002079": "And then"
+    },
+    "tones": {
+      "w_002062": "green",
+      "w_002063": "green"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "How I started faceless YouTube",
+      "at": "@start",
+      "until": "@end",
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_001989",
+      "until": "w_002002:end",
+      "reason": "étape 1",
+      "suggestion": "juvon_003_start_a",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_003_start_a"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_002016",
+      "until": "w_002030:end",
+      "reason": "étape 2",
+      "suggestion": "juvon_003_start_b",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_003_start_b"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_002055",
+      "until": "w_002069:end",
+      "reason": "étape 3",
+      "suggestion": "juvon_003_start_c",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_003_start_c"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_001989",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "entrée de la liste"
+    },
+    {
+      "at": "w_002016",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "étape 2"
+    },
+    {
+      "at": "w_002062",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "étape 3"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "motions": [
+    {
+      "type": "glass_type",
+      "at": "w_002005",
+      "until": "w_002014:end",
+      "beat": "definition",
+      "params": {
+        "kicker": "Faceless YouTube",
+        "text": "It's not your face showing",
+        "highlight": [
+          "face"
+        ]
+      },
+      "sfx": "auto",
+      "reason": "la définition de « faceless YouTube »",
+      "priority": 2,
+      "confidence": 0.8
+    },
+    {
+      "type": "doodle_boil",
+      "at": "w_002092",
+      "until": "w_002097:end",
+      "beat": "claim",
+      "params": {
+        "marks": [
+          {
+            "on_face": true,
+            "shape": "circle",
+            "w": 0.3,
+            "h": 0.36,
+            "color": "yellow",
+            "at": "w_002092"
+          },
+          {
+            "on_face": true,
+            "shape": "arrow",
+            "dx": 0.2,
+            "dy": 0.12,
+            "w": 0.1,
+            "h": 0.1,
+            "color": "yellow",
+            "label": "Stuck with it",
+            "at": "w_002093"
+          }
+        ]
+      },
+      "sfx": "auto",
+      "reason": "la chute : il est resté dedans",
+      "priority": 2,
+      "confidence": 0.8
+    }
+  ],
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres blancs mot par mot, liste animée « How it started » en trois temps, zooms légers, effets discrets ; motions : glass_type, doodle_boil, sons calés sur les animations"
+  }
+}

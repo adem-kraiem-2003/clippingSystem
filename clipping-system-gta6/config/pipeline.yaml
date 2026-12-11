@@ -1,0 +1,188 @@
+acquire:
+  max_height: 1080
+  format_sort: ["res:1080", "vcodec:h264", "acodec:m4a"]
+
+transcript:
+  paragraph_gap_s: 1.5
+  max_words_per_second: 12
+  vad_min_silence_ms: 150
+
+plan:
+  min_words: 5
+  target_min_s: 20
+  target_max_s: 60
+  snap_window_s: 1.0
+  pre_roll_s: 0.15
+  post_roll_s: 0.25
+  fallback_margin_s: 0.15
+
+extract:
+  nvenc:
+    preset: p5
+    cq: 17
+  x264:
+    preset: veryfast
+    crf: 16
+  audio_bitrate: 192k
+
+signals:
+  window_s: 10
+  max_comments: 2000
+  hot_quantile: 0.9
+  max_hot_zones: 12
+  weights:
+    replay: 0.5
+    comments: 0.3
+    energy: 0.2
+    chat: 0.3
+
+frames:
+  per_zone: 6
+  columns: 3
+  width: 426
+
+# Sélection multi-agents locale (`clipper agents`). Détection (humour, business, histoire) et sélection
+# (Clip Strategist, Clip Critic, validation Python) restent séparées ; chaque score brut est conservé.
+agents:
+  # Profil éditorial par défaut (config/editorial.yaml).
+  default_profile: hoodrich
+  llm:
+    # Ollama local uniquement : une adresse distante est refusée sauf allow_remote: true.
+    base_url: http://127.0.0.1:11434
+    # Seul modèle installé au 2026-10-20 (4,7 Go, déborde des 4 Go de VRAM : environ 60 s par appel).
+    # Un modèle instruct de 3 à 4 milliards de paramètres tiendrait entièrement en VRAM.
+    model: qwen2.5-coder:7b
+    temperature: 0
+    seed: 7
+    num_ctx: 4096
+    keep_alive: 10m
+    timeout_s: 900
+    # Un seul appel à la fois : un seul modèle chargé, pas de saturation de la VRAM.
+    max_concurrent: 1
+    # Nouvelle tentative contrôlée après une sortie invalide (JSON, schéma, règles, références).
+    max_retries: 1
+    allow_remote: false
+    max_output_tokens: {humor: 200, business: 200, story: 200, strategy: 350, critic: 250}
+  poi:
+    # Fenêtres retenues par catégorie (diversité : business, histoire, humour, questions, audience, audio).
+    per_category: 6
+    audience_quantile: 0.9
+    audio_quantile: 0.95
+    min_keyword_hits: 2
+    merge_gap_s: 20
+    max_pois: 60
+    # Expressions régulières (insensibles à la casse) cherchées dans la transcription.
+    keywords:
+      business_marker: ["credit", "fund(s|ing|ed)?", "loans?", "\\bllc\\b", "business(es)?", "money", "cash",
+                        "invest\\w*", "bank\\w*", "profit\\w*", "revenue", "\\$\\s?\\d", "dollars?", "grants?",
+                        "capital", "entrepreneur\\w*", "start-?ups?", "tradelines?", "income", "brand deals?",
+                        "sponsor\\w*", "contracts?"]
+      humor_marker: ["ha(ha)+", "\\blol\\b", "\\blmao\\b", "no way", "i'?m dead", "crazy", "wild", "joking",
+                     "kidding", "funny", "laugh\\w*", "what the", "\\bnah\\b", "bro"]
+      story_marker: ["i remember", "one time", "back (then|when|in)", "story", "when i was", "so i was",
+                     "growing up", "first time", "true story"]
+      question_marker: ["\\?", "how do (i|you)", "what (do|should|would) you", "can you", "question", "asked me"]
+  context:
+    # Fenêtre initiale autour d'un POI, élargie aux phrases entières.
+    before_s: 60
+    after_s: 20
+    # Budget de transcription envoyé au modèle ; au-delà, le contexte est réduit et signalé
+    # (context_truncated), jamais à l'intérieur du POI.
+    max_context_tokens: 1800
+    tokens_per_word: 1.4
+    max_window_s: 180
+    merge_overlap: 0.5
+    min_words: 25
+  # Un agent ne s'exécute que si le candidat porte une de ces catégories (économie d'appels).
+  gating:
+    humor: [hot_zone, audience, audio, laughter, humor_marker, story_marker, question_marker]
+    business: [business_marker, question_marker]
+    story: [hot_zone, audience, story_marker, question_marker, humor_marker]
+  shortlist:
+    # Candidat soumis au Clip Strategist si un agent lui donne au moins ce score avec cette confiance.
+    min_agent_score: 0.6
+    min_confidence: 0.5
+    max_candidates: 25
+  strategy:
+    # clip_score = moyenne pondérée des critères notés par le Clip Strategist. Poids égaux tant
+    # qu'aucun benchmark ne justifie autre chose.
+    criteria_weights: {hook: 1, standalone: 1, value: 1, payoff: 1, pacing: 1}
+    min_clip_score: 0.6
+    max_clips: 12
+    # Deux clips qui se chevauchent au-delà de cette part du plus court : seul le meilleur reste.
+    max_overlap: 0.3
+    # Accroche : la première phrase citée doit commencer dans les hook_max_s premières secondes.
+    hook_max_s: 2.0
+    bounds_tolerance_s: 2.0
+    # Durée d'un clip proposé (le validateur du plan garde ses propres cibles et la limite de 180 s).
+    min_clip_s: 12
+    max_clip_s: 90
+  # Révisions automatiques après une décision REVISE du Clip Critic.
+  critic_max_revisions: 1
+
+# Phase 2 : moteur d'édition. L'apparence (polices, couleurs, stratégies) est dans styles.yaml.
+edit:
+  tracking:
+    sample_fps: 5
+    detect_width: 640
+    min_score: 0.7
+    min_face_width: 0.03
+    smooth_sigma_s: 0.5
+    deadzone: 0.05
+    switch_distance: 0.15
+    settle_sigma_s: 0.25
+    settle_speed: 0.02
+    shot_change_threshold: 35
+    headroom: 0.38
+    no_face_min_s: 1.0
+  # Plans de caméra : un visage plus étroit que wide_face_width (fraction de la largeur) signale un plan large,
+  # cadré en « image entière sur fond flou ».
+  shots:
+    scene_threshold: 0.3
+    wide_face_width: 0.06
+  timeline:
+    join_fade_ms: 6
+    warn_cut_fraction: 0.4
+    max_cut_fraction: 0.8
+    teaser_max_s: 3.5
+    min_output_s: 8
+    max_output_s: 180
+  captions:
+    min_event_s: 0.35
+    max_gap_fill_s: 0.6
+    pause_break_s: 0.4
+    hold_s: 0.2
+  render:
+    fps: 30
+    final: {width: 1080, height: 1920}
+    preview: {width: 540, height: 960}
+    preview_encode:
+      nvenc: {preset: p1, cq: 30}
+      x264: {preset: ultrafast, crf: 30}
+      audio_bitrate: 96k
+    audio_sample_rate: 48000
+    sheet_frames: 9
+    sheet_columns: 3
+    sheet_width: 270
+  qc:
+    duration_tolerance_frames: 2
+    loudness_tolerance_lu: 2.0
+    max_true_peak_db: -1.0
+    silence_db: -45
+    silence_min_s: 1.5
+    black_min_s: 0.2
+    freeze_min_s: 2.5
+    face_sample_fps: 2
+    face_centered_min: 0.85
+    sync_max_offset_s: 0.15
+    sync_min_matched: 0.6
+    text_sample_fps: 10
+    # Filigrane de campagne : contraste = écart de luminance (0 à 255) entre le cœur des lettres et le fond voisin.
+    watermark_sample_fps: 2
+    watermark_present_contrast: 25
+    watermark_present_min: 0.9
+    watermark_legible_contrast: 60
+    watermark_legible_min: 0.8
+    watermark_clearance_px: 12
+    # Voix et effets : durée tolérée (s) où les effets dépassent la voix (échec) ou la voix moins 6 dB (avertissement).
+    masking_max_over_s: 0.08

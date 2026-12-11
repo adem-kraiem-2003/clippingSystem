@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,80,&H00FFFFFF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H00000000,&H00000000,&H260AD6FF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H000AD6FF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H000AD6FF,&H000AD6FF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: Overlay_title,Arial Black,52,&H00000000,&H00000000,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H000AD6FF,&H000AD6FF,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:28.77,Overlay_title,,0,0,0,,{\an5\pos(540,557)}Dasgas Dom Says Jason Has No Buns In GTA 6
+Dialogue: 10,0:00:00.15,0:00:01.37,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(1220,1220,\c&H00FFFFFF)}SCRAB-A-DAB-DAB
+Dialogue: 10,0:00:01.37,0:00:02.09,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(580,580,\c&H00FFFFFF)}AND {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(580,580,\c&H000AD6FF)\t(720,720,\c&H00FFFFFF)}MY
+Dialogue: 10,0:00:02.09,0:00:03.05,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(960,960,\c&H00FFFFFF)}TABBY-TAB-TAB
+Dialogue: 10,0:00:03.05,0:00:03.97,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(600,600,\c&H00FFFFFF)}WHERE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(600,600,\c&H000AD6FF)\t(740,740,\c&H00FFFFFF)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(740,740,\c&H000AD6FF)\t(920,920,\c&H00FFFFFF)}F***
+Dialogue: 10,0:00:03.97,0:00:04.79,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(200,200,\c&H00FFFFFF)}IS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(200,200,\c&H000AD6FF)\t(380,380,\c&H00FFFFFF)}MY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(380,380,\c&H000AD6FF)\t(820,820,\c&H00FFFFFF)}SHOWER
+Dialogue: 10,0:00:04.79,0:00:05.51,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(520,520,\c&H00FFFFFF)}CURTAINS?
+Dialogue: 10,0:00:07.35,0:00:07.95,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(100,100,\c&H00FFFFFF)}TURN {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(100,100,\c&H000AD6FF)\t(420,420,\c&H00FFFFFF)}AROUND?
+Dialogue: 10,0:00:07.95,0:00:08.57,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(80,80,\c&H00FFFFFF)}I'M {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(80,80,\c&H000AD6FF)\t(400,400,\c&H00FFFFFF)}TRYING {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(400,400,\c&H000AD6FF)\t(620,620,\c&H00FFFFFF)}TO
+Dialogue: 10,0:00:08.57,0:00:09.03,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}BRO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(140,140,\c&H000AD6FF)\t(240,240,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(240,240,\c&H000AD6FF)\t(460,460,\c&H00FFFFFF)}CAN'T
+Dialogue: 10,0:00:09.03,0:00:09.37,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(100,100,\c&H00FFFFFF)}SEE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(100,100,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(340,340,\c&H00FFFFFF)}N****
+Dialogue: 10,0:00:09.37,0:00:10.35,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(476,476,\c&H00FFFFFF)}WEE-WEE
+Dialogue: 10,0:00:10.35,0:00:10.77,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(52,52,\c&H00FFFFFF)}YO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(132,132,\c&H000AD6FF)\t(212,212,\c&H00FFFFFF)}THIS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(212,212,\c&H000AD6FF)\t(412,412,\c&H00FFFFFF)}N****
+Dialogue: 10,0:00:10.77,0:00:12.23,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}GOT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(220,220,\c&H000AD6FF)\t(620,620,\c&H00FFFFFF)}NO {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}BUNS
+Dialogue: 10,0:00:12.95,0:00:13.19,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(20,20,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(20,20,\c&H000AD6FF)\t(120,120,\c&H00FFFFFF)}CAN {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(120,120,\c&H000AD6FF)\t(240,240,\c&H00FFFFFF)}MOVE
+Dialogue: 10,0:00:13.19,0:00:13.53,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(120,120,\c&H00FFFFFF)}MY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(120,120,\c&H000AD6FF)\t(340,340,\c&H00FFFFFF)}HANDS
+Dialogue: 10,0:00:13.53,0:00:13.95,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}AROUND
+Dialogue: 10,0:00:17.17,0:00:18.10,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(286,286,\c&H00FFFFFF)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(506,506,\c&H000AD6FF)\t(726,726,\c&H00FFFFFF)}YEAH
+Dialogue: 10,0:00:19.28,0:00:19.84,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(74,74,\c&H00FFFFFF)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(394,394,\c&H000AD6FF)\t(494,494,\c&H00FFFFFF)}YEAH
+Dialogue: 10,0:00:19.84,0:00:20.22,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(160,160,\c&H00FFFFFF)}GET {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(160,160,\c&H000AD6FF)\t(280,280,\c&H00FFFFFF)}UP {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(280,280,\c&H000AD6FF)\t(380,380,\c&H00FFFFFF)}IN
+Dialogue: 10,0:00:20.22,0:00:20.92,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}THERE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(200,200,\c&H000AD6FF)\t(500,500,\c&H00FFFFFF)}JASON
+Dialogue: 10,0:00:21.84,0:00:22.68,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(262,262,\c&H00FFFFFF)}YEP {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(646,646,\c&H000AD6FF)\t(840,840,\c&H00FFFFFF)}WATCH
+Dialogue: 10,0:00:22.68,0:00:23.38,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(220,220,\c&H00FFFFFF)}THAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(220,220,\c&H000AD6FF)\t(700,700,\c&H00FFFFFF)}LUSCIOUS
+Dialogue: 10,0:00:23.38,0:00:23.86,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(280,280,\c&H00FFFFFF)}HAIR
+Dialogue: 10,0:00:24.53,0:00:25.22,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(66,66,\c&H00FFFFFF)}THAT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(66,66,\c&H000AD6FF)\t(226,226,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(226,226,\c&H000AD6FF)\t(686,686,\c&H00FFFFFF)}F******
+Dialogue: 10,0:00:25.22,0:00:26.12,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(520,520,\c&H00FFFFFF)}DON'T {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(520,520,\c&H000AD6FF)\t(900,900,\c&H00FFFFFF)}F******
+Dialogue: 10,0:00:26.12,0:00:27.24,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(480,480,\c&H00FFFFFF)}HAVE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(480,480,\c&H000AD6FF)\t(960,960,\c&H00FFFFFF)}YO
+Dialogue: 10,0:00:27.24,0:00:27.50,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(60,60,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(60,60,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}AIN'T {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(260,260,\c&H00FFFFFF)}GONNA
+Dialogue: 10,0:00:27.50,0:00:27.82,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(160,160,\c&H00FFFFFF)}LIE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(160,160,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}BRO
+Dialogue: 10,0:00:27.82,0:00:28.08,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(60,60,\c&H00FFFFFF)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(60,60,\c&H000AD6FF)\t(180,180,\c&H00FFFFFF)}CAN'T {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(180,180,\c&H000AD6FF)\t(260,260,\c&H00FFFFFF)}WEAR
+Dialogue: 10,0:00:28.08,0:00:28.64,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(140,140,\c&H00FFFFFF)}THIS {\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}WIG

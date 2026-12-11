@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny"
+    ],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "Dom ne peut pas voler une supercar, prend un pick-up et file vers la plage : « This is literally where I did the interview ».",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "« You can't even steal this b**** »"
+      },
+      {
+        "at": "w_000019",
+        "kind": "payoff",
+        "note": "« where I did the interview. That's so fire »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom rapide et effet comique sur le vol raté ; la conduite silencieuse est resserrée"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "w_000022:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000012",
+      "end": "w_000022:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 5,
+    "keep_s": 1.5,
+    "reason": "seule la conduite silencieuse de 18 s vers la plage est resserrée ; l'essayage devant la supercar est gardé"
+  },
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000001",
+      "until": "w_000006:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "le vol raté : « You can't even steal this b**** »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000004",
+      "w_000022"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Can't Steal A Supercar In GTA 6 So He Takes A Pickup To The Beach",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000006",
+      "sound": "comedy",
+      "variant": "cartoon_boing",
+      "level": "normal",
+      "reason": "le vol raté"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, gros sous-titres mot par mot, conduite silencieuse resserrée, zoom et effet comique, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "key": {
+    "render": "ebf4d72ed0aed1bc0f5b77b5938e82d4131031f149e73fa2007ad24c83967c0f",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_004",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "motion m01 (chart_grow) : finit à moins de 0.5 s de la fin du clip",
+    "motion m01 (chart_grow) : prolongée jusqu'à 17.40 s pour laisser finir l'animation",
+    "son rise_high de motion:m01 à 11.11 s retiré : plus de 2 effets de motion sur le clip (stratégie FAST_PACED)",
+    "son rise_phaser de motion:m01 à 13.19 s retiré : plus de 2 effets de motion sur le clip (stratégie FAST_PACED)",
+    "campagne juvon : gros mot prononcé à 14.5 s (w_003323, « shit ») : audible même si masqué à l'écran"
+  ],
+  "qc": "ok",
+  "duration": 17.4,
+  "raw": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_004_source.mp4",
+  "created_at": "2026-10-27T13:35:40+00:00",
+  "elapsed_s": 77.8,
+  "timings_s": {
+    "motions": 51.0,
+    "audio": 1.2,
+    "composition_et_encodage": 19.3
+  }
+}

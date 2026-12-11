@@ -1,0 +1,26 @@
+{
+ "hit_punch_medium": {
+  "mean_db": -17.2,
+  "duration": 0.431
+ },
+ "hit_soft": {
+  "mean_db": -17.4,
+  "duration": 0.527
+ },
+ "pop_bubble": {
+  "mean_db": -12.2,
+  "duration": 0.12
+ },
+ "transition_swoosh": {
+  "mean_db": -19.2,
+  "duration": 0.35
+ },
+ "whoosh_field": {
+  "mean_db": -11.5,
+  "duration": 0.954
+ },
+ "whoosh_soft": {
+  "mean_db": -18.0,
+  "duration": 0.55
+ }
+}

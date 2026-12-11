@@ -1,0 +1,225 @@
+# Carte mot à mot, style Ref 1. `texte` : lignes affichées, « taille:mots », dans l'ordre exact de la phrase.
+clip: a14s
+sujet: JOHN MORGAN ON ONLINE HATE
+source: [3117.40, 3154.75]
+ouverture: [3148.10, 3151.56]
+retirer:
+  - [3148.84, 3149.50, "faux départ « the thin »"]
+  - [3125.38, 3126.01, "« I mean, listen, »"]
+  - [3130.58, 3130.85, "« I mean, »"]
+  - [3138.72, 3139.05, "« you know, »"]
+tenir:
+  - [3144.82, 3146.05, "rire de l'hôte, seule vraie pause du clip"]
+hote:
+  - [3117.40, 3123.69]
+  - [3136.60, 3137.00]
+  - [3144.85, 3148.05]
+  - [3151.58, 3152.40]
+  - [3154.10, 3154.75]
+cadres:
+  - [3117.30, 3119.20, host]
+  - [3119.20, 3122.14, split]
+  - [3122.14, 3123.69, host]
+  - [3123.69, 3126.64, john]
+  - [3131.88, 3135.15, john]
+  - [3135.15, 3136.30, split]
+  - [3136.60, 3137.00, host]
+  - [3142.76, 3144.85, john]
+  - [3144.85, 3146.05, host]
+  - [3148.05, 3151.58, john]
+  - [3151.58, 3152.40, host]
+  - [3152.45, 3153.60, john]
+  - [3154.10, 3154.75, host]
+mots_cles: [hate, mean, thick, thicker, money, green]
+cartouches:
+  - {texte: "John Morgan", phrase: "money makes", duree: 2.2, y: 1040}
+  - {texte: "Raw Law Media podcast host", phrase: "see nobody knows", duree: 1.6, y: 1040}
+lignes:
+  - phrase: "money makes the skin thick and green"
+    role: accroche
+    fx: {type: derriere, mot: MONEY, couleur: or}
+    texte: ["md:money makes", "md:the skin", "xl:thick and green"]
+    animation: "silhouette blanche, puis MONEY géant derrière la tête"
+    graphique: mot géant derrière le sujet
+    image_ia: non
+    camera: punch
+    intensite: 2
+    son: statement
+    raison: "la phrase la plus forte, dès la première seconde"
+  - phrase: "see nobody knows about this stuff"
+    role: question
+    fx: {type: arc}
+    animation: "les mots tournent en arc et passent derrière la tête de l'hôte"
+    graphique: texte en arc
+    image_ia: non
+    camera: aucune
+    son: transition
+    raison: "le geste signature de la référence, sur l'hôte"
+  - phrase: "the stuff you deal with on the back end of all the marketing too right"
+    role: contexte
+    animation: "écran partagé, texte sur la couture"
+    graphique: non
+    image_ia: non
+    camera: poussee
+    intensite: 1
+    raison: "John écoute : on voit les deux"
+  - phrase: "everyone sees the tip of the iceberg"
+    role: image
+    fx: {type: papier, image: iceberg, decalage: 130, revele: oui}
+    texte: ["sm:everyone sees", "xl:the tip", "sm:of the iceberg"]
+    animation: "monde papier, l'hôte en silhouette, la masse de l'iceberg se révèle sous la ligne d'eau"
+    graphique: non
+    image_ia: "iceberg.jpg"
+    camera: aucune
+    son: transition
+    raison: "il dit l'image : on la montre"
+  - phrase: "listen the hate that comes"
+    role: affirmation
+    fx: {type: derriere, mot: HATE, couleur: rouge}
+    texte: ["md:listen, the", "xl:hate", "md:that comes"]
+    animation: "HATE géant rouge derrière la tête de John"
+    graphique: mot géant derrière le sujet
+    image_ia: non
+    camera: punch
+    intensite: 2
+    raison: "le sujet du clip arrive"
+  - phrase: "they're dissecting your double chin"
+    role: liste 1
+    fx: {type: suivi, zone: menton, label: DOUBLE CHIN, depart: double}
+    texte: ["md:they're dissecting", "md:your double chin"]
+    animation: "un cadre de suivi se verrouille sur le menton"
+    graphique: cadre de suivi
+    image_ia: non
+    camera: humour
+    raison: "dissecting : on dissèque vraiment son visage"
+  - phrase: "your fat face"
+    role: liste 2
+    fx: {type: suivi, zone: visage, label: FAT FACE, depart: fat}
+    texte: ["xl:your fat face"]
+    animation: "le cadre s'agrandit à tout le visage"
+    graphique: cadre de suivi
+    image_ia: non
+    camera: humour
+    raison: "la liste monte"
+  - phrase: "your big head"
+    role: liste 3
+    fx: {type: suivi, zone: tete, label: BIG HEAD, depart: big}
+    texte: ["xl:your big head"]
+    animation: "le cadre englobe toute la tête"
+    graphique: cadre de suivi
+    image_ia: non
+    camera: humour
+    son: humor
+    raison: "fin de la liste, petit rire"
+  - phrase: "people that get to be behind a screen"
+    role: image
+    fx: {type: papier, image: silhouette_ecran, decalage: -180, sans_personne: oui, etendre: 1}
+    y: 1330
+    texte: ["sm:people that get to be", "xl:behind", "md:a screen"]
+    animation: "la figure encapuchonnée derrière l'écran, jamais John : il parle des autres"
+    graphique: non
+    image_ia: "silhouette_ecran.jpg"
+    camera: poussee
+    intensite: 1
+    son: transition
+    raison: "montrer qui parle sans le nommer"
+  - phrase: "and anonymous"
+    role: affirmation
+    monde: papier
+    y: 1330
+    texte: ["sm:and", "xl:anonymous"]
+    animation: "la figure reste : c'est elle, l'anonyme"
+    graphique: non
+    image_ia: non
+    camera: aucune
+    raison: "le mot tient seul"
+  - phrase: "they can be very mean"
+    role: affirmation
+    texte: ["md:they can be very", "xl:mean"]
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: punch
+    intensite: 1
+    raison: "chute de la phrase"
+  - phrase: "oh yeah"
+    role: réaction de l'hôte
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    raison: "l'hôte réagit"
+  - phrase: "and over the years"
+    role: transition
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    raison: "respiration courte avant la montée"
+  - phrase: "i've developed a very thick skin"
+    role: affirmation
+    fx: {type: ruban}
+    texte: ["md:i've developed a very", "xl:thick skin"]
+    animation: "un ruban brun s'enroule autour de John, devant et derrière lui"
+    graphique: ruban
+    image_ia: non
+    camera: poussee
+    intensite: 2
+    raison: "une peau qui s'épaissit autour de lui"
+  - phrase: "and i'll tell you what makes the skin thicker"
+    role: montée
+    texte: ["md:and i'll tell you", "md:what makes the skin", "xl:thicker"]
+    animation: "le texte se construit, le dernier mot grossit"
+    graphique: non
+    image_ia: non
+    camera: poussee
+    intensite: 3
+    son: riser
+    raison: "la tension monte juste avant le mot"
+  - phrase: "money"
+    role: chute
+    fx: {type: derriere, mot: MONEY, couleur: or, eclair: oui}
+    sans_texte: oui
+    animation: "éclair de silhouette blanche, MONEY géant derrière lui"
+    graphique: mot géant
+    image_ia: non
+    camera: punch
+    intensite: 3
+    son: payoff
+    raison: "le mot que tout le clip attend"
+  - phrase: "money makes the skin thick and green"
+    role: reprise
+    fx: {type: papier, dessin: ruban_vert}
+    texte: ["sm:money makes the skin", "xl:thick", "sm:and", "vert:green"]
+    animation: "monde papier, ruban vert autour de la silhouette"
+    graphique: ruban vert
+    image_ia: non
+    camera: punch
+    intensite: 2
+    son: transition
+    raison: "la phrase d'ouverture prend tout son sens"
+  - phrase: "yeah yeah"
+    role: réaction de l'hôte
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    raison: "l'hôte rit encore"
+  - phrase: "like an alligator"
+    role: humour
+    fx: {type: ecailles}
+    texte: ["md:like an", "xl:alligator"]
+    animation: "le corps de John se couvre de vraie peau d'alligator, visage intact"
+    graphique: non
+    image_ia: "alligator_peau.jpg"
+    camera: humour
+    son: humor
+    raison: "dernière image forte"
+  - phrase: "damn man"
+    role: fin
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    son: end
+    raison: "l'hôte a le dernier mot"

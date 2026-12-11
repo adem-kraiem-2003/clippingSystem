@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "samples": 120,
+  "sample_times": [
+    1.26,
+    1.768,
+    2.277,
+    2.785,
+    3.293,
+    3.802,
+    4.31,
+    4.818,
+    5.327,
+    5.835,
+    6.343,
+    6.851,
+    7.36,
+    7.868,
+    8.376,
+    8.885,
+    9.393,
+    9.901,
+    10.41,
+    10.918,
+    11.426,
+    11.934,
+    12.443,
+    12.951,
+    13.459,
+    13.968,
+    14.476,
+    14.984,
+    15.493,
+    16.001,
+    16.509,
+    17.017,
+    17.526,
+    18.034,
+    18.542,
+    19.051,
+    19.559,
+    20.067,
+    20.576,
+    21.084,
+    21.592,
+    22.1,
+    22.609,
+    23.117,
+    23.625,
+    24.134,
+    24.642,
+    25.15,
+    25.659,
+    26.167,
+    26.675,
+    27.183,
+    27.692,
+    28.2,
+    28.708,
+    29.217,
+    29.725,
+    30.233,
+    30.742,
+    31.25,
+    31.758,
+    32.266,
+    32.775,
+    33.283,
+    33.791,
+    34.3,
+    34.808,
+    35.316,
+    35.825,
+    36.333,
+    36.841,
+    37.349,
+    37.858,
+    38.366,
+    38.874,
+    39.383,
+    39.891,
+    40.399,
+    40.908,
+    41.416,
+    41.924,
+    42.432,
+    42.941,
+    43.449,
+    43.957,
+    44.466,
+    44.974,
+    45.482,
+    45.991,
+    46.499,
+    47.007,
+    47.515,
+    48.024,
+    48.532,
+    49.04,
+    49.549,
+    50.057,
+    50.565,
+    51.074,
+    51.582,
+    52.09,
+    52.598,
+    53.107,
+    53.615,
+    54.123,
+    54.632,
+    55.14,
+    55.648,
+    56.157,
+    56.665,
+    57.173,
+    57.681,
+    58.19,
+    58.698,
+    59.206,
+    59.715,
+    60.223,
+    60.731,
+    61.24,
+    61.748
+  ],
+  "facecam": {
+    "face_box": [
+      0.1072,
+      0.1483,
+      0.0373,
+      0.0878
+    ],
+    "region": [
+      0.0,
+      0.0,
+      0.275,
+      0.4111
+    ],
+    "hits": 115,
+    "central": false,
+    "criteria": {
+      "persistence": {
+        "value": 0.958,
+        "threshold": 0.6,
+        "passed": true,
+        "note": ""
+      },
+      "cut_persistence": {
+        "value": 0.979,
+        "threshold": 0.6,
+        "passed": true,
+        "note": ""
+      },
+      "position_std": {
+        "value": 0.0036,
+        "threshold": 0.02,
+        "passed": true,
+        "note": ""
+      },
+      "background_ratio": {
+        "value": 0.019,
+        "threshold": 0.5,
+        "passed": true,
+        "note": ""
+      }
+    },
+    "confidence": 0.973,
+    "accepted": true
+  },
+  "candidates": [
+    {
+      "face_box": [
+        0.1072,
+        0.1483,
+        0.0373,
+        0.0878
+      ],
+      "region": [
+        0.0,
+        0.0,
+        0.275,
+        0.4111
+      ],
+      "hits": 115,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.958,
+          "threshold": 0.6,
+          "passed": true,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.979,
+          "threshold": 0.6,
+          "passed": true,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0036,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 0.019,
+          "threshold": 0.5,
+          "passed": true,
+          "note": ""
+        }
+      },
+      "confidence": 0.973,
+      "accepted": true
+    },
+    {
+      "face_box": [
+        0.7852,
+        0.9079,
+        0.0225,
+        0.046
+      ],
+      "region": [
+        0.7716,
+        0.885,
+        0.0496,
+        0.0919
+      ],
+      "hits": 5,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.042,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0004,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 1.051,
+          "threshold": 0.5,
+          "passed": false,
+          "note": ""
+        }
+      },
+      "confidence": 0.265,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.3393,
+        0.4274,
+        0.0371,
+        0.0873
+      ],
+      "region": [
+        0.317,
+        0.3838,
+        0.0817,
+        0.1746
+      ],
+      "hits": 4,
+      "central": true,
+      "criteria": {
+        "persistence": {
+          "value": 0.033,
+          "threshold": 0.8,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.022,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0144,
+          "threshold": 0.01,
+          "passed": false,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 1.286,
+          "threshold": 0.3,
+          "passed": false,
+          "note": ""
+        }
+      },
+      "confidence": 0.089,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.4653,
+        0.356,
+        0.0798,
+        0.1617
+      ],
+      "region": [
+        0.4174,
+        0.2752,
+        0.1756,
+        0.3234
+      ],
+      "hits": 3,
+      "central": true,
+      "criteria": {
+        "persistence": {
+          "value": 0.025,
+          "threshold": 0.8,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0003,
+          "threshold": 0.01,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": null,
+          "threshold": 0.3,
+          "passed": true,
+          "note": "gameplay trop stable pour comparer"
+        }
+      },
+      "confidence": 0.442,
+      "accepted": false
+    },
+    {
+      "face_box": [
+        0.3865,
+        0.3954,
+        0.0351,
+        0.0802
+      ],
+      "region": [
+        0.3654,
+        0.3553,
+        0.0773,
+        0.1604
+      ],
+      "hits": 1,
+      "central": true,
+      "criteria": {
+        "persistence": {
+          "value": 0.008,
+          "threshold": 0.8,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0,
+          "threshold": 0.01,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": null,
+          "threshold": 0.3,
+          "passed": true,
+          "note": "gameplay trop stable pour comparer"
+        }
+      },
+      "confidence": 0.44,
+      "accepted": false
+    }
+  ],
+  "confidence": 0.973,
+  "sheet": "layout/source_layout_sheet.jpg",
+  "extra_masks": [],
+  "approved": true,
+  "approved_at": "2026-11-20T17:30:11+00:00"
+}

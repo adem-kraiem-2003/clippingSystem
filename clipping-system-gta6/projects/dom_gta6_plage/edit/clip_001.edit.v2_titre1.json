@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny", "reaction"],
+    "emotion": "excited",
+    "pace": "medium",
+    "summary": "Dom provoque tout le groupe de la salle de sport de la plage, se fait tabasser et finit WASTED.",
+    "moments": [
+      {"at": "w_000001", "kind": "hook", "note": "il insulte le groupe d'entrée"},
+      {"at": "w_000060", "kind": "reaction", "note": "« I fucking hurt » : le combat tourne mal"},
+      {"at": "t=42.2", "kind": "payoff", "note": "écran WASTED"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "le combat et l'écran WASTED portent seuls le clip : sous-titres sobres, ni zoom ni effet"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "t=43.1",
+    "teaser": null,
+    "payoff": {"start": "t=36.6", "end": "t=43.1"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": ["w_000035", "w_000053", "w_000060", "w_000068"],
+    "hide": [{"start": "w_000096", "end": "w_000096", "reason": "mot isolé, la phrase n'est pas dite dans le clip"}],
+    "corrections": {"w_000011": "do you", "w_000018": "going to"}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Tried To Fight The Whole Beach Gym In GTA 6", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, sous-titres, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"}
+  ]
+}

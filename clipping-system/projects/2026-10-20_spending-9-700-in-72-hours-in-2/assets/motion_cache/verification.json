@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-10-27T12:56:34+00:00",
+  "project": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2",
+  "outcomes": {
+    "chart_grow": {
+      "status_before": "verified",
+      "status_after": "verified",
+      "verified_at": "2026-10-27T12:56:34+00:00",
+      "render": "D:\\clipping-system\\assets\\motion_cache\\b4c63190563927e309a1.webm",
+      "composed": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\assets\\motion_cache\\verify\\chart_grow.mp4",
+      "window": [
+        13.6,
+        17.6
+      ],
+      "checks": [
+        {
+          "name": "rendu",
+          "expected": "webm alpha de la maquette, en cache des motions",
+          "measured": "b4c63190563927e309a1.webm",
+          "ok": true
+        },
+        {
+          "name": "composé",
+          "expected": "fenêtre de 4.00 s composée par le compositeur de production",
+          "measured": "120 images",
+          "ok": true
+        },
+        {
+          "name": "signature",
+          "expected": "changement visible à chaque événement marquant",
+          "measured": "80.6, 12.8, 7.4",
+          "ok": true
+        },
+        {
+          "name": "lisibilité",
+          "expected": "texte visible et contrasté dans la zone du gabarit",
+          "measured": "surface 0.039, contraste 219 ; surface 0.044, contraste 221",
+          "ok": true
+        },
+        {
+          "name": "diagramme",
+          "expected": "l'aire dessinée grandit de 8000 px minimum",
+          "measured": "287211 → 391843 px",
+          "ok": true
+        }
+      ],
+      "failure": null
+    }
+  }
+}

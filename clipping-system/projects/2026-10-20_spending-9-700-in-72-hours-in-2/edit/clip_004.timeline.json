@@ -1,0 +1,935 @@
+{
+  "clip_id": "clip_004",
+  "duration_s": 17.4,
+  "events": [
+    {
+      "id": "b01",
+      "kind": "broll",
+      "type": "video",
+      "start": 0.0,
+      "end": 2.8853333333333335,
+      "layer": "full",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "dr_food_tray",
+        "hash": null,
+        "license": "licensed"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le plateau d'oxtail arrive : ouverture cinématique",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "bar",
+      "start": 0.0,
+      "end": 17.4,
+      "layer": "bar_top",
+      "segment": {
+        "text": "Honest review: Dominican food"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "hook",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.172,
+      "end": 0.472,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Oh, y'all"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.472,
+      "end": 0.932,
+      "layer": "box_lower",
+      "segment": {
+        "text": "got real"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.932,
+      "end": 2.3913333333333338,
+      "layer": "box_lower",
+      "segment": {
+        "text": "oxtails, gang."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.3913333333333338,
+      "end": 2.8853333333333335,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Food wasn't"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.8853333333333335,
+      "end": 3.2253333333333334,
+      "layer": "box_lower",
+      "segment": {
+        "text": "all my"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.2253333333333334,
+      "end": 3.865333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "style, but"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m02",
+      "kind": "motion",
+      "type": "glass_type",
+      "start": 3.605,
+      "end": 6.325,
+      "layer": "half",
+      "segment": {
+        "text": "but that's a part of traveling. You gotta try it for yourself."
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\faea45c45d7eaa826b2e.webm",
+        "hash": "faea45c45d7eaa826b2e",
+        "license": "original"
+      },
+      "params": {
+        "kicker": "Honest review",
+        "text": "That's a part of traveling",
+        "highlight": [
+          "traveling"
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "quote : son avis sur la nourriture, à retenir",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.865333333333334,
+      "end": 4.205333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "that's a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.205333333333334,
+      "end": 4.485333333333332,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "part of"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "pop",
+      "start": 4.485333333333332,
+      "end": 5.185333333333333,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "traveling."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.185333333333333,
+      "end": 5.465333333333333,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "You gotta"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.465333333333333,
+      "end": 5.905333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "try it"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "pop",
+      "start": 5.905333333333334,
+      "end": 6.425333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "for yourself."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.425333333333334,
+      "end": 6.785333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I'm not"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.785333333333333,
+      "end": 7.425333333333334,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a Dominican"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "pop",
+      "start": 7.425333333333334,
+      "end": 8.085333333333335,
+      "layer": "box_lower",
+      "segment": {
+        "text": "food type"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.085333333333335,
+      "end": 8.665333333333333,
+      "layer": "box_lower",
+      "segment": {
+        "text": "of guy,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.665333333333333,
+      "end": 9.525333333333336,
+      "layer": "box_lower",
+      "segment": {
+        "text": "but I'd"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.525333333333336,
+      "end": 9.845333333333336,
+      "layer": "box_lower",
+      "segment": {
+        "text": "probably say"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.845333333333336,
+      "end": 10.145333333333333,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "like a"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m01",
+      "kind": "motion",
+      "type": "chart_grow",
+      "start": 10.145,
+      "end": 17.4,
+      "layer": "half",
+      "segment": {
+        "text": "a six out of 10 overall. Oxtail was probably like a seven. The other sh*t was probably like a three."
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\cbd21d301aed1825d301.webm",
+        "hash": "cbd21d301aed1825d301",
+        "license": "original"
+      },
+      "params": {
+        "title": "Dominican food",
+        "suffix": "/10",
+        "bars": [
+          {
+            "label": "OVERALL",
+            "value": 6,
+            "at_s": 0.96,
+            "tone": "white"
+          },
+          {
+            "label": "OXTAIL",
+            "value": 7,
+            "at_s": 3.04,
+            "tone": "green"
+          },
+          {
+            "label": "OTHER",
+            "value": 3,
+            "at_s": 5.76,
+            "tone": "red"
+          }
+        ]
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "number : les trois notes dites (6, 7 et 3 sur 10), chaque barre monte sur le mot",
+      "priority": 1,
+      "confidence": 0.9,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.145333333333333,
+      "end": 10.605333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "six out"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 10.145333333333333,
+      "end": 12.445333333333332,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la note globale",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.605333333333334,
+      "end": 11.105333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "of 10"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.105333333333334,
+      "end": 12.325333333333333,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "overall."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.325333333333333,
+      "end": 12.745333333333335,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "Oxtail was"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.745333333333335,
+      "end": 13.025333333333336,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "probably like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.025333333333336,
+      "end": 14.199333333333335,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "a seven."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.199333333333335,
+      "end": 14.465333333333334,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "The other"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.465333333333334,
+      "end": 15.045333333333332,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "sh*t was"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.045333333333332,
+      "end": 15.645333333333333,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "probably like"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 15.365333333333332,
+      "end": 17.4,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la chute",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.645333333333333,
+      "end": 17.4,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "a three."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "data.ascending",
+      "start": 15.765,
+      "end": 16.311,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "rise_power_b",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.14,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m01",
+      "reason": "son de la motion m01",
+      "priority": 1,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "s02",
+      "kind": "sfx",
+      "type": "data.success",
+      "start": 16.725,
+      "end": 17.264,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "ui_confirm_b",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -8.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.0,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m01",
+      "reason": "son de la motion m01",
+      "priority": 1,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    }
+  ]
+}

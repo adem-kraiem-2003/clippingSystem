@@ -1,0 +1,123 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 2.72,
+    "text": "Easy, easy. We got to work for that 315",
+    "first_word": "w_000001",
+    "last_word": "w_000009",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00002",
+    "start": 3.64,
+    "end": 7.66,
+    "text": "Reppin that shit for 315 you kidding me? Set fail. Fuck",
+    "first_word": "w_000010",
+    "last_word": "w_000020",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00003",
+    "start": 8.58,
+    "end": 9.38,
+    "text": "It's all good",
+    "first_word": "w_000021",
+    "last_word": "w_000023",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00004",
+    "start": 10.2,
+    "end": 11.4,
+    "text": "Get him next time Jason",
+    "first_word": "w_000024",
+    "last_word": "w_000028",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00005",
+    "start": 13.56,
+    "end": 14.56,
+    "text": "Get him next time",
+    "first_word": "w_000029",
+    "last_word": "w_000032",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00006",
+    "start": 15.3,
+    "end": 16.0,
+    "text": "Is that?",
+    "first_word": "w_000033",
+    "last_word": "w_000034",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00007",
+    "start": 16.86,
+    "end": 17.82,
+    "text": "Is that a f-",
+    "first_word": "w_000035",
+    "last_word": "w_000039",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00008",
+    "start": 17.82,
+    "end": 20.64,
+    "text": "Is that a-",
+    "first_word": "w_000040",
+    "last_word": "w_000043",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00009",
+    "start": 21.78,
+    "end": 22.74,
+    "text": "Absolutely not",
+    "first_word": "w_000044",
+    "last_word": "w_000045",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00010",
+    "start": 23.76,
+    "end": 25.28,
+    "text": "Fuck a squat, nigga",
+    "first_word": "w_000046",
+    "last_word": "w_000049",
+    "avg_logprob": -0.522,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.413
+  },
+  {
+    "id": "s_00011",
+    "start": 25.28,
+    "end": 29.9,
+    "text": "He has been gracing our screen with his royal presence. Go to the club. I already went",
+    "first_word": "w_000050",
+    "last_word": "w_000066",
+    "avg_logprob": -0.391,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.089
+  }
+]

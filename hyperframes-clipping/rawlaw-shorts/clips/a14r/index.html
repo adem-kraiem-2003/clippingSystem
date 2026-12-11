@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>a14r</title>
+<style>
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("assets/fonts/segoeuib.ttf"); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; color: #fff; }
+#base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.layer { position: absolute; inset: 0; }
+#mark { position: absolute; left: 90px; top: 300px; padding: 12px 14px 10px; border-radius: 12px; background: rgba(0,0,0,.4);
+  opacity: 0.9; }
+#mark img { display: block; width: 138px; height: auto; }
+#mark span { display: block; margin-top: 6px; font: 700 23px "UI"; color: #fff; }
+.cap { position: absolute; left: 60px; right: 150px; top: 985px; text-align: center; }
+.cap .w { display: inline-block; margin: 0 7px; font: 900 76px/1.06 "Black"; color: #fff; -webkit-text-stroke: 9px #000;
+  paint-order: stroke fill; text-shadow: 0 6px 0 rgba(0,0,0,.5); animation: word-in .14s ease-out var(--a) both; }
+.cap .w.key { color: #F6B90F; }
+@keyframes word-in { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
+.hook { position: absolute; left: 60px; right: 60px; top: 120px; text-align: center; text-wrap: balance; animation: hook-in .3s ease-out both; }
+.hook b { display: block; font: 900 58px/1.08 "Black"; color: #fff; -webkit-text-stroke: 7px #000; paint-order: stroke fill; }
+.hook i { display: inline-block; margin-top: 10px; padding: 5px 20px; background: #F6B90F; color: #000;
+  font: 900 26px/1.3 "Black"; font-style: normal; letter-spacing: .03em; }
+@keyframes hook-in { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+.tag { position: absolute; left: 60px; padding: 8px 18px; background: rgba(0,0,0,.72); border-left: 7px solid #F6B90F;
+  font: 700 34px/1.2 "UI"; color: #fff; animation: tag-in .25s ease-out both; }
+@keyframes tag-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+.credit { position: absolute; left: 60px; right: 150px; top: 1500px; text-align: center; font: 700 36px/1.25 "UI";
+  color: #fff; text-shadow: 0 2px 10px #000, 0 0 4px #000; animation: tag-in .25s ease-out both; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="rl-a14r" data-start="0" data-width="1080" data-height="1920" data-duration="30.700" data-no-timeline>
+<video id="base" class="clip" src="assets/video/base.mp4" muted playsinline data-start="0" data-duration="30.700" data-media-start="0" data-track-index="0" data-volume="0"></video>
+<div id="wm" class="clip layer" data-start="0.000" data-duration="30.700" data-track-index="1"><div id="mark"><img src="assets/img/logo.png" alt="Raw Law Media"><span>@rawlawmedia</span></div></div>
+<div id="cap000" class="clip cap" data-start="0.050" data-duration="0.708" data-track-index="3" style="top:1330px"><span class="w key" style="--a:0.000s">MONEY</span> <span class="w" style="--a:0.420s">MAKES</span></div>
+<div id="cap001" class="clip cap" data-start="0.850" data-duration="0.548" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.180s">SKIN</span></div>
+<div id="cap002" class="clip cap" data-start="1.490" data-duration="0.868" data-track-index="3" style="top:1330px"><span class="w key" style="--a:0.000s">THICK</span> <span class="w" style="--a:0.360s">AND</span> <span class="w key" style="--a:0.520s">GREEN</span></div>
+<div id="cap003" class="clip cap" data-start="2.450" data-duration="0.340" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">SEE</span></div>
+<div id="cap004" class="clip cap" data-start="2.790" data-duration="0.600" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">NOBODY</span> <span class="w" style="--a:0.320s">KNOWS</span></div>
+<div id="cap005" class="clip cap" data-start="3.390" data-duration="0.440" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">ABOUT</span> <span class="w" style="--a:0.240s">THIS</span></div>
+<div id="cap006" class="clip cap" data-start="3.830" data-duration="0.248" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">STUFF</span></div>
+<div id="cap007" class="clip cap" data-start="4.170" data-duration="0.540" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.120s">STUFF</span> <span class="w" style="--a:0.360s">YOU</span></div>
+<div id="cap008" class="clip cap" data-start="4.710" data-duration="0.580" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">DEAL</span> <span class="w" style="--a:0.260s">WITH</span> <span class="w" style="--a:0.460s">ON</span></div>
+<div id="cap009" class="clip cap" data-start="5.290" data-duration="0.338" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.140s">BACK</span></div>
+<div id="cap010" class="clip cap" data-start="5.710" data-duration="0.360" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">END</span> <span class="w" style="--a:0.140s">OF</span> <span class="w" style="--a:0.240s">ALL</span></div>
+<div id="cap011" class="clip cap" data-start="6.070" data-duration="0.600" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.100s">MARKETING</span></div>
+<div id="cap012" class="clip cap" data-start="6.670" data-duration="0.120" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">TOO</span></div>
+<div id="cap013" class="clip cap" data-start="6.790" data-duration="0.158" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">RIGHT?</span></div>
+<div id="cap014" class="clip cap" data-start="7.010" data-duration="0.640" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">EVERYONE</span> <span class="w" style="--a:0.380s">SEES</span></div>
+<div id="cap015" class="clip cap" data-start="7.650" data-duration="0.380" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.120s">TIP</span> <span class="w" style="--a:0.300s">OF</span></div>
+<div id="cap016" class="clip cap" data-start="8.030" data-duration="0.438" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.200s">ICEBERG</span></div>
+<div id="cap017" class="clip cap" data-start="8.570" data-duration="0.440" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">LISTEN</span></div>
+<div id="cap018" class="clip cap" data-start="9.010" data-duration="0.800" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THE</span> <span class="w key" style="--a:0.200s">HATE</span> <span class="w" style="--a:0.580s">THAT</span></div>
+<div id="cap019" class="clip cap" data-start="9.810" data-duration="0.468" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">COMES</span></div>
+<div id="cap020" class="clip cap" data-start="10.370" data-duration="0.180" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">THEY&#x27;RE</span></div>
+<div id="cap021" class="clip cap" data-start="10.550" data-duration="0.400" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">DISSECTING</span></div>
+<div id="cap022" class="clip cap" data-start="11.230" data-duration="0.208" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">YOUR</span></div>
+<div id="cap023" class="clip cap" data-start="11.530" data-duration="0.940" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">DOUBLE</span> <span class="w" style="--a:0.480s">CHIN</span></div>
+<div id="cap024" class="clip cap" data-start="12.470" data-duration="0.588" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">YOUR</span> <span class="w" style="--a:0.280s">FAT</span></div>
+<div id="cap025" class="clip cap" data-start="13.150" data-duration="0.480" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">FACE</span></div>
+<div id="cap026" class="clip cap" data-start="13.630" data-duration="0.908" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">YOUR</span> <span class="w" style="--a:0.240s">BIG</span> <span class="w" style="--a:0.560s">HEAD</span></div>
+<div id="cap027" class="clip cap" data-start="14.630" data-duration="0.562" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">PEOPLE</span> <span class="w" style="--a:0.320s">THAT</span> <span class="w" style="--a:0.600s">GET</span></div>
+<div id="cap028" class="clip cap" data-start="15.410" data-duration="0.868" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">TO</span> <span class="w" style="--a:0.120s">BE</span> <span class="w" style="--a:0.300s">BEHIND</span></div>
+<div id="cap029" class="clip cap" data-start="16.370" data-duration="0.628" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">A</span> <span class="w" style="--a:0.140s">SCREEN</span></div>
+<div id="cap030" class="clip cap" data-start="17.090" data-duration="0.680" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">AND</span> <span class="w key" style="--a:0.140s">ANONYMOUS</span></div>
+<div id="cap031" class="clip cap" data-start="17.770" data-duration="0.480" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THEY</span> <span class="w" style="--a:0.140s">CAN</span> <span class="w" style="--a:0.300s">BE</span></div>
+<div id="cap032" class="clip cap" data-start="18.250" data-duration="0.528" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">VERY</span> <span class="w key" style="--a:0.280s">MEAN</span></div>
+<div id="cap033" class="clip cap" data-start="18.870" data-duration="0.288" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">OH</span> <span class="w" style="--a:0.120s">YEAH</span></div>
+<div id="cap034" class="clip cap" data-start="19.250" data-duration="0.140" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">AND</span></div>
+<div id="cap035" class="clip cap" data-start="19.550" data-duration="0.748" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">OVER</span> <span class="w" style="--a:0.200s">THE</span> <span class="w" style="--a:0.340s">YEARS</span></div>
+<div id="cap036" class="clip cap" data-start="20.390" data-duration="0.780" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">I&#x27;VE</span> <span class="w" style="--a:0.180s">DEVELOPED</span> <span class="w" style="--a:0.680s">A</span></div>
+<div id="cap037" class="clip cap" data-start="21.170" data-duration="1.048" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">VERY</span> <span class="w key" style="--a:0.380s">THICK</span> <span class="w" style="--a:0.680s">SKIN</span></div>
+<div id="cap038" class="clip cap" data-start="22.310" data-duration="0.440" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">AND</span> <span class="w" style="--a:0.120s">I&#x27;LL</span> <span class="w" style="--a:0.300s">TELL</span></div>
+<div id="cap039" class="clip cap" data-start="22.750" data-duration="0.288" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">YOU</span> <span class="w" style="--a:0.120s">WHAT</span></div>
+<div id="cap040" class="clip cap" data-start="23.130" data-duration="0.177" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">MAKES</span></div>
+<div id="cap041" class="clip cap" data-start="23.370" data-duration="0.520" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.140s">SKIN</span></div>
+<div id="cap042" class="clip cap" data-start="23.890" data-duration="0.388" data-track-index="3" style="top:1330px"><span class="w key" style="--a:0.000s">THICKER</span></div>
+<div id="cap043" class="clip cap" data-start="24.370" data-duration="0.428" data-track-index="3" style="top:1330px"><span class="w key" style="--a:0.000s">MONEY</span></div>
+<div id="cap044" class="clip cap" data-start="26.090" data-duration="0.708" data-track-index="3" style="top:985px"><span class="w key" style="--a:0.000s">MONEY</span> <span class="w" style="--a:0.420s">MAKES</span></div>
+<div id="cap045" class="clip cap" data-start="26.890" data-duration="0.548" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">THE</span> <span class="w" style="--a:0.180s">SKIN</span></div>
+<div id="cap046" class="clip cap" data-start="27.530" data-duration="0.940" data-track-index="3" style="top:985px"><span class="w key" style="--a:0.000s">THICK</span> <span class="w" style="--a:0.360s">AND</span> <span class="w key" style="--a:0.520s">GREEN</span></div>
+<div id="cap047" class="clip cap" data-start="28.470" data-duration="0.248" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">YEAH</span></div>
+<div id="cap048" class="clip cap" data-start="28.810" data-duration="0.720" data-track-index="3" style="top:985px"><span class="w" style="--a:0.000s">YEAH</span> <span class="w" style="--a:0.400s">LIKE</span> <span class="w" style="--a:0.580s">AN</span></div>
+<div id="cap049" class="clip cap" data-start="29.530" data-duration="0.508" data-track-index="3" style="top:985px"><span class="w key" style="--a:0.000s">ALLIGATOR</span></div>
+<div id="cap050" class="clip cap" data-start="30.130" data-duration="0.528" data-track-index="3" style="top:1330px"><span class="w" style="--a:0.000s">DAMN</span> <span class="w" style="--a:0.260s">MAN</span></div>
+<div id="hook" class="clip layer" data-start="0.000" data-duration="2.400" data-track-index="4"><div class="hook"><b></b><i>JOHN MORGAN ON ONLINE HATE</i></div></div>
+<div id="tag0" class="clip layer" data-start="0.150" data-duration="2.200" data-track-index="5"><div class="tag" style="top:1190px">John Morgan</div></div>
+<div id="tag1" class="clip layer" data-start="2.550" data-duration="2.400" data-track-index="5"><div class="tag" style="top:1190px">Raw Law Media podcast host</div></div>
+<div id="credit" class="clip layer" data-start="28.500" data-duration="2.200" data-track-index="6"><div class="credit" style="top:1500px">From the Raw Law Media podcast</div></div>
+<audio id="voice" src="assets/sfx/voice.wav" data-start="0" data-duration="30.700" data-media-start="0" data-track-index="9" data-volume="1" data-audio-group="master"></audio>
+<hf-audio-group id="master" data-label="Mix final" data-volume="1"></hf-audio-group>
+<audio id="sfx00" src="assets/sfx/lhm2_sub_hit.wav" data-start="0.000" data-duration="0.700" data-track-index="5" data-volume="0.7079" data-audio-group="master"></audio>
+<audio id="sfx01" src="assets/sfx/lhm2_smooth_whoosh.wav" data-start="2.154" data-duration="0.550" data-track-index="6" data-volume="0.5135" data-audio-group="master"></audio>
+<audio id="sfx02" src="assets/sfx/lhm2_comic_pop.wav" data-start="13.623" data-duration="0.120" data-track-index="7" data-volume="0.4613" data-audio-group="master"></audio>
+<audio id="sfx03" src="assets/sfx/lhm2_short_riser.wav" data-start="22.316" data-duration="0.520" data-track-index="5" data-volume="0.2328" data-audio-group="master"></audio>
+<audio id="sfx04" src="assets/sfx/lhm2_reveal_impact.wav" data-start="24.345" data-duration="0.431" data-track-index="6" data-volume="0.6397" data-audio-group="master"></audio>
+<audio id="sfx05" src="assets/sfx/lhm2_scratch.wav" data-start="29.181" data-duration="0.350" data-track-index="7" data-volume="0.6046" data-audio-group="master"></audio>
+</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Musiques de fond. Jamais de musique commerciale : uniquement des pistes dont la licence autorise l'usage.
+# Ajouter une piste : déposer le fichier ici et décrire sa licence (license, source, attribution si cc-by).
+# Les pistes « generated: » sont des fonds simples synthétisés localement : des bouche-trous, pas de la production.
+tracks:
+  - {id: pad_calm, file: pad_calm.wav, moods: [calm, emotional, inspiring, storytelling], license: original, source: "generated:pad_calm"}
+  - {id: pulse_upbeat, file: pulse_upbeat.wav, moods: [upbeat, energetic, funny, fast], license: original, source: "generated:pulse_upbeat"}
+  - {id: tension_drone, file: tension_drone.wav, moods: [tense, dramatic, suspense], license: original, source: "generated:tension_drone"}

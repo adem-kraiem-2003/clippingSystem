@@ -1,0 +1,68 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.53,
+    "end": 6.25,
+    "text": "Mother fucker back up nigga. What the fuck would you go back up back the fuck up gang?",
+    "first_word": "w_000001",
+    "last_word": "w_000018",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  },
+  {
+    "id": "s_00002",
+    "start": 7.45,
+    "end": 11.15,
+    "text": "Holy fucking shit back up. You stupid motherfucker",
+    "first_word": "w_000019",
+    "last_word": "w_000026",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  },
+  {
+    "id": "s_00003",
+    "start": 12.27,
+    "end": 16.39,
+    "text": "Well, we were doing a science experiment nigga get your bitch ass back. All right, come on",
+    "first_word": "w_000027",
+    "last_word": "w_000043",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  },
+  {
+    "id": "s_00004",
+    "start": 16.39,
+    "end": 19.61,
+    "text": "These doors open your dumbest fuck on God. No, I'm not",
+    "first_word": "w_000044",
+    "last_word": "w_000054",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  },
+  {
+    "id": "s_00005",
+    "start": 19.61,
+    "end": 22.09,
+    "text": "Me you know see what you got",
+    "first_word": "w_000055",
+    "last_word": "w_000061",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  },
+  {
+    "id": "s_00006",
+    "start": 22.57,
+    "end": 29.37,
+    "text": "We nor stand off on this charge. I want a better girl. All right. Can we back up, please?",
+    "first_word": "w_000062",
+    "last_word": "w_000080",
+    "avg_logprob": -0.378,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.595
+  }
+]

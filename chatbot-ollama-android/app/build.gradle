@@ -1,0 +1,49 @@
+// EXEMPLE de app/build.gradle (Groovy) pour OllamaChat. NE PAS écraser le fichier généré par Android Studio :
+// son bloc « android { } » et ses numéros de version (compileSdk, plugin) correspondent à VOTRE Android Studio.
+// Il suffit de vérifier trois choses dans le fichier généré :
+//   1. defaultConfig : minSdk 26   (le hachage PBKDF2 et java.util.Base64 exigent l'API 26)
+//   2. dependencies : ajouter recyclerview et les deux lignes testImplementation ci-dessous
+//   3. aucune autre bibliothèque n'est nécessaire (pas de Room, Retrofit, Gson, ViewModel, ViewBinding…)
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.ollamachat'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.example.ollamachat"
+        minSdk 26
+        targetSdk 35 // jamais 37 : Android 17 bloque le réseau local (10.0.2.2) sans ACCESS_LOCAL_NETWORK (projet réel : 36)
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    // Déjà présentes dans un projet « Empty Views Activity » (les numéros peuvent différer, c'est sans importance)
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // À ajouter : la liste des messages et de l'historique
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+
+    // Tests unitaires (dossier src/test/java)
+    testImplementation 'junit:junit:4.13.2'
+    // org.json existe dans Android mais pas dans les tests sur ordinateur : on ajoute la vraie bibliothèque
+    testImplementation 'org.json:json:20240303'
+}

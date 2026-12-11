@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 545px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 3.680s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 545px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 545px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1390px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 4s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="4" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1A · 5/13</div>
+  <div class="mk-name">Chart Grow</div>
+  <div class="mk-hyp">barres qui poussent du bas avec un compteur qui monte jusqu&#x27;à la valeur, la dernière barre en vert</div>
+  <div class="mk-band">
+<div class="mk-upper"><img class="mk-blurred" src="backdrop_a.jpg" alt=""><div class="m-stage"><!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  @property --n { syntax: "<integer>"; initial-value: 0; inherits: false; }
+  .m-chart .card {
+    position: absolute; left: 70px; right: 70px; top: 26px;
+    box-sizing: border-box; padding: 24px 40px 16px;
+    border-radius: 32px;
+    background: linear-gradient(160deg, rgba(24, 30, 40, 0.9), rgba(8, 11, 16, 0.84));
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    animation: cg-card 420ms var(--ease-out) 0s both;
+  }
+  .m-chart .title { font: 900 34px "Pop"; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); letter-spacing: 0.04em; }
+  .m-chart .plot {
+    position: relative; height: 320px; margin-top: 10px;
+    display: flex; align-items: flex-end; justify-content: center; gap: 46px;
+    border-bottom: 4px solid rgba(255, 255, 255, 0.2);
+  }
+  .m-chart .grid {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.07) 0 2px, transparent 2px 64px);
+  }
+  .m-chart .col { position: relative; width: 210px; height: 100%; }
+  .m-chart .bar {
+    position: absolute; left: 0; right: 0; bottom: 0; height: var(--h);
+    border-radius: 16px 16px 5px 5px;
+    background: linear-gradient(180deg, var(--tone), var(--tone-dark));
+    box-shadow: 0 0 40px var(--glow);
+    transform-origin: 50% 100%;
+    animation: cg-grow 820ms var(--ease-expo) var(--t) both;
+  }
+  .m-chart .val {
+    position: absolute; left: -90px; right: -90px; bottom: 8px; text-align: center;
+    font: 900 54px "Pop"; color: #fff; white-space: nowrap;
+    animation: cg-ride 820ms var(--ease-expo) var(--t) both;
+  }
+  .m-chart .count { counter-reset: n var(--n); }
+  .m-chart .count::after { content: var(--prefix) counter(n) var(--suffix); }
+  .m-chart .final { position: absolute; left: 0; right: 0; opacity: 0; }
+  .m-chart .val .final { animation: cg-show 1ms linear calc(var(--t) + 820ms) both; }
+  .m-chart .label {
+    position: absolute; left: -40px; right: -40px; top: calc(100% + 10px); text-align: center;
+    font: 700 30px "UI"; text-transform: uppercase; color: rgba(255, 255, 255, 0.72);
+    animation: cg-fade 400ms ease var(--t) both;
+  }
+  .m-chart .foot { height: 52px; }
+  @keyframes cg-card { from { opacity: 0; transform: translateY(-24px) scale(0.96); } to { opacity: 1; transform: none; } }
+  @keyframes cg-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  @keyframes cg-ride { from { transform: translateY(0); opacity: 0; } 12% { opacity: 1; } to { transform: translateY(calc(-1 * var(--h))); opacity: 1; } }
+  @keyframes cg-hide { to { opacity: 0; } }
+  @keyframes cg-show { to { opacity: 1; } }
+  @keyframes cg-fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes cg-count-0 { from { --n: 0; } to { --n: 30; } }
+  @keyframes cg-count-1 { from { --n: 0; } to { --n: 37; } }
+</style>
+<div class="m m-chart exit">
+  <div class="card">
+    <div class="title">Minutes away</div>
+    <div class="plot">
+      <div class="grid"></div>
+      <div class="col" style="--t:0.500s;--h:199px;--tone:#ffffff;--tone-dark:#8a8f99;--glow:rgba(255, 255, 255, 0.2)"><div class="bar"></div><div class="val"><span class="count" style="--prefix:'';--suffix:' min';animation:cg-count-0 820ms var(--ease-expo) 0.500s both,cg-hide 1ms linear 1.320s both"></span><span class="final">30 min</span></div><div class="label">Before</div></div>
+      <div class="col" style="--t:1.400s;--h:246px;--tone:var(--red);--tone-dark:#8c1616;--glow:rgba(255, 59, 59, 0.35)"><div class="bar"></div><div class="val"><span class="count" style="--prefix:'';--suffix:' min';animation:cg-count-1 820ms var(--ease-expo) 1.400s both,cg-hide 1ms linear 2.220s both"></span><span class="final">37 min</span></div><div class="label">Missed exit</div></div>
+    </div>
+    <div class="foot"></div>
+  </div>
+</div>
+</div></div><div class="mk-lower"><img src="backdrop_low.jpg" alt=""></div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : number, comparison, money, payoff<br><b>son : item → data.tick / data.ascending · end → data.success</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:12.50%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:35.00%;--c:#2bff6b"><i></i><span>item</span></div><div class="mk-tick" style="left:55.50%;--c:#ff8a00"><i></i><span>end</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

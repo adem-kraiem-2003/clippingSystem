@@ -1,0 +1,477 @@
+[
+{
+"text": "Who",
+"start": 0.0,
+"end": 0.24
+},
+{
+"text": "is",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "it",
+"start": 0.48,
+"end": 0.56
+},
+{
+"text": "that",
+"start": 0.56,
+"end": 0.64
+},
+{
+"text": "makes",
+"start": 0.64,
+"end": 0.84
+},
+{
+"text": "the",
+"start": 0.84,
+"end": 1.1
+},
+{
+"text": "money",
+"start": 1.1,
+"end": 1.54
+},
+{
+"text": "in",
+"start": 1.54,
+"end": 2.44
+},
+{
+"text": "the",
+"start": 2.44,
+"end": 2.68
+},
+{
+"text": "hip",
+"start": 2.68,
+"end": 2.98
+},
+{
+"text": "-hop?",
+"start": 2.98,
+"end": 3.18
+},
+{
+"text": "Is",
+"start": 3.38,
+"end": 3.62
+},
+{
+"text": "it",
+"start": 3.62,
+"end": 3.72
+},
+{
+"text": "the",
+"start": 3.72,
+"end": 3.82
+},
+{
+"text": "artist",
+"start": 3.82,
+"end": 4.04
+},
+{
+"text": "makes",
+"start": 4.04,
+"end": 4.24
+},
+{
+"text": "money?",
+"start": 4.24,
+"end": 4.5
+},
+{
+"text": "Do",
+"start": 4.7,
+"end": 5.06
+},
+{
+"text": "they",
+"start": 5.06,
+"end": 5.16
+},
+{
+"text": "have",
+"start": 5.16,
+"end": 5.3
+},
+{
+"text": "a",
+"start": 5.3,
+"end": 5.42
+},
+{
+"text": "manager",
+"start": 6.06,
+"end": 6.46
+},
+{
+"text": "that's",
+"start": 6.46,
+"end": 6.86
+},
+{
+"text": "taking",
+"start": 6.86,
+"end": 7.08
+},
+{
+"text": "a",
+"start": 7.08,
+"end": 7.24
+},
+{
+"text": "cut,",
+"start": 7.24,
+"end": 7.58
+},
+{
+"text": "an",
+"start": 7.78,
+"end": 8.02
+},
+{
+"text": "agent's",
+"start": 8.02,
+"end": 8.38
+},
+{
+"text": "taking",
+"start": 8.38,
+"end": 8.62
+},
+{
+"text": "a",
+"start": 8.62,
+"end": 8.78
+},
+{
+"text": "cut,",
+"start": 8.78,
+"end": 8.94
+},
+{
+"text": "a",
+"start": 9.0,
+"end": 9.12
+},
+{
+"text": "PR",
+"start": 9.12,
+"end": 9.32
+},
+{
+"text": "person",
+"start": 9.32,
+"end": 9.6
+},
+{
+"text": "taking",
+"start": 9.6,
+"end": 9.78
+},
+{
+"text": "a",
+"start": 9.78,
+"end": 9.88
+},
+{
+"text": "cut,",
+"start": 9.88,
+"end": 9.88
+},
+{
+"text": "a",
+"start": 10.04,
+"end": 10.04
+},
+{
+"text": "label's",
+"start": 10.04,
+"end": 10.44
+},
+{
+"text": "taking",
+"start": 10.44,
+"end": 10.54
+},
+{
+"text": "a",
+"start": 10.54,
+"end": 10.66
+},
+{
+"text": "cut?",
+"start": 10.66,
+"end": 10.66
+},
+{
+"text": "Like,",
+"start": 10.9,
+"end": 11.02
+},
+{
+"text": "yeah,",
+"start": 11.1,
+"end": 11.18
+},
+{
+"text": "who",
+"start": 11.28,
+"end": 11.72
+},
+{
+"text": "is",
+"start": 11.72,
+"end": 11.84
+},
+{
+"text": "it?",
+"start": 11.84,
+"end": 11.98
+},
+{
+"text": "All",
+"start": 12.14,
+"end": 12.36
+},
+{
+"text": "of",
+"start": 12.36,
+"end": 12.48
+},
+{
+"text": "the",
+"start": 12.48,
+"end": 12.56
+},
+{
+"text": "above.",
+"start": 12.56,
+"end": 12.9
+},
+{
+"text": "I",
+"start": 13.46,
+"end": 13.7
+},
+{
+"text": "mean,",
+"start": 13.7,
+"end": 13.9
+},
+{
+"text": "obviously,",
+"start": 14.32,
+"end": 14.74
+},
+{
+"text": "artists",
+"start": 14.74,
+"end": 15.22
+},
+{
+"text": "definitely,",
+"start": 15.22,
+"end": 15.6
+},
+{
+"text": "you",
+"start": 15.6,
+"end": 16.14
+},
+{
+"text": "know,",
+"start": 16.14,
+"end": 16.24
+},
+{
+"text": "make",
+"start": 16.34,
+"end": 16.52
+},
+{
+"text": "money.",
+"start": 16.52,
+"end": 16.82
+},
+{
+"text": "If",
+"start": 18.12,
+"end": 18.52
+},
+{
+"text": "a",
+"start": 18.52,
+"end": 18.92
+},
+{
+"text": "hundred",
+"start": 18.92,
+"end": 19.06
+},
+{
+"text": "bucks",
+"start": 19.06,
+"end": 19.28
+},
+{
+"text": "come",
+"start": 19.28,
+"end": 19.78
+},
+{
+"text": "in,",
+"start": 19.78,
+"end": 20.08
+},
+{
+"text": "you",
+"start": 20.36,
+"end": 20.82
+},
+{
+"text": "know,",
+"start": 20.82,
+"end": 20.92
+},
+{
+"text": "from",
+"start": 21.0,
+"end": 21.16
+},
+{
+"text": "all",
+"start": 21.16,
+"end": 21.5
+},
+{
+"text": "those",
+"start": 21.5,
+"end": 21.78
+},
+{
+"text": "sources",
+"start": 21.78,
+"end": 22.14
+},
+{
+"text": "of",
+"start": 22.14,
+"end": 22.34
+},
+{
+"text": "revenue",
+"start": 22.34,
+"end": 22.98
+},
+{
+"text": "you're",
+"start": 22.98,
+"end": 23.16
+},
+{
+"text": "talking",
+"start": 23.16,
+"end": 23.3
+},
+{
+"text": "about,",
+"start": 23.3,
+"end": 23.46
+},
+{
+"text": "how",
+"start": 23.66,
+"end": 23.88
+},
+{
+"text": "much",
+"start": 23.88,
+"end": 24.0
+},
+{
+"text": "do",
+"start": 24.0,
+"end": 24.08
+},
+{
+"text": "you",
+"start": 24.08,
+"end": 24.08
+},
+{
+"text": "think",
+"start": 24.08,
+"end": 24.16
+},
+{
+"text": "the",
+"start": 24.16,
+"end": 24.26
+},
+{
+"text": "artist",
+"start": 24.26,
+"end": 24.42
+},
+{
+"text": "sees?",
+"start": 24.42,
+"end": 24.7
+},
+{
+"text": "Out",
+"start": 25.24,
+"end": 25.4
+},
+{
+"text": "of",
+"start": 25.4,
+"end": 25.52
+},
+{
+"text": "a",
+"start": 25.52,
+"end": 25.64
+},
+{
+"text": "hundred",
+"start": 25.64,
+"end": 25.82
+},
+{
+"text": "dollars,",
+"start": 25.82,
+"end": 26.12
+},
+{
+"text": "maybe",
+"start": 26.28,
+"end": 26.64
+},
+{
+"text": "two",
+"start": 26.64,
+"end": 26.94
+},
+{
+"text": "dollars.",
+"start": 26.94,
+"end": 27.28
+},
+{
+"text": "Holy",
+"start": 27.72,
+"end": 28.06
+},
+{
+"text": "shit.",
+"start": 28.06,
+"end": 28.32
+}
+]

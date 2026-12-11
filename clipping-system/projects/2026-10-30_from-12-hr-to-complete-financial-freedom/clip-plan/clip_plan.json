@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 86.4,
+      "end": 175.1,
+      "duration": 89.344,
+      "hook": "He worked overnight at Target to help his mom",
+      "topic": "Gabe : la mère qui galère, le job de nuit chez Target, puis Juvon salue son geste",
+      "reason": "Histoire émotionnelle complète, finit sur Juvon « I've got to commend that ». Au montage : couper le passage « it sucks » (2:08-2:41) pour garder ~50 s. Risque faible.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "He came home to help his mom",
+      "caption": "Doing it for family 🙏 @dwnengine",
+      "text_overlay": "HE CAME HOME FOR HIS MOM",
+      "snapped": {
+        "start": 85.866,
+        "end": 175.21,
+        "first_word": "w_000223",
+        "last_word": "w_000473",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "But, you know, I was in college for two years.",
+        "last_words": "got to commend that. I've got to commend that, honestly."
+      },
+      "evidence": {
+        "heat_max": 0.859,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -20.56
+      }
+    },
+    {
+      "id": "clip_002",
+      "status": "approved",
+      "start": 278.7,
+      "end": 319.2,
+      "duration": 40.246,
+      "hook": "If someone else did it, why can't you?",
+      "topic": "« If someone else has done it, why can't you » repris par Juvon",
+      "reason": "Phrase-règle répétée par les deux, Juvon conclut « that's what I preach ». Bonne citation.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Why can't you?",
+      "caption": "Somebody did it. So can you 💯 @dwnengine",
+      "text_overlay": "WHY NOT YOU?",
+      "snapped": {
+        "start": 278.954,
+        "end": 319.2,
+        "first_word": "w_000764",
+        "last_word": "w_000874",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "I found you could you know my my TikTok for",
+        "last_words": "can't like there should be no reason for that exactly"
+      },
+      "evidence": {
+        "heat_max": 0.776,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -21.12
+      }
+    },
+    {
+      "id": "clip_003",
+      "status": "approved",
+      "start": 333.8,
+      "end": 361.6,
+      "duration": 28.72,
+      "hook": "YouTube is simple. It's not easy",
+      "topic": "Simple mais pas facile, ne pas trop compliquer",
+      "reason": "Idée courte et partageable (zone chaude 10). Surtout Gabe qui parle ; Juvon à l'écran.",
+      "context_needed": "aucun",
+      "estimated_quality": 6,
+      "title": "Simple, not easy",
+      "caption": "Don't overcomplicate it 🎯 @dwnengine",
+      "text_overlay": "SIMPLE ≠ EASY",
+      "snapped": {
+        "start": 333.578,
+        "end": 362.298,
+        "first_word": "w_000909",
+        "last_word": "w_000972",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "To be completely honest, YouTube seems simple. I'm not going",
+        "last_words": "to overcomplicate it. You don't got to do all that."
+      },
+      "evidence": {
+        "heat_max": 0.95,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -19.48
+      }
+    },
+    {
+      "id": "clip_004",
+      "status": "approved",
+      "start": 471.5,
+      "end": 532.5,
+      "duration": 61.434,
+      "hook": "9 videos. 11 views max. Then this happened",
+      "topic": "9 vidéos à 2 vues, puis 500, 10k, 50k, 500k ; Juvon : combien auraient abandonné",
+      "reason": "Zone chaude 6, retournement fort et chiffres, Juvon intervient. Meilleur clip probable.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "11 views to 500K",
+      "caption": "Most people quit at video 9 😳 @dwnengine",
+      "text_overlay": "11 VIEWS → 500K",
+      "snapped": {
+        "start": 471.2,
+        "end": 532.634,
+        "first_word": "w_001259",
+        "last_word": "w_001425",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "first nine videos like my first nine ten videos mm",
+        "last_words": "traction 11 views like this doesn't work it doesn't work"
+      },
+      "evidence": {
+        "heat_max": 0.975,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.91
+      }
+    },
+    {
+      "id": "clip_005",
+      "status": "approved",
+      "start": 666.6,
+      "end": 732.9,
+      "duration": 66.832,
+      "hook": "His first month monetized: $5K",
+      "topic": "Premier mois monétisé 5k « life-changing » en gardant son job à plein temps",
+      "reason": "Chiffre + émotion + preuve qu'on peut le faire en travaillant. Finit sur « some type of sacrifice ».",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "$5K while working full time",
+      "caption": "Still had his 9-5 💼 @dwnengine",
+      "text_overlay": "$5K WITH A FULL-TIME JOB",
+      "snapped": {
+        "start": 666.378,
+        "end": 733.21,
+        "first_word": "w_001795",
+        "last_word": "w_001956",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "uh 5k 5k 5k okay yeah okay how did how",
+        "last_words": "like you got some some type of sacrifice you know"
+      },
+      "evidence": {
+        "heat_max": 0.819,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -20.88
+      }
+    },
+    {
+      "id": "clip_006",
+      "status": "approved",
+      "start": 759.2,
+      "end": 815.7,
+      "duration": 56.72,
+      "hook": "One to two hours a day. That's it",
+      "topic": "Une à deux heures par jour, couper TikTok, Netflix, sorties",
+      "reason": "Conseil concret et chiffré. Mentions « party drink smoke » neutres (il a arrêté).",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "1-2 hours a day",
+      "caption": "Cut the distractions 📵 @dwnengine",
+      "text_overlay": "NO DOOM SCROLLING",
+      "snapped": {
+        "start": 759.0,
+        "end": 815.72,
+        "first_word": "w_002032",
+        "last_word": "w_002197",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "if you're really really locked in no doom scrolling no",
+        "last_words": "don't actually want to like cut the unnecessary stuff out"
+      },
+      "evidence": {
+        "heat_max": 0.593,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -22.55
+      }
+    },
+    {
+      "id": "clip_007",
+      "status": "approved",
+      "start": 911.7,
+      "end": 965.3,
+      "duration": 53.66,
+      "hook": "$5K to $15K in one month",
+      "topic": "Juvon salue le sacrifice, puis 5k → 15k le mois suivant",
+      "reason": "Zone chaude 2, Juvon parle beaucoup, chute « went straight from 5k to 15k ».",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "From 5K to 15K",
+      "caption": "Sacrifice pays 📈 @dwnengine",
+      "text_overlay": "5K → 15K",
+      "snapped": {
+        "start": 911.68,
+        "end": 965.34,
+        "first_word": "w_002464",
+        "last_word": "w_002606",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "a big like i said before i commend that bro",
+        "last_words": "god went straight from 5k to 15k yeah last month"
+      },
+      "evidence": {
+        "heat_max": 0.995,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.48
+      }
+    },
+    {
+      "id": "clip_008",
+      "status": "approved",
+      "start": 1048.7,
+      "end": 1109.0,
+      "duration": 60.806,
+      "hook": "He took a nap and woke up to 200K views",
+      "topic": "La vidéo qu'il croyait ratée : 800k vues, 6 500 $, 200k vues pendant une sieste",
+      "reason": "Zone chaude 1, anecdote avec chute. Un gros mot à biper.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "The video he thought would flop",
+      "caption": "Post it anyway 😴➡️💰 @dwnengine",
+      "text_overlay": "200K VIEWS IN 4 HOURS",
+      "snapped": {
+        "start": 1048.66,
+        "end": 1109.466,
+        "first_word": "w_002835",
+        "last_word": "w_002998",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "my one viral video that got like 800k, 800k views,",
+        "last_words": "got some good news yep yep i was like damn"
+      },
+      "evidence": {
+        "heat_max": 1.0,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.14
+      }
+    },
+    {
+      "id": "clip_009",
+      "status": "approved",
+      "start": 1174.0,
+      "end": 1229.6,
+      "duration": 55.69,
+      "hook": "Now he makes money while he sleeps",
+      "topic": "Sa vie qui change : sortir avec ses amis, gagner en dormant",
+      "reason": "Émotion positive (zone chaude 7), finit sur les amis retrouvés.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Money while I sleep",
+      "caption": "Freedom looks like this 🛌💸 @dwnengine",
+      "text_overlay": "MAKE MONEY WHILE YOU SLEEP",
+      "snapped": {
+        "start": 1173.92,
+        "end": 1229.61,
+        "first_word": "w_003167",
+        "last_word": "w_003334",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "It's definitely, that's when I would say that, you know,",
+        "last_words": "see my boys in yeah a minute I'm being honest"
+      },
+      "evidence": {
+        "heat_max": 0.97,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -19.26
+      }
+    },
+    {
+      "id": "clip_010",
+      "status": "approved",
+      "start": 1360.1,
+      "end": 1425.4,
+      "duration": 65.496,
+      "hook": "We're all just regular people",
+      "topic": "Prendre le risque ; Juvon : on est tous des gens normaux, c'est un écart de connaissance",
+      "reason": "Juvon parle beaucoup, message clair et universel.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "It's just a knowledge gap",
+      "caption": "Regular people, real results 🧠 @dwnengine",
+      "text_overlay": "THE ONLY THING MISSING",
+      "snapped": {
+        "start": 1359.914,
+        "end": 1425.41,
+        "first_word": "w_003690",
+        "last_word": "w_003853",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "like i said before man you see if someone has",
+        "last_words": "can see it can happen no matter who it is"
+      },
+      "evidence": {
+        "heat_max": 0.794,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -21.03
+      }
+    },
+    {
+      "id": "clip_011",
+      "status": "approved",
+      "start": 1777.7,
+      "end": 1797.3,
+      "duration": 19.94,
+      "hook": "You can have all the information and do nothing",
+      "topic": "Juvon : toute l'information du monde ne sert à rien sans action",
+      "reason": "Juvon seul, très citable, court.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Information is not enough",
+      "caption": "Take action ⚡ @dwnengine",
+      "text_overlay": "IT'S UP TO YOU",
+      "snapped": {
+        "start": 1777.38,
+        "end": 1797.32,
+        "first_word": "w_004744",
+        "last_word": "w_004816",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "thanks to you for taking action because you can have",
+        "last_words": "put in the work at the end of the day"
+      },
+      "evidence": {
+        "heat_max": 0.382,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -23.78
+      }
+    },
+    {
+      "id": "clip_012",
+      "status": "approved",
+      "start": 1824.4,
+      "end": 1877.3,
+      "duration": 53.456,
+      "hook": "Your competition is smaller than you think",
+      "topic": "Concurrence plus petite qu'on croit ; Juvon : ton état d'esprit te met devant",
+      "reason": "Zone chaude 4. Risque faible à moyen : « what are you doing bruh » envers d'autres chaînes, à juger.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Nobody knows what they're doing",
+      "caption": "Most people don't want it that bad 🏁 @dwnengine",
+      "text_overlay": "YOUR COMPETITION IS SMALL",
+      "snapped": {
+        "start": 1824.202,
+        "end": 1877.658,
+        "first_word": "w_004894",
+        "last_word": "w_005034",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "I'll be honest, you know, after, you know, you're in",
+        "last_words": "take the information, apply it, and want to actually win."
+      },
+      "evidence": {
+        "heat_max": 0.985,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.8
+      }
+    }
+  ]
+}

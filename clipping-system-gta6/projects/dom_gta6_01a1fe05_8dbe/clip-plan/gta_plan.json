@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "Show the new locked-car prompt: clone key or smash window.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 3.5,
+        "payoff_end": 8.8,
+        "reaction_end": 9.0
+      },
+      "criteria": {
+        "hook": 0.6,
+        "narrative_completeness": 0.6,
+        "standalone_clarity": 0.75,
+        "payoff": 0.55,
+        "visual_readability": 0.85
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "New mechanic shown clearly; the beach drive is left out."
+    }
+  ]
+}

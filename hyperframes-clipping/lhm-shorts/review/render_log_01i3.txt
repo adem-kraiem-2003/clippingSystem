@@ -1,0 +1,5 @@
+lhm_01i3/index.html écrit, 3116.9 s → 56.4 s (ouverture 2.9 s), 0 bips, 0 zooms, 0 schémas, 6 sons
+  lhm_01i3 : 6 sons, marge minimale 6.0 dB, bruit hors bruitages -74.7 dB  → ok
+lhm_01i3_master.mp4 {'avant_LUFS': -29.25, 'avant_TP': -8.4, 'apres_LUFS': -14.4, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01i3
+LOT TERMINE

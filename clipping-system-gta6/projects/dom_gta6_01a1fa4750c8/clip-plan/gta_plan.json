@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "From 'what is that?' to 'holy shit'.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 11.0,
+        "payoff_end": 25.5,
+        "reaction_end": 26.0
+      },
+      "criteria": {
+        "hook": 0.8,
+        "narrative_completeness": 0.8,
+        "standalone_clarity": 0.8,
+        "payoff": 0.75,
+        "visual_readability": 0.75
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Rare encounter and a strong reaction."
+    }
+  ]
+}

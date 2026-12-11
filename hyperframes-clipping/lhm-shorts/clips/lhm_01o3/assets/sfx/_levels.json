@@ -1,0 +1,14 @@
+{
+ "lhm2_comic_pop": {
+  "mean_db": -15.5,
+  "duration": 0.12
+ },
+ "lhm2_smooth_whoosh": {
+  "mean_db": -22.2,
+  "duration": 0.55
+ },
+ "lhm2_sub_hit": {
+  "mean_db": -17.9,
+  "duration": 0.7
+ }
+}

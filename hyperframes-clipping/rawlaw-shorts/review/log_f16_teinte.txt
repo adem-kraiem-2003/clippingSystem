@@ -1,0 +1,16 @@
+f16: lignes relues (18), vidéo de base conservée
+   23.61 s  pic  23.68 s  scene      wipe_air_0        gain   -1.8 dB  marge sous la voix  11.4 dB  (voix locale -10.7 dB, crête locale 1.4 dB)
+   24.92 s  pic  24.93 s  mot        word_soft_0       gain   -1.4 dB  marge sous la voix   6.3 dB  (voix locale -11.3 dB, crête locale 1.4 dB)
+   26.02 s  pic  26.18 s  scene      wipe_simple_1     gain   -8.5 dB  marge sous la voix   9.1 dB  (voix locale -13.7 dB, crête locale 1.5 dB)
+   29.12 s  pic  29.13 s  accent     accent_pluck_1    gain   -8.6 dB  marge sous la voix  20.1 dB  (voix locale -10.7 dB, crête locale 1.5 dB)
+   29.93 s  pic  30.23 s  accent     accent_air_2      gain  -13.1 dB  marge sous la voix  19.0 dB  (voix locale -14.4 dB, crête locale -1.2 dB)
+   32.48 s  pic  32.49 s  accent     accent_pluck_2    gain   -8.6 dB  marge sous la voix  20.5 dB  (voix locale -10.3 dB, crête locale 1.5 dB)
+   33.76 s  pic  34.20 s  scene      wipe_fast_1       gain  -12.2 dB  marge sous la voix  10.2 dB  (voix locale -24.2 dB, crête locale -6.1 dB)
+   34.93 s  pic  34.94 s  end        end_tink          gain   -5.1 dB  marge sous la voix  10.1 dB  (voix locale -15.2 dB, crête locale -0.1 dB)
+f16: 12 calques d'effet, 23 blocs de texte, 19 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f16\renders\f16_v1.mp4
+   38.7 MB · 36.2s video · rendered in 2m 46.0s
+   screenshot capture · hardware gpu · compile 2.8s · extract 0.3s · audio 2.4s · probe 1.3s · setup 6.5s · capture 1m 50.3s · encode 40.3s · assemble 2.9s
+f16_master.mp4 {'avant_LUFS': -17.42, 'avant_TP': -1.48, 'apres_LUFS': -14.3, 'apres_peak': -2.8, 'aac': '256k'}
+{"clip": "f16", "durée_s": 36.24, "dans_la_cible": true, "blocs": 38, "grands_changements": 32, "événements_par_minute": 96.0, "échecs": {}}
+fini : f16

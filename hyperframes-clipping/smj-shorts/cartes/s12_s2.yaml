@@ -1,0 +1,58 @@
+clip: s12s2
+sujet: ACCRO
+histoire: dossier_s12
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [438.26, 481.16]
+queue: 1.0
+retirer:
+- [439.04, 439.40, pause dans there are]
+- [444.10, 444.50, pause après that way]
+- [450.94, 451.38, pause avant right]
+- [456.54, 456.82, pause avant get]
+- [457.74, 458.00, pause après hit]
+- [460.78, 461.10, pause avant maximizes]
+- [462.72, 463.64, souffle après addiction]
+- [465.60, 465.96, pause dans the younger you are]
+- [467.76, 468.88, « because » et la pause avant addictive behavior]
+- [473.76, 474.20, pause avant and so after 15]
+- [475.92, 476.28, pause avant and so they started]
+- [478.16, 478.52, pause dans optimizing to addict]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 6.0, duree: 2.2}
+lignes:
+- phrase: there are things that are in the design that make it very addictive for children and it's intentionally designed that way
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: there's things called intermittent variable reward systems and very simply put it's likes and notifications right
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 0}
+- phrase: you have your algorithmic feed where they're throwing cat pictures or whatever in the thing that make you really get that dopamine hit
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 0}
+- phrase: and then they let you hit see the likes and notifications in a way that maximizes addiction
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  sans_texte: true
+- phrase: and they know that the younger you are the more likely you're going to be on this platform forever
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 0}
+- phrase: addictive behavior there's a lot of neuroscience that says that you get that addictive behavior before the age of 15
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: and so after 15 it's a lot harder
+  cadre: solo_ms
+  sans_texte: true
+- phrase: and so they started actually optimizing to addict younger and younger users of the platform
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  sans_texte: true

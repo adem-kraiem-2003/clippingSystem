@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny", "reaction"],
+    "emotion": "excited",
+    "pace": "fast",
+    "summary": "Course en jet-ski : un premier saut au-dessus de la baie, « I'm a natural », puis un deuxième saut en piqué et un 360.",
+    "moments": [
+      {"at": "t=0.5", "kind": "hook", "note": "le jet-ski en plein saut dès la première image"},
+      {"at": "w_000009", "kind": "reaction", "note": "« Yeah, I'm a natural »"},
+      {"at": "w_000019", "kind": "payoff", "note": "deuxième saut : « nose dive… 360 », « three f****** 60 »"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom lent et whoosh sur le deuxième saut ; la conduite sans parole est raccourcie"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000024:end",
+    "teaser": null,
+    "payoff": {"start": "w_000018", "end": "w_000024:end"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": {"tighten_over_s": 3, "keep_s": 1.5, "reason": "la conduite sans parole entre les deux sauts"},
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [
+    {"at": "w_000019", "until": "w_000021:end", "strength": "medium", "ease": "slow", "reason": "le deuxième saut : piqué et 360"}
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": ["w_000012", "w_000021", "w_000024"],
+    "hide": [],
+    "corrections": {"w_000010": "I'm a"}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Thinks He's A Natural On A Jet Ski In GTA 6", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {"at": "w_000019", "sound": "whoosh", "variant": "whoosh_soft", "level": "normal", "reason": "accompagne le deuxième saut"}
+  ],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zoom et effet sonore sur le saut, conduite raccourcie, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"}
+  ]
+}

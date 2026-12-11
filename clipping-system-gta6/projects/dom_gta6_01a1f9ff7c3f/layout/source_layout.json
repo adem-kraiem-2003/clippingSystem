@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "samples": 120,
+  "sample_times": [
+    0.66,
+    0.927,
+    1.193,
+    1.46,
+    1.726,
+    1.992,
+    2.259,
+    2.525,
+    2.792,
+    3.058,
+    3.325,
+    3.591,
+    3.857,
+    4.124,
+    4.39,
+    4.657,
+    4.923,
+    5.189,
+    5.456,
+    5.722,
+    5.989,
+    6.255,
+    6.521,
+    6.788,
+    7.054,
+    7.321,
+    7.587,
+    7.853,
+    8.12,
+    8.386,
+    8.653,
+    8.919,
+    9.185,
+    9.452,
+    9.718,
+    9.985,
+    10.251,
+    10.517,
+    10.784,
+    11.05,
+    11.317,
+    11.583,
+    11.849,
+    12.116,
+    12.382,
+    12.649,
+    12.915,
+    13.181,
+    13.448,
+    13.714,
+    13.981,
+    14.247,
+    14.513,
+    14.78,
+    15.046,
+    15.313,
+    15.579,
+    15.845,
+    16.112,
+    16.378,
+    16.645,
+    16.911,
+    17.178,
+    17.444,
+    17.71,
+    17.977,
+    18.243,
+    18.51,
+    18.776,
+    19.042,
+    19.309,
+    19.575,
+    19.842,
+    20.108,
+    20.374,
+    20.641,
+    20.907,
+    21.174,
+    21.44,
+    21.706,
+    21.973,
+    22.239,
+    22.506,
+    22.772,
+    23.038,
+    23.305,
+    23.571,
+    23.838,
+    24.104,
+    24.37,
+    24.637,
+    24.903,
+    25.17,
+    25.436,
+    25.702,
+    25.969,
+    26.235,
+    26.502,
+    26.768,
+    27.034,
+    27.301,
+    27.567,
+    27.834,
+    28.1,
+    28.366,
+    28.633,
+    28.899,
+    29.166,
+    29.432,
+    29.698,
+    29.965,
+    30.231,
+    30.498,
+    30.764,
+    31.031,
+    31.297,
+    31.563,
+    31.83,
+    32.096,
+    32.363
+  ],
+  "facecam": {
+    "face_box": [
+      0.8261,
+      0.1627,
+      0.0373,
+      0.0858
+    ],
+    "region": [
+      0.7188,
+      0.0,
+      0.2812,
+      0.4111
+    ],
+    "hits": 111,
+    "central": false,
+    "criteria": {
+      "persistence": {
+        "value": 0.925,
+        "threshold": 0.6,
+        "passed": true,
+        "note": ""
+      },
+      "cut_persistence": {
+        "value": 0.818,
+        "threshold": 0.6,
+        "passed": true,
+        "note": ""
+      },
+      "position_std": {
+        "value": 0.0074,
+        "threshold": 0.02,
+        "passed": true,
+        "note": ""
+      },
+      "background_ratio": {
+        "value": 0.311,
+        "threshold": 0.5,
+        "passed": true,
+        "note": ""
+      }
+    },
+    "confidence": 0.876,
+    "accepted": true
+  },
+  "candidates": [
+    {
+      "face_box": [
+        0.8261,
+        0.1627,
+        0.0373,
+        0.0858
+      ],
+      "region": [
+        0.7188,
+        0.0,
+        0.2812,
+        0.4111
+      ],
+      "hits": 111,
+      "central": false,
+      "criteria": {
+        "persistence": {
+          "value": 0.925,
+          "threshold": 0.6,
+          "passed": true,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.818,
+          "threshold": 0.6,
+          "passed": true,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0074,
+          "threshold": 0.02,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": 0.311,
+          "threshold": 0.5,
+          "passed": true,
+          "note": ""
+        }
+      },
+      "confidence": 0.876,
+      "accepted": true
+    },
+    {
+      "face_box": [
+        0.4654,
+        0.3557,
+        0.0796,
+        0.1621
+      ],
+      "region": [
+        0.4176,
+        0.2746,
+        0.1752,
+        0.3242
+      ],
+      "hits": 7,
+      "central": true,
+      "criteria": {
+        "persistence": {
+          "value": 0.058,
+          "threshold": 0.8,
+          "passed": false,
+          "note": ""
+        },
+        "cut_persistence": {
+          "value": 0.0,
+          "threshold": 0.6,
+          "passed": false,
+          "note": ""
+        },
+        "position_std": {
+          "value": 0.0002,
+          "threshold": 0.01,
+          "passed": true,
+          "note": ""
+        },
+        "background_ratio": {
+          "value": null,
+          "threshold": 0.3,
+          "passed": true,
+          "note": "gameplay trop stable pour comparer"
+        }
+      },
+      "confidence": 0.453,
+      "accepted": false
+    }
+  ],
+  "confidence": 0.876,
+  "sheet": "layout/source_layout_sheet.jpg",
+  "extra_masks": [],
+  "approved": true,
+  "approved_at": "2026-11-20T19:08:06+00:00"
+}

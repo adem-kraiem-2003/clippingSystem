@@ -1,0 +1,13 @@
+{
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "clip_score": 0.592,
+      "reason": "Good line, weak visuals during the joke.",
+      "errors": []
+    }
+  ],
+  "ok": true
+}

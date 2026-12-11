@@ -1,0 +1,64 @@
+<!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  @property --n { syntax: "<integer>"; initial-value: 0; inherits: false; }
+  .m-chart .card {
+    position: absolute; left: 70px; right: 70px; top: 26px;
+    box-sizing: border-box; padding: 24px 40px 16px;
+    border-radius: 32px;
+    background: linear-gradient(160deg, rgba(24, 30, 40, 0.9), rgba(8, 11, 16, 0.84));
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    animation: cg-card 420ms var(--ease-out) 0s both;
+  }
+  .m-chart .title { font: 900 34px "Pop"; text-transform: uppercase; color: rgba(255, 255, 255, 0.7); letter-spacing: 0.04em; }
+  .m-chart .plot {
+    position: relative; height: ${plot_height}px; margin-top: 10px;
+    display: flex; align-items: flex-end; justify-content: center; gap: ${gap}px;
+    border-bottom: 4px solid rgba(255, 255, 255, 0.2);
+  }
+  .m-chart .grid {
+    position: absolute; inset: 0;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.07) 0 2px, transparent 2px ${grid_step}px);
+  }
+  .m-chart .col { position: relative; width: ${bar_width}px; height: 100%; }
+  .m-chart .bar {
+    position: absolute; left: 0; right: 0; bottom: 0; height: var(--h);
+    border-radius: 16px 16px 5px 5px;
+    background: linear-gradient(180deg, var(--tone), var(--tone-dark));
+    box-shadow: 0 0 40px var(--glow);
+    transform-origin: 50% 100%;
+    animation: cg-grow 820ms var(--ease-expo) var(--t) both;
+  }
+  .m-chart .val {
+    position: absolute; left: -90px; right: -90px; bottom: 8px; text-align: center;
+    font: 900 54px "Pop"; color: #fff; white-space: nowrap;
+    animation: cg-ride 820ms var(--ease-expo) var(--t) both;
+  }
+  .m-chart .count { counter-reset: n var(--n); }
+  .m-chart .count::after { content: var(--prefix) counter(n) var(--suffix); }
+  .m-chart .final { position: absolute; left: 0; right: 0; opacity: 0; }
+  .m-chart .val .final { animation: cg-show 1ms linear calc(var(--t) + 820ms) both; }
+  .m-chart .label {
+    position: absolute; left: -40px; right: -40px; top: calc(100% + 10px); text-align: center;
+    font: 700 30px "UI"; text-transform: uppercase; color: rgba(255, 255, 255, 0.72);
+    animation: cg-fade 400ms ease var(--t) both;
+  }
+  .m-chart .foot { height: 52px; }
+  @keyframes cg-card { from { opacity: 0; transform: translateY(-24px) scale(0.96); } to { opacity: 1; transform: none; } }
+  @keyframes cg-grow { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+  @keyframes cg-ride { from { transform: translateY(0); opacity: 0; } 12% { opacity: 1; } to { transform: translateY(calc(-1 * var(--h))); opacity: 1; } }
+  @keyframes cg-hide { to { opacity: 0; } }
+  @keyframes cg-show { to { opacity: 1; } }
+  @keyframes cg-fade { from { opacity: 0; } to { opacity: 1; } }
+  $count_keyframes
+</style>
+<div class="m m-chart exit">
+  <div class="card">
+    $title
+    <div class="plot">
+      <div class="grid"></div>
+      $bars
+    </div>
+    <div class="foot"></div>
+  </div>
+</div>

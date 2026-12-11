@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_002",
+  "analysis": {
+    "types": [
+      "funny",
+      "story"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Il note une piña colada 6,5 sur 10 puis glisse vers une leçon de vie : parfois il faut sauter dans le vide.",
+    "moments": [
+      {
+        "at": "w_000627",
+        "kind": "hook",
+        "note": "l'envie"
+      },
+      {
+        "at": "w_000642",
+        "kind": "punchline",
+        "note": "la note tiède"
+      },
+      {
+        "at": "w_000651",
+        "kind": "claim",
+        "note": "la morale"
+      },
+      {
+        "at": "w_000697",
+        "kind": "payoff",
+        "note": "la conclusion"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "STORYTELLING",
+    "profile": "CLEAN",
+    "reason": "Style 3 : confidence sur le saut dans le vide, texte central discret, plans de nature, rythme posé"
+  },
+  "structure": {
+    "start": "w_000627",
+    "end": "w_000702:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000688",
+      "end": "w_000702:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_000685",
+      "end": "w_000687",
+      "reason": "remplissage avant la morale",
+      "transition": "punch_in"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.45,
+    "keep_s": 0.25,
+    "keep_after": [],
+    "reason": "resserrer le silence avant la morale"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000697",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la conclusion"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000631",
+      "w_000644",
+      "w_000645",
+      "w_000646",
+      "w_000647",
+      "w_000652",
+      "w_000694"
+    ],
+    "hide": [
+      {
+        "start": "w_000668",
+        "end": "w_000668",
+        "reason": "mot remplacé dans « I don't||know »"
+      }
+    ],
+    "corrections": {
+      "w_000693": "leap of",
+      "w_000667": "I don't",
+      "w_000669": "know",
+      "w_000676": "f***"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Lost in Puerto Rico",
+      "at": "@start",
+      "until": "w_000640:end",
+      "style": "context",
+      "position": "middle",
+      "animation": "fade",
+      "purpose": "context"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_000650",
+      "until": "w_000658:end",
+      "reason": "le saut dans le vide",
+      "suggestion": "palm_pool_aerial",
+      "source": {
+        "kind": "asset",
+        "asset": "palm_pool_aerial"
+      },
+      "layout": "full"
+    },
+    {
+      "at": "w_000663",
+      "until": "w_000672:end",
+      "reason": "perdu au milieu de Porto Rico",
+      "suggestion": "forest_road_pov",
+      "source": {
+        "kind": "asset",
+        "asset": "forest_road_pov"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_000650",
+      "sound": "transition",
+      "variant": null,
+      "level": "subtle",
+      "reason": "passage au plan de nature"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "texte central discret, sous-titres sobres corrigés, deux plans de nature en illustration, effet de transition"
+  }
+}

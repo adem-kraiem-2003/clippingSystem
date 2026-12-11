@@ -1,0 +1,145 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 0.92,
+    "text": "Mwah, mwah.",
+    "first_word": "w_000001",
+    "last_word": "w_000002",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00002",
+    "start": 0.92,
+    "end": 2.96,
+    "text": "Can we just sit here and goon to this?",
+    "first_word": "w_000003",
+    "last_word": "w_000011",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00003",
+    "start": 2.96,
+    "end": 5.32,
+    "text": "This is the game of the year, bro.",
+    "first_word": "w_000012",
+    "last_word": "w_000019",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00004",
+    "start": 5.7,
+    "end": 6.24,
+    "text": "Bro, you're a goon.",
+    "first_word": "w_000020",
+    "last_word": "w_000023",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00005",
+    "start": 7.18,
+    "end": 8.4,
+    "text": "Skip to the fucking.",
+    "first_word": "w_000024",
+    "last_word": "w_000027",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00006",
+    "start": 9.4,
+    "end": 10.88,
+    "text": "Wait, why is this actually interesting?",
+    "first_word": "w_000028",
+    "last_word": "w_000033",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00007",
+    "start": 14.46,
+    "end": 15.68,
+    "text": "Is that a butthole?",
+    "first_word": "w_000034",
+    "last_word": "w_000037",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00008",
+    "start": 18.34,
+    "end": 20.04,
+    "text": "What in the fuck?",
+    "first_word": "w_000038",
+    "last_word": "w_000041",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00009",
+    "start": 20.76,
+    "end": 22.36,
+    "text": "Nigga, what the fuck?",
+    "first_word": "w_000042",
+    "last_word": "w_000045",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00010",
+    "start": 24.96,
+    "end": 28.7,
+    "text": "Bro, this magic school bus ass episode, nigga.",
+    "first_word": "w_000046",
+    "last_word": "w_000053",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00011",
+    "start": 30.9,
+    "end": 31.66,
+    "text": "Hold on.",
+    "first_word": "w_000054",
+    "last_word": "w_000055",
+    "avg_logprob": -0.401,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.469
+  },
+  {
+    "id": "s_00012",
+    "start": 34.41,
+    "end": 35.83,
+    "text": "Yo, turn the volume up",
+    "first_word": "w_000056",
+    "last_word": "w_000060",
+    "avg_logprob": -0.494,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.17
+  },
+  {
+    "id": "s_00013",
+    "start": 36.23,
+    "end": 37.99,
+    "text": "I need shut up shut up shut the fuck up",
+    "first_word": "w_000061",
+    "last_word": "w_000070",
+    "avg_logprob": -0.494,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.17
+  }
+]

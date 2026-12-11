@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny"],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "Dom croise un gars heureux en canoë et le descend en flammes jusqu'à « Get a yacht ».",
+    "moments": [
+      {"at": "w_000026", "kind": "hook", "note": "« Oh, he's canoeing? » : la cible apparaît"},
+      {"at": "w_000064", "kind": "punchline", "note": "« Get a yacht. »"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "humour parlé sur un plan de jeu calme : sous-titres sobres, ni zoom ni effet"
+  },
+  "structure": {
+    "start": "w_000026",
+    "end": "w_000066:end",
+    "teaser": null,
+    "payoff": {"start": "w_000061", "end": "w_000066:end"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": ["w_000037", "w_000050", "w_000060", "w_000066"],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Told A Happy Canoe Guy To Get A Yacht In GTA 6", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, sous-titres, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image : insulte visible à 14,8 s et 21,9 s"}
+  ]
+}

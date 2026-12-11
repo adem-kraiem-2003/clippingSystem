@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espacements (grille de 8 dp, DESIGN.md) -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="screen_margin">24dp</dimen>
+
+    <!-- Rayons -->
+    <dimen name="radius_bubble">18dp</dimen>
+    <dimen name="radius_bubble_corner">4dp</dimen>
+    <dimen name="radius_card">16dp</dimen>
+    <dimen name="radius_input">26dp</dimen>
+    <dimen name="radius_button">28dp</dimen>
+    <dimen name="radius_sheet">28dp</dimen>
+
+    <!-- Tailles -->
+    <dimen name="size_touch">48dp</dimen>
+    <dimen name="size_icon_button">44dp</dimen>
+    <dimen name="size_button">56dp</dimen>
+    <dimen name="size_header">56dp</dimen>
+    <dimen name="size_avatar_sm">32dp</dimen>
+    <dimen name="size_avatar">48dp</dimen>
+    <dimen name="size_icon">24dp</dimen>
+
+    <!-- Typographie (DESIGN.md) -->
+    <dimen name="text_headline_lg">26sp</dimen>
+    <dimen name="text_headline_md">22sp</dimen>
+    <dimen name="text_headline_sm">18sp</dimen>
+    <dimen name="text_body_lg">16sp</dimen>
+    <dimen name="text_body_md">14sp</dimen>
+    <dimen name="text_label">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+</resources>

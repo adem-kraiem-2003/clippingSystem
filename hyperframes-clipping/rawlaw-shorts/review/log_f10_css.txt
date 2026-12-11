@@ -1,0 +1,15 @@
+   29.22 s  pic  29.51 s  mot        sub_hit_0         gain   -4.1 dB  marge sous la voix   8.3 dB  (voix locale -12.2 dB, crête locale 0.4 dB)
+   30.76 s  pic  30.77 s  humor      comic_pop         gain   -5.1 dB  marge sous la voix   6.0 dB  (voix locale -12.9 dB, crête locale 1.4 dB)
+   32.50 s  pic  32.51 s  accent     accent_pluck_2    gain   -9.6 dB  marge sous la voix  18.1 dB  (voix locale -13.7 dB, crête locale 0.5 dB)
+   34.31 s  pic  34.61 s  transition smooth_whoosh     gain   -5.3 dB  marge sous la voix  11.6 dB  (voix locale -13.9 dB, crête locale 1.6 dB)
+   35.86 s  pic  35.97 s  noeud      node_blip_0       gain   -7.6 dB  marge sous la voix   7.5 dB  (voix locale -12.5 dB, crête locale 1.5 dB)
+   36.58 s  pic  36.59 s  noeud      node_confirm_0    gain   -8.5 dB  marge sous la voix   9.8 dB  (voix locale -12.5 dB, crête locale 1.5 dB)
+   37.40 s  pic  37.51 s  noeud      node_blip_1       gain   -9.7 dB  marge sous la voix   6.0 dB  (voix locale -16.0 dB, crête locale 1.5 dB)
+   40.35 s  pic  40.36 s  end        end_tink          gain   -3.5 dB  marge sous la voix   7.3 dB  (voix locale -16.4 dB, crête locale 1.4 dB)
+f10: 11 calques d'effet, 17 blocs de texte, 22 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f10\renders\f10_v1.mp4
+   34.3 MB · 41.7s video · rendered in 2m 28.6s
+   screenshot capture · hardware gpu · compile 1.9s · extract 0.2s · audio 2.8s · probe 0.8s · setup 9.3s · capture 1m 38.9s · encode 31.7s · assemble 3.2s
+f10_master.mp4 {'avant_LUFS': -16.46, 'avant_TP': -1.46, 'apres_LUFS': -14.3, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f10", "durée_s": 41.66, "dans_la_cible": true, "blocs": 39, "grands_changements": 30, "événements_par_minute": 79.2, "échecs": {}}
+fini : f10

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f0f4-2dec-70de-b553-104a1c5c48eb.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 24.5,
+      "duration": 24.57,
+      "hook": "Dasgas Dom roasts a happy canoe guy",
+      "topic": "Dom mocks an NPC canoeing happily while racing past in a boat in GTA 6",
+      "reason": "Funny running commentary by Dom over a scenic boat ride, with his afro wig on the facecam.",
+      "context_needed": "none",
+      "estimated_quality": 6,
+      "title": "Dasgas Dom has no mercy for this canoe guy in GTA 6",
+      "caption": "\"Get a yacht\" 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 24.57,
+        "first_word": "w_000001",
+        "last_word": "w_000066",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "Hey, hook us a brick, fat ass. You better call",
+        "last_words": "you and your canoe. Broke ass, nigga. Get a yacht."
+      },
+      "evidence": null
+    }
+  ]
+}

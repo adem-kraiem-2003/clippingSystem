@@ -1,0 +1,71 @@
+{
+  "project": "2026-09-29_hitting-60-million-subs-right-nowww",
+  "stream_type": "live IRL et jeu (IShowSpeed, 1 h), signaux revisionnage + commentaires",
+  "label_origin": "plan v2 rédigé par Claude et approuvé en entier par l'utilisateur le 2026-09-29",
+  "limits": "Sélection validée, pas une annotation exhaustive : un moment absent n'est pas forcément mauvais, la précision mesurée est une borne basse.",
+  "moments": [
+    {
+      "id": "clip_001",
+      "start": 269.48,
+      "end": 328.03,
+      "tier": "selected",
+      "title": "Speed's Safety Plan Before Flying With Balloons 🎈"
+    },
+    {
+      "id": "clip_002",
+      "start": 714.13,
+      "end": 762.23,
+      "tier": "selected",
+      "title": "Speed Does A Backflip In A Balloon Harness"
+    },
+    {
+      "id": "clip_003",
+      "start": 970.06,
+      "end": 990.52,
+      "tier": "selected",
+      "title": "Speed Is Back Streaming Every Day"
+    },
+    {
+      "id": "clip_004",
+      "start": 1590.38,
+      "end": 1613.31,
+      "tier": "selected",
+      "title": "What Speed Gives His 60 Millionth Subscriber"
+    },
+    {
+      "id": "clip_005",
+      "start": 2164.23,
+      "end": 2190.35,
+      "tier": "selected",
+      "title": "If Little Speed Could See This…"
+    },
+    {
+      "id": "clip_006",
+      "start": 2395.24,
+      "end": 2431.58,
+      "tier": "selected",
+      "title": "Speed Realizes The Balloons Might Not Bring Him Down"
+    },
+    {
+      "id": "clip_007",
+      "start": 2976.39,
+      "end": 3050.59,
+      "tier": "selected",
+      "title": "Speed Told Fans To Unsubscribe… 20,000 Did 😭"
+    },
+    {
+      "id": "clip_008",
+      "start": 3310.6,
+      "end": 3356.2,
+      "tier": "selected",
+      "title": "The Balloons Actually Lifted Speed Off The Ground"
+    },
+    {
+      "id": "clip_009",
+      "start": 3464.17,
+      "end": 3530.0,
+      "tier": "selected",
+      "title": "Speed Hit 60 Million In The Air… Then He Fell 😭"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_005",
+  "analysis": {
+    "types": [
+      "narrative",
+      "emotional"
+    ],
+    "emotion": "inspiring",
+    "pace": "medium",
+    "summary": "À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt aurait échoué.",
+    "moments": [
+      {
+        "at": "w_003342",
+        "kind": "hook",
+        "note": "la pensée d'ouverture"
+      },
+      {
+        "at": "w_003364",
+        "kind": "context",
+        "note": "le rêve"
+      },
+      {
+        "at": "w_003418",
+        "kind": "claim",
+        "note": "le résultat"
+      },
+      {
+        "at": "w_003445",
+        "kind": "payoff",
+        "note": "le retournement"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : récit de vie en frise animée (16 ans, 21 ans), route en B-roll pour le travail quotidien"
+  },
+  "structure": {
+    "start": "w_003342",
+    "end": "w_003454:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003431",
+      "end": "w_003454:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.7,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "resserrer la seule hésitation longue (« if I… »)"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003418",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le résultat"
+    },
+    {
+      "at": "w_003445",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le retournement final"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "kinetic",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003372",
+      "w_003363",
+      "w_003408",
+      "w_003409",
+      "w_003448",
+      "w_003418",
+      "w_003419",
+      "w_003420"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "HIS TWO DREAMS AT 16",
+      "at": "@start",
+      "until": "w_003359:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003364",
+      "until": "w_003388:end",
+      "reason": "les deux rêves",
+      "suggestion": "juvon_005_timeline_a",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_005_timeline_a"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003390",
+      "until": "w_003402:end",
+      "reason": "le travail de chaque jour, la route en pleine image",
+      "suggestion": "forest_road_pov",
+      "source": {
+        "kind": "asset",
+        "asset": "forest_road_pov"
+      },
+      "layout": "full"
+    },
+    {
+      "at": "w_003404",
+      "until": "w_003422:end",
+      "reason": "ce qui s'est passé à 21 ans",
+      "suggestion": "juvon_005_timeline_b",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_005_timeline_b"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003364",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "entrée de la frise"
+    },
+    {
+      "at": "w_003408",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "21 ans"
+    },
+    {
+      "at": "w_003420",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "le million"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres blancs mot par mot, frise animée en deux temps, B-roll de route, zooms légers, effets discrets"
+  }
+}

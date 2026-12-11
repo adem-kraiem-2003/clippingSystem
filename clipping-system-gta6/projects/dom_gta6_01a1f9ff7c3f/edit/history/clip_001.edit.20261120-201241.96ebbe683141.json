@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "Jason prend sa douche pendant que Dom commente : « this n**** got no buns », « watch that luscious hair », puis « I can't wear this wig ».",
+    "moments": [
+      {
+        "at": "w_000010",
+        "kind": "hook",
+        "note": "« Where the f*** is my shower curtains? »"
+      },
+      {
+        "at": "w_000030",
+        "kind": "punchline",
+        "note": "« Yo, this n**** got no buns »"
+      },
+      {
+        "at": "w_000062",
+        "kind": "payoff",
+        "note": "« I can't wear this wig »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom rapide et effet comique sur « got no buns » ; nudité floutée tout le clip"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000072:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000062",
+      "end": "w_000072:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000030",
+      "until": "w_000035:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« this n**** got no buns »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000035",
+      "w_000072"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Says Jason Has No Buns In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000034",
+      "sound": "comedy",
+      "variant": "cartoon_boing",
+      "level": "normal",
+      "reason": "effet comique sur « no buns »"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, gros sous-titres mot par mot, zoom et effet comique, nudité floutée, insultes bipées, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    },
+    {
+      "x": 0.28,
+      "y": 0.66,
+      "w": 0.4,
+      "h": 0.34,
+      "reason": "nudité : fesses du personnage, sur tout le clip (demande de l'utilisateur, +18)"
+    }
+  ]
+}

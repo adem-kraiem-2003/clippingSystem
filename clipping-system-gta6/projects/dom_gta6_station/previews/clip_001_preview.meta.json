@@ -1,0 +1,36 @@
+{
+  "key": {
+    "render": "4c2706291161198546ea1770d2cbc2fe17047813e09fade8e1c46cacb1d83fa0",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_001",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "coupes : 46 % du clip retirés : envisager de resserrer les bornes du clip dans le plan de clips"
+  ],
+  "qc": "ok",
+  "duration": 21.733333333333327,
+  "raw": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_station\\clips_raw\\clip_001_source.mp4",
+  "created_at": "2026-11-20T18:33:15+00:00",
+  "elapsed_s": 30.7
+}

@@ -1,0 +1,15 @@
+   17.58 s  pic  17.74 s  scene      wipe_simple_0     gain  -10.3 dB  marge sous la voix   6.0 dB  (voix locale -18.6 dB, crête locale -0.1 dB)
+   20.36 s  pic  20.37 s  detail     tick_b_0          gain   -2.8 dB  marge sous la voix  15.3 dB  (voix locale -12.4 dB, crête locale 1.4 dB)
+   21.08 s  pic  21.09 s  detail     tick_select_0     gain   -8.3 dB  marge sous la voix  12.4 dB  (voix locale -15.1 dB, crête locale 1.4 dB)
+   21.72 s  pic  21.73 s  detail     tick_a_1          gain   -2.0 dB  marge sous la voix  14.0 dB  (voix locale -17.0 dB, crête locale -2.3 dB)
+   22.24 s  pic  22.68 s  scene      wipe_fast_0       gain   -4.5 dB  marge sous la voix  12.6 dB  (voix locale -14.1 dB, crête locale 1.5 dB)
+   24.53 s  pic  24.55 s  payoff     reveal_impact     gain   -3.9 dB  marge sous la voix   8.2 dB  (voix locale -11.4 dB, crête locale 1.5 dB)
+   27.04 s  pic  27.33 s  mot        sub_hit_0         gain   -4.4 dB  marge sous la voix   7.8 dB  (voix locale -13.0 dB, crête locale 0.1 dB)
+   27.97 s  pic  27.98 s  end        end_tink          gain   -5.9 dB  marge sous la voix  13.1 dB  (voix locale -13.0 dB, crête locale -0.9 dB)
+f02: 11 calques d'effet, 15 blocs de texte, 16 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f02\renders\f02_v1.mp4
+   33.2 MB · 29.3s video · rendered in 3m 0.7s
+   screenshot capture · hardware gpu · compile 2.0s · extract 0.2s · audio 1.6s · probe 0.8s · setup 7.8s · capture 2m 42.8s · encode (during capture) 2m 42.8s · assemble 5.8s
+f02_master.mp4 {'avant_LUFS': -16.62, 'avant_TP': -1.53, 'apres_LUFS': -14.3, 'apres_peak': -3.0, 'aac': '256k'}
+{"clip": "f02", "durée_s": 29.28, "dans_la_cible": true, "blocs": 30, "grands_changements": 22, "événements_par_minute": 102.5, "échecs": {}}
+fini : f02

@@ -1,0 +1,44 @@
+{
+  "category": "cinematic_moment",
+  "description": "Story scene: Jason fixes a sink under a kitchen counter while a woman in a bikini stands nearby; she then hands him a box. On the facecam Dom puts both hands on his head.",
+  "visual_evidence": [
+    {
+      "t": 77.75,
+      "frame": "frame_01.jpg",
+      "observation": "Jason lies under the kitchen sink while a woman in a bikini stands by the counter."
+    },
+    {
+      "t": 81.568,
+      "frame": "frame_04.jpg",
+      "observation": "Close rear shot of the woman in a bikini next to Jason."
+    },
+    {
+      "t": 86.659,
+      "frame": "frame_08.jpg",
+      "observation": "The woman holds out a box to Jason; on-screen subtitles mention her dad."
+    },
+    {
+      "t": 87.932,
+      "frame": "frame_09.jpg",
+      "observation": "On the facecam, Dom has both hands on his head."
+    }
+  ],
+  "gameplay_interest_score": 0.6,
+  "visual_potential_score": 0.5,
+  "confidence": 0.75,
+  "factors": {
+    "unexpectedness": 0.5,
+    "visual_clarity": 0.6,
+    "intensity": 0.4,
+    "narrative_completeness": 0.6,
+    "standalone_value": 0.5
+  },
+  "setup_start": 77.75,
+  "event_start": 82.841,
+  "peak_time": 87.932,
+  "resolution_end": 91.75,
+  "before": "Jason repairs a leaking sink in a kitchen.",
+  "after": "The woman gives Jason a box as thanks.",
+  "recommended_clip_format": "STORY_DRIVEN",
+  "reason": "Story cutscene with a visible facecam reaction; suggestive bikini close-ups need a platform check."
+}

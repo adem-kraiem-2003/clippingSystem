@@ -1,0 +1,46 @@
+[
+  {
+    "id": "s_00001",
+    "start": 4.02,
+    "end": 8.78,
+    "text": "Nice easy cash nice",
+    "first_word": "w_000001",
+    "last_word": "w_000004",
+    "avg_logprob": -0.476,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.272
+  },
+  {
+    "id": "s_00002",
+    "start": 9.54,
+    "end": 11.88,
+    "text": "You did your thing lion tiger",
+    "first_word": "w_000005",
+    "last_word": "w_000010",
+    "avg_logprob": -0.476,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.272
+  },
+  {
+    "id": "s_00003",
+    "start": 13.96,
+    "end": 16.18,
+    "text": "Fucks that noise fuck",
+    "first_word": "w_000011",
+    "last_word": "w_000014",
+    "avg_logprob": -0.476,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.272
+  },
+  {
+    "id": "s_00004",
+    "start": 17.18,
+    "end": 27.6,
+    "text": "Somebody's here. What the fuck you better hear some robin is motherfucker",
+    "first_word": "w_000015",
+    "last_word": "w_000026",
+    "avg_logprob": -0.476,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.272
+  }
+]

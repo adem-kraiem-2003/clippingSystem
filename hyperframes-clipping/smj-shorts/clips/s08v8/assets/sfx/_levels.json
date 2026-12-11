@@ -1,0 +1,38 @@
+{
+ "lhm2_end_tink": {
+  "mean_db": -25.8,
+  "duration": 0.231
+ },
+ "lhm2_sub_hit_0": {
+  "mean_db": -17.9,
+  "duration": 0.7
+ },
+ "lhm2_sub_hit_1": {
+  "mean_db": -17.9,
+  "duration": 0.7
+ },
+ "lhm2_tic_0": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_wipe_simple_0": {
+  "mean_db": -19.2,
+  "duration": 0.575
+ },
+ "lhm2_word_plate_0": {
+  "mean_db": -28.4,
+  "duration": 0.489
+ },
+ "lhm2_word_plate_1": {
+  "mean_db": -28.4,
+  "duration": 0.489
+ },
+ "lhm2_word_soft_0": {
+  "mean_db": -21.9,
+  "duration": 0.527
+ },
+ "lhm2_word_soft_1": {
+  "mean_db": -21.9,
+  "duration": 0.527
+ }
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "fa2d16ae4790835a11818e62",
+  "duration_s": 183.007,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 4,
+  "shortlisted": [
+    "gtw_0002"
+  ],
+  "pending": [],
+  "rejected": [],
+  "moments": [
+    {
+      "moment_id": "gtam_0001",
+      "window_id": "gtw_0002",
+      "rank": 1,
+      "start_time": 77.75,
+      "end_time": 91.75,
+      "category": "cinematic_moment",
+      "description": "Story scene: Jason fixes a sink under a kitchen counter while a woman in a bikini stands nearby; she then hands him a box. On the facecam Dom puts both hands on his head.",
+      "visual_evidence": [
+        {
+          "t": 77.75,
+          "frame": "frame_01.jpg",
+          "observation": "Jason lies under the kitchen sink while a woman in a bikini stands by the counter."
+        },
+        {
+          "t": 81.568,
+          "frame": "frame_04.jpg",
+          "observation": "Close rear shot of the woman in a bikini next to Jason."
+        },
+        {
+          "t": 86.659,
+          "frame": "frame_08.jpg",
+          "observation": "The woman holds out a box to Jason; on-screen subtitles mention her dad."
+        },
+        {
+          "t": 87.932,
+          "frame": "frame_09.jpg",
+          "observation": "On the facecam, Dom has both hands on his head."
+        }
+      ],
+      "signal_evidence": [
+        {
+          "signal": "local_motion",
+          "t": 79.75,
+          "value": 65.164,
+          "z": 38.99
+        },
+        {
+          "signal": "loudness_jump",
+          "t": 82.0,
+          "value": 8.84,
+          "z": null
+        },
+        {
+          "signal": "cut",
+          "t": 79.75,
+          "value": 65.27,
+          "z": 35.85
+        },
+        {
+          "signal": "camera_motion",
+          "t": 80.0,
+          "value": 0.0153,
+          "z": null
+        }
+      ],
+      "gameplay_interest_score": 0.6,
+      "visual_potential_score": 0.5,
+      "confidence": 0.75,
+      "ranking_factors": {
+        "unexpectedness": 0.5,
+        "visual_clarity": 0.6,
+        "intensity": 0.4,
+        "narrative_completeness": 0.6,
+        "standalone_value": 0.5,
+        "rarity": 0.7
+      },
+      "narrative_context": {
+        "setup_start": 77.75,
+        "event_start": 82.841,
+        "peak_time": 87.932,
+        "resolution_end": 91.75,
+        "before": "Jason repairs a leaking sink in a kitchen.",
+        "after": "The woman gives Jason a box as thanks."
+      },
+      "recommended_clip_format": "STORY_DRIVEN",
+      "reason": "Story cutscene with a visible facecam reaction; suggestive bikini close-ups need a platform check.",
+      "assessor": "claude_skill"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 0.0,
+    "end": 15.25,
+    "peak": 6.75,
+    "families": [
+      "motion",
+      "shock",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 15.0,
+    "hint": "crash_explosion",
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 6.75,
+        "value": 46.586,
+        "z": 10.22
+      },
+      {
+        "signal": "warm_flash",
+        "t": 12.75,
+        "value": 49.16,
+        "z": null
+      },
+      {
+        "signal": "audio_transient",
+        "t": 1.5,
+        "value": 1.585561,
+        "z": 4.07
+      },
+      {
+        "signal": "cut",
+        "t": 6.75,
+        "value": 45.94,
+        "z": 10.73
+      },
+      {
+        "signal": "camera_motion",
+        "t": 6.25,
+        "value": 0.0088,
+        "z": null
+      }
+    ]
+  }
+]

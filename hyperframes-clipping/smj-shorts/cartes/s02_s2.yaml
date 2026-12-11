@@ -1,0 +1,67 @@
+clip: s02s2
+sujet: LIKE
+histoire: dossier_s02
+reglages: {ancre: [540, 286], taille: 210, ecart: 10, maison: [972, 330], pouces: 100, ecartement: [52, 26, 26]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [2062.74, 2097.15]
+queue: 1.0
+retirer:
+- [2065.02, 2065.60, "premier « he was like »"]
+- [2076.24, 2076.94, "premier « to » de « to to do »"]
+- [2080.06, 2081.44, "« um »"]
+- [2091.54, 2093.22, "« and so »"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, a: 10.4, duree: 2.2}
+mots_cles: []
+lignes:
+- phrase: i was talking to the guy that invented the like button
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  texte:
+  - cap:i was talking
+  - cap:to the guy
+  - cap:that invented the
+  - cap:like button
+- phrase: and he was like we meant for this to be joy like and happiness
+  cadre: solo_ms
+- phrase: he's like but we realized that the lack of likes
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN}
+- phrase: actually made people feel stronger than having the likes
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN}
+- phrase: so it was actually a tool to do like thumbs down is really what it is for not having the thumbs up
+  camera: humour
+  intensite: 2
+  cadre: solo_ms
+- phrase: and then they also realized that the advertising model wanted certainty on behavior
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN}
+- phrase: and negative certainty and negative click like headlines or whatever
+  camera: poussee
+  intensite: 1
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: clickbait actually works better
+  cadre: solo_cu
+  sans_texte: true
+- phrase: it optimizes for that psychology
+  cadre: solo_ms
+  fx: {type: derriere, mot: PSYCHOLOGY, style: affiche}
+  affiche: {mot: PSYCHOLOGY, couleur: blanc, depuis: psychology, sortie: ligne}
+- phrase: so i think the advertising model is the broken part
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN}

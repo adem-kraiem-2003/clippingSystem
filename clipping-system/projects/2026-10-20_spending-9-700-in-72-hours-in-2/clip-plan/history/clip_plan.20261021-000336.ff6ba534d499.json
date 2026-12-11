@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\Spending $9,700 in 72 hours in 2 different countries.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 148.1,
+      "end": 169.6,
+      "duration": 21.542,
+      "hook": "I might be the best driver in the world.",
+      "topic": "Vantardise puis sortie ratée à Porto Rico",
+      "reason": "Mise en place et chute : il se vante d'être un pilote de F1, rate la sortie une seconde plus tard (+7 minutes de route), râle sur les sorties de Porto Rico puis conclut qu'il veut quand même y emménager. Zone chaude 3 (énergie audio), rythme rapide, le retournement est dans les mots.",
+      "context_needed": "Aucun : la phrase d'ouverture se comprend seule. Contient des gros mots (non masqués).",
+      "estimated_quality": 7,
+      "title": "Best Driver in the World... Until the Exit",
+      "caption": "F1 driver? He missed the exit 5 seconds later 😭",
+      "text_overlay": "F1 DRIVER MATERIAL 🏎️",
+      "snapped": {
+        "start": 148.138,
+        "end": 169.68,
+        "first_word": "w_000409",
+        "last_word": "w_000483",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "I might be the best driver in the world. I",
+        "last_words": "lie, I'm a dead ass thinking about moving out here."
+      },
+      "evidence": {
+        "heat_max": 0.986,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -13.66
+      }
+    },
+    {
+      "id": "clip_002",
+      "status": "proposed",
+      "start": 218.8,
+      "end": 237.3,
+      "duration": 18.476,
+      "hook": "If they got pina coladas, I gotta have one.",
+      "topic": "Note d'une piña colada puis leçon de vie",
+      "reason": "Il note une piña colada « 6,5 sur 10 » puis enchaîne sur « il faut parfois sauter dans le vide » alors qu'il est perdu au milieu de Porto Rico. Zone chaude 2. Le glissement comique vers la morale est le ressort ; clip léger, plus court que la cible.",
+      "context_needed": "Aucun. L'image du verre aide mais n'est pas nécessaire.",
+      "estimated_quality": 5,
+      "title": "A 6.5/10 Pina Colada and a Life Lesson",
+      "caption": "Sometimes you gotta jump off the ledge 🍹",
+      "text_overlay": "RATING: 6.5/10 🍹",
+      "snapped": {
+        "start": 218.954,
+        "end": 237.43,
+        "first_word": "w_000627",
+        "last_word": "w_000702",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "If they got pina coladas, I gotta have one. Smooth",
+        "last_words": "little faith. You don't know where life's gonna take you."
+      },
+      "evidence": {
+        "heat_max": 0.993,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -13.45
+      }
+    },
+    {
+      "id": "clip_003",
+      "status": "proposed",
+      "start": 642.0,
+      "end": 673.8,
+      "duration": 31.92,
+      "hook": "I was posting clips on YouTube in high school without knowing it was a business.",
+      "topic": "Origine du « faceless YouTube »",
+      "reason": "Histoire d'origine en quatre temps : il poste des clips au lycée, a des vues mais pas d'argent, découvre que d'autres en vivent à plus grande échelle, comprend qu'il le faisait déjà. Zone chaude 9. Sujet recherché par le public « business » ; l'interjection (« faceless YouTube ») est utile.",
+      "context_needed": "Il ne dit pas à qui il parle (une rencontre à l'hôtel) ; la phrase d'ouverture « Well I started like recording clips » suppose une question : l'accroche écrite compense.",
+      "estimated_quality": 7,
+      "title": "How I Started Faceless YouTube",
+      "caption": "From high school clips to a real business model.",
+      "text_overlay": "HIGH SCHOOL → BUSINESS",
+      "snapped": {
+        "start": 641.95,
+        "end": 673.87,
+        "first_word": "w_001971",
+        "last_word": "w_002097",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "Well I started like recording clips. This is when I",
+        "last_words": "about it and then you're stuck with it ever since."
+      },
+      "evidence": {
+        "heat_max": 0.915,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -15.72
+      }
+    },
+    {
+      "id": "clip_004",
+      "status": "proposed",
+      "start": 1164.6,
+      "end": 1183.3,
+      "duration": 18.962,
+      "hook": "Six out of ten overall. The oxtail was a seven. The other stuff was a three.",
+      "topic": "Verdict sur la cuisine dominicaine",
+      "reason": "Avis net et drôle en trois notes (6, 7, puis la chute « three »). Se comprend sans contexte. Court, sans signal d'audience : retenu pour la phrase citable.",
+      "context_needed": "Aucun.",
+      "estimated_quality": 6,
+      "title": "Honest Review of Dominican Food",
+      "caption": "Oxtail 7. The rest? 3. 😭",
+      "text_overlay": "HONEST FOOD REVIEW 🍽️",
+      "snapped": {
+        "start": 1164.458,
+        "end": 1183.42,
+        "first_word": "w_003272",
+        "last_word": "w_003328",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "Oh, y 'all got real oxtails, gang. Food wasn't all",
+        "last_words": "a seven. The other shit was probably like a three."
+      },
+      "evidence": {
+        "heat_max": 0.433,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -20.43
+      }
+    },
+    {
+      "id": "clip_005",
+      "status": "proposed",
+      "start": 1186.9,
+      "end": 1220.0,
+      "duration": 33.25,
+      "hook": "When I was 16 I had two dreams: the NBA and becoming a millionaire.",
+      "topic": "Millionnaire à 21 ans : pourquoi attendre",
+      "reason": "Récit personnel avec retournement : il est devenu millionnaire à 21 ans, et affirme que s'il avait commencé plus tôt (19 ou 20 ans) il n'y serait « probablement pas » arrivé. Phrase finale forte. Voix off, commence sur une pensée complète.",
+      "context_needed": "Aucun. Affirmation personnelle non vérifiable : à ne pas présenter comme un conseil financier.",
+      "estimated_quality": 7,
+      "title": "Why I Became a Millionaire at 21",
+      "caption": "He dropped out at 21 and became a millionaire. Here's the twist.",
+      "text_overlay": "NBA OR MILLIONAIRE? 🏀💰",
+      "snapped": {
+        "start": 1186.89,
+        "end": 1220.14,
+        "first_word": "w_003342",
+        "last_word": "w_003454",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "it's easy to stay focused on what happens next and",
+        "last_words": "i most likely wouldn't have been a millionaire at 21."
+      },
+      "evidence": {
+        "heat_max": 0.816,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.89
+      }
+    },
+    {
+      "id": "clip_006",
+      "status": "proposed",
+      "start": 1229.0,
+      "end": 1278.7,
+      "duration": 49.092,
+      "hook": "Delayed gratification is going to be your best friend.",
+      "topic": "Pas de raccourci : réussir vite te laisse fauché",
+      "reason": "Passage le plus citable de la vidéo : succès ≠ du jour au lendemain, il faut échouer mille fois plus qu'on ne réussit, « tout ça n'a pas marché, il ne me reste que ça à essayer », fermeture sur « trying to get success fast will keep you broke forever ». Autonome, 50 s, ouverture et fin nettes. Peut se publier à la suite du clip_005, mais ne dépend pas de lui.",
+      "context_needed": "Aucun.",
+      "estimated_quality": 8,
+      "title": "Get Rich Quick Will Keep You Broke",
+      "caption": "Success does not happen overnight. 💯",
+      "text_overlay": "NO SHORTCUTS 🚫",
+      "snapped": {
+        "start": 1229.738,
+        "end": 1278.83,
+        "first_word": "w_003470",
+        "last_word": "w_003636",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "delayed gratification is going to be your best friend because",
+        "last_words": "trying to get success fast will keep you broke forever."
+      },
+      "evidence": {
+        "heat_max": 0.78,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.26
+      }
+    },
+    {
+      "id": "clip_007",
+      "status": "proposed",
+      "start": 1331.4,
+      "end": 1350.0,
+      "duration": 18.536,
+      "hook": "That is the worst hot chocolate I ever had in my life.",
+      "topic": "Petit-déjeuner : pire chocolat chaud contre meilleur pain perdu",
+      "reason": "Dispute à deux voix : « pire chocolat chaud de ma vie », puis un 10/10 sur le pain perdu que l'autre déteste, puis « best French toast I ever had ». Rythme vif, ton franc. Contient des gros mots (non masqués).",
+      "context_needed": "Aucun. On ne voit pas qui répond sans l'image.",
+      "estimated_quality": 6,
+      "title": "Worst Hot Chocolate vs Best French Toast",
+      "caption": "We did not agree on breakfast 😂",
+      "text_overlay": "BREAKFAST DEBATE 🥞",
+      "snapped": {
+        "start": 1331.594,
+        "end": 1350.13,
+        "first_word": "w_003750",
+        "last_word": "w_003827",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "That is the worst hot chocolate I ever had in",
+        "last_words": "I ever had. I'll tap in with this place, bro."
+      },
+      "evidence": {
+        "heat_max": 0.312,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -22.39
+      }
+    },
+    {
+      "id": "clip_008",
+      "status": "proposed",
+      "start": 1371.4,
+      "end": 1391.3,
+      "duration": 20.064,
+      "hook": "Two things I wanted to do on this trip, and I did neither.",
+      "topic": "Les deux regrets du voyage",
+      "reason": "Aveu drôle et relatable : nager avec les dauphins, jouer avec les singes, rien fait ; il promet de planifier mieux. Clôt le voyage. Court, sans signal d'audience.",
+      "context_needed": "Aucun. Contient un gros mot (non masqué).",
+      "estimated_quality": 6,
+      "title": "The Two Things I Missed in the Dominican Republic",
+      "caption": "Next trip: the whole plan, before I leave. 🐬🐒",
+      "text_overlay": "TRIP REGRET 🐬🐒",
+      "snapped": {
+        "start": 1371.306,
+        "end": 1391.37,
+        "first_word": "w_003864",
+        "last_word": "w_003930",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "I got to take this off. Two things that I",
+        "last_words": "my entire shit planned out before. I promise y 'all."
+      },
+      "evidence": {
+        "heat_max": 0.716,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.93
+      }
+    }
+  ]
+}

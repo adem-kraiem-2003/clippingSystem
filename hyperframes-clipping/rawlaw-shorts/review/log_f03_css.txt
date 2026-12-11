@@ -1,0 +1,16 @@
+   35.05 s  pic  35.07 s  payoff     reveal_impact     gain   -6.9 dB  marge sous la voix   6.0 dB  (voix locale -16.6 dB, crête locale -1.1 dB)
+   35.80 s  pic  35.96 s  scene      wipe_simple_2     gain  -10.8 dB  marge sous la voix  10.4 dB  (voix locale -14.8 dB, crête locale -0.8 dB)
+   38.96 s  pic  39.40 s  scene      wipe_fast_2       gain   -5.5 dB  marge sous la voix  14.5 dB  (voix locale -13.2 dB, crête locale 0.6 dB)
+   41.32 s  pic  41.43 s  noeud      node_blip_1       gain  -11.7 dB  marge sous la voix   6.0 dB  (voix locale -18.0 dB, crête locale 0.2 dB)
+   42.78 s  pic  42.79 s  noeud      node_confirm_1    gain  -13.1 dB  marge sous la voix   8.0 dB  (voix locale -18.9 dB, crête locale -3.1 dB)
+   43.53 s  pic  43.60 s  scene      wipe_air_2        gain   -4.3 dB  marge sous la voix   7.7 dB  (voix locale -16.8 dB, crête locale -1.1 dB)
+   45.22 s  pic  45.23 s  accent     accent_pluck_2    gain  -14.2 dB  marge sous la voix  18.1 dB  (voix locale -18.4 dB, crête locale -4.2 dB)
+   47.50 s  pic  47.51 s  end        end_tink          gain   -5.0 dB  marge sous la voix  13.6 dB  (voix locale -11.5 dB, crête locale -0.1 dB)
+f03: 23 calques d'effet, 23 blocs de texte, 26 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f03\renders\f03_v1.mp4
+   40.7 MB · 48.8s video · rendered in 3m 16.8s
+   screenshot capture · hardware gpu · compile 2.5s · extract 1.7s · audio 2.5s · probe 0.9s · setup 10.6s · capture 2m 18.4s · encode 33.4s · assemble 6.5s
+f03_master.mp4 {'avant_LUFS': -16.79, 'avant_TP': -1.47, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f03", "durée_s": 48.81, "dans_la_cible": false, "blocs": 49, "grands_changements": 34, "événements_par_minute": 94.7, "échecs": {"grands changements": [[43.81, 48.53]]}}
+ANTI-ENNUI : ECHEC
+fini : f03

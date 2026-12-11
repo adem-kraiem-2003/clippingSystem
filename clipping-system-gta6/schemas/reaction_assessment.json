@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/reaction_assessment.json",
+  "additionalProperties": false,
+  "properties": {
+    "reaction_type": {
+      "enum": [
+        "laugh",
+        "surprise",
+        "frustration",
+        "fear",
+        "excitement",
+        "emotion_shift",
+        "none"
+      ],
+      "title": "Reaction Type",
+      "type": "string"
+    },
+    "streamer_reaction_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Streamer Reaction Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "reaction_start": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Reaction Start"
+    },
+    "reaction_end": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Reaction End"
+    },
+    "evidence_quote": {
+      "maxLength": 200,
+      "title": "Evidence Quote",
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 300,
+      "title": "Reason",
+      "type": "string"
+    },
+    "assessment_id": {
+      "pattern": "^react_\\d{4}$",
+      "title": "Assessment Id",
+      "type": "string"
+    },
+    "cue_id": {
+      "pattern": "^rc_\\d{4}$",
+      "title": "Cue Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "reaction_type",
+    "streamer_reaction_score",
+    "confidence",
+    "reaction_start",
+    "reaction_end",
+    "evidence_quote",
+    "reason",
+    "assessment_id",
+    "cue_id"
+  ],
+  "title": "Évaluation de l'agent reaction (détection seule)",
+  "type": "object"
+}

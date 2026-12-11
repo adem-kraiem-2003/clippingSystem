@@ -1,0 +1,91 @@
+clip: s03
+sujet: DOCUMENTS
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [2706.82, 2709.68]
+source: [2667.68, 2784.80]
+queue: 1.0
+sons_animations: true
+tenir: [[2670.0, 2670.85]]
+retirer:
+- [2672.46, 2678.42, "« there's a movie about this… aaron sorkin… and the »"]
+- [2686.12, 2688.28, "« and gave it up to the world um »"]
+- [2700.08, 2705.65, "phrase cassée et trop dure pour un jeune public"]
+- [2710.76, 2781.06, "échange avec l'hôte"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, a: 3.1, duree: 2.2}
+mots_cles: []
+lignes:
+- phrase: you're literally reading their own material to them in court
+  sans_texte: true
+  page:
+    premiere: true
+    point: true
+    fin: {mot: court}
+    lignes:
+    - {texte: "you're literally", mot: you're}
+    - {texte: reading, mot: reading}
+    - {texte: "their own / material", mot: their, rouge: material}
+    - {texte: to them in court, mot: to}
+- phrase: a lot of this came to light because in 2021
+  camera: aucune
+  cadre: solo_cu
+  texte:
+  - cap:a lot of this came to light
+  - cap:because in
+  - gros:2021
+- phrase: an actual facebook employee
+  cadre: solo_ms
+- phrase: the woman left and she took the internal documents and the internal research of facebook
+  sans_texte: true
+  page:
+    fin: {mot: facebook}
+    lignes:
+    - {texte: the woman left, mot: the}
+    - {texte: she took, mot: she}
+    - {texte: "the internal / documents", mot: the, n: 2, rouge: documents}
+    - {texte: "the internal / research", mot: the, n: 3, rouge: research}
+    - {texte: of facebook, mot: of}
+- phrase: and basically launched it to the world
+  cadre: solo_ms
+- phrase: and so basically in court we're going in there and they're saying oh
+  cadre: solo_cu
+  animations:
+  - {nom: balance-scale, mot: court, duree: 1.5}
+- phrase: we didn't know we're not doing this on purpose
+  cadre: solo_ms
+  pastilles:
+  - {mot: didn't, texte: we didn't know}
+  - {mot: "on", texte: not on purpose}
+- phrase: and they have their own research studies saying that
+  cadre: solo_cu
+- phrase: children were being addicted and that this was causing body dysmorphia in young women
+  sans_texte: true
+  page:
+    avant: 1
+    etiquette: {mot: children, texte: their own research studies}
+    fin: {mot: women}
+    lignes:
+    - {texte: "children were / being addicted", mot: children, rouge: addicted}
+    - {texte: "body dysmorphia / in young women", mot: body, rouge: dysmorphia}
+- phrase: and i'm like you're literally reading their own material to them in court
+  cadre: solo_ms
+  animations:
+  - {nom: balance-scale, mot: court, duree: 1.6}
+- phrase: as proof they did it
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  cles: [proof]
+- phrase: they got the result it was very clear what it was doing
+  cadre: solo_ms
+- phrase: and they decided to do nothing about it
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  cles: [nothing]
+  texte:
+  - cap:and they decided to do
+  - gros:nothing
+  - cap:about it

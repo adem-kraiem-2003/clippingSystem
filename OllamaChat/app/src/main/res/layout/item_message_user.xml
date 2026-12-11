@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bulle de l'utilisateur (à droite). La largeur de la bulle est limitée à 85 % de l'écran par la ligne-guide.
+     La coche « lu » (done_all) des maquettes n'est pas reprise : Ollama n'a pas d'accusé de lecture. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.15" />
+
+    <TextView
+        android:id="@+id/tv_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bubble_user"
+        android:paddingStart="@dimen/space_md"
+        android:paddingTop="12dp"
+        android:paddingEnd="@dimen/space_md"
+        android:paddingBottom="12dp"
+        android:textAppearance="@style/TextAppearance.OC.BodyLg"
+        android:textColor="@color/color_on_bubble_user"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1"
+        app:layout_constraintStart_toEndOf="@id/guide_start"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Explique-moi la différence entre une Activity et un Fragment." />
+
+    <TextView
+        android:id="@+id/tv_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_xs"
+        android:layout_marginEnd="@dimen/space_xs"
+        android:textAppearance="@style/TextAppearance.OC.Caption"
+        android:textColor="@color/color_on_surface_muted"
+        app:layout_constraintEnd_toEndOf="@id/tv_message"
+        app:layout_constraintTop_toBottomOf="@id/tv_message"
+        tools:text="14:32" />
+</androidx.constraintlayout.widget.ConstraintLayout>

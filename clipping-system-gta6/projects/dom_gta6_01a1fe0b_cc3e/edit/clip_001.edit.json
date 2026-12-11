@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "funny",
+    "pace": "medium",
+    "summary": "La salle de sport de GTA 6 : développé couché avec compteur de répétitions, Dom rate sa série (« Set fail »), puis refuse les squats.",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "« We got to work for that 315 »"
+      },
+      {
+        "at": "w_000018",
+        "kind": "punchline",
+        "note": "« Set fail »"
+      },
+      {
+        "at": "w_000046",
+        "kind": "payoff",
+        "note": "« F*** a squat »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "nouveau mécanisme de GTA 6 : tout le développé couché est montré, dans l'ordre ; gros sous-titres, zoom rapide et record scratch sur « Set fail », zoom rapide sur les squats ; aucune coupe"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000049:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000044",
+      "end": "w_000049:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000018",
+      "until": "w_000019:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« Set fail » : la série est ratée"
+    },
+    {
+      "at": "w_000046",
+      "until": "w_000048:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« F*** a squat »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000019",
+      "w_000048"
+    ],
+    "hide": [
+      {
+        "start": "w_000038",
+        "end": "w_000039",
+        "reason": "mot coupé « f- » : l'invite des squats est à l'écran"
+      },
+      {
+        "start": "w_000043",
+        "end": "w_000043",
+        "reason": "tiret isolé"
+      }
+    ],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "GTA 6 Lets You Work Out And Dasgas Dom Failed The Bench Press",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000018",
+      "sound": "comedy",
+      "variant": "record_scratch",
+      "level": "normal",
+      "reason": "« Set fail » : la série est ratée"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "montage centré sur le jeu pour un nouveau mécanisme : le développé couché montré en entier et dans l'ordre, titre-phrase fixe, gros sous-titres mot par mot, zooms et effet comique sur l'échec, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

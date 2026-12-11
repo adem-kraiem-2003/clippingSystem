@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+projects/*
+!projects/.gitkeep
+
+# Assets : seuls les manifestes (licences) sont suivis, pas les fichiers médias.
+assets/*/*
+!assets/*/library.yaml

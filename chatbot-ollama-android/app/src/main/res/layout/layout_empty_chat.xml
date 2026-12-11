@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S2b Accueil du chat (conversation vide) — maquette de départ : maquettes/S2b_chat_vide_clair.png
+     Haut : icône + « Bonjour, prénom » + question, un peu au-dessus du centre.
+     Bas : 4 cartes de suggestion, près de la zone de saisie (faciles à atteindre avec le pouce).
+     Les animations d'apparition sont lancées par ChatActivity.playEmptyIntro() (util/Motion).
+     ScrollView : si le clavier est ouvert et que la place manque, l'accueil défile au lieu d'être coupé. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_md"
+        android:paddingTop="@dimen/space_lg"
+        android:paddingEnd="@dimen/space_md"
+        android:paddingBottom="12dp">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.8" />
+
+        <!-- Icône de l'assistant, avec un halo qui s'élargit une fois à l'ouverture -->
+        <FrameLayout
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal">
+
+            <View
+                android:id="@+id/v_empty_halo"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:background="@drawable/bg_circle_tonal" />
+
+            <ImageView
+                android:id="@+id/iv_empty_icon"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_gravity="center"
+                android:background="@drawable/bg_circle_tonal"
+                android:importantForAccessibility="no"
+                android:padding="18dp"
+                android:src="@drawable/ic_sparkle"
+                app:tint="@color/color_primary" />
+        </FrameLayout>
+
+        <!-- « Bonjour, Adem » : le prénom est mis en couleur dans le code (SpannableString) -->
+        <TextView
+            android:id="@+id/tv_empty_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.OC.HeadlineLg"
+            tools:text="Bonjour, Adem" />
+
+        <TextView
+            android:id="@+id/tv_empty_subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center"
+            android:text="@string/chat_empty_title"
+            android:textAppearance="@style/TextAppearance.OC.BodyLg"
+            android:textColor="@color/color_on_surface_muted" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.2"
+            android:minHeight="@dimen/space_xl" />
+
+        <!-- Suggestions : 2 rangées de 2 cartes de même largeur (layout_weight="1" dans le style) -->
+        <LinearLayout
+            android:id="@+id/row_suggestions_1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/card_explain"
+                style="@style/Widget.OC.SuggestionCard"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_lightbulb"
+                    app:tint="@color/color_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/suggestion_explain"
+                    android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                    android:textColor="@color/color_on_surface" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/suggestion_explain_hint"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_code"
+                style="@style/Widget.OC.SuggestionCard"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_code"
+                    app:tint="@color/color_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/suggestion_code"
+                    android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                    android:textColor="@color/color_on_surface" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/suggestion_code_hint"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/row_suggestions_2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/card_summarize"
+                style="@style/Widget.OC.SuggestionCard"
+                android:layout_marginEnd="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_short_text"
+                    app:tint="@color/color_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/suggestion_summarize"
+                    android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                    android:textColor="@color/color_on_surface" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/suggestion_summarize_hint"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/card_ideas"
+                style="@style/Widget.OC.SuggestionCard"
+                android:layout_marginStart="6dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_star_border"
+                    app:tint="@color/color_primary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/suggestion_ideas"
+                    android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                    android:textColor="@color/color_on_surface" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/suggestion_ideas_hint"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

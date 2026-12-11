@@ -1,0 +1,1 @@
+{"frames": 101, "seen_face_pct": 100, "framing_changes_per_min": 3.0, "segments": [{"start_s": 0.0, "end_s": 5.2, "face_share": 22.6, "drift_pct_per_s": 1.0}, {"start_s": 6.0, "end_s": 20.0, "face_share": 23.1, "drift_pct_per_s": -0.16}]}

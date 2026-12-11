@@ -1,0 +1,13 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 13.68,
+    "text": "We gonna land it. We gonna land it. We gonna land it. We gonna land it. I got you. Let's go. Let's go. Let's go.",
+    "first_word": "w_000001",
+    "last_word": "w_000025",
+    "avg_logprob": -0.217,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 2.333
+  }
+]

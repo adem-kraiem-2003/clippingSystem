@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f9ff-7c3f-77c6-b903-248de6802786.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 30.0,
+      "duration": 29.914,
+      "hook": "Dasgas Dom roasts Jason in the shower",
+      "topic": "Jason showers while Dom comments: 'this n— got no buns', 'watch that luscious hair', 'I can't wear this wig'",
+      "reason": "Running roast with a self-own at the end (Dom wears a wig on cam); the nudity is blurred.",
+      "context_needed": "none",
+      "estimated_quality": 6,
+      "title": "Dasgas Dom says Jason has no buns in GTA 6",
+      "caption": "Jason got no buns 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 29.914,
+        "first_word": "w_000001",
+        "last_word": "w_000072",
+        "start_method": "requested",
+        "end_method": "gap",
+        "first_words": "Scrab -a -dab -dab And my tabby -tab -tab Where",
+        "last_words": "I ain't gonna lie bro, I can't wear this wig"
+      },
+      "evidence": null
+    }
+  ]
+}

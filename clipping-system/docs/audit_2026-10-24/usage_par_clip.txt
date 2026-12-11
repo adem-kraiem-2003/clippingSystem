@@ -1,0 +1,148 @@
+== 2026-09-29_hitting-60-mi clip_007 21.8s
+    2.2-  5.2 MOT ui_world:band {"cards": [{"kind": "followers", "text": "-1 sub", "top": "unsubscribed", "slot": 0, "at_s": 0.38}, {"kind": "
+        « everybody unsub real quick, y'all. Unsub real quick so they can put the balloons »
+    6.3-  7.9 MOT headline_wipe:half {"kicker": "The plan", "lines": ["When I say sub", "Everybody sub"], "highlight": "sub"}
+        « chat, when I say sub, everybody sub. »
+    8.3-  9.8 ZOOM x1.3
+        « Whoa, bro, why? »
+   19.9- 21.2 ZOOM x1.3
+        « like three »
+   19.9- 21.8 MOT doodle_boil:band {"marks": [{"shape": "circle", "w": 0.32, "h": 0.4, "color": "yellow", "at_s": 0.26, "x": 0.5, "y": 0.38}, {"s
+        « like three »
+  SFX: 2.6:click_tick, 6.1:ui_swipe_in, 6.5:hit_plate, 8.3:hit_punch, 12.7:whoosh_soft, 20.1:pop_bubble, 20.1:ui_pluck
+== 2026-09-30_trae-young-op clip_011 37.1s
+    0.0-  2.9 MOT pull_back_reveal:camera {}
+        « and then we go straight from there to la for »
+   27.1- 29.4 ZOOM x1.08
+        « you waited till i laid back in bed you turned the lights on man »
+   31.2- 32.3 MOT zoom_through:camera {}
+        « and then we back in america »
+   35.1- 36.0 MOT digital_zoom:camera {}
+        « again you turned it back »
+   36.2- 37.1 ZOOM x1.16
+        « so then we just got hot »
+  SFX: 
+== 2026-10-20_spending-9-70 clip_001 20.0s
+    6.3-  7.3 MOT digital_zoom:camera {}
+        « Oh, f*** »
+    7.7- 10.0 ZOOM x1.08
+        « Just missed the exit, bruh. Just added seven »
+    7.7- 11.9 IMG top_half:juvon_001_detour
+        « Just missed the exit, bruh. Just added seven minutes. 37 minutes away now. »
+   10.7- 13.0 ZOOM x1.08
+        « 37 minutes away now. Puerto Rico, don't tell me »
+   12.2- 15.5 MOT headline_wipe:half {"kicker": "Puerto Rico", "lines": ["SAME EXITS", "AS MIAMI?"], "highlight": "MIAMI", "tone": "red"}
+        « Puerto Rico, don't tell me y'all like Miami for real with the exits, bruh. »
+   15.6- 17.1 ZOOM x1.08
+        « I'm hungry as f*** Nah, »
+   16.8- 19.9 IMG full:pr_street_mobil
+        « Nah, I ain't gonna lie, I'm a dead a** thinking about moving out here. »
+  SFX: 7.7:whoosh_soft, 10.7:pop_bubble, 12.2:ui_swipe_out, 12.5:hit_plate
+== 2026-10-20_spending-9-70 clip_002 16.5s
+    3.9-  5.7 IMG top_half:juvon_002_pina
+        « It's like a six and a half. »
+    6.0-  8.3 IMG full:palm_pool_aerial
+        « Sometimes you gotta just jump off the ledge and do it. »
+   11.7- 12.6 MOT digital_zoom:camera {}
+        « f*** it, I'm about to »
+   13.5- 16.4 MOT glass_type:half {"kicker": "Life lesson", "text": "Sometimes you gotta take that little faith", "highlight": ["faith"]}
+        « Sometimes you gotta take that leap of faith. You don't know where life's gonna take you. »
+   15.2- 16.5 ZOOM x1.08
+        « know where life's gonna take you. »
+  SFX: 3.9:pop_bubble, 6.0:transition_swoosh, 13.5:ui_tick_a
+== 2026-10-20_spending-9-70 clip_003 31.7s
+    3.9-  7.7 IMG top_half:juvon_003_start_a
+        « I was recording clips and just posting it on YouTube just putting clips together. »
+    8.0- 11.5 MOT glass_type:half {"kicker": "Faceless YouTube", "text": "It's not your face showing", "highlight": ["face"]}
+        « that's technically faceless YouTube because it's not your face showing, »
+    8.3- 10.6 ZOOM x1.08
+        « technically faceless YouTube because it's not »
+   11.8- 15.0 IMG top_half:juvon_003_start_b
+        « So I was getting views, but I wasn't really making money like that, you know? »
+   21.9- 25.2 IMG top_half:juvon_003_start_c
+        « And I found out it was a business model that people actually live off of. »
+   23.1- 25.9 ZOOM x1.08
+        « business model that people actually live off of. And I'm like, damn, I'm »
+   30.0- 31.6 MOT doodle_boil:band {"marks": [{"shape": "circle", "w": 0.3, "h": 0.36, "color": "yellow", "at_s": 0.0, "x": 0.5, "y": 0.2526}, {"
+        « you're stuck with it ever since. »
+  SFX: 3.9:whoosh_soft, 11.8:pop_bubble, 23.1:pop_bubble
+== 2026-10-20_spending-9-70 clip_004 17.4s
+    0.0-  2.9 IMG full:dr_food_tray
+        « Oh, y'all got real oxtails, gang. Food wasn't »
+    3.6-  6.3 MOT glass_type:half {"kicker": "Honest review", "text": "That's a part of traveling", "highlight": ["traveling"]}
+        « but that's a part of traveling. You gotta try it for yourself. »
+    9.8- 17.4 IMG top_half:juvon_004_scores
+        « like a six out of 10 overall. Oxtail was probably like a seven. The other sh*t was probably like a three. »
+   10.1- 12.4 ZOOM x1.08
+        « six out of 10 overall. Oxtail »
+   15.4- 17.4 ZOOM x1.08
+        « like a three. »
+  SFX: 9.8:pop_bubble, 15.4:ui_pluck
+== 2026-10-20_spending-9-70 clip_005 32.9s
+    0.0-  4.8 MOT glass_type:half {"kicker": "Remember this", "text": "It's easy to forget how far you've already came", "highlight": ["far"]}
+        « it's easy to stay focused on what happens next and forget to appreciate how far you've already »
+    6.8- 12.7 MOT orbit:band {"items": [{"label": "NBA", "at_s": 0.52}, {"label": "Millionaire", "at_s": 3.48}, {"label": "College", "at_s"
+        « to go to the nba but i also had another dream that i wanted to be a millionaire before i graduated college i »
+   10.4- 11.9 IMG overlay:money_burst
+        « millionaire before i graduated »
+   13.5- 16.1 IMG full:forest_road_pov
+        « towards that every single day since the age of »
+   20.6- 23.5 MOT headline_wipe:half {"kicker": "Dropped out", "lines": ["Millionaire", "at 21"], "highlight": "Millionaire"}
+        « but also became a millionaire at 21 years old »
+   21.0- 23.3 ZOOM x1.08
+        « became a millionaire at 21 years old »
+   21.8- 23.0 IMG overlay:money_burst
+        « millionaire at 21 »
+   27.6- 29.7 IMG overlay:money_burst
+        « millionaire at 19 »
+   30.3- 32.9 MOT doodle_boil:band {"marks": [{"shape": "circle", "w": 0.3, "h": 0.36, "color": "yellow", "at_s": 0.0, "x": 0.5, "y": 0.2712}, {"
+        « 20 i most likely wouldn't have been a millionaire at 21. »
+   30.3- 32.9 ZOOM x1.08
+        « i most likely wouldn't have been a millionaire at 21. »
+   31.9- 32.9 IMG overlay:money_burst
+        « millionaire at 21. »
+  SFX: 0.0:click_tick, 6.7:whoosh_field, 10.4:cash_register, 20.4:ui_swipe_in, 20.8:hit_punch_medium, 21.8:cash_register, 27.6:cash_register, 31.9:cash_register
+== 2026-10-20_spending-9-70 clip_006 42.3s
+    0.1-  2.8 MOT pull_back_reveal:camera {}
+        « delayed gratification is going to be your best friend »
+    2.8-  5.2 IMG top_half:juvon_006_rules_a
+        « because success does not happen overnight »
+   15.2- 18.3 IMG top_half:juvon_006_rules_b
+        « You have to fail more, a thousand times more than you succeed »
+   23.2- 25.4 IMG top_half:halo_pyrite
+        « it's really fool's gold. It's luck »
+   24.8- 27.1 ZOOM x1.08
+        « It's luck because you don't know what »
+   35.4- 39.0 IMG top_half:forest_road_pov
+        « Success is not easy. It will be hard. It does take sacrifice. »
+   39.3- 42.3 ZOOM x1.08
+        « But trying to get success fast will keep you broke forever. »
+   39.4- 42.2 MOT glass_type:half {"kicker": "The trap", "text": "Trying to get success fast will keep you broke forever", "highlight": ["broke"
+        « trying to get success fast will keep you broke forever. »
+  SFX: 0.0:swell_reverse, 1.0:hit_soft, 2.8:whoosh_soft
+== 2026-10-20_spending-9-70 clip_007 16.9s
+    2.6-  3.4 MOT digital_zoom:camera {}
+        « f***ing life. »
+    5.3-  7.9 IMG top_half:juvon_007_breakfast
+        « That's undrinkable. That was a 10 out of 10 French toast. »
+    6.7-  9.0 ZOOM x1.08
+        « 10 out of 10 French toast. I don't like French toast, »
+    7.9-  9.9 IMG top_half:halo_french_toast
+        « I don't like French toast, it's just not right. »
+   13.7- 15.3 MOT headline_wipe:half {"kicker": "10 out of 10", "lines": ["BEST FRENCH", "TOAST EVER"], "highlight": "BEST"}
+        « It was the best French toast sticks I've ever had. »
+   13.9- 16.9 ZOOM x1.08
+        « best French toast sticks I've ever had. I'll tap in with this place, bro. »
+  SFX: 5.7:hit_punch, 6.7:pop_bubble, 13.5:ui_swipe_in, 13.9:hit_plate
+== 2026-10-20_spending-9-70 clip_008 15.9s
+    2.1-  3.3 IMG top_half:halo_dolphin
+        « dolphins and play with the »
+    3.3-  5.1 IMG top_half:halo_monkey
+        « monkeys. I ain't »
+    4.9-  7.2 ZOOM x1.08
+        « I ain't do neither one of them, bro. So I'm low-key »
+    5.1-  7.8 MOT checklist:half {"title": "What I missed", "items": [{"label": "Swim with dolphins", "at_s": 0.0, "mark": "cross"}, {"label": 
+        « neither one of them, bro. So I'm low-key blow. »
+   10.5- 14.0 MOT glass_type:half {"kicker": "My promise", "text": "Not going anywhere without it planned out", "highlight": ["planned"]}
+        « I'm not going nowhere without my entire sh*t planned out »
+  SFX: 2.1:pop_bubble, 3.3:ui_pluck, 5.4:ui_tick_a, 6.3:ui_tick_b, 6.6:rise_power_b

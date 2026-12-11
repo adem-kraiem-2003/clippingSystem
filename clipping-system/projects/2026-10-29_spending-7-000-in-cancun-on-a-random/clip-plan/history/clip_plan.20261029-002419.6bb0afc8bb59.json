@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\Spending $7,000 In Cancun on a random Tuesday.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 295.6,
+      "end": 327.4,
+      "duration": 31.692,
+      "hook": "He looked at this view and realized where it all came from",
+      "topic": "Devant la vue de l'hôtel, Juvon dit que tout vient d'avoir cru en lui, puis : ne pas écouter les autres, travailler chaque jour.",
+      "reason": "Moment sentimental le plus net de la vidéo : réflexion, message, chute « grind every single day ». Juvon à l'écran presque tout le temps (parfois de dos). Risque image négative MOYEN : 3 gros mots (« that motherfucker hip » à 5:05.6, « give one fuck », « give a fuck ») ; la phrase de 5:05.6 peut être coupée, les autres censurées F***. Attention : la source a des sous-titres incrustés non censurés, à masquer au montage.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Everything you see came from believing in myself",
+      "caption": "@dwnengine on what got him here",
+      "text_overlay": "WHERE IT ALL STARTED",
+      "snapped": {
+        "start": 295.818,
+        "end": 327.51,
+        "first_word": "w_000794",
+        "last_word": "w_000891",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "not gonna lie moments like this make you really stop",
+        "last_words": "grind. You gotta grind your ass off every single day."
+      },
+      "evidence": {
+        "heat_max": 0.8,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.72
+      }
+    },
+    {
+      "id": "clip_002",
+      "status": "proposed",
+      "start": 396.9,
+      "end": 438.5,
+      "duration": 41.476,
+      "hook": "He launched the first AI avatar YouTube channel and he's already on what's next",
+      "topic": "En taxi, Juvon raconte qu'il a lancé la première chaîne YouTube à avatar IA (425 k en 100 jours) et qu'il faut toujours penser à la suite.",
+      "reason": "Contenu « valeur » face caméra, passion pour son travail, fin sur « what's next ». Juvon à l'écran 100 %. Risque image négative FAIBLE (un « shit »). Sans zone chaude : passage choisi pour le message, pas pour le signal audio.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "He was the first to do AI avatar YouTube",
+      "caption": "didn't know @dwnengine was this locked in 😭",
+      "text_overlay": "THE FIRST ONE",
+      "snapped": {
+        "start": 397.034,
+        "end": 438.51,
+        "first_word": "w_001136",
+        "last_word": "w_001277",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "I'm such a nerd to this YouTube shit. I want",
+        "last_words": "right and i got it right here and it's pocket"
+      },
+      "evidence": {
+        "heat_max": 0.887,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.94
+      }
+    },
+    {
+      "id": "clip_003",
+      "status": "proposed",
+      "start": 598.9,
+      "end": 619.2,
+      "duration": 20.47,
+      "hook": "We don't end up in Cancun by accident",
+      "topic": "Le soir, face caméra : « on n'est pas là par hasard », il vit pour YouTube et travaille même en vacances. « More channels, more money. »",
+      "reason": "Face caméra propre, éclairage chaud, phrase d'ouverture forte et chute nette. Juvon à l'écran 100 %. Risque image négative FAIBLE. Démarre après « random shit happening » pour éviter le gros mot.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "We don't get here on accident",
+      "caption": "How @dwnengine makes his money",
+      "text_overlay": "NOT AN ACCIDENT",
+      "snapped": {
+        "start": 598.81,
+        "end": 619.28,
+        "first_word": "w_001690",
+        "last_word": "w_001760",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "We don't get here on accident. All from places YouTube,",
+        "last_words": "going in, you know, just strategizing. More channels, more money."
+      },
+      "evidence": {
+        "heat_max": 0.475,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -20.37
+      }
+    },
+    {
+      "id": "clip_004",
+      "status": "proposed",
+      "start": 708.0,
+      "end": 731.1,
+      "duration": 23.792,
+      "hook": "Financial freedom isn't the goal for him anymore",
+      "topic": "Le mode moine de 90 jours, puis le vrai but : pas sa liberté financière, déjà atteinte, mais celle de son fils et de sa famille sur des générations.",
+      "reason": "Le passage le plus émouvant : retournement « pas pour moi, pour le fils de mon fils ». Zone chaude 6 (chaleur 0.91). Juvon à l'écran presque tout le temps. Risque image négative FAIBLE à MOYEN : « cut everybody off, your best friend, don't talk to them » peut sembler froid hors contexte ; c'est présenté comme une discipline. Sous-titres incrustés dans la source.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "It's not about financial freedom for me anymore",
+      "caption": "@dwnengine is doing it for generations",
+      "text_overlay": "IT'S NOT FOR ME",
+      "snapped": {
+        "start": 707.882,
+        "end": 731.674,
+        "first_word": "w_002068",
+        "last_word": "w_002145",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "So what do I got to do? Go, Ghost. Literally",
+        "last_words": "I wanted to take care of my family for generations."
+      },
+      "evidence": {
+        "heat_max": 0.912,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.85
+      }
+    }
+  ]
+}

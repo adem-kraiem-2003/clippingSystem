@@ -1,0 +1,30 @@
+{
+ "lhm2_end_tink": {
+  "mean_db": -25.8,
+  "duration": 0.231
+ },
+ "lhm2_sub_hit_0": {
+  "mean_db": -17.9,
+  "duration": 0.7
+ },
+ "lhm2_tic_0": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_tic_1": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_tic_2": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_tic_3": {
+  "mean_db": -22.3,
+  "duration": 0.04
+ },
+ "lhm2_tic_vide_0": {
+  "mean_db": -25.5,
+  "duration": 0.02
+ }
+}

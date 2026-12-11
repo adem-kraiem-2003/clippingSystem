@@ -1,0 +1,73 @@
+clip: s03s2
+sujet: DOCUMENTS
+histoire: dossier_s03
+reglages: {maison: [972, 330], point_final_d: 30}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+ouverture: [2706.82, 2709.68]
+source: [2667.68, 2784.80]
+queue: 1.0
+tenir: [[2670.0, 2670.85]]
+retirer:
+- [2672.46, 2678.42, "« there's a movie about this… aaron sorkin… and the »"]
+- [2686.12, 2688.28, "« and gave it up to the world um »"]
+- [2700.08, 2705.65, "phrase cassée et trop dure pour un jeune public"]
+- [2710.76, 2781.06, "échange avec l'hôte"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, a: 3.1, duree: 2.2}
+mots_cles: []
+lignes:
+- phrase: you're literally reading their own material to them in court
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER}
+- phrase: a lot of this came to light because in 2021
+  camera: aucune
+  cadre: solo_cu
+  reste_texte: 0.9
+  cadre_apres: 0.8
+  sons:
+  - {mot: "2021", role: mot}
+  texte:
+  - cap:a lot of this came to light
+  - cap:because in
+  - gros:2021
+- phrase: an actual facebook employee
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER, etendre: 2}
+- phrase: the woman left and she took the internal documents and the internal research of facebook
+  sans_texte: true
+- phrase: and basically launched it to the world
+  cadre: solo_ms
+  sans_texte: true
+- phrase: and so basically in court we're going in there and they're saying oh
+  cadre: solo_cu
+- phrase: we didn't know we're not doing this on purpose
+  cadre: solo_ms
+  sans_texte: true
+- phrase: and they have their own research studies saying that
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER, etendre: 1}
+- phrase: children were being addicted and that this was causing body dysmorphia in young women
+  sans_texte: true
+  cadre: solo_ms
+- phrase: and i'm like you're literally reading their own material to them in court
+  cadre: solo_ms
+- phrase: as proof they did it
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  fx: {type: derriere, mot: PROOF, style: affiche}
+  affiche: {mot: PROOF, couleur: blanc, depuis: proof, sortie: ligne}
+- phrase: they got the result it was very clear what it was doing
+  cadre: solo_ms
+- phrase: and they decided to do
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: nothing about it
+  cadre: solo_cu
+  sans_texte: true
+  fx: {type: derriere, mot: DOSSIER}

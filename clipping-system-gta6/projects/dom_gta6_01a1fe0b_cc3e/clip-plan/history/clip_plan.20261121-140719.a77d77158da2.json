@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fe0b-cc3e-758c-be7c-facff6d7ff5c.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 25.6,
+      "duration": 25.786,
+      "hook": "GTA 6 has a gym and Dom fails the bench press",
+      "topic": "The new GTA 6 workout: bench press with a rep counter and LIFT prompts, Dom fails the set for 315, then refuses the squat rack",
+      "reason": "New game mechanic (working out) shown in order: bench press reps, the failed set ('Set fail'), then the squat prompt, with Dom's reaction.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "GTA 6 Lets You Work Out And Dasgas Dom Failed The Bench Press",
+      "caption": "Dom failed his set for 315 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 25.786,
+        "first_word": "w_000001",
+        "last_word": "w_000051",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "Easy, easy. We got to work for that 315 Reppin",
+        "last_words": "a - Absolutely not Fuck a squat, nigga He has"
+      },
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_003864",
+    "last": "w_003869",
+    "start": 0.064,
+    "end": 1.604,
+    "text": "I got to take this off.",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "enumeration",
+    "first": "w_003870",
+    "last": "w_003882",
+    "start": 1.604,
+    "end": 4.144,
+    "text": "Two things that I didn't get to do that I wanted to do.",
+    "evidence": "annonce d'une liste",
+    "confidence": 0.5,
+    "motions": [
+      "checklist",
+      "list_scene",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "claim",
+    "first": "w_003913",
+    "last": "w_003921",
+    "start": 14.084,
+    "end": 16.704,
+    "text": "I promise you I'm not going nowhere without my",
+    "evidence": "marqueur « i promise »",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "digital_zoom",
+      "doodle_boil",
+      "glass_type"
+    ]
+  },
+  {
+    "kind": "claim",
+    "first": "w_003927",
+    "last": "w_003930",
+    "start": 19.164,
+    "end": 19.984,
+    "text": "I promise y 'all.",
+    "evidence": "marqueur « i promise »",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "digital_zoom",
+      "doodle_boil",
+      "glass_type"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 23.0,
+    "end": 26.75,
+    "peak": 24.0,
+    "families": [
+      "motion",
+      "audio"
+    ],
+    "primary": "motion",
+    "strength": 7.599,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 24.0,
+        "value": 65.842,
+        "z": 7.6
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 25.5,
+        "value": 11.46,
+        "z": null
+      },
+      {
+        "signal": "camera_motion",
+        "t": 24.0,
+        "value": 0.4836,
+        "z": null
+      }
+    ]
+  }
+]

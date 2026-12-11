@@ -1,0 +1,1165 @@
+{
+ "a14m": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 737,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 30.708333,
+  "size_mb": 39.4,
+  "kbps": 10262,
+  "sha": "6838548568a1",
+  "mtime": "2026-11-08 03:45",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    7.12,
+    7.67
+   ]
+  ],
+  "lufs": -14.5,
+  "lra": 3.4,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 14,
+  "flash_shots": [],
+  "sfx_count": 15,
+  "sfx_top": [
+   [
+    "scene",
+    6
+   ],
+   [
+    "accent",
+    4
+   ],
+   [
+    "mot",
+    1
+   ]
+  ],
+  "sfx_same_in_a_row": 4,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "money makes the skin thick and green See, nobody knows about this stuff, the stuff you deal with on the back end of all the marketing, too. right? Everyone sees the tip of the iceberg. Listen, the hate that comes. they're dissecting your double chin, your fat face, your big head. people that get to be behind a screen and anonymous, they can be very mean. Oh yeah. And over the years, I've developed a very thick skin and I'll tell you what makes the skin thicker. Money. money makes the skin thick and green yeah yeah like an alligator damn man"
+ },
+ "f01": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 705,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 29.4,
+  "size_mb": 31.3,
+  "kbps": 8522,
+  "sha": "664993fc4431",
+  "mtime": "2026-11-08 04:08",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    15.42,
+    15.96
+   ],
+   [
+    17.83,
+    19.25
+   ],
+   [
+    21.96,
+    22.46
+   ]
+  ],
+  "lufs": -14.3,
+  "lra": 3.2,
+  "true_peak": -3.0,
+  "silences": [],
+  "cuts": 2,
+  "flash_shots": [],
+  "sfx_count": 16,
+  "sfx_top": [
+   [
+    "accent",
+    5
+   ],
+   [
+    "mot",
+    3
+   ],
+   [
+    "scene",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 3,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "Because most businesses go out of business. our greatest strength is the time we've been in business look at a business and one of the first things you want to know is how long have they been in business. The longer somebody's been in business, the more credible they are. Why? Because most businesses go out of business. If you pull up to a restaurant and the parking lot's full, you walk up and you'll wait in line. If you pull into a restaurant and the parking lot's empty, you pull out. You don't even get out of the car because you've seen all you need to see. It's reputation years in and years out."
+ },
+ "f02": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 703,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 29.3,
+  "size_mb": 35.0,
+  "kbps": 9564,
+  "sha": "0293f4779db5",
+  "mtime": "2026-11-08 04:09",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    18.46,
+    19.46
+   ],
+   [
+    19.96,
+    20.5
+   ]
+  ],
+  "lufs": -14.3,
+  "lra": 2.7,
+  "true_peak": -3.0,
+  "silences": [],
+  "cuts": 8,
+  "flash_shots": [],
+  "sfx_count": 16,
+  "sfx_top": [
+   [
+    "accent",
+    5
+   ],
+   [
+    "detail",
+    4
+   ],
+   [
+    "scene",
+    2
+   ]
+  ],
+  "sfx_same_in_a_row": 5,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "We are the opposite of a mill. What do you say to the people that think you guys are just taking a bunch things are numbers rather than... What I would say is people say a lot of shit to make themselves feel better. You can't listen to that. Here's the truth. Our law firm is on a docket 100 to 150 times a week, every week. We try more cases than any other firm in the country by hundreds and hundreds and hundreds of cases. Our results are gigantic. We are the opposite of a mill. the numbers don't lie, and it's not bragging if it's a fact."
+ },
+ "f03": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 1172,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 48.9,
+  "size_mb": 43.0,
+  "kbps": 7035,
+  "sha": "00881bd2f892",
+  "mtime": "2026-11-08 04:30",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    0.5,
+    1.46
+   ],
+   [
+    4.62,
+    5.12
+   ],
+   [
+    5.12,
+    6.08
+   ],
+   [
+    6.12,
+    7.33
+   ],
+   [
+    7.33,
+    8.08
+   ],
+   [
+    8.5,
+    9.29
+   ],
+   [
+    9.42,
+    10.25
+   ],
+   [
+    17.12,
+    17.75
+   ],
+   [
+    17.75,
+    18.79
+   ],
+   [
+    18.79,
+    19.67
+   ],
+   [
+    20.08,
+    20.75
+   ],
+   [
+    20.75,
+    21.46
+   ],
+   [
+    36.29,
+    37.29
+   ],
+   [
+    37.29,
+    38.71
+   ],
+   [
+    40.04,
+    40.83
+   ],
+   [
+    40.83,
+    41.46
+   ],
+   [
+    41.79,
+    42.46
+   ],
+   [
+    43.0,
+    43.58
+   ]
+  ],
+  "lufs": -14.4,
+  "lra": 2.8,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 24,
+  "flash_shots": [
+   [
+    1.625,
+    0.042
+   ],
+   [
+    4.333,
+    0.042
+   ],
+   [
+    4.375,
+    0.042
+   ],
+   [
+    4.417,
+    0.042
+   ],
+   [
+    10.417,
+    0.042
+   ],
+   [
+    16.833,
+    0.042
+   ],
+   [
+    21.625,
+    0.083
+   ],
+   [
+    39.167,
+    0.042
+   ],
+   [
+    43.75,
+    0.042
+   ]
+  ],
+  "sfx_count": 26,
+  "sfx_top": [
+   [
+    "scene",
+    9
+   ],
+   [
+    "accent",
+    6
+   ],
+   [
+    "noeud",
+    4
+   ]
+  ],
+  "sfx_same_in_a_row": 8,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "one different turn changes everything. And what I know is that there were 1,000 left turns, 1,000 right turns, 1,000 U-turns, and one turn, one different turn changes everything. Explain that to me, please. I'm in law school. I go to church every Sunday, but I'm not a daily Mass guy. But one day I decided to go to Mass on a Wednesday just to clear my head. I get in the communion line, and there's this girl in a pair of terry-cloth shorts and a spaghetti top, and I'm like, shit. It turns out her name is Ultima. It turns out she's already graduated law school. It turns out she's teaching legal writing at the law school, and I get a date. If I don't go by chance to church that day, I don't marry her, I don't have my kids, I don't have my grandkids. she's been one of the big supporters of me in this whole journey. She's the one that would always say go."
+ },
+ "f04": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 874,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 36.5,
+  "size_mb": 34.2,
+  "kbps": 7492,
+  "sha": "083e099d17e4",
+  "mtime": "2026-11-08 04:32",
+  "decode_errors": 0,
+  "black": [
+   [
+    18.46,
+    18.5
+   ]
+  ],
+  "freeze": [
+   [
+    1.29,
+    1.83
+   ],
+   [
+    20.46,
+    20.96
+   ],
+   [
+    21.29,
+    22.12
+   ],
+   [
+    23.17,
+    23.67
+   ],
+   [
+    24.29,
+    25.17
+   ]
+  ],
+  "lufs": -14.2,
+  "lra": 4.2,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 6,
+  "flash_shots": [],
+  "sfx_count": 19,
+  "sfx_top": [
+   [
+    "scene",
+    7
+   ],
+   [
+    "accent",
+    3
+   ],
+   [
+    "humor",
+    2
+   ]
+  ],
+  "sfx_same_in_a_row": 4,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "And all they did was be born. Here's the lucky part of life. Today in the jungle, a sloth will be born. A sloth is fucked. Day one. They can barely come down. They come out of the tree once a day just to shit and can go back up and sleep. Just biologically, they're fucked. A lion is born, and he's the king. She's the queen. And all they did was be born. We're born in America instead of North Korea. we had good parents instead of bad parents. We went to good schools instead of bad schools. It's all these different turns and twists, and then you end up here. And when you end up here, you can't just say, hey, it was all me because it wasn't."
+ },
+ "f06": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 1054,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 43.916667,
+  "size_mb": 52.2,
+  "kbps": 9514,
+  "sha": "cf9190e22a78",
+  "mtime": "2026-11-08 04:15",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    9.25,
+    9.92
+   ],
+   [
+    9.92,
+    10.46
+   ],
+   [
+    11.17,
+    11.96
+   ],
+   [
+    37.42,
+    38.08
+   ]
+  ],
+  "lufs": -14.5,
+  "lra": 3.2,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 12,
+  "flash_shots": [
+   [
+    38.125,
+    0.042
+   ]
+  ],
+  "sfx_count": 21,
+  "sfx_top": [
+   [
+    "scene",
+    6
+   ],
+   [
+    "detail",
+    5
+   ],
+   [
+    "mot",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 4,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "It's not pure luck. Practiced luck goes like this. One time, Grant Hill, he made the greatest pass of all time in college basketball, threw the ball the length of the floor, hit Christian Laettner. He turns around and beats Kentucky at the buzzer, I said to Grant, I said, how did that pass come to be? We practiced it every day in practice. So when it came time, Kentucky's up by one, two seconds left. Coach K calls timeout. He says, Grant, can you make the pass? He says, yes, I can. He says, Christian, can you make the shot? Yes, I can. Then let's go out and win this game. Boom, boom, boom. When you see it on TV, you're like, that's just pure luck. It's not pure luck. Pure luck's getting hit by lightning. This is planned luck and practiced luck that has been practiced over and over again."
+ },
+ "f07": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 623,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 26.0,
+  "size_mb": 32.5,
+  "kbps": 9990,
+  "sha": "25cb402fb16e",
+  "mtime": "2026-11-08 04:27",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [],
+  "lufs": -14.4,
+  "lra": 2.9,
+  "true_peak": -3.0,
+  "silences": [],
+  "cuts": 7,
+  "flash_shots": [
+   [
+    19.75,
+    0.083
+   ]
+  ],
+  "sfx_count": 13,
+  "sfx_top": [
+   [
+    "scene",
+    4
+   ],
+   [
+    "accent",
+    4
+   ],
+   [
+    "mot",
+    2
+   ]
+  ],
+  "sfx_same_in_a_row": 2,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "don't hate the player hate the game How do you handle the criticism that comes with it as far as the criticism goes i have a real simple answer to the critics don't hate the player hate the game this is the fucking rules these are the rules i'm gonna go win a lot of people have this they look at it it's what they can't do or what they won't do and comparison is the thief of joy you're not mad at me you're really mad at yourself because you can't do it"
+ },
+ "f08": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 976,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 40.7,
+  "size_mb": 38.2,
+  "kbps": 7513,
+  "sha": "ed1f43315502",
+  "mtime": "2026-11-08 04:12",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    7.54,
+    8.08
+   ],
+   [
+    9.79,
+    10.62
+   ],
+   [
+    17.5,
+    18.17
+   ],
+   [
+    23.58,
+    24.21
+   ],
+   [
+    32.46,
+    32.96
+   ]
+  ],
+  "lufs": -14.2,
+  "lra": 3.8,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 14,
+  "flash_shots": [],
+  "sfx_count": 24,
+  "sfx_top": [
+   [
+    "scene",
+    8
+   ],
+   [
+    "detail",
+    5
+   ],
+   [
+    "accent",
+    4
+   ]
+  ],
+  "sfx_same_in_a_row": 3,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "I'm never going to do nothing but circle. It's like this. As long as I know I'm getting X amount of cases for X amount of dollars, I look at it like this. If I told you that every time you went into the drive-thru teller and put $100 in the bank, that the bank would take your $100 and give you $100, but you could only do it one time per drive-thru, how many times would you circle that bank a day to do that? Yeah. Repetition. Yeah, repetition. It's like you'd just be doing motherfucking donuts. Right. So as long as I'm getting that kind of return and I can quantify it, I'm going to stay in that drive-through teller, and I'm just going to stay there, I'm just going to put my 100 in, get back to the back of the line, and I'm never going to do nothing but circle. it's working. And until it stops working, I'm going to keep driving through the drive-thru."
+ },
+ "f09": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 881,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 36.708333,
+  "size_mb": 35.5,
+  "kbps": 7728,
+  "sha": "8b76db0272a7",
+  "mtime": "2026-11-08 03:13",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    7.25,
+    7.92
+   ],
+   [
+    9.83,
+    10.83
+   ],
+   [
+    21.88,
+    22.92
+   ],
+   [
+    24.33,
+    24.92
+   ],
+   [
+    24.92,
+    25.5
+   ],
+   [
+    26.08,
+    27.25
+   ],
+   [
+    27.29,
+    27.79
+   ],
+   [
+    28.08,
+    28.58
+   ],
+   [
+    31.83,
+    32.33
+   ],
+   [
+    33.75,
+    34.5
+   ],
+   [
+    34.5,
+    35.04
+   ]
+  ],
+  "lufs": -14.2,
+  "lra": 3.1,
+  "true_peak": -3.0,
+  "silences": [],
+  "cuts": 7,
+  "flash_shots": [],
+  "sfx_count": 23,
+  "sfx_top": [
+   [
+    "detail",
+    10
+   ],
+   [
+    "scene",
+    6
+   ],
+   [
+    "accent",
+    2
+   ]
+  ],
+  "sfx_same_in_a_row": 8,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "people want certainty. The thing about social media, though, that is making advertisers flock to it is it's quantifiable. There's clicks, click, click, click, click, click. They can click and then move. And then I can see that they came here and we got them the return on the money you can't see it with tv but you can see it with social it's certainty it's certainty if you knew that you were going to pay a dollar and get that jar of m&ms and that's a dollar. if that thing is empty or blocked, you can't see what's in them. So give you the jar and you don't know how many M&Ms are on it. And I give you a dollar and you open it up and there's no M&Ms or you don't like that. people want certainty."
+ },
+ "f10": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 1000,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 41.7,
+  "size_mb": 36.2,
+  "kbps": 6946,
+  "sha": "629803fd4702",
+  "mtime": "2026-11-08 04:18",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    6.54,
+    7.08
+   ],
+   [
+    7.08,
+    8.0
+   ],
+   [
+    8.0,
+    8.75
+   ],
+   [
+    8.75,
+    9.29
+   ],
+   [
+    9.29,
+    9.88
+   ],
+   [
+    10.54,
+    11.08
+   ],
+   [
+    11.75,
+    12.42
+   ],
+   [
+    12.71,
+    13.38
+   ],
+   [
+    34.96,
+    36.0
+   ],
+   [
+    36.12,
+    36.62
+   ],
+   [
+    36.75,
+    37.54
+   ],
+   [
+    37.67,
+    38.21
+   ]
+  ],
+  "lufs": -14.3,
+  "lra": 2.5,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 5,
+  "flash_shots": [],
+  "sfx_count": 22,
+  "sfx_top": [
+   [
+    "scene",
+    6
+   ],
+   [
+    "accent",
+    6
+   ],
+   [
+    "detail",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 5,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "you might be the only one or two ants on that sugar cube. like i look at radio and social media like sugar think about two sugar cubes okay there's one sugar cube and that's where all the ants are and they're crawling up and they're crawling over each other everybody's looking to get something on social media, that sugar cube. The radio, there's very few ants. you might be the only one or two ants on that sugar cube. it might be more advantageous to be over there and to be on the sugar cube all by yourself, it's like a meal. Meal has to be balanced. You don't just want a big T-bone every night because it's not a balanced meal. So my balanced meal is radio, television, social, and I mix it all up and then it all comes together for a great meal"
+ },
+ "f11": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 1031,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 43.0,
+  "size_mb": 43.5,
+  "kbps": 8086,
+  "sha": "86fc6e2a8f22",
+  "mtime": "2026-11-08 04:15",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    4.46,
+    4.96
+   ],
+   [
+    5.29,
+    5.79
+   ],
+   [
+    5.79,
+    6.29
+   ],
+   [
+    7.38,
+    7.88
+   ],
+   [
+    9.75,
+    10.46
+   ],
+   [
+    11.33,
+    12.0
+   ],
+   [
+    29.17,
+    29.83
+   ],
+   [
+    30.25,
+    31.25
+   ],
+   [
+    39.38,
+    40.04
+   ]
+  ],
+  "lufs": -14.5,
+  "lra": 3.1,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 9,
+  "flash_shots": [],
+  "sfx_count": 26,
+  "sfx_top": [
+   [
+    "scene",
+    9
+   ],
+   [
+    "accent",
+    6
+   ],
+   [
+    "noeud",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 6,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "Not would you fire them? Would you hire them? I'm going to ask everybody to make a list of every employee that works in their firm. Every employee, front desk, everybody. Put their name down. And then next to the name, you're going to put a yes or a no. And the question is this, what would you do if that person, knowing everything you know, applied for a job at your firm, would you hire them? Yes or no? Not would you fire them? Would you hire them? And then what you're going to do as a lawyer, you're going to look at that list. And if there's a lot of no's and a few yes's, you're going to get to see it in black and white. I do this every year for myself. Same names. Are they an A, a B, or a C? Got it. You're talking about player level, right? The C's got to go, and the A's can never go. If you lose an A, it's devastation."
+ },
+ "f12": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 878,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 36.6,
+  "size_mb": 50.4,
+  "kbps": 11010,
+  "sha": "2a6dacc85364",
+  "mtime": "2026-11-08 04:19",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    8.62,
+    9.29
+   ],
+   [
+    10.08,
+    10.88
+   ],
+   [
+    10.88,
+    11.54
+   ]
+  ],
+  "lufs": -14.6,
+  "lra": 3.5,
+  "true_peak": -2.8,
+  "silences": [],
+  "cuts": 15,
+  "flash_shots": [
+   [
+    7.792,
+    0.083
+   ],
+   [
+    8.25,
+    0.083
+   ],
+   [
+    11.708,
+    0.042
+   ]
+  ],
+  "sfx_count": 16,
+  "sfx_top": [
+   [
+    "accent",
+    6
+   ],
+   [
+    "mot",
+    3
+   ],
+   [
+    "scene",
+    2
+   ]
+  ],
+  "sfx_same_in_a_row": 3,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "smart enough to go find people who are. And when did you guys figure out like, man, this is a real player and we need to jump on this right now? Well, listen, in my book, one of the most important things I write is this, I'm not a smart person. Bullshit. I'm a different smart. I'm a street smart person. the line goes like this. I'm not smart, smart, but I'm smart enough to know that I'm not smart and what I'm not smart about and smart enough to go find people who are. The most dangerous person in the world is a dumb fuck who thinks they're smart, and we are full of those people. I know what I don't know."
+ },
+ "f13": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 859,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 35.8,
+  "size_mb": 33.0,
+  "kbps": 7370,
+  "sha": "f1105015a83f",
+  "mtime": "2026-11-08 03:43",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    0.21,
+    0.75
+   ],
+   [
+    0.75,
+    1.33
+   ],
+   [
+    2.0,
+    3.42
+   ],
+   [
+    13.75,
+    14.75
+   ],
+   [
+    14.75,
+    15.29
+   ],
+   [
+    15.29,
+    15.88
+   ],
+   [
+    16.67,
+    17.46
+   ],
+   [
+    23.25,
+    23.79
+   ],
+   [
+    30.17,
+    30.75
+   ],
+   [
+    30.75,
+    31.33
+   ],
+   [
+    31.96,
+    32.54
+   ],
+   [
+    32.54,
+    33.42
+   ]
+  ],
+  "lufs": -14.6,
+  "lra": 3.3,
+  "true_peak": -2.9,
+  "silences": [],
+  "cuts": 8,
+  "flash_shots": [],
+  "sfx_count": 16,
+  "sfx_top": [
+   [
+    "scene",
+    7
+   ],
+   [
+    "mot",
+    3
+   ],
+   [
+    "accent",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 1,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "with those outsized risks comes outsized luck. listen, disruptors take chances. Yeah. I'm a disruptor by heart. I'm a disruptor. My big vision was the Google Law Firm. Yeah. What would Google do if it was a law firm? That's my big vision. To do that is a disrupting event because to have a law firm nationwide, it just wasn't done before. And if you're going to be a disruptor, you have to take outsized chances and outsized risk. And with those outsized risks comes outsized luck. There is a path to luck."
+ },
+ "f15": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 753,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 31.4,
+  "size_mb": 36.0,
+  "kbps": 9181,
+  "sha": "b9fe4abfb9b6",
+  "mtime": "2026-11-08 04:21",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    21.12,
+    21.92
+   ]
+  ],
+  "lufs": -14.6,
+  "lra": 2.8,
+  "true_peak": -3.0,
+  "silences": [],
+  "cuts": 9,
+  "flash_shots": [],
+  "sfx_count": 15,
+  "sfx_top": [
+   [
+    "scene",
+    4
+   ],
+   [
+    "accent",
+    3
+   ],
+   [
+    "statement",
+    1
+   ]
+  ],
+  "sfx_same_in_a_row": 0,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": true,
+  "captions": "I hunt money is my hobby. Hunting, I never understood hunting. I don't even like the taste of venison. I can smell the fur. Like, why would we eat this shit? And fishing, fun to me is not ripping a fish's eye out of its head and throwing it back in the water. Yeah, yeah. So I hunt money is my hobby. I hunt businesses. And then my big joy is I've got these grandchildren that preoccupy almost every waking minute of my life. That, to me, is the purpose of life. The purpose of life is providing and being with your family as far as I'm concerned."
+ },
+ "f16": {
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "avg_fps": "24/1",
+  "vcodec": "h264",
+  "pix": "yuv420p",
+  "frames": 870,
+  "acodec": "aac",
+  "rate": "48000",
+  "ch": 2,
+  "dur": 36.3,
+  "size_mb": 40.8,
+  "kbps": 8989,
+  "sha": "e49bc9127002",
+  "mtime": "2026-11-08 04:09",
+  "decode_errors": 0,
+  "black": [],
+  "freeze": [
+   [
+    10.58,
+    11.38
+   ],
+   [
+    11.67,
+    12.29
+   ],
+   [
+    12.29,
+    12.88
+   ],
+   [
+    34.29,
+    34.88
+   ],
+   [
+    34.88,
+    35.38
+   ]
+  ],
+  "lufs": -14.3,
+  "lra": 3.9,
+  "true_peak": -2.8,
+  "silences": [],
+  "cuts": 6,
+  "flash_shots": [],
+  "sfx_count": 19,
+  "sfx_top": [
+   [
+    "accent",
+    6
+   ],
+   [
+    "scene",
+    5
+   ],
+   [
+    "mot",
+    3
+   ]
+  ],
+  "sfx_same_in_a_row": 4,
+  "watermark_full": false,
+  "tag_john": true,
+  "tag_host": true,
+  "credit_end": true,
+  "noto_attribution": false,
+  "captions": "You can end up with more fool's gold than real gold. do you think that it's going to become a lot more difficult for new businesses, I never count anybody out. Okay. Because I think youth and innovation and energy can always trump seniority. I really do. Yeah. And AI is an unknown quantity right now. We don't know what it's going to be, what it's going to do. But look, AI is here. It's not going away. With that said, it can also be this gold rush for AI. You can end up with more fool's gold than real gold. all that glitters is not gold. There's a lot of gold that's not gold. It's just wood painted yellow."
+ }
+}

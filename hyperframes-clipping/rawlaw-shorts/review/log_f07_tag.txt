@@ -1,0 +1,15 @@
+   11.09 s  pic  11.39 s  accent     accent_air_1      gain  -13.3 dB  marge sous la voix  14.5 dB  (voix locale -19.0 dB, crête locale -1.4 dB)
+   13.56 s  pic  13.85 s  mot        sub_hit_0         gain   -4.9 dB  marge sous la voix   6.0 dB  (voix locale -15.2 dB, crête locale -0.0 dB)
+   17.34 s  pic  17.35 s  accent     accent_pluck_1    gain  -13.1 dB  marge sous la voix  16.8 dB  (voix locale -18.5 dB, crête locale -3.0 dB)
+   19.81 s  pic  19.88 s  scene      wipe_air_0        gain   -6.3 dB  marge sous la voix   6.0 dB  (voix locale -20.6 dB, crête locale -0.9 dB)
+   21.14 s  pic  21.15 s  detail     tick_a_0          gain   -6.0 dB  marge sous la voix  17.3 dB  (voix locale -17.8 dB, crête locale -6.4 dB)
+   21.88 s  pic  22.04 s  scene      wipe_simple_1     gain   -8.5 dB  marge sous la voix  10.6 dB  (voix locale -12.3 dB, crête locale 1.5 dB)
+   23.14 s  pic  23.15 s  mot        word_plate_0      gain   -1.3 dB  marge sous la voix   6.0 dB  (voix locale -17.4 dB, crête locale -1.1 dB)
+   24.64 s  pic  24.65 s  end        end_tink          gain   -8.7 dB  marge sous la voix   9.9 dB  (voix locale -19.0 dB, crête locale -3.8 dB)
+f07: 12 calques d'effet, 12 blocs de texte, 13 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f07\renders\f07_v1.mp4
+   30.8 MB · 25.9s video · rendered in 1m 5.0s
+   screenshot capture · hardware gpu · compile 1.1s · extract 0.1s · audio 1.1s · probe 0.5s · setup 4.0s · capture 41.5s · encode 16.0s · assemble 1.0s
+f07_master.mp4 {'avant_LUFS': -17.25, 'avant_TP': -1.07, 'apres_LUFS': -14.4, 'apres_peak': -3.0, 'aac': '256k'}
+{"clip": "f07", "durée_s": 25.95, "dans_la_cible": true, "blocs": 23, "grands_changements": 17, "événements_par_minute": 78.6, "échecs": {}}
+fini : f07

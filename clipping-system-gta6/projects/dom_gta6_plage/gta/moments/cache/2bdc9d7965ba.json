@@ -1,0 +1,44 @@
+{
+  "category": "combat_action",
+  "description": "Jason brawls with several shirtless men at an outdoor beach gym, gets knocked down onto the sand, and the red WASTED screen follows.",
+  "visual_evidence": [
+    {
+      "t": 28.25,
+      "frame": "frame_01.jpg",
+      "observation": "Jason trades punches with a group of shirtless men at a beach workout area."
+    },
+    {
+      "t": 34.614,
+      "frame": "frame_06.jpg",
+      "observation": "A weapon wheel is opened in the middle of the fight."
+    },
+    {
+      "t": 35.886,
+      "frame": "frame_07.jpg",
+      "observation": "Jason is knocked down onto the sand while the men stand over him."
+    },
+    {
+      "t": 38.432,
+      "frame": "frame_09.jpg",
+      "observation": "Red WASTED screen over the beach gym."
+    }
+  ],
+  "gameplay_interest_score": 0.8,
+  "visual_potential_score": 0.75,
+  "confidence": 0.85,
+  "factors": {
+    "unexpectedness": 0.6,
+    "visual_clarity": 0.7,
+    "intensity": 0.8,
+    "narrative_completeness": 0.8,
+    "standalone_value": 0.75
+  },
+  "setup_start": 28.25,
+  "event_start": 33.341,
+  "peak_time": 35.886,
+  "resolution_end": 40.977,
+  "before": "Jason is already fighting a group of men at the beach gym.",
+  "after": "WASTED screen, then a black loading screen.",
+  "recommended_clip_format": "CRAZY_GAMEPLAY",
+  "reason": "A clear, self-contained fight that ends with Jason's on-screen death (WASTED)."
+}

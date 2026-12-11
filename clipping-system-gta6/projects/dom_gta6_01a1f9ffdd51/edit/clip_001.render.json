@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_01a1f9ffdd51\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 48.267,
+  "edit_hash": "c1eb4dda22319dab47c9d7a721f7f743dd75faab8c559ce19dfefa80614e2129",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 48.233333333333334,
+    "keep_methods": [
+      "margin",
+      "gap"
+    ],
+    "removals": [
+      {
+        "start": 18.666666666666668,
+        "end": 24.8,
+        "origin": "pause après w_000006 (garder toute l'apparition de la créature ; raccourcir les écrans noirs et l'attente)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 27.166666666666668,
+        "end": 33.6,
+        "origin": "pause après w_000011 (garder toute l'apparition de la créature ; raccourcir les écrans noirs et l'attente)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 35.13333333333333,
+        "end": 38.03333333333333,
+        "origin": "pause après w_000012 (garder toute l'apparition de la créature ; raccourcir les écrans noirs et l'attente)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 41.266666666666666,
+        "end": 42.96666666666667,
+        "origin": "pause après w_000015 (garder toute l'apparition de la créature ; raccourcir les écrans noirs et l'attente)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 18.666666666666668,
+        "out_start": 0.0,
+        "out_end": 18.666666666666668,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 24.8,
+        "src_end": 27.166666666666668,
+        "out_start": 18.666666666666668,
+        "out_end": 21.033333333333335,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 33.6,
+        "src_end": 35.13333333333333,
+        "out_start": 21.033333333333335,
+        "out_end": 22.56666666666667,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 38.03333333333333,
+        "src_end": 41.266666666666666,
+        "out_start": 22.566666666666666,
+        "out_end": 25.799999999999997,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 42.96666666666667,
+        "src_end": 48.233333333333334,
+        "out_start": 25.8,
+        "out_end": 31.066666666666663,
+        "transition": "cut"
+      }
+    ],
+    "duration": 31.066666666666663
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 31.066666666666663,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 2.0,
+      "peak_start": 5.0,
+      "peak_end": 12.9,
+      "end": 13.6,
+      "factor": 1.16,
+      "reason": "la créature approche : montée de tension"
+    },
+    {
+      "start": 26.773333333333326,
+      "peak_start": 26.873333333333328,
+      "peak_end": 28.673333333333332,
+      "end": 29.37333333333333,
+      "factor": 1.16,
+      "reason": "la chute : « Bigfoot just took my butt »"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.15,
+        "end": 1.886,
+        "words": [
+          {
+            "id": "w_000001",
+            "text": "What",
+            "start": 0.15,
+            "end": 0.35,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000002",
+            "text": "the",
+            "start": 0.35,
+            "end": 1.21,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000003",
+            "text": "f***?",
+            "start": 1.21,
+            "end": 1.686,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.75,
+        "end": 14.1,
+        "words": [
+          {
+            "id": "w_000004",
+            "text": "S***.",
+            "start": 13.75,
+            "end": 13.86,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.462,
+        "end": 18.15,
+        "words": [
+          {
+            "id": "w_000005",
+            "text": "Oh,",
+            "start": 17.462,
+            "end": 17.55,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000006",
+            "text": "f***.",
+            "start": 17.81,
+            "end": 17.95,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.264666666666667,
+        "end": 19.796666666666663,
+        "words": [
+          {
+            "id": "w_000007",
+            "text": "What",
+            "start": 19.264666666666667,
+            "end": 19.37666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000008",
+            "text": "the",
+            "start": 19.37666666666667,
+            "end": 19.576666666666664,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000009",
+            "text": "f***",
+            "start": 19.576666666666664,
+            "end": 19.796666666666663,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.796666666666663,
+        "end": 20.496666666666663,
+        "words": [
+          {
+            "id": "w_000010",
+            "text": "is",
+            "start": 19.796666666666663,
+            "end": 19.996666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000011",
+            "text": "that?",
+            "start": 19.996666666666666,
+            "end": 20.296666666666663,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.631333333333338,
+        "end": 21.98133333333334,
+        "words": [
+          {
+            "id": "w_000012",
+            "text": "Yo,",
+            "start": 21.631333333333338,
+            "end": 21.733333333333327,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.179333333333332,
+        "end": 24.523333333333337,
+        "words": [
+          {
+            "id": "w_000013",
+            "text": "what",
+            "start": 23.179333333333332,
+            "end": 23.343333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000014",
+            "text": "the",
+            "start": 23.343333333333334,
+            "end": 23.66333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000015",
+            "text": "f***?",
+            "start": 23.66333333333334,
+            "end": 24.323333333333338,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.407333333333327,
+        "end": 27.093333333333334,
+        "words": [
+          {
+            "id": "w_000016",
+            "text": "N****,",
+            "start": 26.407333333333327,
+            "end": 26.673333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000017",
+            "text": "Bigfoot",
+            "start": 26.773333333333326,
+            "end": 27.093333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.093333333333334,
+        "end": 27.773333333333326,
+        "words": [
+          {
+            "id": "w_000018",
+            "text": "just",
+            "start": 27.093333333333334,
+            "end": 27.313333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000019",
+            "text": "took",
+            "start": 27.313333333333333,
+            "end": 27.513333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000020",
+            "text": "my",
+            "start": 27.513333333333335,
+            "end": 27.773333333333326,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.773333333333326,
+        "end": 28.87333333333333,
+        "words": [
+          {
+            "id": "w_000021",
+            "text": "f******",
+            "start": 27.773333333333326,
+            "end": 28.273333333333326,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000022",
+            "text": "butt.",
+            "start": 28.273333333333326,
+            "end": 28.673333333333332,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.407333333333327,
+        "end": 30.757333333333328,
+        "words": [
+          {
+            "id": "w_000023",
+            "text": "Dude",
+            "start": 30.407333333333327,
+            "end": 30.553333333333327,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Dasgas Dom Got Taken By Bigfoot In GTA 6",
+      "start": 0.0,
+      "end": 31.066666666666663,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 17.462,
+      "category": "impact",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "impact_boom",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\impact_boom.wav",
+        "license": "original",
+        "source": "generated:impact",
+        "attribution": null
+      },
+      "reason": "Jason se fait frapper par la créature",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 26.773333333333326,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "reason": "accompagne le zoom rapide de la chute",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.15,
+      1.686
+    ],
+    [
+      13.75,
+      13.86
+    ],
+    [
+      17.462,
+      17.95
+    ],
+    [
+      19.265,
+      20.297
+    ],
+    [
+      21.631,
+      21.733
+    ],
+    [
+      23.179,
+      24.323
+    ],
+    [
+      26.407,
+      28.673
+    ],
+    [
+      30.407,
+      30.553
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 48.3 s bruts → 31.1 s (17.2 s retirés en 4 coupe(s))",
+    "11 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "2 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zooms et effets sonores sur les moments forts, écrans noirs raccourcis, insulte bipée, gros mots masqués, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.2812,
+      "h": 0.4
+    },
+    "gameplay": {
+      "x": 0.2812,
+      "y": 0.0,
+      "w": 0.7188,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 18.4,
+        "x": 0.5134,
+        "y": 0.6272
+      },
+      {
+        "t": 18.65,
+        "x": 0.5225,
+        "y": 0.6254
+      },
+      {
+        "t": 18.767,
+        "x": 0.4442,
+        "y": 0.6185
+      },
+      {
+        "t": 19.017,
+        "x": 0.4655,
+        "y": 0.6014
+      },
+      {
+        "t": 19.267,
+        "x": 0.465,
+        "y": 0.5894
+      },
+      {
+        "t": 19.517,
+        "x": 0.4752,
+        "y": 0.5687
+      },
+      {
+        "t": 19.767,
+        "x": 0.4738,
+        "y": 0.5633
+      },
+      {
+        "t": 20.017,
+        "x": 0.4841,
+        "y": 0.5383
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000016",
+        "start": 25.8,
+        "end": 26.753,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000003",
+      "w_000004",
+      "w_000006",
+      "w_000009",
+      "w_000015",
+      "w_000016",
+      "w_000021"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.1575,
+      0.1998
+    ]
+  }
+}

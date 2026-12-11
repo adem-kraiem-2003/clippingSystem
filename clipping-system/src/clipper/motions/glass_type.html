@@ -1,0 +1,42 @@
+<!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-glass .panel {
+    position: absolute; left: 66px; right: 66px; top: 44px; box-sizing: border-box; padding: 32px 44px 38px;
+    border-radius: 38px; overflow: hidden;
+    background: linear-gradient(150deg, rgba(255, 255, 255, 0.17), rgba(255, 255, 255, 0.06));
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+    -webkit-backdrop-filter: blur(28px) saturate(150%);
+    backdrop-filter: blur(28px) saturate(150%);
+    animation: gt-in 520ms var(--ease-expo) 0s both;
+  }
+  .m-glass .sheen {
+    position: absolute; top: -40%; bottom: -40%; left: -30%; width: 22%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+    transform: translateX(-120%) rotate(18deg);
+    animation: gt-sheen 1100ms var(--ease-in-out) 360ms both;
+  }
+  .m-glass .kicker { display: flex; align-items: center; gap: 14px; margin-bottom: 14px;
+    font: 700 28px "UI"; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85); }
+  .m-glass .kicker i { width: 16px; height: 16px; border-radius: 50%; background: var(--tone); box-shadow: 0 0 18px var(--tone); }
+  .m-glass .text {
+    font-family: "UI"; font-weight: 700; line-height: 1.16; color: #fff;
+    /* Plancher de lisibilité : jamais sous la taille de la preset karaoke des sous-titres (68 px). */
+    font-size: max(${size}px, 68px);
+    text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35);
+  }
+  .m-glass .w { display: inline-block; margin-right: 0.24em; animation: gt-word 480ms var(--ease-out) var(--t) both; }
+  .m-glass .w.hl { color: var(--tone); }
+  @keyframes gt-in { from { opacity: 0; transform: translateY(30px) scale(0.96); filter: blur(14px); }
+                     to { opacity: 1; transform: none; filter: blur(0); } }
+  @keyframes gt-sheen { from { transform: translateX(-120%) rotate(18deg); } to { transform: translateX(620%) rotate(18deg); } }
+  @keyframes gt-word { from { opacity: 0; transform: translateY(18px); filter: blur(10px); }
+                       to { opacity: 1; transform: none; filter: blur(0); } }
+</style>
+<div class="m m-glass exit" style="--tone: var(--$tone)">
+  <div class="panel">
+    <div class="sheen"></div>
+    $kicker
+    <div class="text">$words</div>
+  </div>
+</div>

@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\How to become the person who deserves successful.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 27.7,
+      "duration": 27.72,
+      "hook": "The mindset that keeps you broke",
+      "topic": "Grinder seul dans le noir jusqu'à voir la lumière",
+      "reason": "Ouverture du vlog, phrase d'accroche complète, image forte (grind in the dark), finit sur « nobody putting a battery in your back ». Aucun risque d'image négative.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Grind in the dark until you see light",
+      "caption": "Nobody is coming to do it with you 🔦 @dwnengine",
+      "text_overlay": "WHY MOST PEOPLE NEVER GET RICH",
+      "snapped": {
+        "start": 0.0,
+        "end": 27.72,
+        "first_word": "w_000001",
+        "last_word": "w_000103",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "A mindset that keeps people from being wealthy is actually",
+        "last_words": "no help, without nobody putting a battery in your back"
+      },
+      "evidence": {
+        "heat_max": 0.857,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.65
+      }
+    },
+    {
+      "id": "clip_002",
+      "status": "approved",
+      "start": 27.75,
+      "end": 79.6,
+      "duration": 51.88,
+      "hook": "His friend backed out. 4 years later he asked for help",
+      "topic": "Histoire : l'ami qui s'est désisté de YouTube revient 4 ans après",
+      "reason": "Histoire complète avec retournement (l'ami lui demande de lui apprendre YouTube) et chute (« I wouldn't have made how much money I made at 22 »). Zone chaude 1. Risque moyen : léger reproche envers l'ami, à juger ; un « damn » à biper ou non.",
+      "context_needed": "aucun",
+      "estimated_quality": 9,
+      "title": "He backed out. Four years later he texted me",
+      "caption": "Take the risk by yourself 💯 @dwnengine",
+      "text_overlay": "MY FRIEND QUIT ON ME",
+      "snapped": {
+        "start": 27.72,
+        "end": 79.6,
+        "first_word": "w_000104",
+        "last_word": "w_000316",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "i was already doing youtube but i kind of was",
+        "last_words": "made you know at the age of 22 years old"
+      },
+      "evidence": {
+        "heat_max": 1.0,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.27
+      }
+    },
+    {
+      "id": "clip_003",
+      "status": "approved",
+      "start": 97.3,
+      "end": 127.7,
+      "duration": 30.64,
+      "hook": "You know what to do. You just won't do it",
+      "topic": "Le confort empêche de devenir riche",
+      "reason": "Idée nette : on sait quoi faire mais on reste dans le confort ; chute « get comfortable being uncomfortable ». Pas de signal fort, bon pour un Short.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Get comfortable being uncomfortable",
+      "caption": "Comfort is the enemy 🛏️ @dwnengine",
+      "text_overlay": "COMFORT KEEPS YOU BROKE",
+      "snapped": {
+        "start": 97.12,
+        "end": 127.76,
+        "first_word": "w_000389",
+        "last_word": "w_000499",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "a lot of people know exactly what they need to",
+        "last_words": "is hard to do because who wants to be uncomfortable"
+      },
+      "evidence": {
+        "heat_max": 0.39,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -19.58
+      }
+    },
+    {
+      "id": "clip_004",
+      "status": "approved",
+      "start": 237.6,
+      "end": 276.8,
+      "duration": 39.26,
+      "hook": "His one piece of advice to the youth",
+      "topic": "Conseil aux jeunes : suivre ses rêves, bloquer le bruit",
+      "reason": "Message très partageable, adressé directement au spectateur, finit sur « that's the best piece of advice I could give you ». Un gros mot à biper.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "The best advice I can give you",
+      "caption": "Block out the noise 🎯 @dwnengine",
+      "text_overlay": "IF YOU'RE LOST, WATCH THIS",
+      "snapped": {
+        "start": 237.56,
+        "end": 276.82,
+        "first_word": "w_000912",
+        "last_word": "w_001041",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "one last piece of advice to give to the youth",
+        "last_words": "that's the best piece of advice i could give you"
+      },
+      "evidence": {
+        "heat_max": 0.558,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.88
+      }
+    },
+    {
+      "id": "clip_005",
+      "status": "approved",
+      "start": 284.9,
+      "end": 325.0,
+      "duration": 40.42,
+      "hook": "The lesson that made him rich: nobody cares",
+      "topic": "Personne ne regarde : sois la star de ton film",
+      "reason": "Retournement libérateur (« nobody cares » = plus de peur), finit sur « be the star in your movie ». Quatre gros mots à biper : à vérifier au son.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Nobody cares. That's good news",
+      "caption": "Be the star in your own movie 🎬 @dwnengine",
+      "text_overlay": "WHAT I HAD TO UNLEARN",
+      "snapped": {
+        "start": 284.68,
+        "end": 325.1,
+        "first_word": "w_001070",
+        "last_word": "w_001206",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "thinks something that i had to unlearn that you know",
+        "last_words": "you just got to be the star in your movie"
+      },
+      "evidence": {
+        "heat_max": 0.682,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.5
+      }
+    },
+    {
+      "id": "clip_006",
+      "status": "approved",
+      "start": 358.4,
+      "end": 416.8,
+      "duration": 58.48,
+      "hook": "Your friends won't support you. Strangers will",
+      "topic": "Le soutien vient d'inconnus ; faire un travail si bon qu'il force le soutien",
+      "reason": "Leçon dure mais tournée vers l'action (« make people support you because your work is so good »). Risque moyen : propos sur les proches qui ne soutiennent pas, à juger. Gros mot à biper.",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Don't ask for support. Force it",
+      "caption": "Make it so good they have to support you 🔥 @dwnengine",
+      "text_overlay": "A HARD LESSON",
+      "snapped": {
+        "start": 358.36,
+        "end": 416.84,
+        "first_word": "w_001322",
+        "last_word": "w_001537",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "a hard lesson that a lot of you need to",
+        "last_words": "not we're not looking for support from people we know"
+      },
+      "evidence": {
+        "heat_max": 0.656,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.56
+      }
+    },
+    {
+      "id": "clip_007",
+      "status": "approved",
+      "start": 442.3,
+      "end": 491.5,
+      "duration": 49.9,
+      "hook": "Life is pay to play",
+      "topic": "Payer pour l'information pour aller plus vite",
+      "reason": "Zone chaude 2. Argument complet avec l'exemple de l'école, chute « apply it faster and get to where you want to get faster ». Un gros mot à biper.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Life is pay to play",
+      "caption": "Pay for the shortcut 📚 @dwnengine",
+      "text_overlay": "NOBODY OWES YOU ANYTHING",
+      "snapped": {
+        "start": 441.9,
+        "end": 491.8,
+        "first_word": "w_001620",
+        "last_word": "w_001809",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "life is really pay to play like you got to",
+        "last_words": "and get to where you want to get to faster"
+      },
+      "evidence": {
+        "heat_max": 0.987,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -16.88
+      }
+    },
+    {
+      "id": "clip_008",
+      "status": "approved",
+      "start": 507.0,
+      "end": 553.7,
+      "duration": 46.96,
+      "hook": "There is no excuse. Here's why",
+      "topic": "Pas d'aides ni d'excuses : quelqu'un a réussi dans pire",
+      "reason": "Zone chaude 4 (148 mots). Raisonnement serré, finit sur « you gotta get up every day and go get it ». Gros mots à biper.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "There is no excuse",
+      "caption": "Someone had it worse and made it 💪 @dwnengine",
+      "text_overlay": "NO HANDOUTS. NO EXCUSES",
+      "snapped": {
+        "start": 506.78,
+        "end": 553.74,
+        "first_word": "w_001858",
+        "last_word": "w_002035",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "like don't look for no handouts nobody's giving you shit",
+        "last_words": "you gotta get up every day and go get it"
+      },
+      "evidence": {
+        "heat_max": 0.961,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.15
+      }
+    },
+    {
+      "id": "clip_009",
+      "status": "approved",
+      "start": 601.5,
+      "end": 634.0,
+      "duration": 32.6,
+      "hook": "There's no secret formula",
+      "topic": "Décider en un claquement de doigts de changer",
+      "reason": "Passage d'appel à l'action, finit sur « because I want different in my life ». « All of this » renvoie au reste de la vidéo, compris quand même. Gros mot à biper.",
+      "context_needed": "« tout ça » renvoie aux conseils précédents",
+      "estimated_quality": 6,
+      "title": "No secret formula. Just decide",
+      "caption": "Decide today ⚡ @dwnengine",
+      "text_overlay": "HOW TO START TOMORROW",
+      "snapped": {
+        "start": 601.5,
+        "end": 634.1,
+        "first_word": "w_002207",
+        "last_word": "w_002320",
+        "start_method": "margin",
+        "end_method": "margin",
+        "first_words": "you're really wondering how can you actually apply all of",
+        "last_words": "this shit forever because I want different in my life."
+      },
+      "evidence": {
+        "heat_max": 0.604,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -18.66
+      }
+    },
+    {
+      "id": "clip_010",
+      "status": "approved",
+      "start": 641.9,
+      "end": 689.75,
+      "duration": 47.966,
+      "hook": "Hang around 9 millionaires, you'll be the 10th",
+      "topic": "Le problème : tu ne crois pas en toi à cause de ton entourage",
+      "reason": "Zone chaude 5. Diagnostic clair et citation connue (9 millionnaires), finit sur « bringing your confidence level down ». Aucun gros mot.",
+      "context_needed": "aucun",
+      "estimated_quality": 8,
+      "title": "Why you don't believe in yourself",
+      "caption": "Your circle decides your ceiling 🧠 @dwnengine",
+      "text_overlay": "THE REAL PROBLEM",
+      "snapped": {
+        "start": 641.834,
+        "end": 689.8,
+        "first_word": "w_002357",
+        "last_word": "w_002532",
+        "start_method": "gap",
+        "end_method": "margin",
+        "first_words": "the problem is you don't believe in yourself. You don't",
+        "last_words": "to believe in yourself that you can actually achieve it"
+      },
+      "evidence": {
+        "heat_max": 0.935,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.28
+      }
+    },
+    {
+      "id": "clip_011",
+      "status": "approved",
+      "start": 719.5,
+      "end": 773.0,
+      "duration": 53.558,
+      "hook": "Separate yourself. Here's why",
+      "topic": "S'isoler ou s'entourer de gens qui y croient",
+      "reason": "Conclusion de la vidéo, conseil actionnable, finit sur « become who you want to be ». Risque faible (mention de gens qui fument, sans jugement).",
+      "context_needed": "aucun",
+      "estimated_quality": 7,
+      "title": "Separate yourself",
+      "caption": "Protect your energy 🛡️ @dwnengine",
+      "text_overlay": "DON'T TELL PEOPLE YOUR GOALS",
+      "snapped": {
+        "start": 719.69,
+        "end": 773.248,
+        "first_word": "w_002645",
+        "last_word": "w_002830",
+        "start_method": "gap",
+        "end_method": "gap",
+        "first_words": "So you just have to separate yourself. You got to",
+        "last_words": "will get to and become who you want to be."
+      },
+      "evidence": {
+        "heat_max": 0.844,
+        "replay_max": null,
+        "comment_mentions": null,
+        "energy_max_db": -17.79
+      }
+    }
+  ]
+}

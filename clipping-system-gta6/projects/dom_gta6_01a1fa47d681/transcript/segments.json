@@ -1,0 +1,68 @@
+[
+  {
+    "id": "s_00001",
+    "start": 31.6,
+    "end": 38.24,
+    "text": "The fucking controls this year are so fucking confusing, it's not even dead-ass annoying as fuck.",
+    "first_word": "w_000001",
+    "last_word": "w_000017",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  },
+  {
+    "id": "s_00002",
+    "start": 41.43,
+    "end": 42.19,
+    "text": "I ran.",
+    "first_word": "w_000018",
+    "last_word": "w_000019",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  },
+  {
+    "id": "s_00003",
+    "start": 42.65,
+    "end": 44.31,
+    "text": "Nigga, this is Flexico's song, what the fuck?",
+    "first_word": "w_000020",
+    "last_word": "w_000027",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  },
+  {
+    "id": "s_00004",
+    "start": 50.32,
+    "end": 51.68,
+    "text": "Fuck, I missed that?",
+    "first_word": "w_000028",
+    "last_word": "w_000031",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  },
+  {
+    "id": "s_00005",
+    "start": 55.4,
+    "end": 55.96,
+    "text": "Fuckin' it.",
+    "first_word": "w_000032",
+    "last_word": "w_000033",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  },
+  {
+    "id": "s_00006",
+    "start": 57.73,
+    "end": 59.29,
+    "text": "Go fuck already? Shut the fuck up.",
+    "first_word": "w_000034",
+    "last_word": "w_000040",
+    "avg_logprob": -0.384,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.444
+  }
+]

@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/gta_plan.json",
+  "$defs": {
+    "ChatQuote": {
+      "additionalProperties": false,
+      "properties": {
+        "message_id": {
+          "pattern": "^c_\\d{6}$",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "message_id",
+        "text"
+      ],
+      "title": "ChatQuote",
+      "type": "object"
+    },
+    "Criteria": {
+      "additionalProperties": false,
+      "properties": {
+        "hook": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Hook",
+          "type": "number"
+        },
+        "narrative_completeness": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Narrative Completeness",
+          "type": "number"
+        },
+        "standalone_clarity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Standalone Clarity",
+          "type": "number"
+        },
+        "payoff": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Payoff",
+          "type": "number"
+        },
+        "visual_readability": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visual Readability",
+          "type": "number"
+        }
+      },
+      "required": [
+        "hook",
+        "narrative_completeness",
+        "standalone_clarity",
+        "payoff",
+        "visual_readability"
+      ],
+      "title": "Criteria",
+      "type": "object"
+    },
+    "GtaClipEditorial": {
+      "additionalProperties": false,
+      "properties": {
+        "clip_id": {
+          "pattern": "^clip_\\d{3}$",
+          "title": "Clip Id",
+          "type": "string"
+        },
+        "candidate_id": {
+          "anyOf": [
+            {
+              "pattern": "^gtc_\\d{4}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Candidate Id"
+        },
+        "clip_format": {
+          "enum": [
+            "FUNNY_MOMENT",
+            "CRAZY_GAMEPLAY",
+            "STREAMER_REACTION",
+            "CHAT_PREDICTION",
+            "CHAT_VS_STREAMER",
+            "UNEXPECTED_EVENT",
+            "GTA_DISCOVERY",
+            "COMMUNITY_MOMENT",
+            "STORY_DRIVEN"
+          ],
+          "title": "Clip Format",
+          "type": "string"
+        },
+        "editorial_objective": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Editorial Objective",
+          "type": "string"
+        },
+        "moment_ids": {
+          "default": [],
+          "items": {
+            "pattern": "^gtam_\\d{4}$",
+            "type": "string"
+          },
+          "title": "Moment Ids",
+          "type": "array"
+        },
+        "prediction": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/PredictionRef"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "chat_quotes": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ChatQuote"
+          },
+          "title": "Chat Quotes",
+          "type": "array"
+        },
+        "narrative": {
+          "$ref": "#/$defs/Narrative"
+        },
+        "criteria": {
+          "$ref": "#/$defs/Criteria"
+        },
+        "needs_facecam": {
+          "default": false,
+          "title": "Needs Facecam",
+          "type": "boolean"
+        },
+        "show_chat": {
+          "default": false,
+          "title": "Show Chat",
+          "type": "boolean"
+        },
+        "reason": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "clip_id",
+        "clip_format",
+        "editorial_objective",
+        "narrative",
+        "criteria",
+        "reason"
+      ],
+      "title": "GtaClipEditorial",
+      "type": "object"
+    },
+    "Narrative": {
+      "additionalProperties": false,
+      "properties": {
+        "setup_start": {
+          "minimum": 0,
+          "title": "Setup Start",
+          "type": "number"
+        },
+        "event_start": {
+          "minimum": 0,
+          "title": "Event Start",
+          "type": "number"
+        },
+        "payoff_end": {
+          "minimum": 0,
+          "title": "Payoff End",
+          "type": "number"
+        },
+        "reaction_end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reaction End"
+        },
+        "audience_reaction_end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audience Reaction End"
+        }
+      },
+      "required": [
+        "setup_start",
+        "event_start",
+        "payoff_end"
+      ],
+      "title": "Narrative",
+      "type": "object"
+    },
+    "PredictionRef": {
+      "additionalProperties": false,
+      "properties": {
+        "message_id": {
+          "pattern": "^c_\\d{6}$",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "moment_id": {
+          "anyOf": [
+            {
+              "pattern": "^gtam_\\d{4}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Moment Id"
+        }
+      },
+      "required": [
+        "message_id"
+      ],
+      "title": "PredictionRef",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "profile": {
+      "const": "GTA6_LIVESTREAM",
+      "default": "GTA6_LIVESTREAM",
+      "title": "Profile",
+      "type": "string"
+    },
+    "clips": {
+      "items": {
+        "$ref": "#/$defs/GtaClipEditorial"
+      },
+      "title": "Clips",
+      "type": "array"
+    }
+  },
+  "required": [
+    "clips"
+  ],
+  "title": "Plan éditorial GTA écrit à côté de clip_plan.json (clip-plan/gta_plan.json)",
+  "type": "object"
+}

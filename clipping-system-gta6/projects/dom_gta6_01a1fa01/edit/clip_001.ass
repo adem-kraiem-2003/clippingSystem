@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,80,&H00FFFFFF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,7,3,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H00000000,&H00000000,&H260AD6FF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H000AD6FF,&H000AD6FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H000AD6FF,&H000AD6FF,&H26000000,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: Overlay_title,Arial Black,52,&H00000000,&H00000000,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H000AD6FF,&H000AD6FF,&H000AD6FF,&H000AD6FF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:23.97,Overlay_title,,0,0,0,,{\an5\pos(540,557)}Dasgas Dom Thinks He's A Natural On A Jet Ski In GTA 6
+Dialogue: 10,0:00:00.15,0:00:01.13,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(480,480,\c&H00FFFFFF)}SWAG {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(480,480,\c&H000AD6FF)\t(780,780,\c&H00FFFFFF)}N****
+Dialogue: 10,0:00:03.71,0:00:05.65,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(640,640,\c&H00FFFFFF)}360 {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(640,640,\c&H000AD6FF)\t(1280,1280,\c&H00FFFFFF)}OH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(1280,1280,\c&H000AD6FF)\t(1940,1940,\c&H00FFFFFF)}S***
+Dialogue: 10,0:00:05.65,0:00:06.71,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(520,520,\c&H00FFFFFF)}SNAP {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(520,520,\c&H000AD6FF)\t(1060,1060,\c&H00FFFFFF)}NATURAL
+Dialogue: 10,0:00:06.71,0:00:07.35,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(440,440,\c&H00FFFFFF)}BIRD
+Dialogue: 10,0:00:08.37,0:00:08.71,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(176,176,\c&H00FFFFFF)}YEAH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(196,196,\c&H000AD6FF)\t(336,336,\c&H00FFFFFF)}I'M A
+Dialogue: 10,0:00:08.71,0:00:09.47,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}NATURAL {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(340,340,\c&H000AD6FF)\t(560,560,\c&H00FFFFFF)}YEAH
+Dialogue: 10,0:00:10.90,0:00:11.32,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(160,160,\c&H00FFFFFF)}I'M {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(160,160,\c&H000AD6FF)\t(200,200,\c&H00FFFFFF)}A {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(200,200,\c&H000AD6FF)\t(420,420,\c&H00FFFFFF)}NATURAL
+Dialogue: 10,0:00:11.32,0:00:11.82,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}BABY
+Dialogue: 10,0:00:17.83,0:00:18.72,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(248,248,\c&H00FFFFFF)}YEAH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(248,248,\c&H000AD6FF)\t(888,888,\c&H00FFFFFF)}NOSE
+Dialogue: 10,0:00:18.72,0:00:19.22,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(300,300,\c&H00FFFFFF)}DIVE
+Dialogue: 10,0:00:19.84,0:00:20.38,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}360
+Dialogue: 10,0:00:22.63,0:00:23.07,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(0,0,\c&H000AD6FF)\t(58,58,\c&H00FFFFFF)}THREE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)\t(58,58,\c&H000AD6FF)\t(438,438,\c&H00FFFFFF)}F******
+Dialogue: 10,0:00:23.07,0:00:23.71,Caption,,0,0,0,,{\an5\pos(540,1306)}{\c&H000AD6FF\fscx92\fscy92\t(0,90,\fscx115\fscy115)}60

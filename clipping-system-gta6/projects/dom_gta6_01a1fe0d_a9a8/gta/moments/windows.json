@@ -1,0 +1,75 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 14.0,
+    "end": 23.5,
+    "peak": 15.0,
+    "families": [
+      "motion",
+      "audio"
+    ],
+    "primary": "audio",
+    "strength": 9.306,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 17.0,
+        "value": 21.338,
+        "z": 5.86
+      },
+      {
+        "signal": "audio_transient",
+        "t": 15.0,
+        "value": 1.37044,
+        "z": 5.23
+      },
+      {
+        "signal": "camera_motion",
+        "t": 15.5,
+        "value": 0.001,
+        "z": null
+      }
+    ]
+  },
+  {
+    "window_id": "gtw_0002",
+    "start": 35.5,
+    "end": 39.25,
+    "peak": 36.5,
+    "families": [
+      "motion",
+      "shock",
+      "audio"
+    ],
+    "primary": "motion",
+    "strength": 13.896,
+    "hint": "crash_explosion",
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 38.5,
+        "value": 28.956,
+        "z": 9.64
+      },
+      {
+        "signal": "warm_flash",
+        "t": 38.0,
+        "value": 20.09,
+        "z": null
+      },
+      {
+        "signal": "audio_transient",
+        "t": 36.5,
+        "value": 1.059477,
+        "z": 5.15
+      },
+      {
+        "signal": "camera_motion",
+        "t": 39.0,
+        "value": 0.0024,
+        "z": null
+      }
+    ]
+  }
+]

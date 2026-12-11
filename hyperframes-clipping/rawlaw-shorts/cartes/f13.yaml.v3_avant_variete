@@ -1,0 +1,186 @@
+clip: f13
+sujet: OUTSIZED RISKS, OUTSIZED LUCK
+source:
+- 2964.3
+- 3013.85
+ouverture:
+- 3005.95
+- 3010.95
+hote:
+- - 2969.8
+  - 2970.2
+- - 2982.85
+  - 2983.4
+retirer: []
+mots_cles:
+- luck
+- vision
+- nationwide
+lignes:
+- phrase: with those outsized risks comes outsized luck
+  camera: punch
+  intensite: 2
+  raison: la promesse en premier
+  fx:
+    type: derriere
+    mot: LUCK
+    style: chrome
+  texte:
+  - cap:with those outsized risks
+  - it:comes outsized luck
+  son: statement
+  animation: LUCK chromé derrière la tête
+  image_ia: —
+- phrase: listen disruptors take chances
+  camera: aucune
+  intensite: 2
+  raison: il pose sa philosophie
+  fx:
+    type: arc
+  son: transition
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i'm a disruptor by heart
+  camera: punch
+  intensite: 2
+  raison: son identité
+  texte:
+  - cap:i'm a
+  - it:disruptor by heart
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i'm a disruptor
+  camera: punch
+  intensite: 2
+  raison: il insiste
+  texte:
+  - it:i'm a disruptor
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: my big vision was the google law firm
+  camera: poussee
+  intensite: 2
+  raison: la grande idée
+  fx:
+    type: derriere
+    mot: VISION
+    style: chrome
+  texte:
+  - cap:my big
+  - it:vision was the google law firm
+  animation: VISION chromé derrière la tête
+  image_ia: —
+- phrase: what would google do if it was a law firm
+  camera: aucune
+  intensite: 2
+  raison: sa question se tape dans une barre de recherche
+  fx:
+    type: panneau
+    dessin: recherche
+    etendre: 1
+  texte:
+  - cap:what would google do
+  - it:if it was a law firm
+  son: transition
+  animation: barre de recherche, sa phrase se tape mot à mot
+  image_ia: —
+  y: 1290
+- phrase: that's my big vision
+  camera: aucune
+  intensite: 2
+  raison: les résultats arrivent
+  texte:
+  - it:that's my big vision
+  animation: petites capitales et serif italique
+  image_ia: —
+  y: 1290
+- phrase: to do that is a disrupting event because to have a law firm
+  camera: poussee
+  intensite: 1
+  raison: il prépare le mot
+  texte:
+  - cap:to do that is a disrupting event
+  - cap:because to have a law firm
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: nationwide
+  camera: punch
+  intensite: 2
+  raison: les points s'allument à travers le pays
+  fx:
+    type: panneau
+    dessin: reseau
+    etendre: 1
+  texte:
+  - xl:nationwide
+  animation: un siège et des points qui s'allument de proche en proche
+  image_ia: —
+  y: 1290
+- phrase: it just wasn't done before
+  camera: aucune
+  intensite: 2
+  raison: son affirmation, présentée comme telle
+  texte:
+  - it:it just wasn't done before
+  animation: petites capitales et serif italique
+  image_ia: —
+  y: 1290
+- phrase: and if you're going to be a disruptor
+  camera: poussee
+  intensite: 1
+  raison: le raisonnement
+  texte:
+  - cap:and if you're going to be
+  - it:a disruptor
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: you have to take outsized chances and outsized risk
+  camera: poussee
+  intensite: 2
+  raison: deux puces pour les deux prises de risque
+  texte:
+  - cap:you have to take
+  - it:outsized chances
+  - cap:and outsized risk
+  animation: petites capitales et serif italique
+  image_ia: —
+  puces:
+  - mot: chances
+    label: Outsized chances
+    x: 110
+    y: 1085
+    icone: etoile
+  - mot: risk
+    label: Outsized risk
+    x: 620
+    y: 1085
+    icone: dossier
+- phrase: and with those outsized risks comes outsized luck
+  camera: poussee
+  intensite: 3
+  raison: le risque pèse, puis la chance remet la balance à niveau
+  fx:
+    type: panneau
+    dessin: balance
+    etendre: 0
+  texte:
+  - cap:and with those outsized risks
+  - it:comes outsized luck
+  son: payoff
+  animation: 'balance : le risque pèse, la chance arrive'
+  image_ia: —
+  y: 1290
+- phrase: there is a path to luck
+  camera: poussee
+  intensite: 3
+  raison: le chemin lumineux se pose sur lui au mot luck
+  fx:
+    type: chemin
+    arrive: luck
+  texte:
+  - cap:there is
+  - it:a path to luck
+  animation: chemin lumineux autour de la personne
+  image_ia: —
+  plein: true
+mixte: true

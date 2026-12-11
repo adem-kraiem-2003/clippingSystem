@@ -1,0 +1,3 @@
+lhm_01a/index.html écrit, 3116.9 s → 33.7 s (ouverture 2.0 s), 0 bips, 1 zooms, 0 schémas, 6 sons
+lhm_01a_master.mp4 {'avant_LUFS': -30.07, 'avant_TP': -7.76, 'apres_LUFS': -14.3, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01a

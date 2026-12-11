@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_002",
+  "analysis": {
+    "types": [
+      "funny",
+      "story"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Il note une piña colada 6,5 sur 10 puis glisse vers une leçon de vie : parfois il faut sauter dans le vide.",
+    "moments": [
+      {
+        "at": "w_000627",
+        "kind": "hook",
+        "note": "l'envie"
+      },
+      {
+        "at": "w_000642",
+        "kind": "punchline",
+        "note": "la note tiède"
+      },
+      {
+        "at": "w_000651",
+        "kind": "claim",
+        "note": "la morale"
+      },
+      {
+        "at": "w_000697",
+        "kind": "payoff",
+        "note": "la conclusion"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "MEME",
+    "profile": "DEFAULT",
+    "reason": "Ironie : la note tiède puis la morale grandiloquente, zooms secs sur les mots-clés"
+  },
+  "structure": {
+    "start": "w_000627",
+    "end": "w_000702:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000688",
+      "end": "w_000702:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_000685",
+      "end": "w_000687",
+      "reason": "remplissage avant la morale",
+      "transition": "punch_in"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.45,
+    "keep_s": 0.25,
+    "keep_after": [],
+    "reason": "resserrer le silence avant la morale"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000644",
+      "until": null,
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "la note"
+    },
+    {
+      "at": "w_000676",
+      "until": null,
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "le déclic"
+    },
+    {
+      "at": "w_000697",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la conclusion"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "karaoke",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000631",
+      "w_000644",
+      "w_000645",
+      "w_000646",
+      "w_000647",
+      "w_000652",
+      "w_000694"
+    ],
+    "hide": [
+      {
+        "start": "w_000668",
+        "end": "w_000668",
+        "reason": "mot remplacé dans « I don't||know »"
+      }
+    ],
+    "corrections": {
+      "w_000693": "leap of",
+      "w_000667": "I don't",
+      "w_000669": "know"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "LOST IN PUERTO RICO",
+      "at": "@start",
+      "until": "w_000640:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait d'un vlog de voyage (fichier local, droits non précisés)",
+    "added_value": "accroche écrite, sous-titres mot par mot (« leap of faith » corrigé), recadrage vertical, remplissage coupé, zooms sur la note et la morale"
+  }
+}

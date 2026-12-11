@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_003",
+  "analysis": {
+    "types": [
+      "story",
+      "educational"
+    ],
+    "emotion": "calm",
+    "pace": "fast",
+    "summary": "Il raconte comment ses clips postés au lycée, sans montrer son visage, sont devenus un vrai modèle économique.",
+    "moments": [
+      {
+        "at": "w_001972",
+        "kind": "hook",
+        "note": "le point de départ"
+      },
+      {
+        "at": "w_002006",
+        "kind": "claim",
+        "note": "le concept"
+      },
+      {
+        "at": "w_002062",
+        "kind": "payoff",
+        "note": "la découverte"
+      },
+      {
+        "at": "w_002073",
+        "kind": "reaction",
+        "note": "le déclic"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "EDUCATIONAL",
+    "profile": "EDUCATIONAL",
+    "reason": "Explication d'un modèle (faceless YouTube) : sous-titres lisibles, accent bleu qui ressort sur l'éclairage rouge"
+  },
+  "structure": {
+    "start": "w_001972",
+    "end": "w_002097:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_002055",
+      "end": "w_002097:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.5,
+    "keep_s": 0.3,
+    "keep_after": [],
+    "reason": "aucun silence long à resserrer"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_002006",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le concept"
+    },
+    {
+      "at": "w_002062",
+      "until": "w_002069:end",
+      "strength": "medium",
+      "ease": "smooth",
+      "reason": "la découverte"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_002007",
+      "w_002008",
+      "w_002062",
+      "w_002063",
+      "w_002067",
+      "w_002068",
+      "w_002069",
+      "w_002073"
+    ],
+    "hide": [
+      {
+        "start": "w_002003",
+        "end": "w_002003",
+        "reason": "mot doublé (« So So »)"
+      }
+    ],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "FROM CLIPS TO A BUSINESS",
+      "at": "@start",
+      "until": "w_001988:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait d'un vlog de voyage (fichier local, droits non précisés)",
+    "added_value": "ouverture resserrée sur la première phrase, accroche écrite, sous-titres sobres, recadrage vertical, zooms sur le concept"
+  }
+}

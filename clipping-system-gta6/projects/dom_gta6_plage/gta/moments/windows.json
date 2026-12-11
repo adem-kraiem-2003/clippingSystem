@@ -1,0 +1,42 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 33.0,
+    "end": 37.5,
+    "peak": 36.25,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 4.79,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 36.25,
+        "value": 67.905,
+        "z": 3.19
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 34.0,
+        "value": 6.1,
+        "z": null
+      },
+      {
+        "signal": "cut",
+        "t": 36.25,
+        "value": 67.71,
+        "z": 3.2
+      },
+      {
+        "signal": "camera_motion",
+        "t": 35.75,
+        "value": 0.0186,
+        "z": null
+      }
+    ]
+  }
+]

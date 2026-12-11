@@ -1,0 +1,9 @@
+# Images libres de droits à halo vert : `clipper assets motion-image <ce fichier> [--replace]`.
+# Chaque image est une photo de assets/broll (déclarée avec sa licence et sa source) rendue en carte à contour et lueur verts,
+# en demi-bande (top_half) pour garder le visage à l'écran. duration_s dépasse un peu la fenêtre de B-roll de specs.yaml.
+images:
+  - {id: halo_dolphin, description: "Dauphin qui saute, photo NOAA à halo vert (clip_008)", image: web_dolphin, duration_s: 1.5}
+  - {id: halo_monkey, description: "Singe-araignée dans un arbre, photo à halo vert (clip_008)", image: web_spider_monkey, duration_s: 1.9}
+  - {id: halo_nba, description: "Match de NBA vu des gradins, photo à halo vert (clip_005)", image: web_nba_game, duration_s: 2.0}
+  - {id: halo_pyrite, description: "Pyrite, l'or des fous, photo à halo vert (clip_006)", image: web_pyrite, duration_s: 2.2}
+  - {id: halo_french_toast, description: "Pain perdu, photo à halo vert (clip_007)", image: web_french_toast, duration_s: 2.2}

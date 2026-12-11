@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial Black,92,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,130,130,0,1
+Style: Overlay_headline,Arial Black,76,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,16,0,5,130,130,0,1
+Style: Overlay_label,Arial Black,50,&H001E1C1C,&H001E1C1C,&H26FFFFFF,&H80000000,-1,0,0,0,100,100,0,0,3,10,0,5,130,130,0,1
+Style: Overlay_context,Arial Black,44,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_stat,Arial Black,124,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,8,0,5,130,130,0,1
+Style: Overlay_question,Arial Black,64,&H00FFFFFF,&H00FFFFFF,&H261E1C1C,&H80000000,-1,0,0,0,100,100,0,0,3,14,0,5,130,130,0,1
+Style: Overlay_bar,Arial Black,66,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: CardTitle,Arial Black,96,&H00FFFFFF,&H00FFFFFF,&H00111111,&H80000000,-1,0,0,0,100,100,0,0,1,0,0,5,130,130,0,1
+Style: Bar,Arial Black,10,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 8,0:00:00.00,0:00:15.90,Overlay_bar,,0,0,0,,{\an5\pos(540,374)\fad(180,180)}Two things I {\c&H003B3BFF}missed{\c&H00FFFFFF}
+Dialogue: 10,0:00:00.04,0:00:00.36,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WANTED
+Dialogue: 10,0:00:00.36,0:00:01.76,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SWIM
+Dialogue: 10,0:00:01.76,0:00:02.08,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE
+Dialogue: 10,0:00:02.08,0:00:02.80,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DOLPHINS {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND
+Dialogue: 10,0:00:02.80,0:00:03.22,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PLAY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH
+Dialogue: 10,0:00:03.22,0:00:03.94,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MONKEYS
+Dialogue: 10,0:00:04.88,0:00:05.06,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AIN'T
+Dialogue: 10,0:00:05.06,0:00:05.42,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DO {\c&H003B3BFF\fscx91\fscy91\t(0,90,\fscx114\fscy114)}NEITHER
+Dialogue: 10,0:00:05.42,0:00:05.82,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ONE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OF
+Dialogue: 10,0:00:05.82,0:00:06.42,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THEM {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BRO
+Dialogue: 10,0:00:06.42,0:00:07.02,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'M
+Dialogue: 10,0:00:07.02,0:00:08.32,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}LOW-KEY {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BLOW
+Dialogue: 10,0:00:08.32,0:00:08.60,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GOTTA
+Dialogue: 10,0:00:08.60,0:00:09.02,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ORGANIZE
+Dialogue: 10,0:00:09.02,0:00:09.88,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BETTER {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BRO
+Dialogue: 10,0:00:09.88,0:00:10.26,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROMISE
+Dialogue: 10,0:00:10.26,0:00:10.52,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I'M
+Dialogue: 10,0:00:10.52,0:00:10.90,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}GOING
+Dialogue: 10,0:00:10.90,0:00:11.95,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOWHERE
+Dialogue: 10,0:00:11.95,0:00:12.50,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITHOUT {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}MY
+Dialogue: 10,0:00:12.50,0:00:13.40,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ENTIRE {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SH*T
+Dialogue: 10,0:00:13.40,0:00:14.04,Caption,,0,0,0,,{\an5\pos(540,1409)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PLANNED {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OUT
+Dialogue: 10,0:00:14.04,0:00:14.96,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BEFORE
+Dialogue: 10,0:00:14.96,0:00:15.48,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I {\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PROMISE
+Dialogue: 10,0:00:15.48,0:00:15.90,Caption,,0,0,0,,{\an5\pos(540,1104)}{\c&H00FFFFFF\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Y'ALL

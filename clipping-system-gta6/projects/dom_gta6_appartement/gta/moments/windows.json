@@ -1,0 +1,162 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 21.0,
+    "end": 62.75,
+    "peak": 22.0,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 14.995,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 22.0,
+        "value": 26.93,
+        "z": 14.07
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 58.0,
+        "value": 15.51,
+        "z": null
+      },
+      {
+        "signal": "cut",
+        "t": 22.0,
+        "value": 25.9,
+        "z": 9.99
+      },
+      {
+        "signal": "camera_motion",
+        "t": 23.5,
+        "value": 0.0041,
+        "z": null
+      }
+    ]
+  },
+  {
+    "window_id": "gtw_0002",
+    "start": 78.75,
+    "end": 94.0,
+    "peak": 85.75,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 18.333,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 79.75,
+        "value": 65.164,
+        "z": 38.99
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 82.0,
+        "value": 8.84,
+        "z": null
+      },
+      {
+        "signal": "cut",
+        "t": 79.75,
+        "value": 65.27,
+        "z": 35.85
+      },
+      {
+        "signal": "camera_motion",
+        "t": 80.0,
+        "value": 0.0153,
+        "z": null
+      }
+    ]
+  },
+  {
+    "window_id": "gtw_0003",
+    "start": 121.25,
+    "end": 142.0,
+    "peak": 125.75,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 11.529,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 135.5,
+        "value": 54.221,
+        "z": 8.85
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 137.5,
+        "value": 7.95,
+        "z": null
+      },
+      {
+        "signal": "cut",
+        "t": 121.25,
+        "value": 32.94,
+        "z": 5.26
+      },
+      {
+        "signal": "camera_motion",
+        "t": 140.0,
+        "value": 0.0378,
+        "z": null
+      }
+    ]
+  },
+  {
+    "window_id": "gtw_0004",
+    "start": 157.25,
+    "end": 174.25,
+    "peak": 158.25,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 4.723,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 173.0,
+        "value": 64.484,
+        "z": 3.43
+      },
+      {
+        "signal": "loudness_jump",
+        "t": 160.0,
+        "value": 8.08,
+        "z": null
+      },
+      {
+        "signal": "cut",
+        "t": 158.25,
+        "value": 49.58,
+        "z": 3.11
+      },
+      {
+        "signal": "camera_motion",
+        "t": 168.0,
+        "value": 0.02,
+        "z": null
+      }
+    ]
+  }
+]

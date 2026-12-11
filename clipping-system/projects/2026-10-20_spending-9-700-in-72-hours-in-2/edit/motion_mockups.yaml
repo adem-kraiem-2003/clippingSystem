@@ -1,0 +1,96 @@
+# Exemples des maquettes de motions (clipper motion mockups). Les textes viennent des transcriptions des clips de cette
+# vlog, sauf les montants et les notifications du téléphone, qui sont des illustrations pour la maquette seulement.
+# backdrop_a / backdrop_b : images fixes des clips bruts ; x, y = centre du visage (edit/analysis/<clip>.tracking.json).
+backdrop_a: {clip: clip_005, at_s: 14.0, x: 0.361, y: 0.28}
+backdrop_b: {clip: clip_007, at_s: 4.0, x: 0.45, y: 0.247}
+caption: MILLIONAIRE
+
+motions:
+  digital_zoom:
+    duration_s: 3.0
+    params: {at_s: 1.0, focus_x: 0.5, focus_y: 0.28, factor: 1.35, hold_s: 0.9}
+  zoom_through:
+    duration_s: 2.6
+    params: {at_s: 1.1, focus_x: 0.5, focus_y: 0.28}
+  pull_back_reveal:
+    duration_s: 3.4
+    params: {at_s: 0.3, focus_x: 0.48, focus_y: 0.85, factor: 1.8, hold_s: 2.0}
+  checklist:
+    duration_s: 4.6
+    params:
+      title: Puerto Rico plan
+      items:
+        - {label: Swim with dolphins, at_s: 0.6, mark: cross}
+        - {label: Play with monkeys, at_s: 1.5, mark: cross}
+        - {label: Plan it out first, at_s: 2.6, mark: check}
+  chart_grow:
+    duration_s: 4.0
+    params:
+      title: Minutes away
+      suffix: " min"
+      bars:
+        - {label: Before, value: 30, at_s: 0.5, tone: white}
+        - {label: Missed exit, value: 37, at_s: 1.4, tone: red}
+  headline_wipe:
+    duration_s: 3.0
+    params: {kicker: 72 hours, lines: ["$9,700", "in 3 days"], highlight: "$9,700", tone: green}
+  doodle_boil:
+    duration_s: 3.2
+    params:
+      marks:
+        - {shape: circle, x: 0.5, y: 0.28, w: 0.3, h: 0.36, color: yellow, at_s: 0.2}
+        - {shape: arrow, x: 0.67, y: 0.33, w: 0.17, h: 0.13, color: yellow, label: "Millionaire?", at_s: 0.9}
+  phone_mockup:
+    duration_s: 4.4
+    params:
+      screen: notifications
+      app: Wallet
+      side: right
+      items:
+        - {at_s: 1.0, title: "-$9,700.00", text: "Puerto Rico · 72 hours", big: true}
+        - {at_s: 2.3, title: Reminder, text: Plan the whole trip before you go}
+  glass_type:
+    duration_s: 4.0
+    params: {kicker: Remember this, text: "It's easy to forget how far you've already came", highlight: [far], tone: green}
+  orbit:
+    duration_s: 4.6
+    params:
+      x: 0.5
+      y: 0.28
+      items:
+        - {label: NBA, at_s: 0.4}
+        - {label: Millionaire, at_s: 0.7}
+        - {label: College, at_s: 1.0}
+        - {label: Every day, at_s: 1.3}
+  ui_world:
+    duration_s: 4.0
+    params:
+      cards:
+        - {kind: views, text: Views up, top: faceless youtube, slot: 0, at_s: 0.4}
+        - {kind: payment, text: "$0.00", top: money made, slot: 1, at_s: 1.0}
+        - {kind: comment, text: Post more, slot: 2, at_s: 1.6}
+        - {kind: followers, text: New subs, slot: 3, at_s: 2.2}
+  cover_story:
+    duration_s: 4.2
+    params:
+      masthead: JUVON
+      issue: Vol. 72 · hours
+      price: "$9,700"
+      headline: The 72-hour weekend
+      highlight: 72-hour
+      lines:
+        - {kicker: Puerto Rico, text: Missed the exit}
+        - {kicker: Day 2, text: No dolphins}
+        - {kicker: Lesson, text: Plan it out}
+  paper_cut:
+    duration_s: 3.6
+    params: {title: Day 1, subtitle: Puerto Rico}
+  frame_break:
+    duration_s: 2.5
+    params: {at_s: 1.0, hold_s: 0.9, factor: 1.6}
+  green_screen:
+    duration_s: 3.2
+    params: {at_s: 1.0, hold_s: 1.6, image: web_nba_game}
+  couch_wall:
+    duration_s: 4.0
+    params: {at_s: 1.0, hold_s: 2.0, text: NBA or bust}

@@ -1,0 +1,1172 @@
+{
+  "clip_id": "clip_001",
+  "duration_s": 20.033333333333335,
+  "events": [
+    {
+      "id": "o01",
+      "kind": "overlay",
+      "type": "bar",
+      "start": 0.0,
+      "end": 20.033333333333335,
+      "layer": "bar_top",
+      "segment": {
+        "text": "Best driver... until the exit"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "hook",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c01",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.15,
+      "end": 0.352,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I might"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c02",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.352,
+      "end": 0.592,
+      "layer": "box_lower",
+      "segment": {
+        "text": "be the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c03",
+      "kind": "caption",
+      "type": "pop",
+      "start": 0.592,
+      "end": 1.172,
+      "layer": "box_lower",
+      "segment": {
+        "text": "best driver"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c04",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.172,
+      "end": 1.432,
+      "layer": "box_lower",
+      "segment": {
+        "text": "in the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c05",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.432,
+      "end": 1.852,
+      "layer": "box_lower",
+      "segment": {
+        "text": "world."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c06",
+      "kind": "caption",
+      "type": "pop",
+      "start": 1.852,
+      "end": 2.292,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I probably"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c07",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.292,
+      "end": 2.592,
+      "layer": "box_lower",
+      "segment": {
+        "text": "could be"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c08",
+      "kind": "caption",
+      "type": "pop",
+      "start": 2.592,
+      "end": 3.052,
+      "layer": "box_lower",
+      "segment": {
+        "text": "an F1"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c09",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.052,
+      "end": 3.612,
+      "layer": "box_lower",
+      "segment": {
+        "text": "driver if"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c10",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.612,
+      "end": 3.952,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I really"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c11",
+      "kind": "caption",
+      "type": "pop",
+      "start": 3.952,
+      "end": 4.652,
+      "layer": "box_lower",
+      "segment": {
+        "text": "wanted to."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c12",
+      "kind": "caption",
+      "type": "pop",
+      "start": 6.262,
+      "end": 7.072,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Oh, f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m01",
+      "kind": "motion",
+      "type": "digital_zoom",
+      "start": 6.262,
+      "end": 7.312,
+      "layer": "camera",
+      "segment": {
+        "text": "Oh, f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {
+        "at_s": 0.0,
+        "factor": 1.3,
+        "hold_s": 0.5,
+        "focus_x": 0.5,
+        "focus_y": 0.2859
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "reaction : il réalise qu'il a raté la sortie",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b01",
+      "kind": "broll",
+      "type": "video",
+      "start": 7.712,
+      "end": 11.938666666666666,
+      "layer": "top_half",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "juvon_001_detour",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c13",
+      "kind": "caption",
+      "type": "pop",
+      "start": 7.712,
+      "end": 8.052,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Just missed"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s01",
+      "kind": "sfx",
+      "type": "whoosh",
+      "start": 7.712,
+      "end": 8.012,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "whoosh_soft",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z01",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 7.712,
+      "end": 10.011999999999999,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la sortie ratée",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c14",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.052,
+      "end": 8.792,
+      "layer": "box_lower",
+      "segment": {
+        "text": "the exit,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c15",
+      "kind": "caption",
+      "type": "pop",
+      "start": 8.792,
+      "end": 9.278666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "bruh."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c16",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.278666666666666,
+      "end": 9.658666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Just added"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c17",
+      "kind": "caption",
+      "type": "pop",
+      "start": 9.658666666666665,
+      "end": 10.698666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "seven minutes."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c18",
+      "kind": "caption",
+      "type": "pop",
+      "start": 10.698666666666664,
+      "end": 11.438666666666666,
+      "layer": "box_lower",
+      "segment": {
+        "text": "37 minutes"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s02",
+      "kind": "sfx",
+      "type": "pop",
+      "start": 10.698666666666664,
+      "end": 10.999,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "pop_bubble",
+        "hash": null,
+        "license": "original"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.0,
+        "fade_out_s": 0.0,
+        "impact_s": 0.0,
+        "voice_cap_db": null
+      },
+      "parent": null,
+      "reason": "effet du plan",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z02",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 10.698666666666664,
+      "end": 12.998666666666663,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "le total",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c19",
+      "kind": "caption",
+      "type": "pop",
+      "start": 11.438666666666666,
+      "end": 12.248666666666669,
+      "layer": "box_lower",
+      "segment": {
+        "text": "away now."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c20",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.248666666666669,
+      "end": 12.618666666666666,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "Puerto Rico,"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "m02",
+      "kind": "motion",
+      "type": "headline_wipe",
+      "start": 12.249,
+      "end": 15.499,
+      "layer": "half",
+      "segment": {
+        "text": "Puerto Rico, don't tell me y'all like Miami for real with the exits, bruh."
+      },
+      "resource": {
+        "asset": "D:\\clipping-system\\assets\\motion_cache\\9e1adde9c986f36d21de.webm",
+        "hash": "9e1adde9c986f36d21de",
+        "license": "original"
+      },
+      "params": {
+        "kicker": "Puerto Rico",
+        "lines": [
+          "SAME EXITS",
+          "AS MIAMI?"
+        ],
+        "highlight": "MIAMI",
+        "tone": "red"
+      },
+      "audio": null,
+      "parent": null,
+      "reason": "claim : il compare les sorties de Puerto Rico à celles de Miami",
+      "priority": 2,
+      "confidence": 0.8,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "s03",
+      "kind": "sfx",
+      "type": "transition.swipe",
+      "start": 12.249,
+      "end": 12.507,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "ui_swipe_out",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.0,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m02",
+      "reason": "son de la motion m02",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "s04",
+      "kind": "sfx",
+      "type": "accent.short_impact",
+      "start": 12.489,
+      "end": 12.978,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "hit_plate",
+        "hash": null,
+        "license": "cc0"
+      },
+      "params": {},
+      "audio": {
+        "gain_db": -14.0,
+        "fade_in_s": 0.005,
+        "fade_out_s": 0.03,
+        "impact_s": 0.0,
+        "voice_cap_db": -6.0
+      },
+      "parent": "m02",
+      "reason": "son de la motion m02",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "auto"
+    },
+    {
+      "id": "c21",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.618666666666666,
+      "end": 12.898666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "don't tell"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c22",
+      "kind": "caption",
+      "type": "pop",
+      "start": 12.898666666666667,
+      "end": 13.238666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "me y'all"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c23",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.238666666666667,
+      "end": 13.938666666666666,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "like Miami"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c24",
+      "kind": "caption",
+      "type": "pop",
+      "start": 13.938666666666666,
+      "end": 14.418666666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "for real"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c25",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.418666666666667,
+      "end": 14.698666666666664,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "with the"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c26",
+      "kind": "caption",
+      "type": "pop",
+      "start": 14.698666666666664,
+      "end": 15.59866666666667,
+      "layer": "band_bottom",
+      "segment": {
+        "text": "exits, bruh."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c27",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.59866666666667,
+      "end": 15.898666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "I'm hungry"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "z03",
+      "kind": "zoom",
+      "type": "x1.08",
+      "start": 15.59866666666667,
+      "end": 17.098666666666666,
+      "layer": null,
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "la faim comme excuse",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c28",
+      "kind": "caption",
+      "type": "pop",
+      "start": 15.898666666666667,
+      "end": 16.838666666666665,
+      "layer": "box_lower",
+      "segment": {
+        "text": "as f***"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "b02",
+      "kind": "broll",
+      "type": "video",
+      "start": 16.838666666666665,
+      "end": 19.938666666666666,
+      "layer": "full",
+      "segment": {
+        "text": ""
+      },
+      "resource": {
+        "asset": "pr_street_mobil",
+        "hash": null,
+        "license": "licensed"
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c29",
+      "kind": "caption",
+      "type": "pop",
+      "start": 16.838666666666665,
+      "end": 17.41866666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "Nah, I"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c30",
+      "kind": "caption",
+      "type": "pop",
+      "start": 17.41866666666667,
+      "end": 17.63866666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "ain't gonna"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c31",
+      "kind": "caption",
+      "type": "pop",
+      "start": 17.63866666666667,
+      "end": 18.058666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "lie, I'm"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c32",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.058666666666664,
+      "end": 18.378666666666664,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a dead"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c33",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.378666666666664,
+      "end": 18.81866666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "a** thinking"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c34",
+      "kind": "caption",
+      "type": "pop",
+      "start": 18.81866666666667,
+      "end": 19.398666666666667,
+      "layer": "box_lower",
+      "segment": {
+        "text": "about moving"
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    },
+    {
+      "id": "c35",
+      "kind": "caption",
+      "type": "pop",
+      "start": 19.398666666666667,
+      "end": 20.033333333333335,
+      "layer": "box_lower",
+      "segment": {
+        "text": "out here."
+      },
+      "resource": {
+        "asset": null,
+        "hash": null,
+        "license": null
+      },
+      "params": {},
+      "audio": null,
+      "parent": null,
+      "reason": "",
+      "priority": 2,
+      "confidence": null,
+      "fallback": null,
+      "origin": "spec"
+    }
+  ]
+}

@@ -1,0 +1,1400 @@
+{
+  "$defs": {
+    "Analysis": {
+      "additionalProperties": false,
+      "properties": {
+        "types": {
+          "items": {
+            "enum": [
+              "talking_head",
+              "podcast",
+              "debate",
+              "story",
+              "educational",
+              "funny",
+              "controversial",
+              "emotional",
+              "surprising",
+              "reaction",
+              "interview",
+              "news",
+              "tutorial",
+              "listicle",
+              "narrative"
+            ],
+            "type": "string"
+          },
+          "maxItems": 4,
+          "minItems": 1,
+          "title": "Types",
+          "type": "array"
+        },
+        "emotion": {
+          "enum": [
+            "excited",
+            "funny",
+            "tense",
+            "sad",
+            "inspiring",
+            "calm",
+            "shocked",
+            "angry",
+            "wholesome",
+            "neutral"
+          ],
+          "title": "Emotion",
+          "type": "string"
+        },
+        "pace": {
+          "enum": [
+            "slow",
+            "medium",
+            "fast"
+          ],
+          "title": "Pace",
+          "type": "string"
+        },
+        "summary": {
+          "minLength": 1,
+          "title": "Summary",
+          "type": "string"
+        },
+        "moments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Moment"
+          },
+          "title": "Moments",
+          "type": "array"
+        }
+      },
+      "required": [
+        "types",
+        "emotion",
+        "pace",
+        "summary"
+      ],
+      "title": "Analysis",
+      "type": "object"
+    },
+    "AssetSource": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "asset",
+          "title": "Kind",
+          "type": "string"
+        },
+        "asset": {
+          "pattern": "^[a-z0-9_\\-]+$",
+          "title": "Asset",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "asset"
+      ],
+      "title": "AssetSource",
+      "type": "object"
+    },
+    "Audio": {
+      "additionalProperties": false,
+      "properties": {
+        "noise_reduction": {
+          "enum": [
+            "none",
+            "light",
+            "medium"
+          ],
+          "title": "Noise Reduction",
+          "type": "string"
+        },
+        "normalize": {
+          "title": "Normalize",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "noise_reduction",
+        "normalize"
+      ],
+      "title": "Audio",
+      "type": "object"
+    },
+    "BlurZone": {
+      "additionalProperties": false,
+      "description": "Zone de l'image source floutée sur tout le clip, avant la mise en page (profil GTA) : chat des spectateurs\nincrusté, texte offensant. En fractions de l'image source (x, y, largeur, hauteur).",
+      "properties": {
+        "x": {
+          "exclusiveMaximum": 1,
+          "minimum": 0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "exclusiveMaximum": 1,
+          "minimum": 0,
+          "title": "Y",
+          "type": "number"
+        },
+        "w": {
+          "exclusiveMinimum": 0,
+          "maximum": 1,
+          "title": "W",
+          "type": "number"
+        },
+        "h": {
+          "exclusiveMinimum": 0,
+          "maximum": 1,
+          "title": "H",
+          "type": "number"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "style": {
+          "default": "blur",
+          "enum": [
+            "blur",
+            "mosaic"
+          ],
+          "title": "Style",
+          "type": "string"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "w",
+        "h",
+        "reason"
+      ],
+      "title": "BlurZone",
+      "type": "object"
+    },
+    "Broll": {
+      "additionalProperties": false,
+      "description": "Un B-roll posé sur un passage. « paraphrase » déclare que le texte de la carte reformule la parole ;\n« allow_short » autorise une image fixe (carte comme photo) affichée moins de 1,5 s, avec justification.",
+      "properties": {
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "until": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Until",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "suggestion": {
+          "minLength": 1,
+          "title": "Suggestion",
+          "type": "string"
+        },
+        "source": {
+          "discriminator": {
+            "mapping": {
+              "asset": "#/$defs/AssetSource",
+              "card": "#/$defs/CardSource",
+              "none": "#/$defs/MissingSource"
+            },
+            "propertyName": "kind"
+          },
+          "oneOf": [
+            {
+              "$ref": "#/$defs/CardSource"
+            },
+            {
+              "$ref": "#/$defs/AssetSource"
+            },
+            {
+              "$ref": "#/$defs/MissingSource"
+            }
+          ],
+          "title": "Source"
+        },
+        "layout": {
+          "enum": [
+            "full",
+            "top_half",
+            "overlay"
+          ],
+          "title": "Layout",
+          "type": "string"
+        },
+        "paraphrase": {
+          "default": false,
+          "title": "Paraphrase",
+          "type": "boolean"
+        },
+        "allow_short": {
+          "default": false,
+          "title": "Allow Short",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "at",
+        "until",
+        "reason",
+        "suggestion",
+        "source",
+        "layout"
+      ],
+      "title": "Broll",
+      "type": "object"
+    },
+    "CaptionHide": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "pattern": "^w_\\d{6}$",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "pattern": "^w_\\d{6}$",
+          "title": "End",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "reason"
+      ],
+      "title": "CaptionHide",
+      "type": "object"
+    },
+    "Captions": {
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "preset": {
+          "enum": [
+            "bold_highlight",
+            "clean",
+            "karaoke",
+            "kinetic",
+            "minimal",
+            "pop"
+          ],
+          "title": "Preset",
+          "type": "string"
+        },
+        "position": {
+          "enum": [
+            "top",
+            "upper",
+            "middle",
+            "lower_middle",
+            "bar_top",
+            "box_lower",
+            "band_bottom"
+          ],
+          "title": "Position",
+          "type": "string"
+        },
+        "emphasis": {
+          "default": [],
+          "items": {
+            "pattern": "^w_\\d{6}$",
+            "type": "string"
+          },
+          "title": "Emphasis",
+          "type": "array"
+        },
+        "hide": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CaptionHide"
+          },
+          "title": "Hide",
+          "type": "array"
+        },
+        "corrections": {
+          "patternProperties": {
+            "^w_\\d{6}$": {
+              "maxLength": 160,
+              "minLength": 1,
+              "type": "string"
+            }
+          },
+          "title": "Corrections",
+          "type": "object"
+        },
+        "tones": {
+          "patternProperties": {
+            "^w_\\d{6}$": {
+              "enum": [
+                "green",
+                "red",
+                "none"
+              ],
+              "type": "string"
+            }
+          },
+          "title": "Tones",
+          "type": "object"
+        }
+      },
+      "required": [
+        "enabled",
+        "preset",
+        "position"
+      ],
+      "title": "Captions",
+      "type": "object"
+    },
+    "CardSource": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "card",
+          "title": "Kind",
+          "type": "string"
+        },
+        "title": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "subtitle": {
+          "default": "",
+          "maxLength": 160,
+          "title": "Subtitle",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "title"
+      ],
+      "title": "CardSource",
+      "type": "object"
+    },
+    "ChatPick": {
+      "additionalProperties": false,
+      "description": "Message du chat à afficher (profil GTA). Le texte n'est jamais écrit ici : il est relu dans chat.jsonl.",
+      "properties": {
+        "message_id": {
+          "pattern": "^c_\\d{6}$",
+          "title": "Message Id",
+          "type": "string"
+        },
+        "highlight": {
+          "default": false,
+          "title": "Highlight",
+          "type": "boolean"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "message_id",
+        "reason"
+      ],
+      "title": "ChatPick",
+      "type": "object"
+    },
+    "ChatSection": {
+      "additionalProperties": false,
+      "properties": {
+        "messages": {
+          "items": {
+            "$ref": "#/$defs/ChatPick"
+          },
+          "maxItems": 12,
+          "minItems": 1,
+          "title": "Messages",
+          "type": "array"
+        }
+      },
+      "required": [
+        "messages"
+      ],
+      "title": "ChatSection",
+      "type": "object"
+    },
+    "Ending": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "cut",
+            "fade_out",
+            "freeze"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "duration_s": {
+          "maximum": 3,
+          "minimum": 0,
+          "title": "Duration S",
+          "type": "number"
+        }
+      },
+      "required": [
+        "type",
+        "duration_s"
+      ],
+      "title": "Ending",
+      "type": "object"
+    },
+    "Graphics": {
+      "additionalProperties": false,
+      "properties": {
+        "progress_bar": {
+          "title": "Progress Bar",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "progress_bar"
+      ],
+      "title": "Graphics",
+      "type": "object"
+    },
+    "MissingSource": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "const": "none",
+          "title": "Kind",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind"
+      ],
+      "title": "MissingSource",
+      "type": "object"
+    },
+    "Moment": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "hook",
+            "punchline",
+            "claim",
+            "question",
+            "reaction",
+            "topic_change",
+            "visual_needed",
+            "reframe_needed",
+            "payoff",
+            "context"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "note": {
+          "minLength": 1,
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "kind",
+        "note"
+      ],
+      "title": "Moment",
+      "type": "object"
+    },
+    "Motion": {
+      "additionalProperties": false,
+      "description": "Une technique du catalogue (config/motions.yaml) posée sur un passage. `params` suit le gabarit de la motion ;\nune clé `at` à l'intérieur (ancre de mot) devient l'instant `at_s`, compté depuis le début de la motion. Les\ntextes stricts des params (libellés, lignes…) doivent venir de la parole ; « paraphrase » déclare une\nreformulation volontaire.",
+      "properties": {
+        "type": {
+          "pattern": "^[a-z0-9_]+$",
+          "title": "Type",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "until": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Until",
+          "type": "string"
+        },
+        "beat": {
+          "pattern": "^[a-z_]+$",
+          "title": "Beat",
+          "type": "string"
+        },
+        "params": {
+          "additionalProperties": true,
+          "title": "Params",
+          "type": "object"
+        },
+        "sfx": {
+          "default": "auto",
+          "enum": [
+            "auto",
+            "on",
+            "none"
+          ],
+          "title": "Sfx",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "paraphrase": {
+          "default": false,
+          "title": "Paraphrase",
+          "type": "boolean"
+        },
+        "priority": {
+          "default": 2,
+          "maximum": 3,
+          "minimum": 1,
+          "title": "Priority",
+          "type": "integer"
+        },
+        "confidence": {
+          "default": 0.8,
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        }
+      },
+      "required": [
+        "type",
+        "at",
+        "until",
+        "beat",
+        "reason"
+      ],
+      "title": "Motion",
+      "type": "object"
+    },
+    "Music": {
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "title": "Enabled",
+          "type": "boolean"
+        },
+        "track": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9_\\-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Track"
+        },
+        "volume": {
+          "anyOf": [
+            {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Volume"
+        },
+        "offset_s": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Offset S",
+          "type": "number"
+        },
+        "ducking": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ducking"
+        },
+        "fade_in_s": {
+          "default": 0,
+          "maximum": 5,
+          "minimum": 0,
+          "title": "Fade In S",
+          "type": "number"
+        },
+        "fade_out_s": {
+          "default": 0,
+          "maximum": 5,
+          "minimum": 0,
+          "title": "Fade Out S",
+          "type": "number"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "enabled",
+        "reason"
+      ],
+      "title": "Music",
+      "type": "object"
+    },
+    "PauseCut": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "pause",
+          "title": "Type",
+          "type": "string"
+        },
+        "after": {
+          "pattern": "^w_\\d{6}$",
+          "title": "After",
+          "type": "string"
+        },
+        "keep_s": {
+          "maximum": 1.5,
+          "minimum": 0,
+          "title": "Keep S",
+          "type": "number"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "transition": {
+          "enum": [
+            "cut",
+            "punch_in",
+            "flash"
+          ],
+          "title": "Transition",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "after",
+        "keep_s",
+        "reason",
+        "transition"
+      ],
+      "title": "PauseCut",
+      "type": "object"
+    },
+    "PauseRule": {
+      "additionalProperties": false,
+      "properties": {
+        "tighten_over_s": {
+          "maximum": 5,
+          "minimum": 0.2,
+          "title": "Tighten Over S",
+          "type": "number"
+        },
+        "keep_s": {
+          "maximum": 1.5,
+          "minimum": 0,
+          "title": "Keep S",
+          "type": "number"
+        },
+        "keep_after": {
+          "default": [],
+          "items": {
+            "pattern": "^w_\\d{6}$",
+            "type": "string"
+          },
+          "title": "Keep After",
+          "type": "array"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "tighten_over_s",
+        "keep_s",
+        "reason"
+      ],
+      "title": "PauseRule",
+      "type": "object"
+    },
+    "Reframe": {
+      "additionalProperties": false,
+      "properties": {
+        "layout": {
+          "enum": [
+            "track_face",
+            "center",
+            "fit_blur",
+            "gameplay_full",
+            "gameplay_pip",
+            "gameplay_facecam_stack",
+            "reaction_stack"
+          ],
+          "title": "Layout",
+          "type": "string"
+        },
+        "no_face": {
+          "enum": [
+            "hold",
+            "center",
+            "fit_blur"
+          ],
+          "title": "No Face",
+          "type": "string"
+        },
+        "shots": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Shot"
+          },
+          "title": "Shots",
+          "type": "array"
+        }
+      },
+      "required": [
+        "layout",
+        "no_face"
+      ],
+      "title": "Reframe",
+      "type": "object"
+    },
+    "Sfx": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "sound": {
+          "enum": [
+            "whoosh",
+            "hit",
+            "pop",
+            "click",
+            "riser",
+            "impact",
+            "transition",
+            "notification",
+            "comedy",
+            "ambience"
+          ],
+          "title": "Sound",
+          "type": "string"
+        },
+        "variant": {
+          "anyOf": [
+            {
+              "pattern": "^[a-z0-9_\\-]+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Variant"
+        },
+        "level": {
+          "enum": [
+            "subtle",
+            "normal",
+            "strong"
+          ],
+          "title": "Level",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "sound",
+        "level",
+        "reason"
+      ],
+      "title": "Sfx",
+      "type": "object"
+    },
+    "Shot": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "layout": {
+          "enum": [
+            "track_face",
+            "center",
+            "fit_blur",
+            "gameplay_full",
+            "gameplay_pip",
+            "gameplay_facecam_stack",
+            "reaction_stack"
+          ],
+          "title": "Layout",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "layout",
+        "reason"
+      ],
+      "title": "Shot",
+      "type": "object"
+    },
+    "Span": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "End",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end"
+      ],
+      "title": "Span",
+      "type": "object"
+    },
+    "Structure": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "End",
+          "type": "string"
+        },
+        "teaser": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Teaser"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "payoff": {
+          "$ref": "#/$defs/Span"
+        },
+        "ending": {
+          "$ref": "#/$defs/Ending"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "payoff",
+        "ending"
+      ],
+      "title": "Structure",
+      "type": "object"
+    },
+    "StyleChoice": {
+      "additionalProperties": false,
+      "properties": {
+        "strategy": {
+          "enum": [
+            "FAST_PACED",
+            "CLEAN_PODCAST",
+            "STORYTELLING",
+            "DRAMATIC",
+            "EDUCATIONAL",
+            "MEME",
+            "MINIMAL",
+            "HIGH_ENERGY",
+            "GTA_RAW",
+            "GTA_STANDARD",
+            "GTA_ADVANCED"
+          ],
+          "title": "Strategy",
+          "type": "string"
+        },
+        "profile": {
+          "enum": [
+            "DEFAULT",
+            "DRAMATIC",
+            "EDUCATIONAL",
+            "ENERGETIC",
+            "DARK",
+            "CLEAN"
+          ],
+          "title": "Profile",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "strategy",
+        "profile",
+        "reason"
+      ],
+      "title": "StyleChoice",
+      "type": "object"
+    },
+    "Teaser": {
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "End",
+          "type": "string"
+        },
+        "transition": {
+          "enum": [
+            "cut",
+            "punch_in",
+            "flash"
+          ],
+          "title": "Transition",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "start",
+        "end",
+        "transition",
+        "reason"
+      ],
+      "title": "Teaser",
+      "type": "object"
+    },
+    "TextOverlay": {
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "maxLength": 160,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "until": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "Until",
+          "type": "string"
+        },
+        "style": {
+          "enum": [
+            "headline",
+            "label",
+            "context",
+            "stat",
+            "question",
+            "bar",
+            "title"
+          ],
+          "title": "Style",
+          "type": "string"
+        },
+        "position": {
+          "enum": [
+            "top",
+            "upper",
+            "middle",
+            "lower_middle",
+            "bar_top",
+            "box_lower",
+            "band_bottom"
+          ],
+          "title": "Position",
+          "type": "string"
+        },
+        "animation": {
+          "enum": [
+            "pop",
+            "fade",
+            "none"
+          ],
+          "title": "Animation",
+          "type": "string"
+        },
+        "purpose": {
+          "enum": [
+            "hook",
+            "context",
+            "stat",
+            "question",
+            "announcement",
+            "emphasis",
+            "payoff",
+            "commentary"
+          ],
+          "title": "Purpose",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "at",
+        "until",
+        "style",
+        "position",
+        "animation",
+        "purpose"
+      ],
+      "title": "TextOverlay",
+      "type": "object"
+    },
+    "Transformation": {
+      "additionalProperties": false,
+      "properties": {
+        "original": {
+          "minLength": 1,
+          "title": "Original",
+          "type": "string"
+        },
+        "added_value": {
+          "minLength": 1,
+          "title": "Added Value",
+          "type": "string"
+        }
+      },
+      "required": [
+        "original",
+        "added_value"
+      ],
+      "title": "Transformation",
+      "type": "object"
+    },
+    "WordsCut": {
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "const": "words",
+          "title": "Type",
+          "type": "string"
+        },
+        "start": {
+          "pattern": "^w_\\d{6}$",
+          "title": "Start",
+          "type": "string"
+        },
+        "end": {
+          "pattern": "^w_\\d{6}$",
+          "title": "End",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        },
+        "transition": {
+          "enum": [
+            "cut",
+            "punch_in",
+            "flash"
+          ],
+          "title": "Transition",
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "start",
+        "end",
+        "reason",
+        "transition"
+      ],
+      "title": "WordsCut",
+      "type": "object"
+    },
+    "Zoom": {
+      "additionalProperties": false,
+      "properties": {
+        "at": {
+          "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+          "title": "At",
+          "type": "string"
+        },
+        "until": {
+          "anyOf": [
+            {
+              "pattern": "^(w_\\d{6}(:end)?|t=\\d+(\\.\\d+)?|@start|@end)$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Until"
+        },
+        "strength": {
+          "enum": [
+            "subtle",
+            "medium",
+            "strong"
+          ],
+          "title": "Strength",
+          "type": "string"
+        },
+        "ease": {
+          "enum": [
+            "smooth",
+            "snap",
+            "slow"
+          ],
+          "title": "Ease",
+          "type": "string"
+        },
+        "reason": {
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "at",
+        "strength",
+        "ease",
+        "reason"
+      ],
+      "title": "Zoom",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "clip_id": {
+      "pattern": "^clip_\\d{3}$",
+      "title": "Clip Id",
+      "type": "string"
+    },
+    "analysis": {
+      "$ref": "#/$defs/Analysis"
+    },
+    "style": {
+      "$ref": "#/$defs/StyleChoice"
+    },
+    "structure": {
+      "$ref": "#/$defs/Structure"
+    },
+    "cuts": {
+      "default": [],
+      "items": {
+        "discriminator": {
+          "mapping": {
+            "pause": "#/$defs/PauseCut",
+            "words": "#/$defs/WordsCut"
+          },
+          "propertyName": "type"
+        },
+        "oneOf": [
+          {
+            "$ref": "#/$defs/WordsCut"
+          },
+          {
+            "$ref": "#/$defs/PauseCut"
+          }
+        ]
+      },
+      "title": "Cuts",
+      "type": "array"
+    },
+    "pauses": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PauseRule"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "reframe": {
+      "$ref": "#/$defs/Reframe"
+    },
+    "zooms": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Zoom"
+      },
+      "title": "Zooms",
+      "type": "array"
+    },
+    "captions": {
+      "$ref": "#/$defs/Captions"
+    },
+    "text_overlays": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/TextOverlay"
+      },
+      "title": "Text Overlays",
+      "type": "array"
+    },
+    "broll": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Broll"
+      },
+      "title": "Broll",
+      "type": "array"
+    },
+    "motions": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Motion"
+      },
+      "title": "Motions",
+      "type": "array"
+    },
+    "sfx": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/Sfx"
+      },
+      "title": "Sfx",
+      "type": "array"
+    },
+    "music": {
+      "$ref": "#/$defs/Music"
+    },
+    "audio": {
+      "$ref": "#/$defs/Audio"
+    },
+    "graphics": {
+      "$ref": "#/$defs/Graphics"
+    },
+    "transformation": {
+      "$ref": "#/$defs/Transformation"
+    },
+    "chat": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ChatSection"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "blur": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/BlurZone"
+      },
+      "maxItems": 4,
+      "title": "Blur",
+      "type": "array"
+    }
+  },
+  "required": [
+    "clip_id",
+    "analysis",
+    "style",
+    "structure",
+    "reframe",
+    "captions",
+    "music",
+    "audio",
+    "graphics",
+    "transformation"
+  ],
+  "title": "Plan d'édition d'un clip (edit/clip_XXX.edit.json)",
+  "type": "object",
+  "$id": "clipper/edit.schema.json"
+}

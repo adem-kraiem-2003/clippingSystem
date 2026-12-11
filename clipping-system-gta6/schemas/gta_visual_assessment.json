@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/gta_visual_assessment.json",
+  "$defs": {
+    "AssessedFactors": {
+      "additionalProperties": false,
+      "properties": {
+        "unexpectedness": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Unexpectedness",
+          "type": "number"
+        },
+        "visual_clarity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Visual Clarity",
+          "type": "number"
+        },
+        "intensity": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Intensity",
+          "type": "number"
+        },
+        "narrative_completeness": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Narrative Completeness",
+          "type": "number"
+        },
+        "standalone_value": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Standalone Value",
+          "type": "number"
+        }
+      },
+      "required": [
+        "unexpectedness",
+        "visual_clarity",
+        "intensity",
+        "narrative_completeness",
+        "standalone_value"
+      ],
+      "title": "AssessedFactors",
+      "type": "object"
+    },
+    "VisualEvidence": {
+      "additionalProperties": false,
+      "description": "Observation sur une image réellement extraite du dossier (nom de fichier et instant exacts).",
+      "properties": {
+        "t": {
+          "minimum": 0,
+          "title": "T",
+          "type": "number"
+        },
+        "frame": {
+          "pattern": "^frame_\\d{2}\\.jpg$",
+          "title": "Frame",
+          "type": "string"
+        },
+        "observation": {
+          "maxLength": 200,
+          "minLength": 1,
+          "title": "Observation",
+          "type": "string"
+        }
+      },
+      "required": [
+        "t",
+        "frame",
+        "observation"
+      ],
+      "title": "VisualEvidence",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Réponse d'un évaluateur visuel sur une fenêtre présélectionnée. Python vérifie chaque champ.",
+  "properties": {
+    "category": {
+      "enum": [
+        "police_chase",
+        "crash_explosion",
+        "npc_behavior",
+        "funny_situation",
+        "mission_failure",
+        "rare_event",
+        "combat_action",
+        "discovery",
+        "vehicle_stunt",
+        "dangerous_situation",
+        "environment_interaction",
+        "cinematic_moment",
+        "unusual_decision",
+        "unclassified"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 300,
+      "minLength": 1,
+      "title": "Description",
+      "type": "string"
+    },
+    "visual_evidence": {
+      "items": {
+        "$ref": "#/$defs/VisualEvidence"
+      },
+      "maxItems": 12,
+      "minItems": 1,
+      "title": "Visual Evidence",
+      "type": "array"
+    },
+    "gameplay_interest_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Gameplay Interest Score",
+      "type": "number"
+    },
+    "visual_potential_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Visual Potential Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "factors": {
+      "$ref": "#/$defs/AssessedFactors"
+    },
+    "setup_start": {
+      "minimum": 0,
+      "title": "Setup Start",
+      "type": "number"
+    },
+    "event_start": {
+      "minimum": 0,
+      "title": "Event Start",
+      "type": "number"
+    },
+    "peak_time": {
+      "minimum": 0,
+      "title": "Peak Time",
+      "type": "number"
+    },
+    "resolution_end": {
+      "minimum": 0,
+      "title": "Resolution End",
+      "type": "number"
+    },
+    "before": {
+      "default": "",
+      "maxLength": 200,
+      "title": "Before",
+      "type": "string"
+    },
+    "after": {
+      "default": "",
+      "maxLength": 200,
+      "title": "After",
+      "type": "string"
+    },
+    "recommended_clip_format": {
+      "anyOf": [
+        {
+          "enum": [
+            "CRAZY_GAMEPLAY",
+            "UNEXPECTED_EVENT",
+            "GTA_DISCOVERY",
+            "FUNNY_MOMENT",
+            "STORY_DRIVEN"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Recommended Clip Format"
+    },
+    "reason": {
+      "maxLength": 300,
+      "minLength": 1,
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "category",
+    "description",
+    "visual_evidence",
+    "gameplay_interest_score",
+    "visual_potential_score",
+    "confidence",
+    "factors",
+    "setup_start",
+    "event_start",
+    "peak_time",
+    "resolution_end",
+    "recommended_clip_format",
+    "reason"
+  ],
+  "title": "Réponse attendue de l'évaluateur visuel (skill /gta-moments)",
+  "type": "object"
+}

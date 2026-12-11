@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "Dom's rant at the dock NPCs, from the first insult to « Get out! ».",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 13.3,
+        "event_start": 13.4,
+        "payoff_end": 70.8,
+        "reaction_end": 71.4
+      },
+      "criteria": {
+        "hook": 0.5,
+        "narrative_completeness": 0.5,
+        "standalone_clarity": 0.55,
+        "payoff": 0.4,
+        "visual_readability": 0.4
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "No gameplay window was detected; chosen on the voice only. Weak visuals, quiet stretches tightened."
+    }
+  ]
+}

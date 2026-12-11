@@ -1,0 +1,73 @@
+critère                                 01a3      01b3      01c3      01d3      01e3      01f3      01g3      01h3      01i3      01j3     01k13     01k23      01l3      01m3      01n3      01o3      01p3      01q3      01r3
+Zooms et cadrages                        8.0       8.0       7.5       7.5       8.0       8.0       8.0       8.0       7.5       7.5       8.0       8.0       8.0       8.0       8.0       8.0       8.0       7.5       8.0
+Sound design et synchronisation          8.0       7.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       7.0       7.0       7.0       7.0       7.5
+Hook et structure narrative              8.0       7.5       8.0       7.5       8.0       8.0       7.5       8.0       8.0       8.0       8.0       8.0       8.0       8.0       7.7       7.5       6.7       7.5       8.0
+Rythme et fluidité                       8.0       8.0       7.5       7.5       8.0       8.0       8.0       8.0       7.5       7.5       8.0       8.0       8.0       8.0       8.0       8.0       8.0       7.5       8.0
+Pertinence des images et motions         5.0       5.0       5.0       5.0       5.0       6.5       6.5       5.0       6.5       5.0       5.0       5.0       5.0       5.0       5.0       5.0       5.0       5.0       5.0
+Cohérence générale                       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0       8.0
+NOTE PONDÉRÉE                            7.6       7.2       7.4       7.3       7.6       7.8       7.7       7.6       7.6       7.4       7.6       7.6       7.6       7.6       7.3       7.2       7.1       7.1       7.5
+
+01a3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01b3 (indicateurs seulement, plafond 8) :
+  - 9.1 sons par minute
+  - fin sans fin de phrase
+
+01c3 (indicateurs seulement, plafond 8) :
+  - 14 s sans changement de cadre
+
+01d3 (indicateurs seulement, plafond 8) :
+  - 15 s sans changement de cadre
+  - fin sans fin de phrase
+
+01e3 (indicateurs seulement, plafond 8) :
+  - 9.1 s de plan large en bandeau
+
+01f3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01g3 (indicateurs seulement, plafond 8) :
+  - fin sans fin de phrase
+
+01h3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01i3 (indicateurs seulement, plafond 8) :
+  - 16 s sans changement de cadre
+
+01j3 (indicateurs seulement, plafond 8) :
+  - 17 s sans changement de cadre
+
+01k13 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01k23 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01l3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01m3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré
+
+01n3 (indicateurs seulement, plafond 8) :
+  - 11.0 sons par minute
+  - bord : 115.91 : « Yeah, » coupé (0.41 s perdus)
+
+01o3 (indicateurs seulement, plafond 8) :
+  - 12.0 sons par minute
+  - fin sans fin de phrase
+
+01p3 (indicateurs seulement, plafond 8) :
+  - 13.1 sons par minute
+  - bord : 1786.91 : « and » coupé (0.09 s perdus)
+  - fin sans fin de phrase
+
+01q3 (indicateurs seulement, plafond 8) :
+  - 12 s sans changement de cadre
+  - 13.6 sons par minute
+  - fin sans fin de phrase
+
+01r3 (indicateurs seulement, plafond 8) :
+  - aucun défaut mesuré

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/business_assessment.json",
+  "additionalProperties": false,
+  "properties": {
+    "business_value_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Business Value Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "topics": {
+      "items": {
+        "enum": [
+          "credit",
+          "funding",
+          "money",
+          "business",
+          "entrepreneurship",
+          "practical_advice",
+          "viewer_question",
+          "strong_opinion",
+          "none"
+        ],
+        "type": "string"
+      },
+      "maxItems": 4,
+      "minItems": 1,
+      "title": "Topics",
+      "type": "array"
+    },
+    "key_start": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Key Start"
+    },
+    "key_end": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Key End"
+    },
+    "key_quote": {
+      "maxLength": 200,
+      "title": "Key Quote",
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 300,
+      "title": "Reason",
+      "type": "string"
+    },
+    "assessment_id": {
+      "pattern": "^biz_\\d{4}$",
+      "title": "Assessment Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "pattern": "^cand_\\d{4}$",
+      "title": "Candidate Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "business_value_score",
+    "confidence",
+    "topics",
+    "key_start",
+    "key_end",
+    "key_quote",
+    "reason",
+    "assessment_id",
+    "candidate_id"
+  ],
+  "title": "Évaluation de l'agent valeur business",
+  "type": "object"
+}

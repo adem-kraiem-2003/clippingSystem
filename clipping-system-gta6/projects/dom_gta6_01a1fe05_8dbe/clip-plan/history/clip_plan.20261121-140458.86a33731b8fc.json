@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fe05-8dbe-7ca5-9944-8002b567f298.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 9.0,
+      "duration": 9.0,
+      "hook": "GTA 6 lets you clone the key or smash the window of a supercar",
+      "topic": "Dom walks up to a red supercar; the game offers 'Clone key' and 'Smash window' on the locked door",
+      "reason": "Chosen by the user: focus on the supercar, not on the drive to the beach. A new GTA 6 mechanic (clone the key or smash the window), shown in order in 9 s.",
+      "context_needed": "none",
+      "estimated_quality": 6,
+      "title": "GTA 6 Lets You Clone The Key Or Smash The Window To Steal A Supercar",
+      "caption": "New car theft options in GTA 6 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 9.0,
+        "first_word": "w_000001",
+        "last_word": "w_000007",
+        "start_method": "requested",
+        "end_method": "requested",
+        "first_words": "You can't even steal this bitch. Let's",
+        "last_words": "You can't even steal this bitch. Let's"
+      },
+      "evidence": null
+    }
+  ]
+}

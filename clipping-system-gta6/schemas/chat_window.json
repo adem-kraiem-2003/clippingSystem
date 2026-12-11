@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/chat_window.json",
+  "$defs": {
+    "ReactionCounts": {
+      "additionalProperties": false,
+      "description": "Nombre d'auteurs distincts par classe de réaction (un auteur compte une fois par classe).",
+      "properties": {
+        "laugh": {
+          "minimum": 0,
+          "title": "Laugh",
+          "type": "integer"
+        },
+        "shock": {
+          "minimum": 0,
+          "title": "Shock",
+          "type": "integer"
+        },
+        "hype": {
+          "minimum": 0,
+          "title": "Hype",
+          "type": "integer"
+        },
+        "fail": {
+          "minimum": 0,
+          "title": "Fail",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "laugh",
+        "shock",
+        "hype",
+        "fail"
+      ],
+      "title": "ReactionCounts",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Fenêtre de chat mesurée sans modèle. Les réactions se comptent en auteurs distincts, jamais en messages.",
+  "properties": {
+    "window_id": {
+      "pattern": "^cw_\\d{4}$",
+      "title": "Window Id",
+      "type": "string"
+    },
+    "start": {
+      "minimum": 0,
+      "title": "Start",
+      "type": "number"
+    },
+    "end": {
+      "minimum": 0,
+      "title": "End",
+      "type": "number"
+    },
+    "messages": {
+      "minimum": 0,
+      "title": "Messages",
+      "type": "integer"
+    },
+    "unique_authors": {
+      "minimum": 0,
+      "title": "Unique Authors",
+      "type": "integer"
+    },
+    "spam_messages": {
+      "minimum": 0,
+      "title": "Spam Messages",
+      "type": "integer"
+    },
+    "top_author_share": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Top Author Share",
+      "type": "number"
+    },
+    "baseline_authors": {
+      "minimum": 0,
+      "title": "Baseline Authors",
+      "type": "number"
+    },
+    "surge": {
+      "minimum": 0,
+      "title": "Surge",
+      "type": "number"
+    },
+    "reaction_authors": {
+      "$ref": "#/$defs/ReactionCounts"
+    },
+    "convergence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Convergence",
+      "type": "number"
+    },
+    "dominant_reaction": {
+      "enum": [
+        "laugh",
+        "shock",
+        "hype",
+        "fail",
+        "mixed",
+        "none"
+      ],
+      "title": "Dominant Reaction",
+      "type": "string"
+    },
+    "message_ids": {
+      "items": {
+        "pattern": "^c_\\d{6}$",
+        "type": "string"
+      },
+      "title": "Message Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "window_id",
+    "start",
+    "end",
+    "messages",
+    "unique_authors",
+    "spam_messages",
+    "top_author_share",
+    "baseline_authors",
+    "surge",
+    "reaction_authors",
+    "convergence",
+    "dominant_reaction",
+    "message_ids"
+  ],
+  "title": "Pic de réaction du chat mesuré sans modèle (auteurs distincts)",
+  "type": "object"
+}

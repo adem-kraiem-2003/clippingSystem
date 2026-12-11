@@ -1,0 +1,21 @@
+# vidéos et fichiers lourds : sauvegardés ailleurs (D:), pas dans git
+clips/
+preview/
+finals_*/
+renders/
+review/
+snap_*/
+storyboard/
+storyboard.html
+storyboard_*.png
+assets/video/
+assets/broll_drive/
+assets/broll_stock/
+node_modules/
+__pycache__/
+*.pyc
+*.mp4
+*.mov
+*.webm
+*.m4a
+*.mp3

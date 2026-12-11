@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "surprising"
+    ],
+    "emotion": "excited",
+    "pace": "medium",
+    "summary": "Dom découvre qu'on peut piloter un avion de ligne, décolle sous les tirs de la police en répétant « oh shit », puis s'en sort.",
+    "moments": [
+      {
+        "at": "w_000005",
+        "kind": "hook",
+        "note": "« We can fly public airplanes »"
+      },
+      {
+        "at": "w_000032",
+        "kind": "payoff",
+        "note": "« We are taking off »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres mot par mot, zoom lent sur le décollage, zoom rapide sur les « wait, wait », whoosh"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "w_000054:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000032",
+      "end": "w_000054:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 3,
+    "keep_s": 1.2,
+    "reason": "l'attente entre « they're shooting » et « we can fly »"
+  },
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000032",
+      "until": "w_000035:end",
+      "strength": "medium",
+      "ease": "slow",
+      "reason": "le décollage"
+    },
+    {
+      "at": "w_000046",
+      "until": "w_000050:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« wait, wait, wait »"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000010",
+      "w_000054"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Stole A Passenger Plane And Took Off In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000032",
+      "sound": "whoosh",
+      "variant": "whoosh_soft",
+      "level": "normal",
+      "reason": "accompagne le décollage"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, gros sous-titres mot par mot, silence raccourci, zooms et effet sonore, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Palette « Clean Mint » — MODE CLAIR.
+  Source : maquettes/DESIGN_clean_mint.md (Stitch). Les mêmes noms existent dans values-night/colors.xml :
+  Android choisit automatiquement le bon fichier. Ne jamais écrire de couleur en dur dans un layout.
+-->
+<resources>
+    <!-- Fonds -->
+    <color name="color_background">#F7FAF9</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_variant">#E9F1EE</color>      <!-- bulle assistant, badges -->
+    <color name="color_container_low">#F1F4F3</color>        <!-- lignes, champs secondaires, recherche -->
+
+    <!-- Textes -->
+    <color name="color_on_surface">#14201C</color>
+    <color name="color_on_surface_muted">#5B6B65</color>
+
+    <!-- Accent -->
+    <color name="color_primary">#0A7F63</color>               <!-- boutons, FAB, avatar -->
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_primary_strong">#00644D</color>        <!-- liens, texte sur fond tonal -->
+    <color name="color_tonal">#D2E4DC</color>                 <!-- pastilles, avatars -->
+    <color name="color_tonal_soft">#E4EDE9</color>            <!-- bouton tonal, statut OK -->
+
+    <!-- Bulles de chat -->
+    <color name="color_bubble_user">#0A7F63</color>
+    <color name="color_on_bubble_user">#FFFFFF</color>
+    <color name="color_bubble_assistant">@color/color_surface_variant</color>
+    <color name="color_on_bubble_assistant">@color/color_on_surface</color>
+
+    <!-- Contours et états -->
+    <color name="color_outline">#D3DED9</color>
+    <color name="color_error">#B3261E</color>
+    <color name="color_on_error">#FFFFFF</color>
+    <color name="color_error_container">#FFDAD6</color>
+    <color name="color_error_container_soft">#FFEDEB</color>
+    <color name="color_error_outline">#33B3261E</color>
+    <color name="color_primary_outline_soft">#330A7F63</color>
+    <color name="color_ripple">#1F0A7F63</color>
+
+    <!-- Bouton Arrêter -->
+    <color name="color_stop_button">#181C1C</color>
+    <color name="color_on_stop_button">#FFFFFF</color>
+
+    <!-- Blocs de code -->
+    <color name="color_code_bg">#2D3131</color>
+    <color name="color_code_text">#EEF1F0</color>
+    <color name="color_code_muted">#C0C8C5</color>
+    <color name="color_code_button_bg">#33FFFFFF</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

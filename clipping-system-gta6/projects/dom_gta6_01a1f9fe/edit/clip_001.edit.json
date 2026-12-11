@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "surprising"
+    ],
+    "emotion": "excited",
+    "pace": "medium",
+    "summary": "La police aux trousses, Dom pilote un avion entre les tours en répétant « we gonna land it », puis s'écrase : écran WASTED.",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "« We gonna land it »"
+      },
+      {
+        "at": "w_000017",
+        "kind": "punchline",
+        "note": "« I got you » juste avant le crash"
+      },
+      {
+        "at": "t=14.47",
+        "kind": "payoff",
+        "note": "crash dans une tour, puis WASTED"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 (limites d'un clip de 21 s : un zoom, un effet) : gros sous-titres mot par mot, zoom rapide sur la fausse assurance, impact sur le crash"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "t=21.4",
+    "teaser": null,
+    "payoff": {
+      "start": "t=14.4",
+      "end": "t=21.4"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000017",
+      "until": "w_000019:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« I got you » : la fausse assurance juste avant le crash"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000011",
+      "w_000019"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_000001": "We gonna land"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Promised To Land The Plane In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "t=14.47",
+      "sound": "impact",
+      "variant": "impact_boom",
+      "level": "normal",
+      "reason": "l'avion percute la tour (flash rouge)"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zooms et effets sonores sur les moments forts, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

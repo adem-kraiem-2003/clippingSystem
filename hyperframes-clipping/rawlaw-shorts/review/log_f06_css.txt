@@ -1,0 +1,15 @@
+   31.05 s  pic  31.12 s  scene      wipe_air_0        gain   -1.9 dB  marge sous la voix   8.1 dB  (voix locale -14.1 dB, crête locale 1.3 dB)
+   31.70 s  pic  31.86 s  scene      wipe_simple_1     gain  -10.4 dB  marge sous la voix   9.2 dB  (voix locale -15.6 dB, crête locale -0.4 dB)
+   35.40 s  pic  35.43 s  payoff     reveal_impact     gain   -4.0 dB  marge sous la voix   6.6 dB  (voix locale -13.1 dB, crête locale 1.4 dB)
+   36.18 s  pic  36.62 s  scene      wipe_fast_1       gain   -4.7 dB  marge sous la voix  15.0 dB  (voix locale -11.8 dB, crête locale 1.4 dB)
+   38.08 s  pic  38.09 s  mot        word_plate_0      gain   +0.0 dB  marge sous la voix   8.2 dB  (voix locale -13.8 dB, crête locale 0.3 dB)
+   38.53 s  pic  38.60 s  scene      wipe_air_1        gain   -2.9 dB  marge sous la voix   6.6 dB  (voix locale -16.6 dB, crête locale 0.3 dB)
+   40.26 s  pic  40.27 s  mot        word_soft_0       gain   -6.2 dB  marge sous la voix   6.0 dB  (voix locale -16.4 dB, crête locale 1.5 dB)
+   42.59 s  pic  42.60 s  end        end_tink          gain   -3.4 dB  marge sous la voix  11.3 dB  (voix locale -12.3 dB, crête locale 1.5 dB)
+f06: 17 calques d'effet, 18 blocs de texte, 21 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f06\renders\f06_v1.mp4
+   49.5 MB · 43.9s video · rendered in 2m 25.7s
+   screenshot capture · hardware gpu · compile 4.0s · extract 0.9s · audio 2.0s · probe 1.6s · setup 6.1s · capture 1m 37.2s · encode 32.0s · assemble 3.0s
+f06_master.mp4 {'avant_LUFS': -17.41, 'avant_TP': -1.55, 'apres_LUFS': -14.5, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f06", "durée_s": 43.9, "dans_la_cible": true, "blocs": 43, "grands_changements": 30, "événements_par_minute": 98.4, "échecs": {}}
+fini : f06

@@ -1,0 +1,8 @@
+s02v7 : niveau de parole -31.1 dB, crête de parole -18.5 dB, 7 sons (v2)
+    1.36 s  pic   1.37 s  tic        tic_0             gain  -27.2 dB  marge sous la voix   7.0 dB  (voix locale -39.4 dB, crête locale -17.5 dB)
+    3.40 s  pic   3.41 s  tic        tic_1             gain  -28.7 dB  marge sous la voix  13.8 dB  (voix locale -34.1 dB, crête locale -19.0 dB)
+    6.34 s  pic   6.35 s  tic_vide   tic_vide_0        gain  -19.3 dB  marge sous la voix  13.0 dB  (voix locale -31.2 dB, crête locale -15.0 dB)
+   12.08 s  pic  12.09 s  tic        tic_2             gain  -29.5 dB  marge sous la voix  12.3 dB  (voix locale -36.4 dB, crête locale -19.7 dB)
+   20.82 s  pic  20.83 s  tic        tic_3             gain  -26.7 dB  marge sous la voix  13.1 dB  (voix locale -32.8 dB, crête locale -17.0 dB)
+   24.74 s  pic  25.03 s  mot        sub_hit_0         gain  -20.6 dB  marge sous la voix   6.0 dB  (voix locale -31.0 dB, crête locale -15.3 dB)
+   26.13 s  pic  26.14 s  end        end_tink          gain  -23.7 dB  marge sous la voix  12.8 dB  (voix locale -31.1 dB, crête locale -18.8 dB)

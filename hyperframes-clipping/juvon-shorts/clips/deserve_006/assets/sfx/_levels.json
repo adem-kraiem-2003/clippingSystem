@@ -1,0 +1,14 @@
+{
+ "hit_soft": {
+  "mean_db": -17.4,
+  "duration": 0.527
+ },
+ "swoosh_fast": {
+  "mean_db": -21.7,
+  "duration": 1.056
+ },
+ "whoosh_cinematic": {
+  "mean_db": -22.7,
+  "duration": 2.116
+ }
+}

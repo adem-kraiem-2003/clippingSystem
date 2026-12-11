@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "The jet ski jumps and the bragging.",
+      "moment_ids": [],
+      "narrative": {
+        "setup_start": 0.8,
+        "event_start": 1.5,
+        "payoff_end": 35.4,
+        "reaction_end": 35.6
+      },
+      "criteria": {
+        "hook": 0.75,
+        "narrative_completeness": 0.65,
+        "standalone_clarity": 0.75,
+        "payoff": 0.65,
+        "visual_readability": 0.85
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Strong visuals; the hype carries the clip."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+clip: s02
+sujet: LIKE
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [2062.74, 2097.15]
+queue: 1.0
+sons_animations: true
+texte_final_tenu: true
+retirer:
+- [2065.02, 2065.60, "premier « he was like »"]
+- [2076.24, 2076.94, "premier « to » de « to to do »"]
+- [2080.06, 2081.44, "« um »"]
+- [2091.54, 2093.22, "« and so »"]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, a: 7.6, duree: 2.2}
+mots_cles: []
+lignes:
+- phrase: i was talking to the guy that invented the like button
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  cles: [like]
+  animations:
+  - {nom: thumbs-up, mot: like, duree: 0.95}
+  texte:
+  - cap:i was talking
+  - cap:to the guy
+  - cap:that invented the
+  - cap:like button
+- phrase: and he was like we meant for this to be joy like and happiness
+  carte:
+    depuis: we
+    etiquette: we meant
+    etiquette_apres: the
+    valeur: joy
+    bascule: lack
+    etendre: 1
+    fin: {mot: likes}
+    animations:
+    - {nom: red-heart, mot: joy, boucle: true}
+    - {nom: broken-heart, mot: lack, taille: 456}
+- phrase: he's like but we realized that the lack of likes
+- phrase: actually made people feel stronger than having the likes
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  animations:
+  - {nom: flexed-biceps, mot: stronger}
+  texte:
+  - cap:actually made people
+  - cap:feel
+  - gros:stronger
+  - cap:than having the likes
+- phrase: so it was actually a tool to do like thumbs down is really what it is for not having the thumbs up
+  camera: humour
+  intensite: 2
+  cadre: solo_ms
+  animations:
+  - {nom: thumbs-down, mot: thumbs, duree: 1.1}
+  - {nom: thumbs-up, mot: thumbs, n: 2, duree: 1.1}
+- phrase: and then they also realized that the advertising model wanted certainty on behavior
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+  texte:
+  - cap:and then they also realized
+  - cap:that the advertising model
+  - cap:wanted
+  - gros:certainty
+  - cap:on behavior
+- phrase: and negative certainty and negative click like headlines or whatever
+  camera: poussee
+  intensite: 1
+  cadre: solo_ms
+  cles: [negative]
+- phrase: clickbait actually works better
+  cadre: solo_cu
+  animations:
+  - {nom: fishing-pole, mot: clickbait, jusqua: better}
+- phrase: it optimizes for that psychology
+  cadre: solo_ms
+- phrase: so i think the advertising model is the broken part
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  cles: [broken, part]
+  animations:
+  - {nom: broken-heart, mot: broken, reste: true}
+  sons:
+  - {mot: broken, role: mot}
+  texte:
+  - cap:so i think the advertising
+  - cap:model is the
+  - gros:broken part

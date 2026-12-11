@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_003",
+  "analysis": {
+    "types": [
+      "story",
+      "educational"
+    ],
+    "emotion": "calm",
+    "pace": "fast",
+    "summary": "Il raconte comment ses clips postés au lycée, sans montrer son visage, sont devenus un vrai modèle économique.",
+    "moments": [
+      {
+        "at": "w_001972",
+        "kind": "hook",
+        "note": "le point de départ"
+      },
+      {
+        "at": "w_002006",
+        "kind": "claim",
+        "note": "le concept"
+      },
+      {
+        "at": "w_002062",
+        "kind": "payoff",
+        "note": "la découverte"
+      },
+      {
+        "at": "w_002073",
+        "kind": "reaction",
+        "note": "le déclic"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : explication d'un parcours, sous-titres cinétiques blancs, liste de trois repères en cartes sombres"
+  },
+  "structure": {
+    "start": "w_001972",
+    "end": "w_002097:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_002055",
+      "end": "w_002097:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.5,
+    "keep_s": 0.3,
+    "keep_after": [],
+    "reason": "aucun silence long à resserrer"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_002006",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le concept"
+    },
+    {
+      "at": "w_002062",
+      "until": "w_002069:end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la découverte"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_002007",
+      "w_002008",
+      "w_002062",
+      "w_002063",
+      "w_002067",
+      "w_002068",
+      "w_002069",
+      "w_002073"
+    ],
+    "hide": [
+      {
+        "start": "w_002078",
+        "end": "w_002078",
+        "reason": "mot remplacé dans « |And then »"
+      },
+      {
+        "start": "w_002003",
+        "end": "w_002003",
+        "reason": "mot doublé (« So So »)"
+      }
+    ],
+    "corrections": {
+      "w_002079": "And then"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "FROM CLIPS TO A BUSINESS",
+      "at": "@start",
+      "until": "w_001988:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_001995",
+      "until": "w_002002:end",
+      "reason": "premier repère",
+      "suggestion": "1  CLIPS ON YOUTUBE",
+      "source": {
+        "kind": "card",
+        "title": "1  CLIPS ON YOUTUBE",
+        "subtitle": "recording and posting clips"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_002019",
+      "until": "w_002026:end",
+      "reason": "deuxième repère",
+      "suggestion": "2  VIEWS, NO MONEY",
+      "source": {
+        "kind": "card",
+        "title": "2  VIEWS, NO MONEY",
+        "subtitle": "at first"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_002062",
+      "until": "w_002069:end",
+      "reason": "troisième repère",
+      "suggestion": "3  A BUSINESS MODEL",
+      "source": {
+        "kind": "card",
+        "title": "3  A BUSINESS MODEL",
+        "subtitle": "people actually live off of"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_001995",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "carte 1"
+    },
+    {
+      "at": "w_002019",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "carte 2"
+    },
+    {
+      "at": "w_002062",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "carte 3"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres cinétiques blancs, liste animée en trois cartes sombres, zooms légers, effets discrets"
+  }
+}

@@ -1,0 +1,15 @@
+   14.13 s  pic  14.15 s  payoff     reveal_impact     gain   -3.8 dB  marge sous la voix  10.0 dB  (voix locale -9.6 dB, crête locale 1.6 dB)
+   16.26 s  pic  16.27 s  accent     accent_pluck_0    gain   -8.7 dB  marge sous la voix  17.8 dB  (voix locale -13.1 dB, crête locale 1.4 dB)
+   19.09 s  pic  19.16 s  scene      wipe_air_0        gain   -1.7 dB  marge sous la voix   7.0 dB  (voix locale -15.0 dB, crête locale 1.5 dB)
+   19.60 s  pic  19.71 s  noeud      node_blip_0       gain   -9.2 dB  marge sous la voix   6.4 dB  (voix locale -15.1 dB, crête locale -0.1 dB)
+   21.74 s  pic  21.90 s  scene      wipe_simple_1     gain  -13.7 dB  marge sous la voix  11.9 dB  (voix locale -16.1 dB, crête locale -3.7 dB)
+   25.10 s  pic  25.39 s  mot        sub_hit_0         gain   -7.1 dB  marge sous la voix   6.0 dB  (voix locale -17.5 dB, crête locale -0.7 dB)
+   27.83 s  pic  28.13 s  accent     accent_air_1      gain  -12.1 dB  marge sous la voix  17.2 dB  (voix locale -15.2 dB, crête locale -0.2 dB)
+   30.06 s  pic  30.07 s  end        end_tink          gain  -12.1 dB  marge sous la voix   6.0 dB  (voix locale -26.2 dB, crête locale -3.6 dB)
+f15: 9 calques d'effet, 16 blocs de texte, 15 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f15\renders\f15_v1.mp4
+   34.2 MB · 31.4s video · rendered in 2m 3.0s
+   screenshot capture · hardware gpu · compile 1.8s · extract 0.2s · audio 2.6s · probe 0.8s · setup 7.9s · capture 1m 28.6s · encode 19.4s · assemble 2.1s
+f15_master.mp4 {'avant_LUFS': -17.97, 'avant_TP': -1.48, 'apres_LUFS': -14.6, 'apres_peak': -3.0, 'aac': '256k'}
+{"clip": "f15", "durée_s": 31.37, "dans_la_cible": true, "blocs": 33, "grands_changements": 21, "événements_par_minute": 95.6, "échecs": {}}
+fini : f15

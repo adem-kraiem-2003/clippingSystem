@@ -1,0 +1,1081 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_station\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 40.1,
+  "edit_hash": "ab3647a19c2d81544d75e7b3586c22d6dc6ae761cb366a007a6a863f79e87719",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 0.0,
+    "keep_end": 40.1,
+    "keep_methods": [
+      "margin",
+      "gap"
+    ],
+    "removals": [
+      {
+        "start": 5.233333333333333,
+        "end": 8.966666666666667,
+        "origin": "pause après w_000018 (les marches et les attentes sans voix ralentissent le clip)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 12.066666666666666,
+        "end": 16.166666666666668,
+        "origin": "pause après w_000024 (les marches et les attentes sans voix ralentissent le clip)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 18.333333333333332,
+        "end": 20.5,
+        "origin": "pause après w_000030 (les marches et les attentes sans voix ralentissent le clip)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      },
+      {
+        "start": 23.733333333333334,
+        "end": 32.1,
+        "origin": "pause après w_000041 (les marches et les attentes sans voix ralentissent le clip)",
+        "kind": "silence",
+        "method": "silence",
+        "transition": "cut"
+      }
+    ],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 0.0,
+        "src_end": 5.233333333333333,
+        "out_start": 0.0,
+        "out_end": 5.233333333333333,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 8.966666666666667,
+        "src_end": 12.066666666666666,
+        "out_start": 5.233333333333333,
+        "out_end": 8.333333333333334,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 16.166666666666668,
+        "src_end": 18.333333333333332,
+        "out_start": 8.333333333333332,
+        "out_end": 10.499999999999996,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 20.5,
+        "src_end": 23.733333333333334,
+        "out_start": 10.499999999999996,
+        "out_end": 13.733333333333334,
+        "transition": "cut"
+      },
+      {
+        "kind": "main",
+        "src_start": 32.1,
+        "src_end": 40.1,
+        "out_start": 13.73333333333333,
+        "out_end": 21.733333333333327,
+        "transition": "cut"
+      }
+    ],
+    "duration": 21.733333333333327
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 21.733333333333327,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 15.681333333333335,
+      "peak_start": 15.781333333333334,
+      "peak_end": 16.553333333333335,
+      "end": 17.253333333333334,
+      "factor": 1.16,
+      "reason": "le braquage : « Put the f****** money »"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.256,
+        "end": 0.992,
+        "words": [
+          {
+            "id": "w_000001",
+            "text": "Easy.",
+            "start": 0.256,
+            "end": 0.4,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.992,
+        "end": 1.28,
+        "words": [
+          {
+            "id": "w_000002",
+            "text": "Wait,",
+            "start": 0.992,
+            "end": 1.12,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000003",
+            "text": "wait,",
+            "start": 1.14,
+            "end": 1.28,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.28,
+        "end": 1.54,
+        "words": [
+          {
+            "id": "w_000004",
+            "text": "wait,",
+            "start": 1.28,
+            "end": 1.42,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000005",
+            "text": "but",
+            "start": 1.44,
+            "end": 1.54,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.54,
+        "end": 2.22,
+        "words": [
+          {
+            "id": "w_000006",
+            "text": "like,",
+            "start": 1.54,
+            "end": 1.68,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000007",
+            "text": "where",
+            "start": 1.9,
+            "end": 2.04,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000008",
+            "text": "do",
+            "start": 2.04,
+            "end": 2.22,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.22,
+        "end": 3.06,
+        "words": [
+          {
+            "id": "w_000009",
+            "text": "I",
+            "start": 2.22,
+            "end": 2.4,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000010",
+            "text": "cash",
+            "start": 2.4,
+            "end": 2.84,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000011",
+            "text": "this",
+            "start": 2.84,
+            "end": 3.06,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.06,
+        "end": 3.66,
+        "words": [
+          {
+            "id": "w_000012",
+            "text": "s***",
+            "start": 3.06,
+            "end": 3.2,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000013",
+            "text": "out?",
+            "start": 3.2,
+            "end": 3.48,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.66,
+        "end": 4.12,
+        "words": [
+          {
+            "id": "w_000014",
+            "text": "F***",
+            "start": 3.66,
+            "end": 3.84,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000015",
+            "text": "all",
+            "start": 3.84,
+            "end": 3.98,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000016",
+            "text": "that",
+            "start": 3.98,
+            "end": 4.12,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.12,
+        "end": 4.86,
+        "words": [
+          {
+            "id": "w_000017",
+            "text": "other",
+            "start": 4.12,
+            "end": 4.36,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000018",
+            "text": "s***.",
+            "start": 4.36,
+            "end": 4.66,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.866666666666665,
+        "end": 7.0266666666666655,
+        "words": [
+          {
+            "id": "w_000019",
+            "text": "$44",
+            "start": 5.866666666666665,
+            "end": 6.346666666666666,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000020",
+            "text": "to",
+            "start": 6.346666666666666,
+            "end": 6.826666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000021",
+            "text": "fill",
+            "start": 6.826666666666666,
+            "end": 7.0266666666666655,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.0266666666666655,
+        "end": 7.846666666666667,
+        "words": [
+          {
+            "id": "w_000022",
+            "text": "up",
+            "start": 7.0266666666666655,
+            "end": 7.106666666666667,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000023",
+            "text": "my",
+            "start": 7.106666666666667,
+            "end": 7.246666666666668,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000024",
+            "text": "gas?",
+            "start": 7.246666666666668,
+            "end": 7.6466666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.838666666666665,
+        "end": 9.146666666666665,
+        "words": [
+          {
+            "id": "w_000025",
+            "text": "This",
+            "start": 8.838666666666665,
+            "end": 8.886666666666663,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000026",
+            "text": "game",
+            "start": 8.886666666666663,
+            "end": 9.046666666666663,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000027",
+            "text": "is",
+            "start": 9.046666666666663,
+            "end": 9.146666666666665,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.146666666666665,
+        "end": 9.366666666666664,
+        "words": [
+          {
+            "id": "w_000028",
+            "text": "way",
+            "start": 9.146666666666665,
+            "end": 9.266666666666666,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000029",
+            "text": "too",
+            "start": 9.266666666666666,
+            "end": 9.366666666666664,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.366666666666664,
+        "end": 9.946666666666662,
+        "words": [
+          {
+            "id": "w_000030",
+            "text": "realistic.",
+            "start": 9.366666666666664,
+            "end": 9.746666666666663,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.991999999999997,
+        "end": 11.319999999999997,
+        "words": [
+          {
+            "id": "w_000031",
+            "text": "I'm",
+            "start": 10.991999999999997,
+            "end": 11.079999999999995,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000032",
+            "text": "literally",
+            "start": 11.079999999999995,
+            "end": 11.319999999999997,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.319999999999997,
+        "end": 11.780000000000001,
+        "words": [
+          {
+            "id": "w_000033",
+            "text": "in",
+            "start": 11.319999999999997,
+            "end": 11.619999999999997,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000034",
+            "text": "New",
+            "start": 11.619999999999997,
+            "end": 11.780000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.780000000000001,
+        "end": 12.280000000000001,
+        "words": [
+          {
+            "id": "w_000035",
+            "text": "Zealand,",
+            "start": 11.780000000000001,
+            "end": 12.059999999999995,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_000036",
+            "text": "what",
+            "start": 12.159999999999997,
+            "end": 12.280000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.280000000000001,
+        "end": 12.599999999999994,
+        "words": [
+          {
+            "id": "w_000038",
+            "text": "are you",
+            "start": 12.280000000000001,
+            "end": 12.379999999999995,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000039",
+            "text": "n*****",
+            "start": 12.379999999999995,
+            "end": 12.599999999999994,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.599999999999994,
+        "end": 13.279999999999998,
+        "words": [
+          {
+            "id": "w_000040",
+            "text": "talking",
+            "start": 12.599999999999994,
+            "end": 12.839999999999996,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000041",
+            "text": "about?",
+            "start": 12.839999999999996,
+            "end": 13.079999999999998,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.893333333333324,
+        "end": 14.673333333333325,
+        "words": [
+          {
+            "id": "w_000042",
+            "text": "How",
+            "start": 13.893333333333324,
+            "end": 14.29333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000043",
+            "text": "you",
+            "start": 14.30533333333333,
+            "end": 14.393333333333324,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000044",
+            "text": "doing,",
+            "start": 14.393333333333324,
+            "end": 14.553333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.673333333333325,
+        "end": 15.033333333333335,
+        "words": [
+          {
+            "id": "w_000045",
+            "text": "sir?",
+            "start": 14.673333333333325,
+            "end": 14.833333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.681333333333335,
+        "end": 15.953333333333326,
+        "words": [
+          {
+            "id": "w_000046",
+            "text": "Put",
+            "start": 15.681333333333335,
+            "end": 15.79333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000047",
+            "text": "the",
+            "start": 15.79333333333333,
+            "end": 15.953333333333326,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.953333333333326,
+        "end": 17.15333333333333,
+        "words": [
+          {
+            "id": "w_000048",
+            "text": "f******",
+            "start": 15.953333333333326,
+            "end": 16.21333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000049",
+            "text": "money.",
+            "start": 16.21333333333333,
+            "end": 16.553333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 17.15333333333333,
+        "end": 18.473333333333336,
+        "words": [
+          {
+            "id": "w_000050",
+            "text": "Give",
+            "start": 17.15333333333333,
+            "end": 17.273333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000051",
+            "text": "me",
+            "start": 17.273333333333333,
+            "end": 18.473333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.473333333333336,
+        "end": 18.973333333333333,
+        "words": [
+          {
+            "id": "w_000052",
+            "text": "everything.",
+            "start": 18.473333333333336,
+            "end": 18.773333333333333,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.449333333333335,
+        "end": 20.613333333333323,
+        "words": [
+          {
+            "id": "w_000053",
+            "text": "Give",
+            "start": 20.449333333333335,
+            "end": 20.453333333333326,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000054",
+            "text": "me",
+            "start": 20.453333333333326,
+            "end": 20.613333333333323,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.613333333333323,
+        "end": 20.873333333333328,
+        "words": [
+          {
+            "id": "w_000055",
+            "text": "f******",
+            "start": 20.613333333333323,
+            "end": 20.873333333333328,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.873333333333328,
+        "end": 21.513333333333325,
+        "words": [
+          {
+            "id": "w_000056",
+            "text": "everything.",
+            "start": 20.873333333333328,
+            "end": 21.313333333333325,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Dasgas Dom Saw $44 Gas Prices In GTA 6 Then Robbed The Store",
+      "start": 0.0,
+      "end": 21.733333333333327,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 17.15333333333333,
+      "category": "notification",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "cash_register",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\cash_register.wav",
+        "license": "original",
+        "source": "generated:cash",
+        "attribution": null
+      },
+      "reason": "« Give me everything » : la caisse",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.256,
+      0.4
+    ],
+    [
+      0.992,
+      4.66
+    ],
+    [
+      5.867,
+      7.647
+    ],
+    [
+      8.839,
+      9.747
+    ],
+    [
+      10.992,
+      13.08
+    ],
+    [
+      13.893,
+      14.833
+    ],
+    [
+      15.681,
+      16.553
+    ],
+    [
+      17.153,
+      18.773
+    ],
+    [
+      20.449,
+      21.313
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 40.1 s bruts → 21.7 s (18.4 s retirés en 4 coupe(s))",
+    "27 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "1 zoom(s), 0 punch-in, 0 flash",
+    "1 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, silences resserrés, sous-titres, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.1875,
+      "h": 0.3889
+    },
+    "gameplay": {
+      "x": 0.1875,
+      "y": 0.0,
+      "w": 0.8125,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 0.25,
+        "x": 0.5617,
+        "y": 0.5644
+      },
+      {
+        "t": 0.5,
+        "x": 0.587,
+        "y": 0.5846
+      },
+      {
+        "t": 0.75,
+        "x": 0.6195,
+        "y": 0.5925
+      },
+      {
+        "t": 1.0,
+        "x": 0.6198,
+        "y": 0.58
+      },
+      {
+        "t": 1.25,
+        "x": 0.6172,
+        "y": 0.5631
+      },
+      {
+        "t": 1.5,
+        "x": 0.6442,
+        "y": 0.5268
+      },
+      {
+        "t": 1.75,
+        "x": 0.655,
+        "y": 0.4878
+      },
+      {
+        "t": 2.0,
+        "x": 0.6298,
+        "y": 0.4775
+      },
+      {
+        "t": 14.633,
+        "x": 0.4807,
+        "y": 0.5514
+      },
+      {
+        "t": 14.883,
+        "x": 0.5202,
+        "y": 0.5005
+      },
+      {
+        "t": 15.133,
+        "x": 0.4989,
+        "y": 0.5274
+      },
+      {
+        "t": 15.383,
+        "x": 0.4769,
+        "y": 0.5353
+      },
+      {
+        "t": 15.633,
+        "x": 0.4093,
+        "y": 0.5954
+      },
+      {
+        "t": 15.883,
+        "x": 0.4032,
+        "y": 0.5964
+      },
+      {
+        "t": 17.383,
+        "x": 0.5166,
+        "y": 0.3991
+      },
+      {
+        "t": 17.633,
+        "x": 0.5393,
+        "y": 0.3879
+      },
+      {
+        "t": 17.883,
+        "x": 0.5204,
+        "y": 0.4115
+      },
+      {
+        "t": 18.133,
+        "x": 0.5244,
+        "y": 0.4299
+      },
+      {
+        "t": 18.383,
+        "x": 0.5313,
+        "y": 0.432
+      },
+      {
+        "t": 18.633,
+        "x": 0.5367,
+        "y": 0.4293
+      },
+      {
+        "t": 18.883,
+        "x": 0.5503,
+        "y": 0.4298
+      },
+      {
+        "t": 19.133,
+        "x": 0.5684,
+        "y": 0.417
+      },
+      {
+        "t": 19.383,
+        "x": 0.5248,
+        "y": 0.4106
+      },
+      {
+        "t": 19.633,
+        "x": 0.5238,
+        "y": 0.4085
+      },
+      {
+        "t": 20.133,
+        "x": 0.5277,
+        "y": 0.4046
+      },
+      {
+        "t": 20.383,
+        "x": 0.5353,
+        "y": 0.4047
+      },
+      {
+        "t": 20.633,
+        "x": 0.5676,
+        "y": 0.3985
+      },
+      {
+        "t": 20.883,
+        "x": 0.567,
+        "y": 0.4026
+      },
+      {
+        "t": 21.133,
+        "x": 0.5206,
+        "y": 0.4048
+      },
+      {
+        "t": 21.383,
+        "x": 0.4933,
+        "y": 0.4142
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000039",
+        "start": 12.29,
+        "end": 12.69,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000012",
+      "w_000014",
+      "w_000018",
+      "w_000039",
+      "w_000048",
+      "w_000055"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.1394,
+      0.2036
+    ]
+  }
+}

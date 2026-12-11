@@ -1,0 +1,15 @@
+   20.32 s  pic  20.39 s  scene      wipe_air_1        gain   -1.7 dB  marge sous la voix  14.4 dB  (voix locale -7.6 dB, crête locale 1.5 dB)
+   20.95 s  pic  21.06 s  noeud      node_blip_0       gain   -7.6 dB  marge sous la voix  12.2 dB  (voix locale -7.7 dB, crête locale 1.5 dB)
+   23.71 s  pic  23.72 s  noeud      node_confirm_0    gain   -8.5 dB  marge sous la voix  11.7 dB  (voix locale -10.7 dB, crête locale 1.4 dB)
+   25.25 s  pic  25.41 s  scene      wipe_simple_2     gain  -11.5 dB  marge sous la voix  13.6 dB  (voix locale -12.2 dB, crête locale -1.5 dB)
+   29.11 s  pic  29.12 s  accent     accent_pluck_0    gain   -8.6 dB  marge sous la voix  17.0 dB  (voix locale -13.9 dB, crête locale 1.5 dB)
+   32.42 s  pic  32.72 s  accent     accent_air_1      gain  -10.7 dB  marge sous la voix  15.3 dB  (voix locale -15.7 dB, crête locale 1.2 dB)
+   34.07 s  pic  34.36 s  mot        sub_hit_0         gain   -6.9 dB  marge sous la voix   7.1 dB  (voix locale -16.2 dB, crête locale -2.4 dB)
+   35.10 s  pic  35.11 s  end        end_tink          gain   -4.2 dB  marge sous la voix   6.4 dB  (voix locale -18.0 dB, crête locale 0.7 dB)
+f04: 18 calques d'effet, 15 blocs de texte, 19 sons
+   32.4 MB · 36.4s video · rendered in 1m 43.7s
+   screenshot capture · hardware gpu · compile 1.8s · extract 5.6s · audio 1.5s · probe 0.9s · setup 4.6s · capture 1m 9.5s · encode 18.2s · assemble 2.2s
+  [hyperframes] Agent feedback: hyperframes feedback --rating <0-10> --comment "..."
+f04_master.mp4 {'avant_LUFS': -15.02, 'avant_TP': -1.5, 'apres_LUFS': -14.2, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f04", "durée_s": 36.41, "dans_la_cible": true, "blocs": 37, "grands_changements": 26, "événements_par_minute": 93.9, "échecs": {}}
+fini : f04

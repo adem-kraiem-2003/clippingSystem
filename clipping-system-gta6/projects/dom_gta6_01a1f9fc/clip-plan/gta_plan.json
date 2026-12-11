@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "The escape, then the Ghost Rider joke.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 3.3,
+        "payoff_end": 40.1,
+        "reaction_end": 40.4
+      },
+      "criteria": {
+        "hook": 0.7,
+        "narrative_completeness": 0.6,
+        "standalone_clarity": 0.55,
+        "payoff": 0.6,
+        "visual_readability": 0.5
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Good line, weak visuals during the joke."
+    }
+  ]
+}

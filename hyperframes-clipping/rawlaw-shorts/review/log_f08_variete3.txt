@@ -1,0 +1,17 @@
+f08: lignes relues (16), vidéo de base conservée
+   28.62 s  pic  28.63 s  accent     accent_pluck_1    gain   -8.6 dB  marge sous la voix  19.0 dB  (voix locale -11.9 dB, crête locale 1.5 dB)
+   31.38 s  pic  31.54 s  scene      wipe_simple_2     gain   -9.9 dB  marge sous la voix  10.4 dB  (voix locale -13.8 dB, crête locale 0.1 dB)
+   32.80 s  pic  32.91 s  noeud      node_blip_0       gain   -7.5 dB  marge sous la voix   6.0 dB  (voix locale -13.9 dB, crête locale 1.5 dB)
+   33.66 s  pic  34.10 s  scene      wipe_fast_2       gain   -4.5 dB  marge sous la voix  14.5 dB  (voix locale -12.2 dB, crête locale 1.5 dB)
+   35.10 s  pic  35.11 s  mot        word_plate_0      gain   +0.0 dB  marge sous la voix  12.5 dB  (voix locale -9.5 dB, crête locale 1.5 dB)
+   35.80 s  pic  35.81 s  detail     tick_b_1          gain   -2.9 dB  marge sous la voix  13.6 dB  (voix locale -14.2 dB, crête locale 1.4 dB)
+   36.38 s  pic  36.39 s  mot        word_soft_0       gain   -2.2 dB  marge sous la voix   6.0 dB  (voix locale -12.5 dB, crête locale 1.4 dB)
+   39.35 s  pic  39.36 s  end        end_tink          gain   -5.6 dB  marge sous la voix  12.4 dB  (voix locale -13.4 dB, crête locale -0.7 dB)
+f08: 15 calques d'effet, 23 blocs de texte, 24 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\f08\renders\f08_v1.mp4
+   36.1 MB · 40.7s video · rendered in 1m 49.7s
+   screenshot capture · hardware gpu · compile 2.0s · extract 0.8s · audio 1.8s · probe 0.9s · setup 6.5s · capture 1m 15.2s · encode 20.7s · assemble 2.4s
+f08_master.mp4 {'avant_LUFS': -15.9, 'avant_TP': -1.47, 'apres_LUFS': -14.2, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "f08", "durée_s": 40.66, "dans_la_cible": true, "blocs": 40, "grands_changements": 31, "événements_par_minute": 91.5, "échecs": {"grands changements": [[2.15, 6.19]]}}
+ANTI-ENNUI : ECHEC
+fini : f08

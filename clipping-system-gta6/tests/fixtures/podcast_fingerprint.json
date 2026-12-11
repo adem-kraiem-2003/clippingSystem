@@ -1,0 +1,65 @@
+{
+  "settings": {
+    "pipeline.acquire": "9b089609e849fc05",
+    "pipeline.transcript": "94c5fa3bf6247f41",
+    "pipeline.plan": "80d8bbb258d3f0a0",
+    "pipeline.extract": "18057eb3537a88ca",
+    "pipeline.signals": "3c1f7146a57f5885",
+    "pipeline.frames": "236ac564393ff1f4",
+    "pipeline.edit": "55c1eed4450a71cf",
+    "pipeline.agents": "3d4265d6d3426900",
+    "styles.identity": "209e268af1e504cd",
+    "styles.profiles": "c0f2f16eeb4d9170",
+    "styles.caption_presets": "08822c2bc5bbe527",
+    "styles.overlay_styles": "74bad676b542aea9",
+    "styles.tones": "85339d6e897a04ca",
+    "styles.card": "0c5d80c30a349a5b",
+    "styles.strategies.FAST_PACED": "8518cb631e3814cb",
+    "styles.strategies.HIGH_ENERGY": "10166e6596dec190",
+    "styles.strategies.MEME": "e6243a401152c93b",
+    "styles.strategies.STORYTELLING": "b57754e3be14d934",
+    "styles.strategies.DRAMATIC": "286b5efa892cd2e7",
+    "styles.strategies.EDUCATIONAL": "6040dc70a47fb7be",
+    "styles.strategies.CLEAN_PODCAST": "a94d9c57f17b9f1c",
+    "styles.strategies.MINIMAL": "0db9ed0e55568ef0",
+    "styles.zoom": "5d02541cf9b03cb4",
+    "styles.sound": "3ca0b5bacae06209",
+    "campaigns.curious_mike": "b38d939f5cbb44dd",
+    "campaigns.juvon": "f5461cb043bd43c4",
+    "motions.beat_kinds": "1e33c9e86a1f9992",
+    "motions.energies": "dc38b98893c15b7a",
+    "motions.sound_roles": "fb362ee8b6582ce4",
+    "motions.creators": "138517647b6bf3d1",
+    "motions.recipes": "9d9f21bcc52cb9d4",
+    "motions.motions": "4571163a37f9d987"
+  },
+  "hardware_without_paths": {
+    "whisper": "a6984c3cbd4128c1",
+    "encode": "1672612add611437"
+  },
+  "editorial_profiles": {
+    "generic": "64026f733cd3955a",
+    "gta6_livestream": "ab42a522df824ea8",
+    "hoodrich": "9b11e299c6c95a3a"
+  },
+  "schemas": {
+    "business_assessment.json": "de3b32376afc304c",
+    "candidate_map.json": "c635c9b80dbdb217",
+    "clip_plan.json": "4f2fa4919332c47d",
+    "clip_review.json": "71e597226e67d2e6",
+    "clip_selection.json": "5e315d2637703e33",
+    "humor_candidate.json": "e324def1c9ef563b",
+    "humor_event.json": "f577345cf59b7842",
+    "story_assessment.json": "05bb503183a3281d"
+  },
+  "render_plans": {
+    "CLEAN_PODCAST": "7ca8cdaab79f28bd",
+    "DRAMATIC": "460c19a2aec26d46",
+    "EDUCATIONAL": "7379c42561a8419d",
+    "FAST_PACED": "3a46b7459cb94579",
+    "HIGH_ENERGY": "fb93c756e6bc79dc",
+    "MEME": "c5652656f925faee",
+    "MINIMAL": "b835d1e90093ce5a",
+    "STORYTELLING": "ff03db87ddb6d4aa"
+  }
+}

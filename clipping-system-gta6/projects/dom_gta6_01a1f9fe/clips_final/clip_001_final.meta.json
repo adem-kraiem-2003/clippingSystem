@@ -1,0 +1,34 @@
+{
+  "key": {
+    "render": "d1a4ab318579f596b2da761dfea012955e3c5b81a61be1d4c0a824719b556e6e",
+    "mode": "final",
+    "size": [
+      1080,
+      1920
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p5",
+      "-rc",
+      "vbr",
+      "-cq",
+      "21",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "160k",
+    "version": 5
+  },
+  "clip_id": "clip_001",
+  "mode": "final",
+  "status": "ok",
+  "problems": [],
+  "warnings": [],
+  "qc": "warn",
+  "duration": 21.4,
+  "raw": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_01a1f9fe\\clips_raw\\clip_001_source.mp4",
+  "created_at": "2026-11-20T18:33:58+00:00",
+  "elapsed_s": 40.9
+}

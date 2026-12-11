@@ -1,0 +1,587 @@
+[
+{
+"text": "What",
+"start": 0.0,
+"end": 0.2
+},
+{
+"text": "Clue",
+"start": 0.2,
+"end": 0.68
+},
+{
+"text": "was",
+"start": 0.68,
+"end": 1.28
+},
+{
+"text": "able",
+"start": 1.28,
+"end": 2.04
+},
+{
+"text": "to",
+"start": 2.04,
+"end": 2.2
+},
+{
+"text": "do",
+"start": 2.2,
+"end": 2.38
+},
+{
+"text": "was",
+"start": 2.38,
+"end": 2.58
+},
+{
+"text": "pretty",
+"start": 2.58,
+"end": 2.78
+},
+{
+"text": "much",
+"start": 2.78,
+"end": 3.06
+},
+{
+"text": "get",
+"start": 3.06,
+"end": 3.74
+},
+{
+"text": "music",
+"start": 3.74,
+"end": 4.08
+},
+{
+"text": "that",
+"start": 4.08,
+"end": 4.42
+},
+{
+"text": "hit",
+"start": 4.42,
+"end": 5.6
+},
+{
+"text": "the",
+"start": 5.6,
+"end": 5.78
+},
+{
+"text": "streets",
+"start": 5.78,
+"end": 5.98
+},
+{
+"text": "before",
+"start": 5.98,
+"end": 6.28
+},
+{
+"text": "it",
+"start": 6.28,
+"end": 6.5
+},
+{
+"text": "hit",
+"start": 6.5,
+"end": 6.64
+},
+{
+"text": "anywhere",
+"start": 6.64,
+"end": 6.92
+},
+{
+"text": "else.",
+"start": 6.92,
+"end": 7.26
+},
+{
+"text": "So,",
+"start": 7.56,
+"end": 7.66
+},
+{
+"text": "you",
+"start": 8.1,
+"end": 8.34
+},
+{
+"text": "know,",
+"start": 8.34,
+"end": 8.42
+},
+{
+"text": "and",
+"start": 8.5,
+"end": 8.58
+},
+{
+"text": "that",
+"start": 8.58,
+"end": 8.64
+},
+{
+"text": "was",
+"start": 8.64,
+"end": 8.76
+},
+{
+"text": "the",
+"start": 8.76,
+"end": 8.88
+},
+{
+"text": "era",
+"start": 8.88,
+"end": 9.08
+},
+{
+"text": "where",
+"start": 9.08,
+"end": 9.26
+},
+{
+"text": "I",
+"start": 9.26,
+"end": 9.42
+},
+{
+"text": "really",
+"start": 9.42,
+"end": 9.64
+},
+{
+"text": "came",
+"start": 9.64,
+"end": 9.92
+},
+{
+"text": "up",
+"start": 9.92,
+"end": 10.1
+},
+{
+"text": "with",
+"start": 10.1,
+"end": 10.24
+},
+{
+"text": "and",
+"start": 10.24,
+"end": 10.36
+},
+{
+"text": "got",
+"start": 10.36,
+"end": 10.56
+},
+{
+"text": "like",
+"start": 10.56,
+"end": 10.84
+},
+{
+"text": "super",
+"start": 10.84,
+"end": 11.38
+},
+{
+"text": "fascinated",
+"start": 11.38,
+"end": 11.9
+},
+{
+"text": "with",
+"start": 11.9,
+"end": 12.16
+},
+{
+"text": "mixtape",
+"start": 12.16,
+"end": 12.5
+},
+{
+"text": "culture",
+"start": 12.5,
+"end": 12.8
+},
+{
+"text": "because",
+"start": 12.8,
+"end": 13.06
+},
+{
+"text": "I",
+"start": 13.06,
+"end": 13.24
+},
+{
+"text": "felt",
+"start": 13.24,
+"end": 13.64
+},
+{
+"text": "like",
+"start": 13.64,
+"end": 13.78
+},
+{
+"text": "I",
+"start": 13.78,
+"end": 13.88
+},
+{
+"text": "was",
+"start": 13.88,
+"end": 14.0
+},
+{
+"text": "ahead",
+"start": 14.0,
+"end": 14.16
+},
+{
+"text": "of",
+"start": 14.16,
+"end": 14.3
+},
+{
+"text": "the",
+"start": 14.3,
+"end": 14.36
+},
+{
+"text": "curve",
+"start": 14.36,
+"end": 14.66
+},
+{
+"text": "and",
+"start": 14.66,
+"end": 15.14
+},
+{
+"text": "I",
+"start": 15.14,
+"end": 15.22
+},
+{
+"text": "was",
+"start": 15.22,
+"end": 15.32
+},
+{
+"text": "getting",
+"start": 15.32,
+"end": 15.5
+},
+{
+"text": "all",
+"start": 15.5,
+"end": 15.7
+},
+{
+"text": "these",
+"start": 15.7,
+"end": 15.86
+},
+{
+"text": "songs",
+"start": 15.86,
+"end": 16.24
+},
+{
+"text": "on",
+"start": 16.24,
+"end": 16.4
+},
+{
+"text": "these",
+"start": 16.4,
+"end": 16.56
+},
+{
+"text": "mixtapes",
+"start": 16.56,
+"end": 17.06
+},
+{
+"text": "that",
+"start": 17.06,
+"end": 17.26
+},
+{
+"text": "like",
+"start": 17.26,
+"end": 17.48
+},
+{
+"text": "weren't",
+"start": 17.48,
+"end": 18.32
+},
+{
+"text": "available",
+"start": 18.32,
+"end": 18.88
+},
+{
+"text": "on",
+"start": 18.88,
+"end": 19.1
+},
+{
+"text": "the",
+"start": 19.1,
+"end": 19.18
+},
+{
+"text": "radio.",
+"start": 19.18,
+"end": 19.52
+},
+{
+"text": "You",
+"start": 19.82,
+"end": 20.12
+},
+{
+"text": "didn't",
+"start": 20.12,
+"end": 20.36
+},
+{
+"text": "see",
+"start": 20.36,
+"end": 20.5
+},
+{
+"text": "the",
+"start": 20.5,
+"end": 20.6
+},
+{
+"text": "video",
+"start": 20.6,
+"end": 20.86
+},
+{
+"text": "on",
+"start": 20.86,
+"end": 21.06
+},
+{
+"text": "YomTV",
+"start": 21.06,
+"end": 21.5
+},
+{
+"text": "Raps.",
+"start": 21.5,
+"end": 21.98
+},
+{
+"text": "Like,",
+"start": 22.12,
+"end": 22.26
+},
+{
+"text": "you",
+"start": 22.38,
+"end": 22.46
+},
+{
+"text": "know,",
+"start": 22.46,
+"end": 22.56
+},
+{
+"text": "it",
+"start": 22.64,
+"end": 22.92
+},
+{
+"text": "wasn't",
+"start": 22.92,
+"end": 23.24
+},
+{
+"text": "on",
+"start": 23.24,
+"end": 23.34
+},
+{
+"text": "the",
+"start": 23.34,
+"end": 23.44
+},
+{
+"text": "album",
+"start": 23.44,
+"end": 23.72
+},
+{
+"text": "yet.",
+"start": 23.72,
+"end": 23.94
+},
+{
+"text": "It",
+"start": 24.02,
+"end": 24.08
+},
+{
+"text": "was",
+"start": 24.08,
+"end": 24.2
+},
+{
+"text": "just",
+"start": 24.2,
+"end": 24.4
+},
+{
+"text": "like,",
+"start": 24.4,
+"end": 24.68
+},
+{
+"text": "you",
+"start": 24.82,
+"end": 25.42
+},
+{
+"text": "know,",
+"start": 25.42,
+"end": 25.56
+},
+{
+"text": "this,",
+"start": 25.66,
+"end": 25.8
+},
+{
+"text": "I",
+"start": 25.8,
+"end": 26.66
+},
+{
+"text": "remember",
+"start": 26.66,
+"end": 27.26
+},
+{
+"text": "hearing",
+"start": 27.26,
+"end": 27.48
+},
+{
+"text": "songs",
+"start": 27.48,
+"end": 27.9
+},
+{
+"text": "that",
+"start": 27.9,
+"end": 28.1
+},
+{
+"text": "had",
+"start": 28.1,
+"end": 28.36
+},
+{
+"text": "Biggie",
+"start": 28.36,
+"end": 29.06
+},
+{
+"text": "and",
+"start": 29.06,
+"end": 29.14
+},
+{
+"text": "Tupac",
+"start": 29.14,
+"end": 29.6
+},
+{
+"text": "on",
+"start": 29.6,
+"end": 29.78
+},
+{
+"text": "them",
+"start": 29.78,
+"end": 29.88
+},
+{
+"text": "that",
+"start": 29.88,
+"end": 30.04
+},
+{
+"text": "the",
+"start": 30.04,
+"end": 30.68
+},
+{
+"text": "world",
+"start": 30.68,
+"end": 30.9
+},
+{
+"text": "still",
+"start": 30.9,
+"end": 31.16
+},
+{
+"text": "doesn't",
+"start": 31.16,
+"end": 31.48
+},
+{
+"text": "know",
+"start": 31.48,
+"end": 31.6
+},
+{
+"text": "about",
+"start": 31.6,
+"end": 31.82
+},
+{
+"text": "that",
+"start": 31.82,
+"end": 31.98
+},
+{
+"text": "I",
+"start": 31.98,
+"end": 32.08
+},
+{
+"text": "heard",
+"start": 32.08,
+"end": 32.24
+},
+{
+"text": "on",
+"start": 32.24,
+"end": 32.38
+},
+{
+"text": "a",
+"start": 32.38,
+"end": 32.7
+},
+{
+"text": "mixtape.",
+"start": 32.7,
+"end": 33.7
+}
+]

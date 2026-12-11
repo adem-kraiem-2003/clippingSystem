@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/story_assessment.json",
+  "additionalProperties": false,
+  "properties": {
+    "story_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Story Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "kind": {
+      "enum": [
+        "personal_story",
+        "conflict",
+        "revelation",
+        "anecdote",
+        "strong_opinion",
+        "entertaining_moment",
+        "none"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "arc_start": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Arc Start"
+    },
+    "arc_end": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Arc End"
+    },
+    "has_conclusion": {
+      "title": "Has Conclusion",
+      "type": "boolean"
+    },
+    "context_dependency": {
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "title": "Context Dependency",
+      "type": "string"
+    },
+    "reason": {
+      "maxLength": 300,
+      "title": "Reason",
+      "type": "string"
+    },
+    "assessment_id": {
+      "pattern": "^story_\\d{4}$",
+      "title": "Assessment Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "pattern": "^cand_\\d{4}$",
+      "title": "Candidate Id",
+      "type": "string"
+    }
+  },
+  "required": [
+    "story_score",
+    "confidence",
+    "kind",
+    "arc_start",
+    "arc_end",
+    "has_conclusion",
+    "context_dependency",
+    "reason",
+    "assessment_id",
+    "candidate_id"
+  ],
+  "title": "Évaluation de l'agent histoire et divertissement",
+  "type": "object"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fe01-a061-7b44-a1ae-3490b3707efd.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 0.0,
+      "end": 29.9,
+      "duration": 30.138,
+      "hook": "Dasgas Dom steals a passenger plane",
+      "topic": "Wanted at the airport, Dom discovers he can fly a passenger plane and takes off while the police shoot at it",
+      "reason": "Surprise discovery ('we can fly public airplanes') and a tense takeoff with a stream of 'oh shit', in 30 s.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "Dasgas Dom stole a passenger plane in GTA 6",
+      "caption": "You can fly the public airplanes in GTA 6 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 30.138,
+        "first_word": "w_000001",
+        "last_word": "w_000054",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "Good one. Oh shit. We can fly fucking public airplanes.",
+        "last_words": "shit. Wait, wait, wait, wait, wait. Oh shit. We're out."
+      },
+      "evidence": null
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- S2 Chat : maquettes S2_chat_clair, S2b_chat_vide_clair (layout_empty), S2c_chat_erreur_clair (item_message_error).
+     La barre de navigation du bas (Chat/Modèles/Prompts/Historique) présente dans les maquettes Stitch n'est
+     volontairement pas reprise : ces écrans n'existent pas (voir docs/04_ecarts_maquettes.md). -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_background"
+    tools:context=".ui.chat.ChatActivity">
+
+    <!-- En-tête, trois zones :
+         gauche : historique · centre : titre + modèle actif · droite : nouvelle conversation + compte.
+         Sa hauteur grandit de celle de la barre d'état (util/InsetsHelper). -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/size_header"
+        android:background="@color/color_surface"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/btn_history"
+            android:layout_width="@dimen/size_icon_button"
+            android:layout_height="@dimen/size_icon_button"
+            android:layout_marginStart="6dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_history"
+            android:scaleType="center"
+            android:src="@drawable/ic_history"
+            android:stateListAnimator="@animator/press_scale"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_on_surface" />
+
+        <!-- Centre : vraiment centré sur l'écran (mêmes marges des deux côtés) -->
+        <LinearLayout
+            android:id="@+id/title_block"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="96dp"
+            android:layout_marginEnd="96dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="1"
+                android:text="@string/chat_title_default"
+                android:textAppearance="@style/TextAppearance.OC.LabelMd"
+                android:textColor="@color/color_on_surface"
+                android:textSize="16sp" />
+
+            <!-- Puce du modèle actif : ouvre le sélecteur S5 -->
+            <LinearLayout
+                android:id="@+id/chip_model"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:background="@drawable/bg_pill_container"
+                android:clickable="true"
+                android:contentDescription="@string/cd_model_picker"
+                android:focusable="true"
+                android:foreground="?attr/selectableItemBackground"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="6dp"
+                android:paddingBottom="3dp"
+                android:stateListAnimator="@animator/press_scale">
+
+                <TextView
+                    android:id="@+id/tv_model_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.OC.Caption"
+                    android:textColor="@color/color_on_surface_muted"
+                    tools:text="qwen3.5:4b" />
+
+                <ImageView
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginStart="2dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_expand_more"
+                    app:tint="@color/color_on_surface_muted" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Compte : initiale du prénom dans un cercle (ouvre les paramètres) -->
+        <TextView
+            android:id="@+id/tv_account"
+            android:layout_width="@dimen/size_avatar_sm"
+            android:layout_height="@dimen/size_avatar_sm"
+            android:layout_marginEnd="@dimen/space_md"
+            android:background="@drawable/bg_circle_tonal"
+            android:clickable="true"
+            android:contentDescription="@string/cd_account"
+            android:focusable="true"
+            android:gravity="center"
+            android:stateListAnimator="@animator/press_scale"
+            android:textAppearance="@style/TextAppearance.OC.LabelMd"
+            android:textColor="@color/color_primary_strong"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="A" />
+
+        <ImageButton
+            android:id="@+id/btn_new_chat"
+            android:layout_width="@dimen/size_icon_button"
+            android:layout_height="@dimen/size_icon_button"
+            android:layout_marginEnd="2dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_new_chat"
+            android:scaleType="center"
+            android:src="@drawable/ic_add"
+            android:stateListAnimator="@animator/press_scale"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tv_account"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/color_on_surface" />
+
+        <!-- Filet fin sous l'en-tête (plus net qu'une ombre) -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:background="@color/color_outline"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Messages (types : date, utilisateur, assistant, erreur, « écrit… ») -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_messages"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/space_md"
+        android:paddingTop="@dimen/space_sm"
+        android:paddingEnd="@dimen/space_md"
+        android:paddingBottom="@dimen/space_md"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toTopOf="@id/ll_composer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header"
+        app:stackFromEnd="true"
+        tools:listitem="@layout/item_message_assistant" />
+
+    <!-- Accueil (S2b) : affiché à la place de la liste tant qu'il n'y a aucun message -->
+    <include
+        android:id="@+id/layout_empty"
+        layout="@layout/layout_empty_chat"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/ll_composer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header" />
+
+    <!-- Zone de saisie : sa marge du bas grandit de la barre de gestes ou du clavier (util/InsetsHelper) -->
+    <LinearLayout
+        android:id="@+id/ll_composer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/color_surface"
+        android:elevation="4dp"
+        android:gravity="bottom"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_md"
+        android:paddingTop="@dimen/space_sm"
+        android:paddingEnd="@dimen/space_md"
+        android:paddingBottom="@dimen/space_sm"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <EditText
+            android:id="@+id/et_message"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_input"
+            android:hint="@string/chat_input_hint"
+            android:importantForAutofill="no"
+            android:inputType="textMultiLine|textCapSentences"
+            android:maxLines="5"
+            android:minHeight="@dimen/size_touch"
+            android:paddingStart="@dimen/space_md"
+            android:paddingTop="12dp"
+            android:paddingEnd="@dimen/space_md"
+            android:paddingBottom="12dp"
+            android:textAppearance="@style/TextAppearance.OC.BodyLg"
+            android:textColorHint="@color/color_on_surface_muted" />
+
+        <!-- Envoyer ↔ Arrêter : le code échange bg_send_button/ic_arrow_upward et bg_stop_button/ic_stop -->
+        <ImageButton
+            android:id="@+id/btn_send"
+            android:layout_width="@dimen/size_touch"
+            android:layout_height="@dimen/size_touch"
+            android:layout_marginStart="@dimen/space_sm"
+            android:background="@drawable/bg_send_button"
+            android:contentDescription="@string/cd_send"
+            android:scaleType="center"
+            android:src="@drawable/ic_arrow_upward"
+            android:stateListAnimator="@animator/press_scale"
+            app:tint="@color/color_on_primary" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=$width, height=$height" />
+    <title>$title</title>
+    <style>
+      @font-face {
+        font-family: "Pop";
+        src: url("fonts/ariblk.ttf") format("truetype");
+        font-weight: 900;
+      }
+      body {
+        margin: 0;
+        background: #000;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: #000;
+      }
+      .flash {
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 50% 62%, rgba(120, 255, 160, 0.55), rgba(0, 0, 0, 0) 58%);
+        animation: flash 380ms cubic-bezier(0.23, 1, 0.32, 1) both;
+      }
+      .mega {
+        position: absolute;
+        left: 50%;
+        top: ${mega_y}px;
+        margin: 0;
+        font-family: "Pop";
+        font-weight: 900;
+        font-size: 420px;
+        line-height: 1;
+        color: #8bffae;
+        text-shadow: 0 0 28px rgba(80, 255, 140, 0.9), 0 0 80px rgba(40, 220, 110, 0.6);
+        transform: translate(-50%, -50%);
+        animation: megapop ${duration}s cubic-bezier(0.23, 1, 0.32, 1) both;
+      }
+      .p {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Pop";
+        font-weight: 900;
+        opacity: 0;
+        animation: fly ${duration}s linear var(--d) both;
+      }
+      .bill {
+        width: 200px;
+        height: 94px;
+        margin: -47px 0 0 -100px;
+        border: 4px solid #d6ffe3;
+        border-radius: 8px;
+        box-sizing: border-box;
+        background: linear-gradient(135deg, #5be08a, #2fa860);
+        box-shadow: 0 0 22px rgba(91, 224, 138, 0.55);
+      }
+      .bill span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 58px;
+        height: 58px;
+        border-radius: 50%;
+        background: rgba(13, 74, 38, 0.35);
+        border: 3px solid #d6ffe3;
+        font-size: 40px;
+        color: #0d4a26;
+      }
+      .coin {
+        width: 78px;
+        height: 78px;
+        margin: -39px 0 0 -39px;
+        border: 4px solid #fff3b8;
+        border-radius: 50%;
+        box-sizing: border-box;
+        background: radial-gradient(circle at 35% 30%, #ffe98f, #d6a21f);
+        box-shadow: 0 0 20px rgba(255, 214, 90, 0.6);
+        font-size: 42px;
+        color: #7a5200;
+      }
+      @keyframes fly {
+        0% {
+          opacity: 0;
+          transform: translate(var(--x0), var(--y0)) rotate(0deg) scale(calc(var(--s) * 0.3));
+          animation-timing-function: cubic-bezier(0.18, 0.9, 0.3, 1);
+        }
+        8% { opacity: 1; }
+        50% {
+          opacity: 1;
+          transform: translate(var(--x1), var(--y1)) rotate(var(--r1)) scale(var(--s));
+          animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.6);
+        }
+        100% {
+          opacity: 0;
+          transform: translate(var(--x2), var(--y2)) rotate(var(--r2)) scale(var(--s));
+        }
+      }
+      @keyframes megapop {
+        0% { opacity: 0; transform: translate(-50%, -50%) scale(0.55); filter: blur(12px); }
+        14% { opacity: 1; transform: translate(-50%, -50%) scale(1.14); filter: blur(0); }
+        26% { transform: translate(-50%, -50%) scale(1); }
+        70% { opacity: 1; transform: translate(-50%, -50%) scale(1.03); }
+        100% { opacity: 0; transform: translate(-50%, -50%) scale(1.1); }
+      }
+      @keyframes flash {
+        from { opacity: 1; }
+        to { opacity: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="money-burst" data-start="0" data-width="$width" data-height="$height"
+         data-duration="$duration" data-no-timeline>
+      <div class="flash"></div>
+      <div class="mega">$$</div>
+      $items
+    </div>
+  </body>
+</html>

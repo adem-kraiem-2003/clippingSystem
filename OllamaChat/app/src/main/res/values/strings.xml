@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tous les textes de l'interface (aucun texte en dur dans les layouts). Libellés repris des maquettes Stitch. -->
+<resources>
+    <string name="app_name">OllamaChat</string>
+    <string name="tagline">Discutez avec votre propre IA, hébergée sur votre ordinateur.</string>
+
+    <!-- Actions communes -->
+    <string name="action_create_account">Créer un compte</string>
+    <string name="action_sign_in">Se connecter</string>
+    <string name="action_sign_out">Se déconnecter</string>
+    <string name="action_retry">Réessayer</string>
+    <string name="action_copy">Copier</string>
+    <string name="action_start">Commencer</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_logo">Logo OllamaChat</string>
+
+    <!-- S6 Bienvenue -->
+    <string name="welcome_feature_live">Réponses en direct, mot par mot</string>
+    <string name="welcome_feature_history">Historique enregistré sur votre appareil</string>
+    <string name="welcome_feature_privacy">Vos données restent chez vous</string>
+
+    <!-- S7 Connexion -->
+    <string name="sign_in_title">Bon retour !</string>
+    <string name="sign_in_subtitle">Connectez-vous pour retrouver vos conversations.</string>
+    <string name="sign_in_no_account">Pas encore de compte ?</string>
+    <string name="sign_in_error_title">E-mail ou mot de passe incorrect.</string>
+    <string name="sign_in_error_subtitle">Veuillez vérifier vos identifiants et réessayer.</string>
+
+    <!-- S8 Inscription -->
+    <string name="sign_up_title">Créer un compte</string>
+    <string name="sign_up_subtitle">Quelques secondes suffisent.</string>
+    <string name="sign_up_have_account">Déjà un compte ?</string>
+    <string name="action_create_my_account">Créer mon compte</string>
+    <string name="password_helper">8 caractères minimum, avec une lettre et un chiffre</string>
+
+    <!-- Champs de formulaire -->
+    <string name="field_display_name">Nom affiché</string>
+    <string name="field_display_name_hint">ex. Alex Martin</string>
+    <string name="field_email">Adresse e-mail</string>
+    <string name="field_email_hint">nom@exemple.fr</string>
+    <string name="field_password">Mot de passe</string>
+    <string name="field_password_hint">••••••••</string>
+    <string name="field_password_confirm">Confirmer le mot de passe</string>
+
+    <!-- Erreurs de validation -->
+    <string name="error_name_length">Entrez un nom de 2 à 40 caractères.</string>
+    <string name="error_email_invalid">Adresse e-mail invalide.</string>
+    <string name="error_email_taken">Cette adresse e-mail est déjà utilisée.</string>
+    <string name="error_password_rules">8 caractères minimum, avec une lettre et un chiffre.</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas.</string>
+
+    <!-- S1 Configuration du serveur -->
+    <string name="server_setup_step">Étape 1 sur 1</string>
+    <string name="server_setup_title">Configuration du serveur Ollama</string>
+    <string name="server_setup_description">OllamaChat discute avec un modèle exécuté sur votre ordinateur grâce à Ollama.</string>
+    <string name="field_server_url">Adresse du serveur</string>
+    <string name="field_server_url_hint">http://…</string>
+    <string name="server_url_helper">Émulateur : 10.0.2.2 · Téléphone : adresse IP de l\'ordinateur</string>
+    <string name="field_api_key">Clé API (optionnelle)</string>
+    <string name="field_api_key_hint">Non requise en local</string>
+    <string name="action_test_server">Tester le serveur</string>
+    <!-- %1$s = version d'Ollama, %2$s = « 2 modèles trouvés » (voir plurals models_found) -->
+    <string name="server_status_ok">Serveur joignable · Ollama %1$s · %2$s</string>
+    <string name="server_status_ok_short">Serveur joignable · Ollama %1$s</string>
+    <string name="server_status_error">Serveur injoignable. Vérifiez l\'adresse.</string>
+    <plurals name="models_found">
+        <item quantity="one">%d modèle trouvé</item>
+        <item quantity="other">%d modèles trouvés</item>
+    </plurals>
+    <plurals name="models_count">
+        <item quantity="one">%d modèle</item>
+        <item quantity="other">%d modèles</item>
+    </plurals>
+
+    <!-- S2 Chat -->
+    <string name="chat_title_default">OllamaChat</string>
+    <string name="chat_input_hint">Écrire un message…</string>
+    <string name="chat_empty_title">Comment puis-je vous aider ?</string>
+    <string name="suggestion_explain">Expliquer un concept</string>
+    <string name="suggestion_code">Écrire du code Java</string>
+    <string name="suggestion_summarize">Résumer un texte</string>
+    <string name="suggestion_ideas">Idées de projet</string>
+    <!-- Accueil du chat : salutation avec le prénom, petite précision sous chaque suggestion -->
+    <string name="chat_greeting">Bonjour, %1$s</string>
+    <string name="chat_greeting_no_name">Bonjour</string>
+    <string name="suggestion_explain_hint">en termes simples</string>
+    <string name="suggestion_code_hint">avec un exemple commenté</string>
+    <string name="suggestion_summarize_hint">en quelques points clés</string>
+    <string name="suggestion_ideas_hint">pour un projet Android</string>
+    <string name="cd_new_chat">Nouvelle conversation</string>
+    <string name="date_today">Aujourd\'hui</string>
+    <string name="chat_error_unreachable">Serveur injoignable. Vérifiez l\'adresse dans les paramètres.</string>
+    <string name="thinking_title">Réflexion du modèle</string>
+    <string name="cd_history">Historique des conversations</string>
+    <string name="cd_account">Compte</string>
+    <string name="cd_send">Envoyer</string>
+    <string name="cd_stop">Arrêter la génération</string>
+    <string name="cd_model_picker">Changer de modèle</string>
+    <string name="cd_assistant_avatar">Assistant</string>
+    <string name="cd_copy_code">Copier le code</string>
+    <string name="menu_new_chat">Nouvelle conversation</string>
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_copy_message">Copier le message</string>
+
+    <!-- S3 Historique -->
+    <string name="history_title">Conversations</string>
+    <string name="history_search_hint">Rechercher…</string>
+    <string name="history_empty_title">Aucune conversation</string>
+    <string name="history_empty_subtitle">Commencez à discuter pour la retrouver ici.</string>
+    <string name="history_no_results_title">Aucune conversation trouvée</string>
+    <string name="history_no_results_subtitle">Essayez un autre mot-clé ou lancez un nouveau fil.</string>
+    <string name="cd_search">Rechercher</string>
+    <string name="cd_clear_search">Effacer la recherche</string>
+    <string name="cd_conversation_more">Plus d\'actions</string>
+    <string name="menu_rename">Renommer</string>
+    <string name="menu_delete">Supprimer</string>
+
+    <!-- S4 Paramètres -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_section_account">Compte</string>
+    <string name="settings_section_server">Serveur Ollama</string>
+    <string name="settings_section_model">Modèle</string>
+    <string name="settings_section_appearance">Apparence</string>
+    <string name="settings_section_data">Données</string>
+    <string name="settings_default_model">Modèle par défaut</string>
+    <string name="settings_temperature">Température</string>
+    <string name="settings_temperature_low">Plus bas : précis</string>
+    <string name="settings_temperature_high">Plus haut : créatif</string>
+    <string name="settings_system_prompt">Prompt système</string>
+    <string name="settings_system_prompt_hint">Tu es un assistant utile et concis.</string>
+    <string name="settings_show_thinking">Afficher la réflexion du modèle</string>
+    <string name="settings_show_thinking_desc">Pour les modèles qui réfléchissent avant de répondre</string>
+    <string name="theme_system">Système</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+    <string name="settings_delete_all">Supprimer toutes mes conversations</string>
+    <string name="settings_version">OllamaChat v1.0 · Projet Développement Android</string>
+
+    <!-- S5 Sélecteur de modèle -->
+    <string name="model_picker_title">Choisir un modèle</string>
+    <!-- %1$s = « 2 modèles » (plurals models_count), %2$s = adresse du serveur -->
+    <string name="model_picker_subtitle">%1$s sur %2$s</string>
+    <string name="model_badge_thinking">Réflexion</string>
+    <string name="action_manage_in_settings">Gérer dans les paramètres</string>
+    <string name="cd_refresh">Actualiser la liste des modèles</string>
+
+    <!-- ===== Ajouts du code Java ===== -->
+    <!-- Erreurs (ErrorMessages) -->
+    <string name="error_password_required">Entrez votre mot de passe.</string>
+    <string name="error_timeout">Le serveur met trop de temps à répondre.</string>
+    <string name="error_model_not_found">Modèle introuvable sur le serveur.</string>
+    <string name="error_unauthorized">Accès refusé : vérifiez la clé API.</string>
+    <string name="error_invalid_url">Adresse du serveur invalide.</string>
+    <string name="error_cleartext">Connexion HTTP bloquée par la configuration de l\'application.</string>
+    <string name="error_server">Le serveur a renvoyé une erreur.</string>
+    <string name="error_empty_response">Le serveur n\'a renvoyé aucune réponse.</string>
+    <string name="error_no_models">Aucun modèle installé sur le serveur. Lancez « ollama pull » sur l\'ordinateur.</string>
+    <string name="error_unknown">Une erreur est survenue.</string>
+    <string name="error_account_unknown">Une erreur est survenue. Réessayez.</string>
+
+    <!-- Chat -->
+    <string name="chat_error_no_model">Aucun modèle sélectionné. Choisissez un modèle.</string>
+    <string name="chat_model_none">Choisir un modèle</string>
+    <string name="toast_copied">Copié dans le presse-papiers</string>
+    <string name="date_yesterday">Hier</string>
+    <string name="code_label_default">Code</string>
+    <string name="unit_gigabyte">Go</string>
+
+    <!-- Dialogues -->
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="dialog_delete_conversation_title">Supprimer cette conversation ?</string>
+    <string name="dialog_delete_conversation_message">Elle sera supprimée définitivement avec tous ses messages.</string>
+    <string name="dialog_delete_all_title">Supprimer toutes vos conversations ?</string>
+    <string name="dialog_delete_all_message">Cette action est définitive. Votre compte et vos réglages sont conservés.</string>
+    <string name="dialog_rename_title">Renommer la conversation</string>
+    <string name="settings_conversations_deleted">Conversations supprimées</string>
+</resources>

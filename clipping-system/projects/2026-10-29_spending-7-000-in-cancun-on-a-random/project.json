@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "name": "2026-10-29_spending-7-000-in-cancun-on-a-random",
+  "created_at": "2026-10-28T23:20:28+00:00",
+  "source": {
+    "kind": "file",
+    "reference": "C:\\Users\\Gigabyte\\Downloads\\Spending $7,000 In Cancun on a random Tuesday.mp4",
+    "title": "Spending $7,000 In Cancun on a random Tuesday",
+    "uploader": null,
+    "channel": null,
+    "duration_s": 803.643,
+    "upload_date": null,
+    "webpage_url": null,
+    "license": null,
+    "was_live": null
+  },
+  "media": {
+    "path": "C:\\Users\\Gigabyte\\Downloads\\Spending $7,000 In Cancun on a random Tuesday.mp4",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 803.643,
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "size_bytes": 366167231,
+    "modified_ns": 1793228684034391600
+  },
+  "rights": {
+    "status": "unknown",
+    "license_detected": null,
+    "notes": "Fichier local : préciser son origine et les droits."
+  },
+  "campaign": null,
+  "stages": {
+    "acquired": {
+      "completed_at": "2026-10-28T23:20:28+00:00",
+      "details": {
+        "mode": "reference",
+        "copied": false
+      }
+    },
+    "transcribed": {
+      "completed_at": "2026-10-28T23:22:40+00:00",
+      "details": {
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "language": "en",
+        "words": 2340,
+        "segments": 353,
+        "dropped_segments": 0,
+        "compressed_segments": 0,
+        "silences": 186,
+        "elapsed_s": 127.1,
+        "speed_x_realtime": 6.3
+      }
+    },
+    "signals": {
+      "completed_at": "2026-10-28T23:22:42+00:00",
+      "details": {
+        "sources": {
+          "replay": false,
+          "comments": null,
+          "energy": true,
+          "chat": false
+        },
+        "hot_zones": 6
+      }
+    },
+    "plan_validated": {
+      "completed_at": "2026-10-28T23:29:01+00:00",
+      "details": {
+        "plan_hash": "96d71496b07b63555b8411dc9db49d0426c43827ae97e7df5270d5f841679ee5",
+        "clips": 4,
+        "approved": 4,
+        "warnings": 0
+      }
+    },
+    "extracted": {
+      "completed_at": "2026-10-28T23:29:26+00:00",
+      "details": {
+        "clips": {
+          "clip_001": "ok",
+          "clip_002": "ok",
+          "clip_003": "ok",
+          "clip_004": "ok"
+        },
+        "plan_hash": "96d71496b07b63555b8411dc9db49d0426c43827ae97e7df5270d5f841679ee5"
+      }
+    }
+  }
+}

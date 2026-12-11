@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "angry",
+    "pace": "medium",
+    "summary": "Dom insulte les PNJ sur le ponton, de « who the fuck is you » jusqu'à « Get out! ».",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "il part directement en insultes"
+      },
+      {
+        "at": "w_000062",
+        "kind": "payoff",
+        "note": "« Get out! »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "pas de moment de jeu fort : clip porté par la voix de Dom, sous-titres sobres, ni zoom ni effet ; silences resserrés"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "t=57.9",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000062",
+      "end": "t=57.9"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 1.2,
+    "keep_s": 0.5,
+    "reason": "marches et attentes sans voix : le clip tient sur la voix de Dom"
+  },
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000022",
+      "w_000048",
+      "w_000063"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_000009": "I don't",
+      "w_000011": "give a"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Goes Off On Everyone On The Dock In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, silences resserrés, sous-titres, gros mots masqués par des astérisques, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

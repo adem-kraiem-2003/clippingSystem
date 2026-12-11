@@ -1,0 +1,178 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 0.7,
+    "text": "It's gonna be fine.",
+    "first_word": "w_000001",
+    "last_word": "w_000004",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00002",
+    "start": 0.88,
+    "end": 1.8,
+    "text": "Just have to get him back to jail.",
+    "first_word": "w_000005",
+    "last_word": "w_000012",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00003",
+    "start": 1.8,
+    "end": 2.62,
+    "text": "Stop fucking panicking.",
+    "first_word": "w_000013",
+    "last_word": "w_000015",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00004",
+    "start": 4.06,
+    "end": 5.04,
+    "text": "What is that?",
+    "first_word": "w_000016",
+    "last_word": "w_000018",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00005",
+    "start": 5.9,
+    "end": 6.86,
+    "text": "What is that?",
+    "first_word": "w_000019",
+    "last_word": "w_000021",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00006",
+    "start": 8.38,
+    "end": 8.86,
+    "text": "Huh?",
+    "first_word": "w_000022",
+    "last_word": "w_000022",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00007",
+    "start": 9.08,
+    "end": 10.08,
+    "text": "Oh, fuck.",
+    "first_word": "w_000023",
+    "last_word": "w_000024",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00008",
+    "start": 10.98,
+    "end": 11.96,
+    "text": "Oh, fuck.",
+    "first_word": "w_000025",
+    "last_word": "w_000026",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00009",
+    "start": 12.7,
+    "end": 13.46,
+    "text": "Oh, fuck.",
+    "first_word": "w_000027",
+    "last_word": "w_000028",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00010",
+    "start": 14.16,
+    "end": 15.24,
+    "text": "Motherfucker, back up.",
+    "first_word": "w_000029",
+    "last_word": "w_000031",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00011",
+    "start": 15.52,
+    "end": 17.0,
+    "text": "It's a fucking shark.",
+    "first_word": "w_000032",
+    "last_word": "w_000035",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00012",
+    "start": 19.38,
+    "end": 20.36,
+    "text": "Fuck off.",
+    "first_word": "w_000036",
+    "last_word": "w_000037",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00013",
+    "start": 22.86,
+    "end": 23.52,
+    "text": "Motherfucker.",
+    "first_word": "w_000038",
+    "last_word": "w_000038",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00014",
+    "start": 24.48,
+    "end": 25.54,
+    "text": "Holy shit.",
+    "first_word": "w_000039",
+    "last_word": "w_000040",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00015",
+    "start": 42.47,
+    "end": 47.31,
+    "text": "What a fucking flood.",
+    "first_word": "w_000041",
+    "last_word": "w_000044",
+    "avg_logprob": -0.547,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.62
+  },
+  {
+    "id": "s_00016",
+    "start": 54.77,
+    "end": 60.65,
+    "text": "well i got some gold doubloons what happened i swam through the wreck i got stuck did i tell you",
+    "first_word": "w_000045",
+    "last_word": "w_000064",
+    "avg_logprob": -0.391,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.215
+  }
+]

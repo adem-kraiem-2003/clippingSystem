@@ -1,0 +1,498 @@
+"""Montage des clips officiels de la campagne « Other People's Business » (podcast MasterClass, EP 5 DJ Drama), version 3.
+
+Les clips du dossier officiel sont déjà verticaux (1080x1920) et montés en multicam : on ne recadre pas. Chaque séquence est
+traitée selon ce qui y est dit (analyse et raisons par clip : EDIT_PLAN_OPB.md) :
+  - phrase-choc  : ouverture à froid plein écran, accroche dans le ton du brief, puis flou de mouvement vers le début ;
+  - question, récit, réaction, conclusion : plein écran, zoom doux sur le mot fort ;
+  - énumération, chiffres, processus : la vidéo se réduit en carte (transition 0,6 s, accélération puis décélération) et un
+    schéma s'anime au rythme des mots (tools/graphics.py ; illustrations dessinées : le brief n'accepte que le contenu officiel) ;
+  - cartouche de nom à la première apparition (David Rogier, DJ Drama), « Other People's Business · EP 5 » en haut,
+    « Out now » à la fin ; habillage premium (blanc, un accent rouge), sous-titres sur la poitrine ;
+  - détours, répétitions et noms d'autres artistes coupés (35-45 s), silences coupés, gros mots bipés ;
+  - bruitages très discrets (choix de l'utilisateur), jamais de musique, pas de B-roll.
+Usage : python tools/build_opb.py 8   (ou all)"""
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import shorts as S  # noqa: E402
+import house_style  # noqa: E402
+import pro  # noqa: E402
+import motion_kit as K  # noqa: E402
+import build_free as F  # noqa: E402
+import graphics as G  # noqa: E402
+
+SOURCE = S.ROOT / "assets" / "source"
+FPS = 24                      # cadence des clips officiels : coupes posées sur une image entière, le son ne dérive pas
+GAP_S, PAD, SILENCE_DB = 0.45, 0.10, -35
+BAR = "Other People's Business · EP 5"
+# Visages au milieu de l'image (y ≈ 450-1150), micro et mains en bas : textes en haut, sous-titres sur la poitrine.
+BAR_TOP, HOOK_TOP, POP_TOP, CAPTION_TOP, FACE_Y = 190, 290, 270, 1270, 750
+HOOK_MIN_S = 2.8
+BLEEP_HZ, BLEEP_GAIN = 1000, .12
+FADE_S = .012                 # fondue de 12 ms de chaque côté d'une coupe (les coupes au milieu d'une phrase ne claquent pas)
+CENSORED = {"shit": "SH*T", "fucking": "F***ING", "fuck": "F***"}
+SFX_ON = True                 # bruitages très discrets (choix de l'utilisateur) ; jamais de musique (le brief l'interdit)
+SFX_HOOK, SFX_POP = ("ov_air_swoosh", -40), ("ov_pop_drip", -38)
+ACCENT, WHITE, GREY = G.ACCENT, "#F2F2F2", "#BDBDBD"
+NAMES = {"david": ("David Rogier", "Founder &amp; CEO, MasterClass"), "drama": ("DJ Drama", "EP 5 · Business of HipHop")}
+NAME_S, END_S = 2.6, 2.4
+# carte vidéo pendant une explication : échelle, haut, arrondi, durée de chaque transition
+CARD_S, CARD_TOP, CARD_R, CARD_T = .55, 690, 36, .6
+CARD_TY = CARD_TOP - FACE_Y * (1 - CARD_S)
+CARD_INSET = (CARD_TOP, 540 * (1 - CARD_S), 1920 - CARD_TOP - 1920 * CARD_S, 540 * (1 - CARD_S))
+# zoom doux sur un mot fort (montée, tenue, retour) ; flou de mouvement à la sortie de l'ouverture à froid
+ZOOM, ZOOM_IN, ZOOM_HOLD, ZOOM_OUT = 1.10, .35, .6, .45
+MIN_ZOOM_GAP = 1.6
+CUT_BLUR, CUT_BUMP, CUT_S = 10, 1.06, .3
+STEPS = 16                    # images clés par transition (courbe lissée)
+
+OPB_CSS = f"""
+#band {{ top: 0; height: 1920px; background: radial-gradient(ellipse at 50% 25%, #1d1d21 0%, #0c0c0e 60%, #000 100%); }}
+.cam video {{ left: 0; top: 0; width: 1080px; height: 1920px; }}
+.win {{ position: absolute; inset: 0; }}
+#progress {{ display: none; }}
+#topbar {{ top: {BAR_TOP}px; height: 60px; font: 700 31px "UI"; letter-spacing: .32em; text-transform: uppercase; color: #fff;
+  -webkit-text-stroke: 0; text-shadow: 0 2px 12px rgba(0,0,0,.75); }}
+.hook {{ left: 50px; right: 50px; text-align: center; }}
+.hook .a {{ font: 900 62px/1.06 "Black"; color: #fff; -webkit-text-stroke: 0;
+  text-shadow: 0 4px 0 rgba(0,0,0,.35), 0 12px 30px rgba(0,0,0,.6); }}
+.hook .b {{ margin-top: 12px; font: 800 36px/1.2 "UI"; color: {ACCENT}; letter-spacing: .08em; -webkit-text-stroke: 0;
+  text-shadow: 0 3px 14px rgba(0,0,0,.6); }}
+.cap .w {{ margin: 0 12px; }}
+.cap .w b {{ font: 800 70px/1.1 "UI"; letter-spacing: -.01em; -webkit-text-stroke: 0; opacity: .6;
+  text-shadow: 0 3px 0 rgba(0,0,0,.45), 0 10px 28px rgba(0,0,0,.65); }}
+.cap .w i, .cap .w.red i, .cap .w.green i, .cap .w.gold i {{ display: none; }}
+.cap .w.red b, .cap .w.green b, .cap .w.gold b {{ animation-name: word-accent; }}
+@keyframes word-on {{ 0% {{ opacity: .6; transform: translateY(5px); }} 30%, 100% {{ color: #fff; opacity: 1; transform: none; }} }}
+@keyframes word-accent {{ 0% {{ opacity: .6; color: {ACCENT}; transform: translateY(5px); }}
+  30%, 100% {{ color: {ACCENT}; opacity: 1; transform: none; }} }}
+.kt.R {{ color: #fff; -webkit-text-stroke: 0; text-shadow: 0 10px 30px rgba(0,0,0,.6); }}
+"""
+
+
+# ---------------------------------------------------------------------------------------------- schémas par clip
+# Chaque fonction reçoit at(phrase, après) → instant monté du premier mot (cherché après l'ouverture à froid par défaut ;
+# at.hook_end = fin de l'accroche) et renvoie [(début, fin, HTML)] ; dans le schéma, les instants sont locaux (L).
+def ex08(at):
+    a1, b1 = at("do they have") - .1, at("all of the above") + 1.0
+    def L1(t): return round(t - a1, 3)
+    w1 = G.column(G.icon("bill", .05, 130), G.title("Who makes the money?", .1, fs=54),
+                  G.chips([("Manager", L1(at("manager")), ACCENT), ("Agent", L1(at("agent's")), ACCENT),
+                           ("PR", L1(at("pr person")), ACCENT), ("Label", L1(at("label's")), ACCENT)]),
+                  G.title("All of the above", L1(at("all of the above")), "r", fs=52))
+    a2, b2 = at("if a hundred") - .1, at("holy") + .5
+    def L2(t): return round(t - a2, 3)
+    hundred, two = at("hundred bucks"), at("two dollars", at("out of a hundred"))
+    w2 = G.side(G.dots(2, L2(hundred), L2(two)),
+                G.big("$100", L2(hundred), fs=110) + G.title("the artist sees", L2(at("the artist sees")), fs=44)
+                + G.big("$2", L2(two), fs=150))
+    return [(a1, b1, w1), (a2, b2, w2)]
+
+
+def ex07(at):
+    a1, b1 = max(at.hook_end + .1, at("contract") - .1), at("because the amount") - .05
+    def L1(t): return round(max(t - a1, 0), 3)
+    w1 = G.side(G.icon("contract", .05, 160),
+                G.steps([("Contract", .1, WHITE, None), ("Renegotiation", L1(at("renegotiation")), ACCENT, None),
+                         ("Next contract", L1(at("next contract")), WHITE, None)], inline=True))
+    a2 = at("not even") - .1
+    first = at("you're cooked", a2)
+    b2 = at("you're cooked", first + .1)              # l'écho de David : la carte se rouvre sur sa réaction
+    def L2(t): return round(t - a2, 3)
+    w2 = G.steps([("Success", L2(at("success")), WHITE, None), ("Next contract", L2(at("next contract", a2)), WHITE, L2(first))],
+                 after=G.title("You're cooked", L2(first), "r", fs=70))
+    return [(a1, b1, w1), (a2, b2, w2)]
+
+
+def ex10(at):
+    a1, b1 = max(at.hook_end + .1, at("charges") - .3), at("is the business") - .1
+    def L1(t): return round(max(t - a1, 0), 3)
+    second = at("$250,000", at("another"))
+    w1 = G.column(G.icon("mic", .05, 120),
+                  G.tags([("Featured", "$250,000", L1(at("$250,000"))), ("+", L1(at("another"))), ("Video", "$250,000", L1(second))]))
+    a2, b2 = at("a lot of that") - .1, at("a lot of times") - .1
+    def L2(t): return round(t - a2, 3)
+    w2 = G.column(G.title("The business of features", .1, fs=48),
+                  G.chips([("Success", L2(at("success")), ACCENT), ("+", L2(at("what the value"))), ("Value", L2(at("value")), ACCENT)],
+                          fs=54))
+    return [(a1, b1, w1), (a2, b2, w2)]
+
+
+def ex05(at):
+    a1, b1 = at("they arrested") - .1, at("came in guns") - .1
+    def L1(t): return round(t - a1, 3)
+    w1 = G.side(G.icon("disc", .05, 170),
+                G.title("Arrested under the", .1, fs=48) + G.stamp("RICO Act", L1(at("rico act")))
+                + G.title("for bootlegging", L1(at("for bootlegging")), fs=52), gap=50)
+    a2, b2 = at("threw me") - .2, at("all for a") - .1
+    def L2(t): return round(t - a2, 3)
+    w2 = G.column(G.chips([("Threw me on the ground", L2(at("threw me")), ACCENT), ("Locked me up", L2(at("locked me up")), ACCENT),
+                           ("Took our cars", L2(at("took our cars")), ACCENT), ("Took everything", L2(at("took everything")), ACCENT)],
+                          fs=40))
+    a3, b3 = at("when they went on a news") - .1, at("we were on the news") - .05
+    def L3(t): return round(t - a3, 3)
+    found_not = L3(at("did not"))
+    w3 = G.column(G.title("Normally we find", .1, fs=50),
+                  G.crosses([("Guns", L3(at("guns", a3)), found_not), ("Drugs", L3(at("drugs")), found_not),
+                             ("A handgun", L3(at("a handgun")), L3(at("a handgun")) + .3)]),
+                  G.title("No nothing", L3(at("no nothing")), "r", fs=58), gap=12)
+    return [(a1, b1, w1), (a2, b2, w2), (a3, b3, w3)]
+
+
+def ex03(at):
+    a1, b1 = at("have you seen") - .1, at("for sure artists") - .1
+    def L1(t): return round(t - a1, 3)
+    w1 = G.column(G.title("Bot farms", L1(at("bot farms")), "r", fs=64), G.phones(16, L1(at("phones")), .07), gap=22)
+    a2, b2 = at("you're gonna spend a million") - .2, at("you see what") - .05
+    def L2(t): return round(t - a2, 3)
+    w2 = G.column(G.bars([("Spend a million", 90, ACCENT, L2(at("spend a million"))),
+                          ("Profiting tens of millions", 900, WHITE, L2(at("tens of millions"))),
+                          ("Spend thousands", 90, ACCENT, L2(at("spend thousands"))),
+                          ("Profiting hundreds of thousands", 900, WHITE, L2(at("hundreds of thousands")))]))
+    return [(a1, b1, w1), (a2, b2, w2)]
+
+
+def ex04(at):
+    a1, b1 = max(at.hook_end + .1, at("get music") - .1), at("and that was") + .35
+    def L1(t): return round(max(t - a1, 0), 3)
+    w1 = G.column(G.icon("disc", .05, 120),
+                  G.steps([("The streets", L1(at("the streets")), ACCENT, None), ("Everywhere else", L1(at("anywhere else")), WHITE, None)],
+                          inline=True))
+    a2, b2 = at("weren't") - .4, at("album") + 1.6
+    def L2(t): return round(t - a2, 3)
+    radio, album = L2(at("radio")), L2(at("album"))
+    w2 = G.column(G.title("Not yet on", .1, fs=50),
+                  G.crosses([("The radio", radio, radio + .35), ("The album", album, album + .3)]), gap=14)
+    return [(a1, b1, w1), (a2, b2, w2)]
+
+
+def ex02(at):
+    a1, b1 = at("there was") - .2, at("listen to this") + 1.0
+    def L1(t): return round(max(t - a1, 0), 3)
+    hp = round(L1(at("headphones")) - .4, 3)
+    s1 = G.scene(G.side(G.icon("arcade", .6, 160),
+                        G.steps([("Age 13", .75, WHITE, None), ("After school", 1.15, WHITE, None),
+                                 ("The arcade", max(L1(at("arcade")), 1.55), ACCENT, None)], inline=True), gap=50), d=.5, h=hp)
+    s2 = G.scene(G.icon("headphones", hp + .1, 130) + G.chips([("You gotta listen to this", L1(at("yo you gotta")), ACCENT)], fs=46),
+                 d=hp + .05, gap=22)
+    a2, b2 = at("we're gonna") - .2, at("came true") + 1.0
+    def L2(t): return round(t - a2, 3)
+    came = L2(at("came true"))
+    w2 = G.column(G.checks([("Record deal", L2(at("record deal")), came), ("On tour", L2(at("tour")), came + .25)]),
+                  G.title("Everything he told me", L2(at("everything")), fs=46), G.title("Came true", came, "r", fs=64), gap=14)
+    return [(a1, b1, s1 + s2), (a2, b2, w2)]
+
+
+# cold : phrase-choc reprise en ouverture (temps de la source) ; keep : passages gardés (source, None = tout) ;
+# hook : (question, ligne d'accent) ; names : (qui, phrase de sa première apparition, None = dès l'ouverture) ;
+# zooms : mots forts des séquences plein écran ; pops : (phrase, texte, style kt, corps) ; fix : erreurs de Whisper.
+CLIPS = {
+    8: dict(cold=(25.15, 27.45), keep=None,
+            hook=("Who really gets paid in hip-hop?", "I never would've guessed this"),
+            names=[("drama", None), ("david", "who is it that")],
+            zooms=["money", "obviously"], pops=[], explain=ex08,
+            tones={"money": "red", "two": "red", "dollars": "red"}),
+    7: dict(cold=(11.2, 13.45), keep=None,
+            hook=("The contract mistake nobody talks about", "I didn't know it worked like this"),
+            names=[("drama", None), ("david", "because the amount")],
+            zooms=["everyone"], pops=[], explain=ex07,
+            tones={"cooked": "red", "success": "red", "renegotiates": "red"}),
+    10: dict(cold=(53.15, 55.05),
+             keep=[(0.0, 28.3), (29.1, 32.0), (32.2, 34.2), (37.0, 37.6), (38.4, 39.6), (40.1, 42.5), (53.15, 60.85)],
+             hook=("What one feature really costs", "Wait... really?"),
+             names=[("drama", None), ("david", "talk to me about")],
+             zooms=["features", "most amount", "imagine", "want"], pops=[("can be limitless", "LIMITLESS", "R", 130)],
+             explain=ex10, tones={"$250,000": "red", "limitless": "red", "success": "red", "value": "red"}),
+    5: dict(cold=None,
+            keep=[(0.0, 7.05), (7.55, 8.25), (10.15, 12.05), (12.35, 17.75), (22.35, 23.85), (30.05, 36.65), (41.15, 43.25),
+                  (43.3, 50.55), (50.95, 54.45), (66.25, 73.75)],
+            hook=("His studio got raided over mixtapes", "Nobody talks about this part"),
+            names=[("drama", None)],              # David n'apparaît jamais à l'image dans ce clip
+            zooms=["m16s", "helicopters", "bootlegging", "guns drawn", "mixtape", "handcuffs"], pops=[], explain=ex05,
+            fix={"raconteering": "RACKETEERING"}, tones={"rico": "red", "mixtapes": "red", "mixtape": "red", "nothing": "red"}),
+    3: dict(cold=(44.1, 46.95),
+            keep=[(0.0, 11.45), (17.85, 24.25), (27.45, 34.65), (35.55, 37.05), (38.65, 42.35), (44.1, 48.85), (50.15, 55.4)],
+            hook=("How streams actually get faked", "I didn't know this was a thing"),
+            names=[("drama", None), ("david", "i heard you're able")],
+            zooms=["pump", "fake", "all the time", "how much"], pops=[], explain=ex03,
+            fix={"eight": "AGE"}, tones={"fake": "red", "million": "red", "millions": "red", "thousands": "red"}),
+    4: dict(cold=(26.62, 31.80), keep=[(0.0, 7.30), (8.45, 19.60), (22.08, 23.98), (25.78, 33.75)],
+            hook=("You'd never guess how songs got out before the radio", "I never knew this"), hook_fs=48,
+            names=[("drama", None)],
+            zooms=["fascinated", "curve", "mixtape"], pops=[], explain=ex04,
+            tones={"streets": "red", "mixtape": "red", "mixtapes": "red", "radio": "red", "album": "red"}),
+    2: dict(cold=(91.58, 95.12),
+            keep=[(17.15, 29.55), (33.70, 36.90), (52.90, 57.27), (70.57, 73.28), (75.48, 78.74), (91.58, 95.12), (95.30, 97.85),
+                  (102.12, 109.25), (109.58, 110.42)],
+            hook=("You'd never guess what he heard at 13", "It became his motivation"), hook_fs=56,
+            names=[("drama", None)],
+            zooms=["13", "motivation", "dreams", "happen"], pops=[], explain=ex02,
+            tones={"13": "red", "arcade": "red", "true": "red", "motivation": "red", "dreams": "red"}),
+}
+
+
+# ---------------------------------------------------------------------------------------------- coupes et son
+def silences(video: Path) -> list:
+    log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(video), "-af",
+                          f"silencedetect=noise={SILENCE_DB}dB:d={GAP_S}", "-f", "null", "-"],
+                         capture_output=True, text=True, errors="replace").stderr
+    starts = [float(x.split("silence_start: ")[1].split()[0]) for x in log.splitlines() if "silence_start" in x]
+    ends = [float(x.split("silence_end: ")[1].split()[0]) for x in log.splitlines() if "silence_end" in x]
+    return list(zip(starts, ends))
+
+
+def duration(video: Path) -> float:
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)],
+                         capture_output=True, text=True).stdout
+    return float(out.strip())
+
+
+def keep_segments(video: Path) -> list:
+    """Passages parlés : tout le clip sauf les silences de plus de GAP_S (PAD s gardées de chaque côté)."""
+    total, cur, segs = duration(video), 0.0, []
+    for s0, s1 in silences(video):
+        if s1 - s0 <= GAP_S + 2 * PAD:
+            continue
+        if s0 + PAD > cur:
+            segs.append((cur, s0 + PAD))
+        cur = s1 - PAD
+    if total > cur:
+        segs.append((cur, total))
+    return segs
+
+
+def frame(t: float) -> float:
+    return round(round(t * FPS) / FPS, 4)
+
+
+def segments(n: int) -> tuple:
+    """(ouverture à froid, corps) : passages de la source dans l'ordre du montage, silences retirés, bornes sur une image."""
+    spec, src = CLIPS[n], SOURCE / f"opb_{n:02d}.mp4"
+    spoken = keep_segments(src)
+
+    def within(ranges: list) -> list:
+        out = []
+        for a, b in ranges:
+            for s0, s1 in spoken:
+                lo, hi = frame(max(a, s0)), frame(min(b, s1))
+                if hi - lo >= .12:
+                    out.append((lo, hi))
+        return out
+    cold = within([spec["cold"]]) if spec.get("cold") else []
+    return cold, within(spec.get("keep") or [(0.0, duration(src))])
+
+
+def montage_spans(segs: list, t0: float, t1: float) -> list:
+    """Toutes les places d'un passage de la source dans le montage (une phrase reprise en ouverture y est deux fois)."""
+    out, m = [], 0.0
+    for a, b in segs:
+        mid = (t0 + t1) / 2
+        if a <= mid <= b:
+            out.append((round(m + max(t0, a) - a, 3), round(m + min(t1, b) - a, 3)))
+        m += b - a
+    return out
+
+
+def montage_words(raw_words: list, segs: list) -> list:
+    """Mots en temps monté, dans l'ordre des passages ; « $250 » + « ,000 » recollés (Whisper coupe les nombres)."""
+    out, m = [], 0.0
+    for a, b in segs:
+        for w in raw_words:
+            if a <= (w["start"] + w["end"]) / 2 <= b:
+                s, e = round(m + max(w["start"], a) - a, 3), round(m + min(w["end"], b) - a, 3)
+                if out and w["text"][:1] in ",.-" and len(w["text"]) > 1 and s - out[-1]["end"] < .3:
+                    out[-1] = {**out[-1], "text": out[-1]["text"] + w["text"], "end": e}
+                else:
+                    out.append({"text": w["text"], "start": s, "end": max(e, s + .12)})
+        m += b - a
+    return out
+
+
+def profane(text: str) -> bool:
+    return text.lower().strip(",.?!") in CENSORED
+
+
+def cut_video(src: Path, segs: list, bleeps: list, out: Path) -> None:
+    """Passages bout à bout dans l'ordre donné (une ouverture à froid peut précéder le début), gros mots bipés avant découpe."""
+    gate = "+".join(f"between(t,{a},{b})" for a, b in bleeps) or "0"
+    n = len(segs)
+    graph = [f"[0:a]volume=0:enable='{gate}'[m]",
+             f"aevalsrc='{BLEEP_GAIN}*sin(2*PI*{BLEEP_HZ}*t)*({gate})':s=48000:d={duration(src)},aformat=channel_layouts=stereo[b]",
+             f"[m][b]amix=inputs=2:normalize=0:duration=first,asplit={n}" + "".join(f"[a{i}]" for i in range(n)),
+             f"[0:v]split={n}" + "".join(f"[v{i}]" for i in range(n))]
+    for i, (a, b) in enumerate(segs):
+        fade = f"afade=t=in:st=0:d={FADE_S},afade=t=out:st={max(b - a - FADE_S, 0):.4f}:d={FADE_S}"   # pas de claquement aux coupes
+        graph += [f"[v{i}]trim=start={a}:end={b},setpts=PTS-STARTPTS[w{i}]",
+                  f"[a{i}]atrim=start={a}:end={b},asetpts=PTS-STARTPTS,{fade}[x{i}]"]
+    graph.append("".join(f"[w{i}][x{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[v][a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-filter_complex", ";".join(graph), "-map", "[v]", "-map", "[a]",
+                    "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                    "-c:a", "aac", "-b:a", "256k", str(out)], check=True)
+
+
+# ---------------------------------------------------------------------------------------------- fenêtres des cartes
+HOLD, MAX_STRETCH, MIN_PLAIN = 1.0, 1.7, 1.2
+GX_LEAD = CARD_T + .25        # le schéma commence à s'effacer GX_LEAD s avant la fin de sa fenêtre (avant que la carte ne se rouvre)
+
+
+def fit_panels(panels: list, dur: float, name: str) -> list:
+    """Chaque schéma a des éléments qui apparaissent à des instants précis (--d, --m, et --h des points) : la fenêtre est prolongée
+    pour que le dernier reste visible HOLD s avant que le schéma ne s'efface. Une prolongation de plus de MAX_STRETCH s ou un
+    passage en plein écran de moins de MIN_PLAIN s entre deux cartes est signalé (il faut alors revoir les phrases d'ancrage)."""
+    out = []
+    for i, (a, b, html) in enumerate(panels):
+        events = [float(x) for x in re.findall(r"--(?:d|m):([0-9.]+)s", html)]
+        events += [float(x) for x in re.findall(r'class="dot[^"]*" style="[^"]*--h:([0-9.]+)s', html)]
+        need = a + max(events, default=0.0) + HOLD + GX_LEAD
+        end = min(max(b, need), dur - .05)
+        if end - b > MAX_STRETCH:
+            print(f"  ! {name} schéma {i + 1} : fenêtre prolongée de {end - b:.1f} s (à revoir)")
+        elif end > b + .05:
+            print(f"  {name} schéma {i + 1} : fenêtre prolongée de {end - b:.2f} s (dernier élément visible {HOLD:.0f} s)")
+        out.append((a, end, html))
+    for (a0, b0, _h0), (a1, _b1, _h1) in zip(out, out[1:]):
+        if a1 - b0 < MIN_PLAIN:
+            print(f"  ! {name} : seulement {a1 - b0:.1f} s en plein écran entre deux cartes")
+    return out
+
+
+# ---------------------------------------------------------------------------------------------- caméra et carte
+def ease(x: float) -> float:
+    """Accélération puis décélération (cubique) : les transitions démarrent et s'arrêtent sans à-coup."""
+    return 4 * x ** 3 if x < .5 else 1 - (-2 * x + 2) ** 3 / 2
+
+
+def mix_at(t: float, windows: list) -> float:
+    for a, b in windows:
+        if a <= t <= b:
+            return ease(min(1.0, (t - a) / CARD_T, (b - t) / CARD_T))
+    return 0.0
+
+
+def zoom_points(t0: float) -> list:
+    rise = [(t0 - ZOOM_IN + ZOOM_IN * k / 6, 1 + (ZOOM - 1) * ease(k / 6)) for k in range(7)]
+    fall = [(t0 + ZOOM_HOLD + ZOOM_OUT * k / 6, ZOOM - (ZOOM - 1) * ease(k / 6)) for k in range(7)]
+    return rise + fall
+
+
+def zoom_at(t: float, zooms: list) -> float:
+    for z in zooms:
+        pts = zoom_points(z)
+        for (p0, z0), (p1, z1) in zip(pts, pts[1:]):
+            if p0 <= t <= p1:
+                return z0 + (z1 - z0) * (t - p0) / max(p1 - p0, 1e-3)
+    return 1.0
+
+
+def bump_at(t: float, cut: float) -> float:
+    if cut and cut <= t <= cut + CUT_S:
+        return 1 + (CUT_BUMP - 1) * (1 - ease((t - cut) / CUT_S))
+    return 1.0
+
+
+def card_camera(dur: float, zooms: list, windows: list, cut: float) -> tuple:
+    """Poussée lente, zooms doux, réduction en carte et petit élan après l'ouverture à froid ; CSS de la fenêtre arrondie."""
+    times = {0.0, dur}
+    for z in zooms:
+        times |= {p for p, _z in zoom_points(z)}
+    for a, b in windows:
+        times |= {a - .001, b + .001} | {a + CARD_T * k / STEPS for k in range(STEPS + 1)} | {b - CARD_T * k / STEPS for k in range(STEPS + 1)}
+    if cut:
+        times |= {cut - .001} | {cut + CUT_S * k / 8 for k in range(9)}
+    scale, ty, stops = [], [], []
+    for t in sorted({round(t, 3) for t in times if 0 <= t <= dur}):
+        m = mix_at(t, windows)
+        full = (1 + .03 * t / dur) * zoom_at(t, zooms) * bump_at(t, cut)
+        scale.append((t, round(full + (CARD_S - full) * m, 4)))
+        ty.append((t, round(CARD_TY * m, 1)))
+        top, right, bottom, left = (v * m for v in CARD_INSET)
+        stops.append(f"{t / dur * 100:.4f}% {{ clip-path: inset({top:.1f}px {right:.1f}px {bottom:.1f}px {left:.1f}px "
+                     f"round {CARD_R * m:.1f}px); }}")
+    blur = [(round(cut - .1, 3), 0), (round(cut, 3), CUT_BLUR), (round(cut + CUT_S, 3), 0)] if cut else []
+    css = f"#win-A {{ animation: win-A {dur}s linear both; }}\n@keyframes win-A {{ {' '.join(stops)} }}\n"
+    return S.Camera(origin=(540, FACE_Y), left=0, width=1080, scale=scale, ty=ty, blur=blur), css
+
+
+def pop_x(text: str, kind: str, fs: int) -> int:
+    width = len(text) * fs * (.5 if kind == "R" else .72 * .64)
+    return max(40, round((1080 - width) / 2))
+
+
+# ---------------------------------------------------------------------------------------------- montage
+def build(n: int) -> None:
+    spec = CLIPS[n]
+    name = f"opb_{n:02d}"
+    src = SOURCE / f"{name}.mp4"
+    raw_words = json.loads((SOURCE / f"{name}_words.json").read_text(encoding="utf-8"))
+    cold, main = segments(n)
+    segs = cold + main
+    dur, cold_dur = round(sum(b - a for a, b in segs), 3), round(sum(b - a for a, b in cold), 3)
+    bleeps = [(round(w["start"] - .03, 3), round(w["end"] + .03, 3)) for w in raw_words if profane(w["text"])]
+    cut = S.ROOT / "assets" / "video" / f"{name}_source.mp4"
+    cut.parent.mkdir(parents=True, exist_ok=True)
+    cut_video(src, segs, bleeps, cut)
+    S.prepare_project(name)
+    (S.OUT / "assets" / "video" / cut.name).write_bytes(cut.read_bytes())
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(cut), "-vn", "-ac", "2", "-ar", "48000",
+                    str(S.OUT / "assets" / "sfx" / "voice.wav")], check=True)
+    ws = montage_words(raw_words, segs)
+    hook_end = max(HOOK_MIN_S, cold_dur + .4)
+
+    def at(phrase: str, after: float = None) -> float:
+        return F.find(ws, phrase, cold_dur - .05 if after is None else after)
+    at.hook_end = hook_end
+    panels = fit_panels(spec["explain"](at), dur, name)
+    windows = [(a, b) for a, b, _h in panels]
+
+    def clear_of_cards(t0: float, t1: float) -> bool:
+        return all(t1 < a or t0 > b for a, b in windows)
+    zooms, cursor = [], cold_dur
+    for word in spec["zooms"]:
+        t = F.find(ws, word, cursor)
+        cursor = t + .01
+        if (not zooms or t - zooms[-1] >= MIN_ZOOM_GAP) and clear_of_cards(t - ZOOM_IN, t + ZOOM_HOLD + ZOOM_OUT) \
+                and not cold_dur <= t - ZOOM_IN <= cold_dur + CUT_S:
+            zooms.append(t)
+    canvas = [house_style.hook(*spec["hook"], 0, hook_end, y=HOOK_TOP, fa=spec.get("hook_fs", 62), fb=36)]
+    sfx = [(SFX_HOOK[0], round(cold_dur - .1, 3), SFX_HOOK[1])] if SFX_ON and cold_dur else []
+    for who, phrase in spec["names"]:
+        t = .25 if phrase is None else at(phrase)
+        canvas.append(G.name_tag(f"nt_{who}", t, min(t + NAME_S, dur), *NAMES[who]))
+    cursor = cold_dur
+    for i, (phrase, text, kind, fs) in enumerate(spec["pops"]):
+        t = max(F.find(ws, phrase, cursor), hook_end)
+        cursor = t
+        if clear_of_cards(t - .2, t + 1.8):
+            canvas.append(K.kt(f"pop{i}", t - .05, min(t + 1.8, dur), [(text, kind, pop_x(text, kind, fs), POP_TOP, fs, t)],
+                               scramble=(0,)))
+            if SFX_ON:
+                sfx.append((SFX_POP[0], t, SFX_POP[1]))
+    for i, (a, b, html) in enumerate(panels):
+        canvas.append(G.panel(f"gx{i}", a, b, html, lead=GX_LEAD))
+        if SFX_ON:
+            sfx.append((SFX_HOOK[0], round(max(a - .05, 0), 3), SFX_HOOK[1]))
+    canvas.append(G.end_card("endc", round(dur - END_S, 3), dur, "Other People's Business · EP 5 · <em>Out now</em>"))
+    canvas.append(G.sign("sign", 0, dur))
+    sfx.sort(key=lambda e: e[1])
+    caps = S.captions(ws, dur, [], spec["tones"], {**CENSORED, **spec.get("fix", {})}, top=CAPTION_TOP)
+    video = (f'<video id="v0" class="clip" src="assets/video/{cut.name}" muted playsinline data-start="0" '
+             f'data-duration="{dur:.3f}" data-media-start="0" data-track-index="0" data-volume="0" style="left:0"></video>')
+    voice = (f'<audio id="voice0" src="assets/sfx/voice.wav" data-start="0" data-duration="{dur:.3f}" data-media-start="0" '
+             f'data-track-index="3" data-volume="1" data-audio-group="master"></audio>')
+    cam, card_css = card_camera(dur, zooms, windows, cold_dur)
+    css = (pro.PRO_CSS + f"\n:root {{ --dur-all: {dur}s; }}\n" + house_style.HOUSE_CSS + house_style.topbar_css(BAR)
+           + K.MOTION_CSS + G.GX_CSS + G.GX_PREMIUM_CSS + OPB_CSS + card_css)
+    html = S.page(name.replace("_", "-"), name, dur, {"A": [video]}, {"A": cam}, [], caps + "\n" + "\n".join(canvas),
+                  voice + "\n" + S.sfx_tags(sfx), f"<span>{BAR}</span>", css, windows=True)
+    (S.OUT / "index.html").write_text(html, encoding="utf-8")
+    print(f"{name}/index.html écrit, {duration(src):.1f} s → {dur:.1f} s (ouverture {cold_dur:.1f} s), {len(bleeps)} bips, "
+          f"{len(zooms)} zooms, {len(panels)} schémas, {len(sfx)} sons")
+
+
+if __name__ == "__main__":
+    for key in (CLIPS if sys.argv[1] == "all" else [int(sys.argv[1])]):
+        build(key)

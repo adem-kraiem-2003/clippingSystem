@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1f0f4-802d-73d5-b0cf-6aa0f158ef0c.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "proposed",
+      "start": 0.0,
+      "end": 44.0,
+      "duration": 44.0,
+      "hook": "Dasgas Dom vs the whole beach gym",
+      "topic": "Dom picks a fight with a group of gym guys at the beach in GTA 6 and gets WASTED",
+      "reason": "Strongest gameplay moment of the batch: the taunts, the brawl, the knockdown and the WASTED screen are all inside the clip, with Dom on the facecam.",
+      "context_needed": "none",
+      "estimated_quality": 7,
+      "title": "Dasgas Dom fights the beach gym in GTA 6",
+      "caption": "He really took on the whole beach gym 💀 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 0.0,
+        "end": 44.0,
+        "first_word": "w_000001",
+        "last_word": "w_000096",
+        "start_method": "requested",
+        "end_method": "requested",
+        "first_words": "Hey, fuck you. Yeah, fuck you. Oh, motherfucker. So what",
+        "last_words": "fuck on. Fuck that. Now fuck that. Ah fuck. He"
+      },
+      "evidence": null
+    }
+  ]
+}

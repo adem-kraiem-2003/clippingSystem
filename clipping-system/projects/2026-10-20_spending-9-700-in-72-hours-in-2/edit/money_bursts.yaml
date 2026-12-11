@@ -1,0 +1,4 @@
+# Effets argent (billets, pièces, grand « $ ») sur fond noir : `clipper assets motion-money <ce fichier> [--replace]`.
+# À poser en `layout: overlay` (mode écran : le présentateur reste visible) sur le mot « millionaire » de clip_005.
+bursts:
+  - {id: money_burst, description: "Billets, pièces et grand $ qui jaillissent d'un coup, sur fond noir (clip_005)", duration_s: 1.4}

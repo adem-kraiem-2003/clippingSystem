@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "de60ee828d9afe80bdb200ea",
+  "duration_s": 37.007,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 1,
+  "shortlisted": [
+    "gtw_0001"
+  ],
+  "pending": [],
+  "rejected": [],
+  "moments": [
+    {
+      "moment_id": "gtam_0001",
+      "window_id": "gtw_0001",
+      "rank": 1,
+      "start_time": 10.0,
+      "end_time": 24.0,
+      "category": "discovery",
+      "description": "Jason speeds a small boat through mangroves and turquoise water; Dom wears an afro wig on the facecam.",
+      "visual_evidence": [
+        {
+          "t": 10.0,
+          "frame": "frame_01.jpg",
+          "observation": "A small motorboat with two people carves through turquoise water near mangroves."
+        },
+        {
+          "t": 16.364,
+          "frame": "frame_06.jpg",
+          "observation": "Chase-camera view of the boat heading toward a wooded island."
+        },
+        {
+          "t": 20.182,
+          "frame": "frame_09.jpg",
+          "observation": "Side view of the boat at speed with a long white wake."
+        },
+        {
+          "t": 24.0,
+          "frame": "frame_12.jpg",
+          "observation": "The boat crosses open water toward the horizon."
+        }
+      ],
+      "signal_evidence": [
+        {
+          "signal": "local_motion",
+          "t": 18.25,
+          "value": 45.749,
+          "z": 4.36
+        },
+        {
+          "signal": "audio_transient",
+          "t": 17.0,
+          "value": 1.496036,
+          "z": 4.59
+        },
+        {
+          "signal": "cut",
+          "t": 18.0,
+          "value": 42.94,
+          "z": 4.12
+        },
+        {
+          "signal": "camera_motion",
+          "t": 22.25,
+          "value": 0.012,
+          "z": null
+        }
+      ],
+      "gameplay_interest_score": 0.5,
+      "visual_potential_score": 0.8,
+      "confidence": 0.7,
+      "ranking_factors": {
+        "unexpectedness": 0.3,
+        "visual_clarity": 0.85,
+        "intensity": 0.4,
+        "narrative_completeness": 0.3,
+        "standalone_value": 0.5,
+        "rarity": 0.7
+      },
+      "narrative_context": {
+        "setup_start": 10.0,
+        "event_start": 12.545,
+        "peak_time": 20.182,
+        "resolution_end": 24.0,
+        "before": "The boat is already moving through the bay.",
+        "after": "The boat continues across open water."
+      },
+      "recommended_clip_format": "GTA_DISCOVERY",
+      "reason": "Striking, readable scenery of the GTA 6 world; little action, so value is visual.",
+      "assessor": "claude_skill"
+    }
+  ]
+}

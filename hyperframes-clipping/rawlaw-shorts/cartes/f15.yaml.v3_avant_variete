@@ -1,0 +1,209 @@
+clip: f15
+sujet: MONEY, HOBBIES AND FAMILY
+source:
+- 3303.8
+- 3367.3
+ouverture:
+- 3321.5
+- 3323.6
+hote:
+- - 3320.05
+  - 3321.05
+retirer:
+- - 3313.85
+  - 3315.7
+  - « you know, catch and release is like, »
+- - 3325.95
+  - 3338.65
+  - phrase sur les timbres, coupée en plein milieu de sa pensée
+- - 3346.45
+  - 3358.45
+  - projet du jour de l'interview
+mots_cles:
+- money
+- family
+- purpose
+lignes:
+- phrase: i hunt money is my hobby
+  camera: punch
+  intensite: 2
+  raison: la phrase qui surprend, en premier
+  fx:
+    type: derriere
+    mot: MONEY
+    style: chrome
+  texte:
+  - it:i hunt money
+  - cap:is my hobby
+  son: statement
+  animation: MONEY chromé derrière la tête
+  image_ia: —
+- phrase: hunting i never understood hunting
+  camera: poussee
+  intensite: 1
+  raison: on repart au début
+  texte:
+  - cap:hunting
+  - it:i never understood hunting
+  son: transition
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i don't even like the taste of venison
+  camera: poussee
+  intensite: 1
+  raison: il déroule
+  texte:
+  - cap:i don't even like the taste of
+  - it:venison
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i can smell the fur
+  camera: humour
+  intensite: 2
+  raison: il joue la scène
+  texte:
+  - it:i can smell the fur
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: like why would we eat this shit
+  camera: humour
+  intensite: 2
+  raison: le rire
+  fx:
+    type: arc
+  son: humor
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and fishing fun to me is not ripping
+  camera: poussee
+  intensite: 1
+  raison: il prépare l'image
+  texte:
+  - cap:and fishing
+  - cap:fun to me is not ripping
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: a fish's eye out of its head and throwing it back in the water
+  camera: aucune
+  intensite: 2
+  raison: 'un poisson vexé : l''œil grossit, il plonge dans l''eau'
+  fx:
+    type: panneau
+    dessin: poisson_noto
+    etendre: 0
+  texte:
+  - cap:a fish's eye out of its head
+  - it:and throwing it back in the water
+  son: transition
+  animation: canne à pêche animée Noto, telle quelle
+  image_ia: —
+  y: 1290
+- phrase: yeah yeah
+  camera: aucune
+  intensite: 2
+  raison: l'hôte approuve
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: so i hunt money is my hobby
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - cap:so
+  - xl:i hunt money
+  - cap:is my hobby
+  son: payoff
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i hunt businesses
+  camera: punch
+  intensite: 2
+  raison: la vraie réponse
+  texte:
+  - cap:i hunt
+  - it:businesses
+  animation: petites capitales et serif italique
+  image_ia: —
+  puces:
+  - mot: businesses
+    label: Hunt businesses
+    x: 110
+    y: 1085
+    icone: etoile
+- phrase: and then my big joy is
+  camera: poussee
+  intensite: 1
+  raison: le ton change
+  texte:
+  - cap:and then my
+  - it:big joy is
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i've got these grandchildren that preoccupy
+  camera: aucune
+  intensite: 2
+  raison: un grand-parent et trois petits qui arrivent un à un
+  fx:
+    type: panneau
+    dessin: famille_noto
+    etendre: 0
+  texte:
+  - cap:i've got these
+  - it:grandchildren
+  - cap:that preoccupy
+  animation: silhouettes claires, cœurs animés Noto
+  image_ia: —
+  y: 1290
+- phrase: almost every waking minute of my life
+  camera: poussee
+  intensite: 2
+  raison: retour sur John
+  texte:
+  - cap:almost every waking minute
+  - it:of my life
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: that to me
+  camera: poussee
+  intensite: 1
+  raison: la conclusion approche
+  texte:
+  - cap:that to me
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: is the purpose of life
+  camera: punch
+  intensite: 3
+  raison: le mot qui reste
+  fx:
+    type: derriere
+    mot: PURPOSE
+    style: chrome
+  texte:
+  - cap:is the
+  - it:purpose of life
+  son: riser
+  animation: PURPOSE chromé derrière la tête
+  image_ia: —
+- phrase: the purpose of life is providing and being with your family as far as i'm concerned
+  camera: poussee
+  intensite: 3
+  raison: deux puces pour finir
+  texte:
+  - cap:the purpose of life is
+  - it:providing and being with your family
+  - cap:as far as i'm concerned
+  animation: petites capitales et serif italique
+  image_ia: —
+  puces:
+  - mot: providing
+    label: Providing
+    x: 110
+    y: 1085
+    icone: etoile
+  - mot: family
+    label: With your family
+    x: 560
+    y: 1085
+    icone: etoile
+mixte: true

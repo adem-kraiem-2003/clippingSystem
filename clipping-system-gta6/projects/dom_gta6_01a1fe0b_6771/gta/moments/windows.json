@@ -1,0 +1,89 @@
+[
+  {
+    "window_id": "gtw_0001",
+    "start": 11.0,
+    "end": 15.75,
+    "peak": 14.5,
+    "families": [
+      "motion",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 8.904,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 14.5,
+        "value": 33.787,
+        "z": 5.03
+      },
+      {
+        "signal": "audio_transient",
+        "t": 14.5,
+        "value": 0.657625,
+        "z": 3.87
+      },
+      {
+        "signal": "cut",
+        "t": 12.0,
+        "value": 29.26,
+        "z": 4.25
+      },
+      {
+        "signal": "camera_motion",
+        "t": 12.0,
+        "value": 0.4846,
+        "z": null
+      }
+    ]
+  },
+  {
+    "window_id": "gtw_0002",
+    "start": 27.25,
+    "end": 37.25,
+    "peak": 34.0,
+    "families": [
+      "motion",
+      "shock",
+      "audio",
+      "cut"
+    ],
+    "primary": "motion",
+    "strength": 19.294,
+    "hint": null,
+    "evidence": [
+      {
+        "signal": "local_motion",
+        "t": 34.0,
+        "value": 77.213,
+        "z": 11.77
+      },
+      {
+        "signal": "warm_flash",
+        "t": 34.0,
+        "value": 57.25,
+        "z": null
+      },
+      {
+        "signal": "audio_transient",
+        "t": 35.0,
+        "value": 1.114488,
+        "z": 7.88
+      },
+      {
+        "signal": "cut",
+        "t": 34.0,
+        "value": 76.43,
+        "z": 11.83
+      },
+      {
+        "signal": "camera_motion",
+        "t": 36.0,
+        "value": 0.0866,
+        "z": null
+      }
+    ]
+  }
+]

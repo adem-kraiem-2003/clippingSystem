@@ -1,0 +1,38 @@
+{
+  "key": {
+    "render": "f150e7d5463203f09daeb239bbdfe5594da1db83e8ac9ec13a8bb215e8895174",
+    "mode": "preview",
+    "size": [
+      540,
+      960
+    ],
+    "codec": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-rc",
+      "vbr",
+      "-cq",
+      "30",
+      "-b:v",
+      "0"
+    ],
+    "audio_bitrate": "96k",
+    "version": 5
+  },
+  "clip_id": "clip_006",
+  "mode": "preview",
+  "status": "ok",
+  "problems": [],
+  "warnings": [
+    "motion m01 (pull_back_reveal) : visage non repéré à cet instant : position écrite dans les paramètres conservée",
+    "motion m02 (glass_type) : finit à moins de 0.5 s de la fin du clip",
+    "pas de musique alors que la stratégie STORYTELLING la recommande (audio du podcast seul)"
+  ],
+  "qc": "ok",
+  "duration": 42.3,
+  "raw": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_006_source.mp4",
+  "created_at": "2026-10-27T00:27:00+00:00",
+  "elapsed_s": 96.5
+}

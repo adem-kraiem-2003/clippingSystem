@@ -1,0 +1,4 @@
+lhm_01r3 : niveau de parole -27.4 dB, crête de parole -15.6 dB, 3 sons (v2)
+    4.50 s  pic   4.80 s  transition smooth_whoosh     gain  -18.4 dB  marge sous la voix  14.5 dB  (voix locale -24.2 dB, crête locale -11.6 dB)
+   28.52 s  pic  28.53 s  payoff     soft_impact       gain  -16.5 dB  marge sous la voix  11.5 dB  (voix locale -25.3 dB, crête locale -13.3 dB)
+   34.28 s  pic  34.31 s  payoff     reveal_impact     gain  -17.3 dB  marge sous la voix   6.0 dB  (voix locale -27.1 dB, crête locale -11.1 dB)

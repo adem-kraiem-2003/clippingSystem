@@ -1,0 +1,228 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_003470",
+    "last": "w_003478",
+    "start": 0.0,
+    "end": 2.782,
+    "text": "delayed gratification is going to be your best friend",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003477",
+    "last": "w_003480",
+    "start": 2.262,
+    "end": 3.942,
+    "text": "best friend because success",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003487",
+    "last": "w_003487",
+    "start": 5.622,
+    "end": 5.902,
+    "text": "success",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003501",
+    "last": "w_003501",
+    "start": 9.102,
+    "end": 9.282,
+    "text": "rich",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003510",
+    "last": "w_003510",
+    "start": 11.962,
+    "end": 12.142,
+    "text": "rich",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_003515",
+    "last": "w_003524",
+    "start": 13.502,
+    "end": 16.042,
+    "text": "broke forever. You have to fail. You have to fail",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  },
+  {
+    "kind": "comparison",
+    "first": "w_003527",
+    "last": "w_003530",
+    "start": 16.782,
+    "end": 17.682,
+    "text": "thousand times more than",
+    "evidence": "« more than » près d'un chiffre",
+    "confidence": 0.7,
+    "motions": [
+      "chart_grow",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003527",
+    "last": "w_003527",
+    "start": 16.782,
+    "end": 17.082,
+    "text": "thousand",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "number",
+    "first": "w_003527",
+    "last": "w_003528",
+    "start": 16.782,
+    "end": 17.302,
+    "text": "thousand times",
+    "evidence": "chiffre",
+    "confidence": 0.8,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "stat_text",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003535",
+    "last": "w_003539",
+    "start": 18.942,
+    "end": 20.342,
+    "text": "rich. If you get rich",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_003565",
+    "last": "w_003569",
+    "start": 28.882,
+    "end": 30.042,
+    "text": "did this, this, this, this,",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003596",
+    "last": "w_003604",
+    "start": 37.502,
+    "end": 40.462,
+    "text": "success will be your best friend to getting rich",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003614",
+    "last": "w_003614",
+    "start": 42.242,
+    "end": 42.622,
+    "text": "Success",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_003630",
+    "last": "w_003630",
+    "start": 46.642,
+    "end": 46.902,
+    "text": "success",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_003635",
+    "last": "w_003635",
+    "start": 48.262,
+    "end": 48.562,
+    "text": "broke",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  }
+]

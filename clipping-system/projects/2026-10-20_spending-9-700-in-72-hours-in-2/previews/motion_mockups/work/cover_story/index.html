@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>maquette</title>
+<style>
+@font-face { font-family: "Pop"; src: url("fonts/ariblk.ttf") format("truetype"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("fonts/segoeuib.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "UIR"; src: url("fonts/segoeui.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Serif"; src: url("fonts/georgiab.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "SerifI"; src: url("fonts/georgiaz.ttf") format("truetype"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Hand"; src: url("fonts/segoeprb.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Mono"; src: url("fonts/courbd.ttf") format("truetype"); font-weight: 700; }
+:root {
+  --green: #2BFF6B;
+  --red: #FF3B3B;
+  --marker: #ffe14d;
+  --ink: #ffffff;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+body { margin: 0; background: transparent; }
+.m-stage {
+  position: absolute;
+  left: 0.0px;
+  top: 0.0px;
+  width: 1080px;
+  height: 1090px;
+  transform-origin: 0 0;
+  transform: scale(1.00000);
+  color: var(--ink);
+}
+.m { position: absolute; inset: 0; }
+.m.exit { animation: m-exit 320ms var(--ease-in-out) 3.880s both; }
+.outline { -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+@keyframes m-exit { from { opacity: 1; } to { opacity: 0; } }
+
+.mk-harness { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+.mk-band { position: absolute; left: 0; top: 410px; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-band .m-stage { left: 0; top: 0; transform: none; }
+.mk-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.2s linear 0s both; }
+.mk-upper, .mk-lower { position: absolute; left: 0; width: 1080px; height: 1090px; overflow: hidden; }
+.mk-upper { top: 0; }
+.mk-lower { top: 1090px; }
+.mk-blurred { position: absolute; left: -60px; top: -60px; width: calc(100% + 120px); height: calc(100% + 120px);
+  object-fit: cover; filter: blur(26px) brightness(0.5) saturate(1.2); }
+.mk-lower img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  animation: mk-kenburns 4.2s linear 0s both; }
+.mk-lot { position: absolute; left: 60px; top: 58px; font: 700 28px "UI"; letter-spacing: 0.14em; color: #8f96a3; }
+.mk-name { position: absolute; left: 60px; right: 60px; top: 104px; font: 900 76px/1 "Pop"; color: #fff; }
+.mk-hyp { position: absolute; left: 60px; right: 60px; top: 206px; font: 400 30px/1.3 "UIR"; color: rgba(255, 255, 255, 0.8); }
+.mk-caption { position: absolute; left: 0; right: 0; top: 1104px; transform: translateY(-50%); text-align: center;
+  font: 900 92px "Pop"; color: #fff; -webkit-text-stroke: 9px #000; paint-order: stroke fill; }
+.mk-meta { position: absolute; left: 60px; right: 60px; top: 1530px; font: 700 26px/1.45 "UI"; color: #8f96a3; }
+.mk-meta b { color: #2bff6b; font-weight: 700; }
+.mk-track { position: absolute; left: 60px; width: 960px; top: 1720px; height: 6px;
+  background: #262a31; border-radius: 3px; }
+.mk-head { position: absolute; left: 0; top: -5px; width: 4px; height: 16px; background: #fff; border-radius: 2px;
+  animation: mk-head 4.2s linear 0s both; }
+.mk-tick { position: absolute; top: -12px; }
+.mk-tick i { position: absolute; left: -2px; top: 0; width: 4px; height: 30px; background: var(--c); border-radius: 2px; }
+.mk-tick span { position: absolute; top: 38px; left: 0; transform: translateX(-50%); font: 700 22px "UI"; color: var(--c); }
+.mk-note { position: absolute; left: 60px; right: 60px; bottom: 40px; font: 400 22px "UIR"; color: #5d6470; }
+@keyframes mk-kenburns { from { transform: scale(1); } to { transform: scale(1.04); } }
+@keyframes mk-head { from { transform: translateX(0); } to { transform: translateX(960px); } }
+</style>
+</head>
+<body>
+<div id="root" class="mk-harness" data-composition-id="motion-mockup" data-start="0" data-width="1080"
+     data-height="1920" data-duration="4.2" data-no-timeline>
+  <div class="mk-lot">MAQUETTE · LOT 1B · 12/13</div>
+  <div class="mk-name">Cover Story</div>
+  <div class="mk-hyp">l&#x27;image se fige et devient une couverture de magazine (titre, accroches, numéro), puis repart</div>
+  <div class="mk-band">
+<img class="mk-backdrop" src="backdrop_a.jpg" alt=""><div class="m-stage"><style>
+  .m-cover .shade { position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, 0.7) 100%);
+    animation: cv-fade 300ms ease 0s both; }
+  .m-cover .flash { position: absolute; inset: 0; background: #fff; animation: cv-flash 260ms ease-out 0s both; }
+  .m-cover .frame { position: absolute; inset: 24px; border: 6px solid rgba(255, 255, 255, 0.92); border-radius: 4px;
+    animation: cv-frame 420ms var(--ease-expo) 0.1s both; }
+  .m-cover .mast { position: absolute; left: 0; right: 0; top: 34px; text-align: center;
+    font: 700 150px/0.9 "Serif"; letter-spacing: -0.03em; text-transform: uppercase; color: #fff;
+    text-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+    animation: cv-drop 520ms var(--ease-expo) 0.12s both; }
+  .m-cover .issue { position: absolute; left: 60px; width: 360px; top: 172px;
+    font: 700 24px "UI"; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85);
+    border-top: 2px solid rgba(255, 255, 255, 0.6); padding-top: 10px;
+    animation: cv-fade 400ms ease 0.3s both; }
+  .m-cover .price { position: absolute; right: 60px; bottom: 156px; width: 126px; text-align: center;
+    font: 900 30px "Pop"; color: #fff; animation: cv-fade 300ms ease 0.6s both; }
+  .m-cover .lines { position: absolute; left: 60px; top: 250px; width: 360px; display: flex; flex-direction: column; gap: 22px; }
+  .m-cover .cl { animation: cv-slide 460ms var(--ease-expo) var(--t) both; }
+  .m-cover .cl b { display: block; font: 700 22px "UI"; letter-spacing: 0.1em; text-transform: uppercase; color: var(--tone); }
+  .m-cover .cl span { display: block; font: 900 40px/1.05 "Pop"; text-transform: uppercase; color: #fff;
+    -webkit-text-stroke: 6px #000; paint-order: stroke fill; }
+  .m-cover .headline { position: absolute; left: 60px; right: 60px; bottom: 74px;
+    font: italic 700 72px/1 "SerifI"; color: #fff; text-shadow: 0 6px 22px rgba(0, 0, 0, 0.6);
+    animation: cv-rise 560ms var(--ease-expo) 0.840s both; }
+  .m-cover .headline em { font-style: italic; color: var(--tone); }
+  .m-cover .barcode { position: absolute; right: 60px; bottom: 74px; width: 110px; height: 70px; padding: 8px; background: #fff;
+    animation: cv-fade 300ms ease 0.6s both; }
+  .m-cover .barcode svg { width: 100%; height: 100%; }
+  @keyframes cv-flash { from { opacity: 0.95; } to { opacity: 0; } }
+  @keyframes cv-fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes cv-frame { from { opacity: 0; transform: scale(1.06); } to { opacity: 1; transform: none; } }
+  @keyframes cv-drop { from { opacity: 0; transform: translateY(-60px); } to { opacity: 1; transform: none; } }
+  @keyframes cv-slide { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: none; } }
+  @keyframes cv-rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
+</style>
+<div class="m m-cover exit" style="--tone: var(--green)">
+  <div class="shade"></div>
+  <div class="frame"></div>
+  <div class="mast">JUVON</div>
+  <div class="issue">Vol. 72 · hours</div>
+  <div class="price">$9,700</div>
+  <div class="lines"><div class="cl" style="--t:0.420s"><b>Puerto Rico</b><span>Missed the exit</span></div><div class="cl" style="--t:0.560s"><b>Day 2</b><span>No dolphins</span></div><div class="cl" style="--t:0.700s"><b>Lesson</b><span>Plan it out</span></div></div>
+  <div class="headline">The <em>72-hour</em> weekend</div>
+  <div class="barcode"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><rect x="0.0" y="0" width="2.6" height="60" fill="#111"/><rect x="5.0" y="0" width="2.6" height="60" fill="#111"/><rect x="10.0" y="0" width="1.2" height="60" fill="#111"/><rect x="13.0" y="0" width="1.8" height="60" fill="#111"/><rect x="17.2" y="0" width="1.2" height="60" fill="#111"/><rect x="19.6" y="0" width="1.2" height="60" fill="#111"/><rect x="22.6" y="0" width="3.4" height="60" fill="#111"/><rect x="27.2" y="0" width="3.4" height="60" fill="#111"/><rect x="33.0" y="0" width="1.2" height="60" fill="#111"/><rect x="36.6" y="0" width="1.8" height="60" fill="#111"/><rect x="39.6" y="0" width="1.8" height="60" fill="#111"/><rect x="43.2" y="0" width="2.6" height="60" fill="#111"/><rect x="47.0" y="0" width="3.4" height="60" fill="#111"/><rect x="51.6" y="0" width="1.2" height="60" fill="#111"/><rect x="54.0" y="0" width="3.4" height="60" fill="#111"/><rect x="58.6" y="0" width="1.8" height="60" fill="#111"/><rect x="61.6" y="0" width="1.2" height="60" fill="#111"/><rect x="64.0" y="0" width="1.8" height="60" fill="#111"/><rect x="67.0" y="0" width="1.8" height="60" fill="#111"/><rect x="70.6" y="0" width="2.6" height="60" fill="#111"/><rect x="74.4" y="0" width="1.8" height="60" fill="#111"/><rect x="77.4" y="0" width="1.8" height="60" fill="#111"/><rect x="81.0" y="0" width="2.6" height="60" fill="#111"/><rect x="84.8" y="0" width="2.6" height="60" fill="#111"/><rect x="89.2" y="0" width="1.8" height="60" fill="#111"/><rect x="92.2" y="0" width="2.6" height="60" fill="#111"/><rect x="96.0" y="0" width="2.6" height="60" fill="#111"/></svg></div>
+  <div class="flash"></div>
+</div>
+</div>
+  </div>
+  <div class="mk-caption">MILLIONAIRE</div>
+  <div class="mk-meta">déclencheurs : person, event, hook, payoff<br><b>son : start → accent.cinematic_hit / text.click · peak → accent.reveal_chime</b></div>
+  <div class="mk-track"><div class="mk-head"></div><div class="mk-tick" style="left:0.00%;--c:#ffffff"><i></i><span>start</span></div><div class="mk-tick" style="left:20.00%;--c:#ffe14d"><i></i><span>peak</span></div></div>
+  <div class="mk-note">Hypothèse à valider : intention visuelle seulement, sons non joués dans la maquette.</div>
+</div>
+</body>
+</html>

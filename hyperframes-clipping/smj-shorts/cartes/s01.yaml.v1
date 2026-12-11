@@ -1,0 +1,155 @@
+clip: s01
+sujet: USERS
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source:
+- 1495.0
+- 1543.37
+queue: 1.0
+hote:
+- - 1499.4
+  - 1503.5
+retirer:
+- - 1499.4
+  - 1499.75
+  - « yeah » avant la réaction
+- - 1503.1
+  - 1510.2
+  - « yeah » puis le détour « so it's just fascinating… next level because like »
+- - 1519.85
+  - 1520.05
+  - « um »
+- - 1523.25
+  - 1526.1
+  - l'hôte coupe la parole (« in-app purchases », deux fois), puis « um »
+- - 1532.64
+  - 1533.3
+  - « um »
+- - 1537.7
+  - 1537.95
+  - « um »
+- - 1538.87
+  - 1539.2
+  - faux départ « in the »
+- - 1539.95
+  - 1541.1
+  - « you know, um »
+cartouche:
+  texte: Anthony Johnson
+  sous: Lawyer
+  apres: 5.0
+  duree: 2.6
+mots_cles: []
+lignes:
+- phrase: the only two industries that use the word users
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  fx: {type: derriere, mot: USERS, style: affiche}
+  affiche: {mot: USERS, couleur: blanc, premier: true, jusqua: 0}
+  texte:
+  - cap:the only two industries
+  - cap:that use the word users
+- phrase: are drug dealers and software
+  camera: aucune
+  pastilles:
+  - {mot: drug, texte: drug dealers}
+  - {mot: software, texte: software}
+  texte:
+  - cap:are drug dealers
+  - cap:and software
+- phrase: wow
+  texte:
+  - cap:wow
+- phrase: that's right sit with that for a moment
+  texte:
+  - cap:that's right
+  - cap:sit with that
+  - cap:for a moment
+- phrase: the idea of like freemium models came out where everything was free
+  camera: poussee
+  intensite: 2
+  carte:
+    etiquette: everything was
+    valeur: free
+    etendre: 5
+    bascule: pay
+    ligne:
+      titre: dopamine
+      mot: dopamine
+      paliers:
+      - [dopamine, 1, 0.35]
+      - [pay, 1, 0.7]
+      - [optimizing, 1, 1.0]
+    fin: {mot: dopamine, n: 2}
+  texte:
+  - cap:the idea of like
+  - cap:freemium models came out
+  - cap:where everything was free
+- phrase: but then they try to like get you really addicted
+  cles: [addicted]
+  texte:
+  - cap:but then they try to like
+  - cap:get you really addicted
+- phrase: with some dopamine and then make you
+  texte:
+  - cap:with some dopamine
+  - cap:and then make you
+- phrase: pay afterwards
+  camera: punch
+  intensite: 2
+  texte:
+  - cap:pay afterwards
+- phrase: they realize they can make a lot more money
+  texte:
+  - cap:they realize they can
+  - cap:make a lot more money
+- phrase: optimizing for dopamine than they could on charging someone up front
+  texte:
+  - cap:optimizing for dopamine
+  - cap:than they could on
+  - cap:charging someone up front
+- phrase: and that's in social media be algorithmic feeds it'd be autoplay
+  pastilles:
+  - {mot: algorithmic, texte: algorithmic feeds}
+  - {mot: autoplay, texte: autoplay}
+  - {mot: pull, texte: pull to refresh, ligne: 1}
+  etendre: 1
+  texte:
+  - cap:and that's in social media
+  - cap:be algorithmic feeds
+  - cap:it'd be autoplay
+- phrase: it'd be like pull to refresh was one on twitter that they they patented
+  texte:
+  - cap:it'd be like pull to refresh
+  - cap:was one on twitter
+  - cap:that they they patented
+- phrase: all these things like trigger these brain chemicals
+  camera: poussee
+  intensite: 2
+  texte:
+  - cap:all these things like
+  - cap:trigger these
+  - gros:brain chemicals
+- phrase: that make you feel happy and make you feel good
+  texte:
+  - cap:that make you feel happy
+  - cap:and make you feel good
+- phrase: it's gold coins in the video game
+  camera: humour
+  intensite: 2
+  texte:
+  - cap:it's
+  - gros:gold coins
+  - cap:in the video game
+- phrase: and now our economy runs on basically addiction
+  camera: punch
+  intensite: 3
+  cadre: solo_cu
+  fx: {type: derriere, mot: ADDICTION, style: affiche}
+  affiche: {mot: ADDICTION, couleur: rouge, depuis: addiction}
+  texte:
+  - cap:and now our economy
+  - cap:runs on basically addiction

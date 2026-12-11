@@ -1,0 +1,41 @@
+clip: s11s2
+sujet: PARENTS
+histoire: dossier_s11
+reglages: {maison: [972, 330]}
+mixte: true
+titre: false
+accent: "#FF3B30"
+transition: coupe
+source: [858.88, 884.30]
+queue: 1.0
+retirer:
+- [865.88, 866.34, pause dans la liste des plateformes]
+- [871.30, 871.74, pause après average]
+- [873.12, 876.66, « yeah i was going to say exactly » (les deux hôtes)]
+- [880.10, 880.36, pause avant but]
+cartouche: {texte: Anthony Johnson, sous: Lawyer, apres: 7.0, duree: 2.2}
+lignes:
+- phrase: so right now we are looking at anyone that used one of these social platforms
+  camera: poussee
+  intensite: 2
+  cadre: solo_cu
+- phrase: instagram facebook tiktok snapchat youtube
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 0}
+- phrase: and if you have a child that used it for more than three hours a day on average
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 1}
+- phrase: which is everyone
+  cadre: solo_cu
+  sans_texte: true
+- phrase: yeah you'll be baffled on how many hours we actually see on these intakes
+  camera: punch
+  intensite: 2
+  cadre: solo_cu
+  sans_texte: true
+- phrase: but between the ages of 5 and 17 you had to have used it then
+  cadre: solo_ms
+  sans_texte: true
+  fx: {type: derriere, mot: ECRAN, etendre: 0}

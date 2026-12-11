@@ -1,0 +1,228 @@
+clip: f09
+sujet: WHY MEASURABLE SOCIAL MEDIA ATTRACTS ADVERTISERS
+source:
+- 1543.9
+- 1601.1
+ouverture:
+- 1599.7
+- 1601.1
+hote:
+- - 1561.35
+  - 1561.85
+- - 1574.75
+  - 1575.3
+retirer:
+- - 1558.6
+  - 1559.4
+  - faux départ
+- - 1561.3
+  - 1565.0
+  - chevauchement
+- - 1566.55
+  - 1567.4
+  - répétition
+- - 1569.45
+  - 1573.3
+  - phrase confuse
+- - 1574.75
+  - 1575.3
+  - « yes »
+- - 1585.5
+  - 1586.86
+  - faux départ
+- - 1599.0
+  - 1599.7
+  - faux départ
+mots_cles:
+- quantifiable
+- social
+lignes:
+- phrase: people want certainty
+  camera: punch
+  intensite: 2
+  raison: la thèse en premier
+  texte:
+  - cap:people want
+  - gros:certainty
+  son: statement
+  animation: CERTAINTY chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: the thing about social media though that is making advertisers flock to it is it's quantifiable
+  camera: poussee
+  intensite: 2
+  raison: l'idée
+  texte:
+  - cap:the thing about social media though
+  - cap:that is making advertisers flock to it
+  - cap:is it's quantifiable
+  son: transition
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: there's clicks click click click click click
+  camera: aucune
+  intensite: 2
+  raison: chaque click monte une barre
+  fx:
+    type: panneau
+    dessin: clics
+    etendre: 1
+  texte:
+  - cap:there's clicks
+  - cap:click click click click click
+  animation: panneau strié, curseur, une onde et une barre par click
+  image_ia: —
+  y: 170
+- phrase: they can click and then move
+  camera: aucune
+  intensite: 2
+  raison: le curseur finit sa course
+  texte:
+  - cap:they can click and then move
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 170
+- phrase: and then i can see that they came here
+  camera: poussee
+  intensite: 1
+  cadre: solo_cu
+  texte:
+  - cap:and then i can see
+  - cap:that they came here
+  raison: un vrai changement de cadre avant la carte
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and we got them the return on the money
+  camera: poussee
+  intensite: 2
+  raison: 'il mesure : la courbe monte'
+  texte:
+  - cap:and we got them
+  - gros:the return on the money
+  animation: carte en verre, courbe lumineuse qui monte (Ref 2)
+  image_ia: —
+  y: 1020
+  carte:
+    titre: The return
+    valeurs:
+    - texte: on the money
+      mot: money
+- phrase: you can't see it with tv but you can see it with social
+  camera: punch
+  intensite: 2
+  raison: le contraste
+  texte:
+  - cap:you can't see it with tv
+  - cap:but you can see it
+  - cap:with social
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+  puces:
+  - mot: tv
+    label: TV
+    x: 130
+    y: 1085
+    icone: dossier
+  - mot: social
+    label: Social
+    x: 620
+    y: 1085
+    icone: etoile
+- phrase: it's certainty
+  camera: punch
+  intensite: 2
+  raison: le mot revient
+  texte:
+  - gros:it's certainty
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: it's certainty if you knew
+  camera: poussee
+  intensite: 2
+  texte:
+  - cap:it's certainty
+  - cap:if you knew
+  raison: John reste à l'écran avant l'image
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: that you were going to pay a dollar and get that jar of m&ms and that's a dollar
+  camera: aucune
+  intensite: 2
+  raison: 'il décrit un objet : le bocal se remplit au mot jar'
+  fx:
+    type: papier
+    dessin: bocal
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:that you were going to pay a dollar
+  - cap:and get that jar of m&ms
+  - cap:and that's a dollar
+  animation: monde papier, bocal qui se remplit, sans aucune marque
+  image_ia: —
+  y: 1200
+- phrase: if that thing is empty or blocked you can't see what's in them
+  camera: aucune
+  intensite: 2
+  raison: le même bocal se couvre de noir
+  fx:
+    type: papier
+    dessin: bocal_bloque
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:if that thing is
+  - espace:empty or blocked
+  - cap:you can't see what's in them
+  animation: le bocal se couvre de noir
+  image_ia: —
+  y: 1200
+- phrase: so give you the jar and you don't know how many m&ms are on it
+  camera: poussee
+  intensite: 2
+  raison: retour sur John
+  texte:
+  - cap:so give you the jar
+  - cap:and you don't know how many m&ms are on it
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: and i give you a dollar and you open it up and there's no m&ms or you don't like that
+  camera: aucune
+  intensite: 2
+  raison: le couvercle part, le bocal est vide
+  fx:
+    type: papier
+    dessin: bocal_vide
+    sans_personne: true
+    vide: true
+    etendre: 0
+  texte:
+  - cap:and i give you a dollar and you open it up
+  - it:and there's no m&ms
+  - cap:or you don't like that
+  animation: le couvercle part, le bocal est vide
+  image_ia: —
+  y: 1200
+- phrase: people want certainty
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  fx:
+    type: derriere
+    mot: CERTAINTY
+    style: aplat
+  texte:
+  - cap:people want
+  - cap:certainty
+  son: end
+  animation: CERTAINTY chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+  plein: true
+mixte: true
+titre: false
+accent: or
+transition: iris
+famille:
+- R
+- B

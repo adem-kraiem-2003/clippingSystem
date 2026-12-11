@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "available": true,
+  "reason": null,
+  "cues": [
+    {
+      "cue_id": "rc_0001",
+      "start": 25.32,
+      "end": 41.88,
+      "peak": 35.92,
+      "markers": [
+        "oh my god"
+      ],
+      "loud_words": 11,
+      "energy_z": 3.75,
+      "words_per_s": 1.63,
+      "first_word": "w_000066",
+      "last_word": "w_000092"
+    }
+  ]
+}

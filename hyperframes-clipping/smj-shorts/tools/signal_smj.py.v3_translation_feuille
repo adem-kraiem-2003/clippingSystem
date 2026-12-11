@@ -1,0 +1,522 @@
+"""Système « Signal » de Social Media Justice : l'étape `page` d'un clip, dans la matière de la chaîne (plans/DIRECTION_ARTISTIQUE.md).
+
+    python -X utf8 tools/signal_smj.py s01 page
+
+Éléments : mot d'affiche derrière la tête (avec le point rouge), pastilles plates, carte à deux cellules, cartouche de nom, sous-titres
+a14s_v1. Une seule palette, une seule famille de polices en plus des sous-titres, des entrées de 240 ms qui partent vite et arrivent
+doucement, des sorties de 140 ms, rien qui rebondit. Texte affiché = mots dits : `check_texts` le vérifie avant d'écrire la page.
+"""
+import html
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import ImageFont
+
+import build_rl as B
+import carte_rl as C
+import edit_rl as E
+import fx_rl as X
+import hybrid_rl as H
+import montage_rl as M
+import shorts as S
+import sfx_lhm as SFX
+import style_rl as S0
+import variete_rl as V
+
+ROOT = Path(__file__).resolve().parent.parent
+PAPER, INK, SIGNAL, GREY = "#F4F1EA", "#0B0D0E", "#FF3B30", "#8A9099"
+EASE_OUT, EASE_MOVE = "cubic-bezier(.23,1,.32,1)", "cubic-bezier(.77,0,.175,1)"
+IN_S, OUT_S, STAGGER_S, MOVE_S, LEAD_S = .24, .14, .05, .5, .04
+Z_POSTER, Z_UI, Z_TAG = X.Z_BEHIND, 34, 46
+TRACK_UI = 60
+POSTER_WIDTH, POSTER_MAX, POSTER_MIN_TOP = 840, 285, 170
+POSTER_OVERLAP, CAP_HEIGHT, DOT_PX = .08, .70, 28
+HAIR_ABOVE_FACE = .70           # le sommet des cheveux est à 70 % de la hauteur du visage détecté, au-dessus de son centre
+PILL_LEFT, PILL_TOP, PILL_W, PILL_H, PILL_GAP = 72, 188, 936, 94, 14
+CARD_TOP, CARD_H, CARD_LEFT, LEFT_W, RIGHT_LEFT, RIGHT_W = 176, 150, 72, 400, 488, 440
+CHART = "M 4 62 L 60 54 L 118 58 L 184 38 L 246 42 L 316 20 L 392 4"
+FONTS = Path("C:/Windows/Fonts")
+SOUND_END_LEAD_S = .6          # la note de fin tombe sur l'image tenue, après le coup du dernier mot d'affiche
+MAX_SOUNDS = 9
+Z_SHEET = 36                   # feuille de papier : au-dessus des éléments plats (34), sous les sous-titres (40)
+SHEET_IN_S, SHEET_OUT_S = .42, .30
+SWAP_IN_S, SWAP_OUT_S = .20, .13       # la feuille a recouvert / libéré la zone des sous-titres : ils changent de couleur à ce moment
+PAGE_LEFT = 72
+SCENE_WORD_MAX, SCENE_WORD_TOP = 520, 300
+SCENE_CHART_TOP, SCENE_CHART_W, SCENE_CHART_H = 770, 936, 370
+SCENE_CHART = "M 4 350 L 118 320 L 236 336 L 352 253 L 470 273 L 592 161 L 708 179 L 830 63 L 932 11"
+LIST_TOP, LIST_BOTTOM, LIST_GAP, LIST_TEXT_W = 330, 1130, 64, 872
+
+SIGNAL_CSS = f"""
+@font-face {{ font-family: "Narrow"; src: url("assets/fonts/bahnschrift.ttf"); font-weight: 300 700; font-stretch: 75% 100%; }}
+:root {{ --ease: {EASE_OUT}; --move: {EASE_MOVE}; }}
+.stk.real {{ color: {PAPER}; }}
+.stk.real .key {{ color: {SIGNAL}; }}
+.stk .gros {{ font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs, 120px); line-height: 1.02; letter-spacing: .005em;
+  text-transform: uppercase; color: {PAPER}; }}
+.stk.real .gros .key {{ color: {SIGNAL}; }}
+.pw {{ position: absolute; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: {DOT_PX}px; white-space: nowrap;
+  font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .82; letter-spacing: .005em; text-transform: uppercase;
+  color: var(--c); animation: pw-in {IN_S}s var(--ease) both, pw-out {OUT_S}s ease-in var(--o) forwards; }}
+.pw.first {{ animation-name: pw-first, pw-out; }}
+.dot {{ flex: none; width: {DOT_PX}px; height: {DOT_PX}px; border-radius: 50%; background: {SIGNAL}; }}
+@keyframes pw-in {{ from {{ opacity: 0; transform: translateY(12px) scale(.96); }} to {{ opacity: 1; transform: none; }} }}
+@keyframes pw-first {{ from {{ transform: translateY(6px) scale(.96); }} to {{ transform: none; }} }}
+@keyframes pw-out {{ to {{ opacity: 0; transform: translateY(-6px); }} }}
+.pls {{ position: absolute; left: {PILL_LEFT}px; top: {PILL_TOP}px; width: {PILL_W}px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: {PILL_GAP}px; }}
+.pl {{ display: inline-flex; align-items: center; height: {PILL_H}px; padding: 0 40px; border-radius: {PILL_H // 2}px; background: rgba(11,13,14,.92);
+  border: 2px solid rgba(255,255,255,.14); box-shadow: 0 10px 28px rgba(0,0,0,.32); font-family: "Narrow"; font-weight: 600; font-stretch: 100%;
+  font-size: 48px; letter-spacing: .04em; text-transform: uppercase; color: {PAPER}; opacity: 0;
+  animation: pl-in {IN_S}s var(--ease) var(--a) forwards, pl-out {OUT_S}s ease-in var(--o) forwards; }}
+@keyframes pl-in {{ from {{ opacity: 0; transform: translateY(12px) scale(.96); }} to {{ opacity: 1; transform: none; }} }}
+@keyframes pl-out {{ to {{ opacity: 0; transform: translateY(6px); }} }}
+.cd {{ position: absolute; top: {CARD_TOP}px; height: {CARD_H}px; border-radius: 28px; background: rgba(11,13,14,.92); border: 2px solid rgba(255,255,255,.14);
+  box-shadow: 0 14px 40px rgba(0,0,0,.36); opacity: 0; transform-origin: 50% 0;
+  animation: pl-in {IN_S}s var(--ease) var(--a) forwards, pl-out {OUT_S}s ease-in var(--o) forwards; }}
+.cd small {{ position: absolute; left: 32px; top: 22px; font-family: "Narrow"; font-weight: 600; font-size: 26px; letter-spacing: .14em; text-transform: uppercase;
+  color: {GREY}; }}
+.cd small.s1 {{ animation: v-out .2s ease var(--f) forwards; }}
+.cd small.s2 {{ opacity: 0; animation: v-in .2s ease var(--f) forwards; }}
+.cd.l {{ left: {CARD_LEFT}px; width: {LEFT_W}px; }}
+.cd.r {{ left: {RIGHT_LEFT}px; width: {RIGHT_W}px; }}
+.cd .val {{ position: absolute; left: 32px; top: 46px; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: 96px; line-height: 1; text-transform: uppercase; }}
+.cd .v1 {{ color: {PAPER}; animation: v-out .2s ease var(--f) forwards; }}
+.cd .v2 {{ color: {SIGNAL}; opacity: 0; animation: v-in .2s ease var(--f) forwards; }}
+@keyframes v-out {{ to {{ opacity: 0; filter: blur(3px); }} }}
+@keyframes v-in {{ from {{ opacity: 0; filter: blur(3px); }} to {{ opacity: 1; filter: none; }} }}
+.cd .rv {{ position: absolute; left: 32px; top: 64px; width: {RIGHT_W - 64}px; height: 66px; clip-path: inset(-8px 100% -8px -8px); }}
+.cd svg {{ position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }}
+.cd .ln {{ fill: none; stroke: {PAPER}; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }}
+.ntag {{ position: absolute; left: 72px; top: 1010px; padding: 12px 26px 14px; background: rgba(11,13,14,.9); border-left: 6px solid {PAPER}; border-radius: 6px;
+  animation: pl-in {IN_S}s var(--ease) both, pl-out {OUT_S}s ease-in var(--o) forwards; }}
+.ntag b {{ display: block; font-family: "UI"; font-weight: 700; font-size: 44px; line-height: 1.15; color: {PAPER}; }}
+.ntag span {{ display: block; font-family: "Narrow"; font-weight: 600; font-size: 28px; letter-spacing: .14em; text-transform: uppercase; color: {GREY}; }}
+.stk.ink {{ color: {INK}; }}
+.stk.ink .key {{ color: {SIGNAL}; }}
+.stk.ink .gros {{ font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs, 120px); line-height: 1.02; letter-spacing: .005em;
+  text-transform: uppercase; color: {INK}; }}
+.stk.ink .gros .key {{ color: {SIGNAL}; }}
+.sheet {{ position: absolute; inset: 0; background: {PAPER};
+  animation: sheet-in {SHEET_IN_S}s cubic-bezier(.77,0,.175,1) both, sheet-out {SHEET_OUT_S}s cubic-bezier(.77,0,.175,1) var(--o) forwards; }}
+@keyframes sheet-in {{ from {{ transform: translateY(100%); }} to {{ transform: none; }} }}
+@keyframes sheet-out {{ to {{ transform: translateY(-100%); }} }}
+.lab {{ position: absolute; left: {PAGE_LEFT}px; top: 190px; font-family: "Narrow"; font-weight: 600; font-size: 40px; letter-spacing: .16em; text-transform: uppercase;
+  color: {GREY}; }}
+.lab.s1 {{ animation: v-out .2s ease var(--f) forwards; }}
+.lab.s2 {{ opacity: 0; animation: v-in .2s ease var(--f) forwards; }}
+.clab {{ position: absolute; font-family: "Narrow"; font-weight: 600; font-size: 40px; letter-spacing: .16em; text-transform: uppercase; color: {GREY}; opacity: 0;
+  animation: pl-in {IN_S}s var(--ease) var(--a) forwards; }}
+.hv {{ position: absolute; left: 60px; top: {SCENE_WORD_TOP}px; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .86;
+  letter-spacing: .005em; text-transform: uppercase; white-space: nowrap; transform-origin: 0 50%; }}
+.hv.v1 {{ color: {INK}; animation: hug 7s linear both, v-out .2s ease var(--f) forwards; }}
+.hv.v2 {{ color: {SIGNAL}; opacity: 0; animation: hug 7s linear var(--f) both, v-in .2s ease var(--f) forwards; }}
+@keyframes hug {{ from {{ transform: scale(1); }} to {{ transform: scale(1.04); }} }}
+.sheet .rule {{ position: absolute; left: {PAGE_LEFT}px; top: {SCENE_CHART_TOP + SCENE_CHART_H + 14}px; width: {SCENE_CHART_W}px; height: 3px;
+  background: rgba(11,13,14,.16); }}
+.sheet .rv {{ position: absolute; left: {PAGE_LEFT}px; top: {SCENE_CHART_TOP}px; width: {SCENE_CHART_W}px; height: {SCENE_CHART_H}px;
+  clip-path: inset(-12px 100% -12px -12px); }}
+.sheet svg {{ position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: visible; }}
+.sheet .ln {{ fill: none; stroke: {INK}; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }}
+.itm {{ position: absolute; left: {PAGE_LEFT}px; display: flex; align-items: flex-start; gap: 36px; opacity: 0;
+  animation: pl-in {IN_S}s var(--ease) var(--a) forwards; }}
+.itm span {{ font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .9; letter-spacing: .005em; text-transform: uppercase;
+  color: {INK}; white-space: nowrap; }}
+.itm .dot {{ margin-top: calc(var(--fs) * .45 - {DOT_PX // 2}px); animation: pl-out {OUT_S}s ease-in var(--d) forwards; }}
+"""
+
+
+def find_word(rows: list, index: int, reach: int, token: str, nth: int = 1) -> dict:
+    """Le `nth`-ième mot dit `token` dans la ligne `index` et les `reach` lignes suivantes."""
+    seen = 0
+    for row in rows[index:index + reach + 1]:
+        for word in row["_words"]:
+            if C.token(word["text"]) == token:
+                seen += 1
+                if seen == nth:
+                    return word
+    raise ValueError(f"mot absent des lignes {index} à {index + reach} : « {token} » (n° {nth})")
+
+
+def spoken_tokens(rows: list, index: int, reach: int) -> set:
+    return {C.token(w["text"]) for row in rows[index:index + reach + 1] for w in row["_words"]}
+
+
+def check_texts(rows: list) -> None:
+    """Tout mot affiché par un élément graphique doit être dit dans les lignes que l'élément couvre."""
+    for i, row in enumerate(rows):
+        pools = []
+        if row.get("affiche"):
+            pools.append((row["affiche"]["mot"], 0))
+        for pill in row.get("pastilles", []):
+            pools.append((pill["texte"], row.get("etendre", 0)))
+        card = row.get("carte")
+        if card:
+            reach = card.get("etendre", 0)
+            pools += [(card["etiquette"], reach), (card["etiquette_apres"], reach), (card["valeur"], reach), (card["bascule"], reach), (card["ligne"]["titre"], reach)]
+            if card["ligne"].get("etiquette_fin"):
+                pools.append((card["ligne"]["etiquette_fin"]["texte"], reach))
+        scene = row.get("liste")
+        if scene:
+            reach = scene.get("etendre", 0)
+            pools += [(scene["etiquette"]["texte"], reach), *[(item["texte"], reach) for item in scene["elements"]]]
+        for text, reach in pools:
+            spoken = spoken_tokens(rows, i, reach)
+            missing = [w for w in text.split() if C.token(w) not in spoken]
+            if missing:
+                raise ValueError(f"« {' '.join(missing)} » est affiché mais n'est pas dit dans « {row['phrase']} »")
+
+
+def poster_size(text: str) -> float:
+    font = ImageFont.truetype(str(FONTS / "bahnschrift.ttf"), 100)
+    font.set_variation_by_axes([700, 75])
+    return min(POSTER_WIDTH / (font.getlength(text.upper()) / 100), POSTER_MAX)
+
+
+def mask_tops(clip_dir: Path, window_id: int) -> list:
+    """Ligne la plus haute de la silhouette détourée, image par image (mesure exacte du sommet des cheveux)."""
+    source = clip_dir / "assets" / "video" / f"person_{window_id}.webm"
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-c:v", "libvpx-vp9", "-i", str(source), "-vf", "alphaextract,scale=108:192:flags=area,format=gray",
+                          "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
+    tops = []
+    for frame in np.frombuffer(raw, np.uint8).reshape(-1, 192, 108):
+        rows = np.where((frame > 128).sum(axis=1) >= 8)[0]
+        if len(rows):
+            tops.append(float(rows[0]) * 10)
+    return tops
+
+
+def hair_top_of(rows: list, windows: list, clip_dir: Path) -> float:
+    """Sommet des cheveux le plus haut atteint pendant les mots d'affiche (le zoom `punch` monte la tête) : les lettres restent lisibles à tout instant."""
+    tops = [t for w in windows if rows[w["row"]].get("affiche") for t in mask_tops(clip_dir, w["id"])]
+    return float(np.percentile(tops, 5))
+
+
+def poster_center(hair_top: float, size: float) -> float:
+    """Centre vertical du mot. Tous les mots d'affiche partagent la même ligne de base, un peu sous le sommet des cheveux."""
+    baseline = hair_top + POSTER_OVERLAP * CAP_HEIGHT * POSTER_MAX
+    return max(baseline - CAP_HEIGHT * size / 2, POSTER_MIN_TOP + .41 * size)
+
+
+def poster_layer(cid: str, spec: dict, start: float, end: float, track: int, centre: float, first: bool, hold: bool) -> str:
+    size = poster_size(spec["mot"])
+    colour = SIGNAL if spec.get("couleur") == "rouge" else PAPER
+    out = "--o:99s" if hold else f"--o:{max(end - start - OUT_S, 0):.3f}s"
+    body = (f'<div class="pw{" first" if first else ""}" style="top:{centre - .41 * size:.0f}px;--fs:{size:.0f}px;--c:{colour};{out}">'
+            f'<i class="dot"></i><span>{html.escape(spec["mot"])}</span></div>')
+    return X.layer(cid, start, end, track, Z_POSTER, body)
+
+
+def pills_end(rows: list, index: int, reach: int, blocks: list) -> float:
+    """Les pastilles restent 0,3 s après le dernier mot, mais s'effacent sur une coupe qui montre une autre personne."""
+    last = rows[min(index + reach, len(rows) - 1)]["t1"]
+    who = S0.block_at(last - .02, blocks)["who"]
+    cut = next((b["t0"] for b in blocks if last - .02 < b["t0"] <= last + .3 and b["who"] != who), None)
+    return cut if cut is not None else last + .3
+
+
+def pills_layer(cid: str, row: dict, rows: list, index: int, track: int, blocks: list) -> tuple:
+    reach = row.get("etendre", 0)
+    items = [(p["texte"], find_word(rows, index, reach, C.token(p["mot"]))["start"] - LEAD_S) for p in row["pastilles"]]
+    start = max(min(at for _t, at in items) - .06, 0)
+    end = pills_end(rows, index, reach, blocks)
+    delays, last = [], -1.0
+    for _text, at in items:
+        last = max(at - start, last + STAGGER_S)
+        delays.append(last)
+    cells = "".join(f'<span class="pl" style="--a:{d:.3f}s">{html.escape(t)}</span>' for (t, _a), d in zip(items, delays))
+    body = f'<div class="pls" style="--o:{max(end - start - OUT_S, 0):.3f}s">{cells}</div>'
+    return X.layer(cid, start, end, track, Z_UI, body), start, end, [start + d + LEAD_S for d in delays]
+
+
+def draw_keyframes(name: str, span: float, stops: list) -> str:
+    """La courbe se révèle de gauche à droite par un volet, palier par palier : chacun part sur son mot et dure MOVE_S, en courbe de déplacement."""
+    hidden = "clip-path: inset(-8px 100% -8px -8px);"
+    steps = [f"0% {{ {hidden} }}"]
+    shown = 0.0
+    for at, fraction in stops:
+        a, b = at / span * 100, min((at + MOVE_S) / span * 100, 100)
+        steps.append(f"{a:.2f}% {{ clip-path: inset(-8px {100 * (1 - shown):.1f}% -8px -8px); animation-timing-function: {EASE_MOVE}; }}")
+        steps.append(f"{b:.2f}% {{ clip-path: inset(-8px {100 * (1 - fraction):.1f}% -8px -8px); }}")
+        shown = fraction
+    steps.append(f"100% {{ clip-path: inset(-8px {100 * (1 - shown):.1f}% -8px -8px); }}")
+    return f"<style>@keyframes {name} {{ {' '.join(steps)} }}</style>"
+
+
+def card_layers(cid: str, row: dict, rows: list, index: int, track: int) -> tuple:
+    card = row["carte"]
+    reach = card.get("etendre", 0)
+    word = lambda token, nth=1: find_word(rows, index, reach, C.token(token), nth)
+    start = word(card["valeur"])["start"] - LEAD_S
+    flip = word(card["bascule"])["start"]
+    line = card["ligne"]
+    line_start = word(line["mot"])["start"]
+    stop = word(card["fin"]["mot"], card["fin"].get("n", 1))
+    end = stop["end"] + card.get("tenir", .25)
+    span = end - start
+    out = f"--o:{max(span - OUT_S, 0):.3f}s"
+    f = f"--f:{flip - start:.3f}s"
+    left = (f'<div class="cd l" style="--a:0s;{out}"><small class="s1" style="{f}">{html.escape(card["etiquette"])}</small>'
+            f'<small class="s2" style="{f}">{html.escape(card["etiquette_apres"])}</small>'
+            f'<span class="val v1" style="{f}">{html.escape(card["valeur"])}</span>'
+            f'<span class="val v2" style="{f}">{html.escape(card["bascule"])}</span></div>')
+    stops = [(word(m, n)["start"] - start, frac) for m, n, frac in line["paliers"]]
+    name = f"{cid}-line"
+    right = (f'<div class="cd r" style="--a:{line_start - start - LEAD_S:.3f}s;{out}"><small>{html.escape(line["titre"])}</small>'
+             f'<div class="rv" style="animation: {name} {span:.3f}s linear both"><svg viewBox="0 0 396 66"><path class="ln" d="{CHART}"></path></svg></div></div>')
+    layer = X.layer(cid, start, end, track, Z_UI, draw_keyframes(name, span, stops) + left + right)
+    return layer, start, end, flip, line_start
+
+
+def tag_layer(cid: str, spec: dict, at: float, length: float, track: int) -> str:
+    sub = f'<span>{html.escape(spec["sous"])}</span>' if spec.get("sous") else ""
+    body = f'<div class="ntag" style="--o:{max(length - OUT_S, 0):.3f}s"><b>{html.escape(spec["texte"])}</b>{sub}</div>'
+    return X.layer(cid, at, at + length, track, Z_TAG, body)
+
+
+def caption_blocks(rows: list, blocks: list, duration: float) -> list:
+    """Blocs de sous-titres : (identifiant, lignes, début, fin, haut, plan, mots en rouge). Un mot en rouge au plus, là où la ligne le demande (`cles`)."""
+    out = []
+    for i, row in enumerate(rows):
+        if row.get("sans_texte"):
+            continue
+        spoken = row["_words"]
+        keys = {"".join(c for c in C.token(k) if c.isalpha()) for k in row.get("cles", [])}
+        following = rows[i + 1]["t0"] if i + 1 < len(rows) else duration
+        if row.get("texte"):
+            block = S0.block_at(row["t0"], blocks)
+            end = min(row["t1"] + .45, following, S0.block_at(row["t1"] - .02, blocks)["t1"])
+            out.append((f"tx{i}", S0.explicit_lines(row, spoken), spoken[0]["start"], end, row.get("y") or S0.TEXT_TOP[block["layout"]], block, keys))
+            continue
+        for k, group in enumerate(S0.auto_groups(spoken)):
+            start = group[0]["start"]
+            block = S0.block_at(start, blocks)
+            end = min(group[-1]["end"] + .4, following, block["t1"])
+            out.append((f"tx{i}_{k}", [("cap", [(w["text"], w["start"]) for w in group])], start, end, S0.TEXT_TOP[block["layout"]], block, keys))
+    return out
+
+
+def caption_layers(rows: list, blocks: list, duration: float, ink_spans: list) -> list:
+    """Sous-titres a14s_v1 : blancs sur l'image, à l'encre sur une feuille de papier. Le bloc est coupé aux instants où la feuille passe sur leur zone ;
+    dans la suite d'un bloc, les mots déjà dits sont affichés d'emblée (délai négatif), sans rejouer leur entrée."""
+    out, track = [], S0.TRACK_TEXT
+    for cid, lines, start, end, top, block, keys in caption_blocks(rows, blocks, duration):
+        for n, (a, b, world, follows) in enumerate(pieces(start, end, ink_spans)):
+            layer = X.stack(cid if n == 0 else f"{cid}s{n}", lines, a, b, track, top, world, keys)
+            out.append(S0.on_seam(layer.replace("--a:0.000s", "--a:-1s") if follows else layer, block))
+            track += 1
+    return out
+
+
+def plan_sounds(clip: str, clip_dir: Path, duration: float, events: list) -> list:
+    """Six sons doux au plus : chacun sur un événement visuel, jamais de remplissage, un silence avant la chute."""
+    roles = M.event_roles()
+    S.OUT, S.ROOT = clip_dir, ROOT
+    SFX.ROLES_V2, SFX.END_SOUNDS = roles, ["end_tink"]
+    SFX.MAX_SOUNDS_V2, SFX.GAP_V2 = MAX_SOUNDS, M.EVENT_SOUND_GAP_S
+    candidates = [c for c in events if c[0] != "end"] + [("end", duration - SOUND_END_LEAD_S)]
+    return SFX.plan_v2(clip, duration, candidates, clip_dir / "assets" / "sfx" / "voice.wav")
+
+
+def narrow_font() -> ImageFont.FreeTypeFont:
+    font = ImageFont.truetype(str(FONTS / "bahnschrift.ttf"), 100)
+    font.set_variation_by_axes([700, 75])
+    return font
+
+
+def scene_word_size(text: str) -> float:
+    return min(SCENE_CHART_W / (narrow_font().getlength(text.upper()) / 100), SCENE_WORD_MAX)
+
+
+def wrap_words(text: str, size: float, width: float) -> list:
+    font = narrow_font()
+    lines, current = [], ""
+    for word in text.upper().split():
+        trial = f"{current} {word}".strip()
+        if current and font.getlength(trial) / 100 * size > width:
+            lines.append(current)
+            current = word
+        else:
+            current = trial
+    return [*lines, current]
+
+
+def sheet_layer(cid: str, start: float, exit_at: float, track: int, body: str) -> tuple:
+    """Feuille de papier : monte du bas en 420 ms, tient, repart par le haut en 300 ms à partir de `exit_at`."""
+    end = exit_at + SHEET_OUT_S
+    return X.layer(cid, start, end, track, Z_SHEET, f'<div class="sheet" style="--o:{exit_at - start:.3f}s">{body}</div>'), end
+
+
+def free_pay_scene(cid: str, row: dict, rows: list, index: int, track: int) -> dict:
+    """Scène plein cadre : un grand mot qui passe de `valeur` à `bascule` (en rouge), et la courbe qui monte avec les mots dits."""
+    card = row["carte"]
+    reach = card.get("etendre", 0)
+    word = lambda token, nth=1: find_word(rows, index, reach, C.token(token), nth)
+    start = word(card["valeur"])["start"] - LEAD_S
+    flip = word(card["bascule"])["start"]
+    line = card["ligne"]
+    line_start = word(line["mot"])["start"]
+    stop = word(card["fin"]["mot"], card["fin"].get("n", 1))
+    exit_at = stop["end"] + card.get("tenir", 0)
+    span = exit_at + SHEET_OUT_S - start
+    size = min(scene_word_size(card["valeur"]), scene_word_size(card["bascule"]))
+    flip_style = f"--f:{flip - start:.3f}s"
+    stops = [(word(m, n)["start"] - start, frac) for m, n, frac in line["paliers"]]
+    name = f"{cid}-line"
+    closing = line.get("etiquette_fin")
+    closing_at = word(closing["mot"])["start"] - LEAD_S if closing else None
+    body = (draw_keyframes(name, span, stops)
+            + f'<small class="lab s1" style="{flip_style}">{html.escape(card["etiquette"])}</small>'
+            + f'<small class="lab s2" style="{flip_style}">{html.escape(card["etiquette_apres"])}</small>'
+            + f'<span class="hv v1" style="--fs:{size:.0f}px;{flip_style}">{html.escape(card["valeur"])}</span>'
+            + f'<span class="hv v2" style="--fs:{size:.0f}px;{flip_style}">{html.escape(card["bascule"])}</span>'
+            + '<i class="rule"></i>'
+            + f'<small class="clab" style="left:{PAGE_LEFT}px;top:1030px;--a:{line_start - start - LEAD_S:.3f}s">{html.escape(line["titre"])}</small>'
+            + f'<div class="rv" style="animation: {name} {span:.3f}s linear both"><svg viewBox="0 0 {SCENE_CHART_W} {SCENE_CHART_H}">'
+            + f'<path class="ln" d="{SCENE_CHART}"></path></svg></div>'
+            + (f'<small class="clab" style="right:{PAGE_LEFT}px;top:{SCENE_CHART_TOP - 70}px;--a:{closing_at - start:.3f}s">'
+               f'{html.escape(closing["texte"])}</small>' if closing else ""))
+    layer, end = sheet_layer(cid, start, exit_at, track, body)
+    return {"layer": layer, "start": start, "exit": exit_at, "events": [("scene", start), ("detail", flip)],
+            "graphics": [start, line_start, flip] + ([closing_at] if closing else [])}
+
+
+def list_layout(items: list) -> tuple:
+    """La plus grande taille de lettres pour laquelle la liste tient entre LIST_TOP et LIST_BOTTOM : (taille, [(y, lignes)])."""
+    for size in range(170, 109, -2):
+        wrapped = [wrap_words(text, size, LIST_TEXT_W) for text, _at in items]
+        heights = [len(lines) * size * .9 for lines in wrapped]
+        if sum(heights) + LIST_GAP * (len(items) - 1) <= LIST_BOTTOM - LIST_TOP:
+            break
+    top, placed = LIST_TOP, []
+    for lines, height in zip(wrapped, heights):
+        placed.append((top, lines))
+        top += height + LIST_GAP
+    return size, placed
+
+
+def list_scene(cid: str, row: dict, rows: list, index: int, track: int) -> dict:
+    """Scène plein cadre : l'étiquette, puis chaque élément de la liste au moment où il est dit ; le point rouge suit le dernier."""
+    spec = row["liste"]
+    reach = spec.get("etendre", 0)
+    word = lambda token, nth=1: find_word(rows, index, reach, C.token(token), nth)
+    start = word(spec["etiquette"]["mot"])["start"] - LEAD_S
+    items = [(item["texte"], word(item["mot"])["start"] - LEAD_S) for item in spec["elements"]]
+    stop = word(spec["fin"]["mot"], spec["fin"].get("n", 1))
+    exit_at = stop["end"] + spec.get("tenir", 0)
+    size, placed = list_layout(items)
+    cells = []
+    for k, ((_text, at), (top, lines)) in enumerate(zip(items, placed)):
+        gone = items[k + 1][1] - start if k + 1 < len(items) else 99
+        cells.append(f'<div class="itm" style="top:{top:.0f}px;--fs:{size}px;--a:{at - start:.3f}s"><i class="dot" style="--d:{gone:.3f}s"></i>'
+                     f'<span>{"<br>".join(html.escape(text) for text in lines)}</span></div>')
+    label = f'<small class="lab">{html.escape(spec["etiquette"]["texte"])}</small>'
+    layer, end = sheet_layer(cid, start, exit_at, track, label + "".join(cells))
+    appear = [at + LEAD_S for _text, at in items]
+    return {"layer": layer, "start": start, "exit": exit_at, "events": [("scene", start)] + [("detail", at) for at in appear], "graphics": [start, *appear]}
+
+
+def pieces(start: float, end: float, ink_spans: list) -> list:
+    """Coupe un bloc de sous-titres aux instants où une feuille recouvre ou libère leur zone : (début, fin, monde, est_une_suite)."""
+    cuts = sorted({t for a, b in ink_spans for t in (a, b) if start < t < end})
+    edges = [start, *cuts, end]
+    out = []
+    for n, (a, b) in enumerate(zip(edges, edges[1:])):
+        world = "ink" if any(s <= (a + b) / 2 < e for s, e in ink_spans) else "real"
+        out.append((a, b, world, n > 0))
+    return out
+
+
+def write_report(clip_dir: Path, card: dict, state: dict, rows: list, graphics: list, changes: list) -> None:
+    accents = [{"t": round(r["t0"], 2), "kind": r["camera"]} for r in rows if r.get("camera") not in (None, False, "aucune")]
+    accents += [{"t": round(t, 2), "kind": "graphique"} for t in graphics]
+    words = state["words"]
+    data = {"duration": round(state["duration"], 2), "holds": len(card.get("tenir", [])), "accents": accents,
+            "pauses": [round(b["start"] - a["end"], 2) for a, b in zip(words, words[1:])], "scenes": sorted({round(t, 2) for t in changes}),
+            "frames": [{"t": round(b["t0"], 2), "end": round(b["t1"], 2), "layout": b["layout"], "step": b["step"], "who": b["who"]} for b in state["blocks"]]}
+    (clip_dir / "events.json").write_text(json.dumps(data), encoding="utf-8")
+
+
+def stage_page(name: str) -> None:
+    card = C.load(name)
+    clip_dir = S0.clip_dir_of(card)
+    V.install(clip_dir)
+    state = json.loads((clip_dir / "state.json").read_text(encoding="utf-8"))
+    montage = E.build_montage(card)
+    if abs(montage.duration - state["duration"]) > 1e-3:
+        raise SystemExit("le montage a changé : refaire l'étape base")
+    blocks, words, duration = state["blocks"], montage.words, state["duration"]
+    rows = C.resolve(card, words)
+    for row in rows:
+        row["_words"] = S0.row_words(row, words)
+    check_texts(rows)
+    faces = json.loads((clip_dir / "faces.json").read_text(encoding="utf-8"))
+    windows = json.loads((clip_dir / "windows.json").read_text(encoding="utf-8"))
+    layers, graphics, changes, events, ink_spans, track = [], [], [], [], [], TRACK_UI
+    hair_top = hair_top_of(rows, windows, clip_dir)
+    print(f"sommet des cheveux (silhouette) : {hair_top:.0f} px")
+    for window in windows:
+        layers.append(X.person(f"person{window['id']}", f"assets/video/person_{window['id']}.webm", window["start"], window["end"], track, ""))
+        track += 1
+    for i, row in enumerate(rows):
+        spec = row.get("affiche")
+        if spec:
+            centre = poster_center(hair_top, poster_size(spec["mot"]))
+            first = bool(spec.get("premier"))
+            start = 0.0 if first else find_word(rows, i, 0, C.token(spec["depuis"]))["start"] - LEAD_S if spec.get("depuis") else row["t0"]
+            hold = not first
+            end = duration if hold else row["t1"] + .3
+            layers.append(poster_layer(f"big{i}", spec, start, end, track, centre, first, hold))
+            track += 1
+            graphics.append(start)
+            changes += [start] + ([] if hold else [end])
+            events.append(("mot", start + .1 if first else start))
+        if row.get("pastilles"):
+            layer, start, end, appear = pills_layer(f"pills{i}", row, rows, i, track, blocks)
+            layers.append(layer)
+            track += 1
+            graphics += appear
+            changes += [start, end]
+            events.append(("detail", appear[0]))
+        if row.get("carte") and not row["carte"].get("plein"):
+            layer, start, end, flip, line_start = card_layers(f"card{i}", row, rows, i, track)
+            layers.append(layer)
+            track += 1
+            graphics += [start, line_start, flip]
+            changes += [start, end]
+            events.append(("detail", flip))
+        builders = [free_pay_scene] if (row.get("carte") or {}).get("plein") else []
+        builders += [list_scene] if row.get("liste") else []
+        for build in builders:
+            scene = build(f"scene{i}", row, rows, i, track)
+            layers.append(scene["layer"])
+            track += 1
+            graphics += scene["graphics"]
+            changes += [scene["start"], scene["exit"]]
+            events += scene["events"]
+            ink_spans.append((scene["start"] + SWAP_IN_S, scene["exit"] + SWAP_OUT_S))
+    tags = S0.auto_tags(blocks, windows, card)
+    for k, (spec, at, length) in enumerate(tags):
+        layers.append(tag_layer(f"tag{k}", spec, at, length, track + k))
+        graphics.append(at)
+    captions = caption_layers(rows, blocks, duration, ink_spans)
+    sounds = plan_sounds(card["clip"], clip_dir, duration, events)
+    video = (f'<video id="base" class="clip" src="assets/video/base.mp4" muted playsinline data-start="0" data-duration="{duration:.3f}" '
+             f'data-media-start="0" data-track-index="0" data-volume="0"></video>')
+    voice = (f'<audio id="voice" src="assets/sfx/voice.wav" data-start="0" data-duration="{duration:.3f}" data-media-start="0" '
+             f'data-track-index="9" data-volume="1" data-audio-group="master"></audio>')
+    body = "\n".join([video, *layers, *captions, voice, S.sfx_tags(sounds)])
+    page = (f'<!doctype html>\n<html lang="en" data-resolution="portrait">\n<head>\n<meta charset="UTF-8" />\n'
+            f'<meta name="viewport" content="width=1080, height=1920" />\n<title>{card["clip"]}</title>\n'
+            f'<style>:root {{ --accent: {SIGNAL}; }}{B.CSS}{X.FX_CSS}{H.HYBRID_CSS}{V.VARIETE_CSS}{SIGNAL_CSS}</style>\n</head>\n<body>\n'
+            f'<div id="root" data-composition-id="smj-{card["clip"]}" data-start="0" data-width="1080" data-height="1920" '
+            f'data-duration="{duration:.3f}" data-no-timeline>\n{body}\n</div>\n</body>\n</html>\n')
+    (clip_dir / "index.html").write_text(page, encoding="utf-8")
+    write_report(clip_dir, card, state, rows, graphics, changes)
+    print(f"{card['clip']}: {len(layers)} calques graphiques, {len(captions)} blocs de texte, {len(sounds)} sons, {duration:.1f} s")
+
+
+if __name__ == "__main__":
+    {"page": stage_page}[sys.argv[2]](sys.argv[1])

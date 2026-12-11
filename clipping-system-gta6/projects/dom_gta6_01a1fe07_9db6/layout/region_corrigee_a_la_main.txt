@@ -1,0 +1,5 @@
+Région de la facecam corrigée à la main le 21 nov. 2026.
+Avant : [0.0, 0.0, 0.4625, 0.4556]
+Après : [0.0, 0.0, 0.2812, 0.4]
+La détection englobait aussi le menu du jeu sous la webcam (0,46 x 0,46) ; la webcam mesure 0,28 x 0,40 comme dans les autres vidéos.
+L'ancien fichier est gardé : source_layout.avant_region_manuelle.json

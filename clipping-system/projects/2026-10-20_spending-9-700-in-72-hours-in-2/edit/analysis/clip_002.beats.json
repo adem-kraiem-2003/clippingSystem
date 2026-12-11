@@ -1,0 +1,76 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_000627",
+    "last": "w_000635",
+    "start": 0.0,
+    "end": 1.996,
+    "text": "If they got pina coladas, I gotta have one.",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_000640",
+    "last": "w_000640",
+    "start": 3.356,
+    "end": 3.696,
+    "text": "best.",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_000665",
+    "last": "w_000667",
+    "start": 9.636,
+    "end": 10.176,
+    "text": "Puerto Rico, I",
+    "evidence": "nom propre « Puerto Rico, I »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_000665",
+    "last": "w_000666",
+    "start": 9.636,
+    "end": 9.996,
+    "text": "Puerto Rico,",
+    "evidence": "lieu « puerto rico »",
+    "confidence": 0.6,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "question",
+    "first": "w_000685",
+    "last": "w_000687",
+    "start": 13.576,
+    "end": 14.056,
+    "text": "Like, you know?",
+    "evidence": "phrase interrogative",
+    "confidence": 0.6,
+    "motions": []
+  }
+]

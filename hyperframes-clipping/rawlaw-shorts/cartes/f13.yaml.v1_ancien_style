@@ -1,0 +1,135 @@
+clip: f13
+sujet: WHAT WOULD GOOGLE DO IF IT WERE A LAW FIRM?
+source:
+- 2964.3
+- 3013.85
+ouverture:
+- 3005.95
+- 3010.95
+hote:
+- - 2969.8
+  - 2970.2
+- - 2982.85
+  - 2983.4
+retirer: []
+mots_cles:
+- luck
+- google
+- risk
+- disruptor
+- nationwide
+lignes:
+- phrase: with those outsized risks comes outsized luck
+  camera: punch
+  intensite: 2
+  raison: la promesse
+  fx:
+    type: derriere
+    mot: LUCK
+    couleur: or
+  texte:
+  - sm:with those outsized risks
+  - xl:comes outsized luck
+  son: statement
+  animation: LUCK géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: listen disruptors take chances
+  camera: aucune
+  intensite: 2
+  raison: il pose sa philosophie
+  fx:
+    type: arc
+  son: transition
+  animation: mots en arc qui sortent de derrière la tête
+  graphique: —
+  image_ia: —
+- phrase: i'm a disruptor by heart
+  camera: punch
+  intensite: 2
+  raison: son identité
+  texte:
+  - sm:i'm a
+  - xl:disruptor
+  - sm:by heart
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: my big vision was the google law firm
+  camera: poussee
+  intensite: 2
+  raison: la grande idée
+  fx:
+    type: derriere
+    mot: GOOGLE
+    couleur: or
+  texte:
+  - sm:my big vision was
+  - xl:the google law firm
+  animation: GOOGLE géant derrière la tête
+  graphique: mot géant derrière le sujet
+  image_ia: —
+- phrase: what would google do if it was a law firm
+  camera: aucune
+  intensite: 2
+  raison: une image pour l'idée
+  fx:
+    type: papier
+    image: cabinet
+    decalage: 0
+    sans_personne: true
+  texte:
+  - sm:what would google do
+  - xl:if it was a law firm
+  son: transition
+  animation: monde papier, image cabinet
+  graphique: —
+  image_ia: cabinet
+  y: 1330
+- phrase: to have a law firm nationwide it just wasn't done before
+  camera: punch
+  intensite: 2
+  raison: son affirmation, présentée comme telle
+  texte:
+  - sm:to have a law firm
+  - xl:nationwide
+  - sm:it just wasn't done before
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: you have to take outsized chances and outsized risk
+  camera: poussee
+  intensite: 3
+  raison: la montée
+  texte:
+  - sm:you have to take
+  - md:outsized chances
+  - xl:and outsized risk
+  son: riser
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: and with those outsized risks comes outsized luck
+  camera: punch
+  intensite: 3
+  raison: la phrase d'ouverture revient
+  texte:
+  - sm:and with those outsized risks
+  - xl:comes outsized luck
+  son: payoff
+  animation: texte animé
+  graphique: —
+  image_ia: —
+- phrase: there is a path to luck
+  camera: poussee
+  intensite: 2
+  raison: le ruban dessine le chemin
+  fx:
+    type: ruban
+  texte:
+  - sm:there is
+  - xl:a path to luck
+  son: end
+  animation: ruban qui s'enroule autour de la personne
+  graphique: —
+  image_ia: —

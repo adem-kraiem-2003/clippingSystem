@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Écran recouvert : glisse un peu vers la gauche, sous le nouvel écran. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@interpolator/ease_out"
+    android:shareInterpolator="true">
+    <translate
+        android:duration="300"
+        android:fromXDelta="0"
+        android:toXDelta="-4%p" />
+</set>

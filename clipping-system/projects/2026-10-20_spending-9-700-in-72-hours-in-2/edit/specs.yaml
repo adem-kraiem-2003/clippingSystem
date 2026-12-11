@@ -1,0 +1,769 @@
+# Spécifications d'édition du lot « Spending $9,700 in 72 hours » (campagne juvon) : style 1 Cinematic Podcast
+# Shorts sur les 8 clips (accroche en haut, sous-titres kinetic mot par mot, B-roll de la vlog, listes animées
+# HyperFrames de edit/motion_lists.yaml, zooms légers, effets discrets).
+# Versions précédentes : edit/history/specs.first_pass.yaml, edit/history/specs.three_styles.yaml.
+# Musique : à ajouter quand les pistes libres de droits seront fournies.
+clips:
+  clip_001:
+    types:
+    - funny
+    - story
+    emotion: funny
+    pace: fast
+    summary: Il se vante d'être un pilote de F1, rate la sortie une seconde plus tard, perd sept minutes, puis veut quand
+      même emménager à Porto Rico.
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : accroche, sous-titres kinetic, la sortie ratée devient une liste qui s''accumule, route de Porto Rico
+      en B-roll'
+    moments:
+    - phrase: i might be the best driver in the world
+      kind: hook
+      note: la vantardise
+    - phrase: just missed the exit
+      kind: punchline
+      note: la sortie ratée
+    - phrase: just added seven minutes
+      kind: reaction
+      note: le coût
+    - phrase: thinking about moving out here
+      kind: payoff
+      note: la chute
+    payoff:
+    - nah i aint gonna lie
+    - '@end'
+    pauses:
+    - 0.8
+    - 0.3
+    pauses_reason: 'garder le silence avant « Oh, fuck » : c''est le temps comique'
+    zooms:
+    - at: just missed the exit
+      strength: subtle
+      ease: snap
+      reason: la sortie ratée
+    - at: 37 minutes away now
+      strength: subtle
+      ease: snap
+      reason: le total
+    - at: i dont agree as fuck
+      until: i dont agree as fuck
+      strength: subtle
+      ease: snap
+      reason: la faim comme excuse
+    captions:
+      preset: pop
+      corrections:
+        i dont agree: I'm|hungry
+        fuck*: f***
+        dead ass: dead|a**
+      emphasis:
+      - best driver
+      - F1
+      - exit
+      - seven minutes
+      - '37'
+      - moving
+      hide:
+      - phrase: fuck@6.8
+        reason: probablement non prononcé (p = 0,17 ; absent de la seconde passe)
+      position: box_lower
+      neutral:
+      - dead ass
+    overlays:
+    - text: Best driver... until the exit
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot (gros mots masqués), liste animée du détour, B-roll de route,
+      zooms légers, effets discrets, aparté coupé
+    broll:
+    - at: just missed
+      until: away now
+      reason: le détour en trois temps
+      asset: juvon_001_detour
+      layout: top_half
+    - at: nah i aint
+      until: moving out here
+      reason: 'plans de rues de Porto Rico à la place du plan large sans visage : l''envie de s''y installer'
+      asset: pr_street_mobil
+      layout: full
+    sfx:
+    - at: just missed
+      sound: whoosh
+      level: subtle
+      reason: entrée de la liste
+    - at: 37 minutes
+      sound: pop
+      level: subtle
+      reason: le compte final
+    cuts:
+    - phrase: 30 oh my god
+      reason: aparté redondant avec « 37 minutes away »; plan sans visage
+      transition: cut
+    reframe: track
+  clip_002:
+    types:
+    - funny
+    - story
+    emotion: funny
+    pace: fast
+    summary: 'Il note une piña colada 6,5 sur 10 puis glisse vers une leçon de vie : parfois il faut sauter dans le vide.'
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : la note de la piña colada en motion design, puis le saut dans le vide illustré par la vlog'
+    moments:
+    - phrase: if they got pina coladas
+      kind: hook
+      note: l'envie
+    - phrase: like a six and a half
+      kind: punchline
+      note: la note tiède
+    - phrase: just jump off the ledge
+      kind: claim
+      note: la morale
+    - phrase: know where lifes gonna take you
+      kind: payoff
+      note: la conclusion
+    payoff:
+    - sometimes you gotta take that
+    - '@end'
+    pauses:
+    - 0.45
+    - 0.25
+    pauses_reason: resserrer le silence avant la morale
+    cuts:
+    - phrase: like you know
+      reason: remplissage avant la morale
+      transition: punch_in
+    zooms:
+    - at: know where lifes gonna take you
+      until: '@end'
+      strength: subtle
+      ease: smooth
+      reason: la conclusion
+    captions:
+      preset: pop
+      corrections:
+        little@15: leap of
+        i dont know: I don't||know
+        fuck: f***
+      emphasis:
+      - coladas
+      - six and a half
+      - jump
+      - faith
+      position: box_lower
+    overlays:
+    - text: Sometimes you gotta just jump
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot, note animée (6,5/10), deux plans de la vlog en illustration,
+      zoom léger, effets discrets
+    broll:
+    - at: its like a six
+      until: half
+      reason: la note du cocktail
+      asset: juvon_002_pina
+      layout: top_half
+    - at: sometimes you gotta just
+      until: ledge and do it
+      reason: le saut dans le vide
+      asset: palm_pool_aerial
+      layout: full
+    sfx:
+    - at: its like a six
+      sound: pop
+      level: subtle
+      reason: la note
+    - at: sometimes you gotta just
+      sound: transition
+      level: subtle
+      reason: passage au plan aérien
+  clip_003:
+    types:
+    - story
+    - educational
+    emotion: calm
+    pace: fast
+    summary: Il raconte comment ses clips postés au lycée, sans montrer son visage, sont devenus un vrai modèle économique.
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : récit de parcours en trois étapes, liste animée qui revient trois fois, retour au présentateur entre
+      les étapes'
+    start: i started like
+    moments:
+    - phrase: i started like recording clips
+      kind: hook
+      note: le point de départ
+    - phrase: technically faceless youtube
+      kind: claim
+      note: le concept
+    - phrase: business model that people actually live off of
+      kind: payoff
+      note: la découverte
+    - phrase: damn im already doing this
+      kind: reaction
+      note: le déclic
+    payoff:
+    - and i found out it was a business model
+    - '@end'
+    pauses:
+    - 0.5
+    - 0.3
+    pauses_reason: aucun silence long à resserrer
+    zooms:
+    - at: technically faceless youtube
+      strength: subtle
+      ease: smooth
+      reason: le concept
+    - at: business model
+      until: live off of
+      strength: subtle
+      ease: smooth
+      reason: la découverte
+    captions:
+      preset: pop
+      corrections:
+        and then: '|And then'
+      emphasis:
+      - faceless youtube
+      - business model
+      - live off of
+      - damn
+      hide:
+      - phrase: so@8
+        reason: mot doublé (« So So »)
+      position: box_lower
+      green:
+      - business model
+    overlays:
+    - text: How I started faceless YouTube
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot, liste animée « How it started » en trois temps, zooms légers,
+      effets discrets
+    broll:
+    - at: i was recording
+      until: together
+      reason: étape 1
+      asset: juvon_003_start_a
+      layout: top_half
+    - at: so i was getting views
+      until: know
+      reason: étape 2
+      asset: juvon_003_start_b
+      layout: top_half
+    - at: and i found
+      until: of
+      reason: étape 3
+      asset: juvon_003_start_c
+      layout: top_half
+    sfx:
+    - at: i was recording
+      sound: whoosh
+      level: subtle
+      reason: entrée de la liste
+    - at: so i was getting views
+      sound: pop
+      level: subtle
+      reason: étape 2
+    - at: business model
+      sound: pop
+      level: subtle
+      reason: étape 3
+  clip_004:
+    types:
+    - funny
+    - reaction
+    emotion: funny
+    pace: medium
+    summary: 'Verdict sur la cuisine dominicaine : 6 sur 10 au total, 7 pour la queue de bœuf, 3 pour le reste.'
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : trois notes dans un tableau animé (barres), sous-titres kinetic'
+    moments:
+    - phrase: real oxtails gang
+      kind: hook
+      note: la queue de bœuf
+    - phrase: im not a dominican food type of guy
+      kind: claim
+      note: l'aveu
+    - phrase: six out of 10 overall
+      kind: punchline
+      note: la note globale
+    - phrase: the other shit was probably like a three
+      kind: payoff
+      note: la chute
+    payoff:
+    - oxtail was probably like a seven
+    - '@end'
+    pauses:
+    - 0.5
+    - 0.35
+    pauses_reason: resserrer le silence sur les plats, garder un temps avant la chute
+    zooms:
+    - at: six out of 10 overall
+      strength: subtle
+      ease: smooth
+      reason: la note globale
+    - at: like a three
+      until: '@end'
+      strength: subtle
+      ease: snap
+      reason: la chute
+    captions:
+      preset: pop
+      emphasis:
+      - oxtails
+      - six out of 10
+      - seven
+      - three
+      corrections:
+        shit: sh*t
+      position: box_lower
+      green:
+      - seven
+      red:
+      - three
+    overlays:
+    - text: 'Honest review: Dominican food'
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot (gros mot masqué), tableau de notes animé (6/10, 7/10, 3/10),
+      zooms légers, effets discrets
+    sfx:
+    - at: like a six
+      sound: pop
+      level: subtle
+      reason: première note
+    - at: like a three
+      sound: pop
+      level: subtle
+      reason: la chute
+    reframe: track
+    broll:
+    - at: '@start'
+      until: food wasnt
+      reason: 'le plateau d''oxtail arrive : ouverture cinématique'
+      asset: dr_food_tray
+      layout: full
+    - at: like a six
+      until: '@end'
+      reason: les trois notes
+      asset: juvon_004_scores
+      layout: top_half
+  clip_005:
+    types:
+    - narrative
+    - emotional
+    emotion: inspiring
+    pace: medium
+    summary: À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt
+      aurait échoué.
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : récit de vie en frise animée (16 ans, 21 ans), route en B-roll pour le travail quotidien'
+    moments:
+    - phrase: its easy to stay focused on what happens next
+      kind: hook
+      note: la pensée d'ouverture
+    - phrase: i had a dream to go to the nba
+      kind: context
+      note: le rêve
+    - phrase: became a millionaire at 21
+      kind: claim
+      note: le résultat
+    - phrase: i most likely wouldnt have been a millionaire at 21
+      kind: payoff
+      note: le retournement
+    payoff:
+    - if i would have start trying
+    - '@end'
+    pauses:
+    - 0.7
+    - 0.35
+    pauses_reason: resserrer la seule hésitation longue (« if I… »)
+    zooms:
+    - at: became a millionaire at 21
+      strength: subtle
+      ease: smooth
+      reason: le résultat
+    - at: i most likely wouldnt have been a millionaire at 21
+      until: '@end'
+      strength: subtle
+      ease: smooth
+      reason: le retournement final
+    captions:
+      preset: pop
+      emphasis:
+      - nba
+      - '16'
+      - dropping out
+      - wouldnt
+      - became a millionaire
+      position: box_lower
+      red:
+      - dropping out
+    overlays:
+    - text: At 16 he had two dreams
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot, photo NBA à halo vert, frise animée, B-roll de route, argent
+      et caisse enregistreuse à chaque « millionaire », zooms légers
+    broll:
+    - at: a dream to go to the nba
+      until: but i also
+      reason: le rêve de NBA en image
+      asset: halo_nba
+      layout: top_half
+    - at: another dream
+      until: graduated
+      reason: l'autre rêve
+      asset: juvon_005_timeline_a
+      layout: top_half
+    - at: i put in work
+      until: since the age of
+      reason: le travail de chaque jour, la route en pleine image
+      asset: forest_road_pov
+      layout: full
+    - at: so i ended up
+      until: millionaire at 21
+      reason: ce qui s'est passé à 21 ans
+      asset: juvon_005_timeline_b
+      layout: top_half
+    - at: millionaire@5
+      until: before i graduated
+      reason: argent qui jaillit sur « millionaire » (1)
+      asset: money_burst
+      layout: overlay
+    - at: millionaire@15
+      until: millionaire at 21@15
+      reason: argent qui jaillit sur « millionaire » (2)
+      asset: money_burst
+      layout: overlay
+    - at: millionaire@24
+      until: at 19
+      reason: argent qui jaillit sur « millionaire » (3)
+      asset: money_burst
+      layout: overlay
+    - at: millionaire@30
+      until: '@end'
+      reason: argent qui jaillit sur « millionaire » (4)
+      asset: money_burst
+      layout: overlay
+    sfx:
+    - at: millionaire@5
+      sound: notification
+      variant: cash_register
+      level: normal
+      reason: caisse enregistreuse sur « millionaire » (1)
+    - at: millionaire@15
+      sound: notification
+      variant: cash_register
+      level: normal
+      reason: caisse enregistreuse sur « millionaire » (2)
+    - at: millionaire@24
+      sound: notification
+      variant: cash_register
+      level: normal
+      reason: caisse enregistreuse sur « millionaire » (3)
+    - at: millionaire@30
+      sound: notification
+      variant: cash_register
+      level: normal
+      reason: caisse enregistreuse sur « millionaire » (4)
+  clip_006:
+    types:
+    - narrative
+    - educational
+    emotion: inspiring
+    pace: medium
+    summary: 'La gratification différée : le succès ne vient pas du jour au lendemain, il faut échouer beaucoup plus qu''on
+      ne réussit, vouloir aller vite garde fauché.'
+    strategy: STORYTELLING
+    profile: CLEAN
+    reason: 'Style 1 en version posée : monologue au crépuscule, trois règles en liste animée, route pour l''effort'
+    moments:
+    - phrase: delayed gratification is going to be your best friend
+      kind: hook
+      note: la thèse
+    - phrase: a get rich quick scheme is not real
+      kind: claim
+      note: le premier argument
+    - phrase: you have to fail more
+      kind: claim
+      note: le deuxième argument
+    - phrase: but trying to get success fast will keep you broke forever
+      kind: payoff
+      note: la conclusion
+    payoff:
+    - success is not easy
+    - '@end'
+    pauses:
+    - 0.5
+    - 0.25
+    pauses_reason: aucun silence long ; rythme de la voix conservé
+    cuts:
+    - phrase: this this this this
+      reason: répétition rhétorique raccourcie
+      transition: cut
+    - phrase: not wanting instant success will be your best friend to getting rich and to get to where you want to be
+      reason: répète la thèse d'ouverture
+      transition: cut
+    captions:
+      preset: pop
+      corrections:
+        goal@22: gold.
+      emphasis:
+      - delayed gratification
+      - overnight
+      - thousand times
+      - luck
+      - broke forever@45
+      position: box_lower
+      red:
+      - fools goal
+    overlays:
+    - text: Get rich quick keeps you broke
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot, deux règles en liste animée et l'or des fous en image à
+      halo vert, B-roll de route, zooms lents, effet discret
+    zooms:
+    - at: its luck because
+      strength: subtle
+      ease: smooth
+      reason: la chute du raisonnement
+    - at: but trying
+      until: '@end'
+      strength: subtle
+      ease: slow
+      reason: conclusion
+    broll:
+    - at: because success
+      until: overnight
+      reason: règle 1
+      asset: juvon_006_rules_a
+      layout: top_half
+    - at: you have to fail more
+      until: than you succeed
+      reason: règle 2
+      asset: juvon_006_rules_b
+      layout: top_half
+    - at: its really fools
+      until: its luck
+      reason: l'or des fous en image
+      asset: halo_pyrite
+      layout: top_half
+    - at: success is not easy
+      until: sacrifice
+      reason: la route difficile
+      asset: forest_road_pov
+      layout: top_half
+    sfx:
+    - at: because success
+      sound: whoosh
+      level: subtle
+      reason: entrée de la liste
+  clip_007:
+    types:
+    - funny
+    - reaction
+    emotion: funny
+    pace: fast
+    summary: 'Petit-déjeuner : pire chocolat chaud de sa vie, puis un désaccord sur le pain perdu qu''il juge le meilleur
+      qu''il ait goûté.'
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : le duel du petit-déjeuner en tableau animé, question finale'
+    moments:
+    - phrase: that is the worst hot chocolate
+      kind: hook
+      note: le verdict
+    - phrase: thats undrinkable
+      kind: reaction
+      note: l'exagération
+    - phrase: that was a 10 out of 10 french toast
+      kind: punchline
+      note: le retournement
+    - phrase: it was the best french toasters
+      kind: payoff
+      note: la chute
+    payoff:
+    - it was the best french toasters
+    - '@end'
+    pauses:
+    - 0.4
+    - 0.15
+    pauses_reason: enchaîner les répliques sans temps mort
+    cuts:
+    - phrase: breakfast probably like a
+      reason: phrase inachevée
+      transition: punch_in
+    zooms:
+    - at: 10 out of 10 french toast
+      strength: subtle
+      ease: snap
+      reason: le retournement
+    - at: best french toasters
+      until: '@end'
+      strength: subtle
+      ease: smooth
+      reason: la chute
+    captions:
+      preset: pop
+      corrections:
+        toasters i: toast sticks|I've
+        the way it: the way||it
+        it was the best: '|It was|the|best'
+        fucking: f***ing
+        shit*: sh*t
+      emphasis:
+      - worst
+      - undrinkable
+      - 10 out of 10
+      - french toast
+      position: box_lower
+      green:
+      - 10 out of 10
+    overlays:
+    - text: Hot chocolate vs French toast
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche en liste animée, sous-titres blancs mot par mot (gros mots masqués), tableau animé (imbuvable /
+      10/10), zooms légers, effets discrets
+    sfx:
+    - at: undrinkable
+      sound: hit
+      level: subtle
+      reason: le verdict
+    - at: 10 out of 10
+      sound: pop
+      level: subtle
+      reason: le retournement
+    reframe: track
+    broll:
+    - at: thats undrinkable
+      until: toast
+      reason: le verdict des deux plats
+      asset: juvon_007_breakfast
+      layout: top_half
+    - at: i dont like french toast
+      until: just not right
+      reason: le pain perdu en image
+      asset: halo_french_toast
+      layout: top_half
+  clip_008:
+    types:
+    - story
+    - funny
+    emotion: wholesome
+    pace: medium
+    summary: Il aurait voulu nager avec les dauphins et jouer avec les singes, n'a fait ni l'un ni l'autre et promet de mieux
+      planifier.
+    strategy: FAST_PACED
+    profile: CLEAN
+    reason: 'Style 1 : les deux choses ratées illustrées par une photo à halo vert quand il les cite'
+    start: i wanted to swim
+    moments:
+    - phrase: i wanted to swim with the dolphins
+      kind: hook
+      note: le premier regret
+    - phrase: i aint do neither one of them
+      kind: punchline
+      note: l'aveu
+    - phrase: i gotta organize better
+      kind: claim
+      note: la résolution
+    - phrase: i promise yall
+      kind: payoff
+      note: la promesse
+    payoff:
+    - i gotta organize better
+    - '@end'
+    pauses:
+    - 0.9
+    - 0.35
+    pauses_reason: garder le temps avant « I ain't do neither one of them »
+    zooms:
+    - at: i aint do neither one of them
+      strength: subtle
+      ease: smooth
+      reason: l'aveu
+    captions:
+      preset: pop
+      emphasis:
+      - dolphins
+      - monkeys
+      - neither
+      - planned out
+      corrections:
+        shit: sh*t
+      position: box_lower
+      red:
+      - neither
+    overlays:
+    - text: Two things I missed
+      until: '@end'
+      style: bar
+      position: bar_top
+      animation: fade
+      purpose: hook
+    original: 'Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits :
+      autorisation de la campagne Clingman Clips x Juvon'
+    added_value: accroche écrite, sous-titres blancs mot par mot (gros mot masqué), photos du dauphin et du singe à halo vert,
+      zoom léger, effets discrets
+    broll:
+    - at: dolphins
+      until: play with the
+      reason: le dauphin qu'il voulait voir
+      asset: halo_dolphin
+      layout: top_half
+    - at: monkeys
+      until: aint
+      reason: le singe avec qui il voulait jouer
+      asset: halo_monkey
+      layout: top_half
+    sfx:
+    - at: dolphins
+      sound: pop
+      level: subtle
+      reason: image du dauphin
+    - at: monkeys
+      sound: pop
+      level: subtle
+      reason: image du singe

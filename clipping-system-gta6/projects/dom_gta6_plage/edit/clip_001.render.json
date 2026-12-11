@@ -1,0 +1,1926 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "source": "D:\\clippingsystem\\clipping-system-gta6\\projects\\dom_gta6_plage\\clips_raw\\clip_001_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 30.0,
+  "source_duration": 44.0,
+  "edit_hash": "dc6ac7c37966736a46f6dd424e8395e5f30f729e3cb6d0de23686805d094f2ad",
+  "styles_hash": "93b3bf531f910c7c",
+  "strategy": "GTA_ADVANCED",
+  "profile": "DEFAULT",
+  "colors": {
+    "description": "Texte blanc, accent jaune, contour sombre : le profil de base de la chaîne",
+    "primary": "#FFFFFF",
+    "accent": "#FFD60A",
+    "stroke": "#000000",
+    "shadow": "#000000",
+    "box": "#000000",
+    "card": "#141414",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 1.4666666666666666,
+    "keep_end": 43.1,
+    "keep_methods": [
+      "margin",
+      "requested"
+    ],
+    "removals": [],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 1.4666666666666666,
+        "src_end": 43.1,
+        "out_start": 0.0,
+        "out_end": 41.63333333333333,
+        "transition": "cut"
+      }
+    ],
+    "duration": 41.63333333333333
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 41.63333333333333,
+      "layout": "gameplay_facecam_stack",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "hold",
+  "zooms": [
+    {
+      "start": 19.653333333333336,
+      "peak_start": 19.753333333333337,
+      "peak_end": 20.933333333333334,
+      "end": 21.633333333333333,
+      "factor": 1.16,
+      "reason": "« Who wants it? » : le groupe charge"
+    },
+    {
+      "start": 33.53333333333333,
+      "peak_start": 36.53333333333333,
+      "peak_end": 36.63333333333333,
+      "end": 37.333333333333336,
+      "factor": 1.16,
+      "reason": "Dom au sol, piétiné, jusqu'au passage au ralenti"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "events": [
+      {
+        "start": 0.15333333333333354,
+        "end": 0.7733333333333337,
+        "words": [
+          {
+            "id": "w_000001",
+            "text": "Hey,",
+            "start": 0.15333333333333354,
+            "end": 0.2293333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.7733333333333337,
+        "end": 1.3533333333333335,
+        "words": [
+          {
+            "id": "w_000002",
+            "text": "f***",
+            "start": 0.7733333333333337,
+            "end": 0.8733333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000003",
+            "text": "you.",
+            "start": 0.8733333333333333,
+            "end": 1.1533333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.253333333333334,
+        "end": 2.833333333333333,
+        "words": [
+          {
+            "id": "w_000004",
+            "text": "Yeah,",
+            "start": 2.253333333333334,
+            "end": 2.6133333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000005",
+            "text": "f***",
+            "start": 2.753333333333333,
+            "end": 2.833333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.833333333333333,
+        "end": 3.2733333333333334,
+        "words": [
+          {
+            "id": "w_000006",
+            "text": "you.",
+            "start": 2.833333333333333,
+            "end": 3.0133333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.2733333333333334,
+        "end": 3.6933333333333334,
+        "words": [
+          {
+            "id": "w_000007",
+            "text": "Oh,",
+            "start": 3.2733333333333334,
+            "end": 3.633333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.6933333333333334,
+        "end": 4.533333333333333,
+        "words": [
+          {
+            "id": "w_000008",
+            "text": "m***********.",
+            "start": 3.6933333333333334,
+            "end": 4.093333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.533333333333333,
+        "end": 4.933333333333334,
+        "words": [
+          {
+            "id": "w_000009",
+            "text": "So",
+            "start": 4.533333333333333,
+            "end": 4.8133333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000010",
+            "text": "what",
+            "start": 4.8133333333333335,
+            "end": 4.873333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000011",
+            "text": "do you",
+            "start": 4.873333333333333,
+            "end": 4.933333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.933333333333334,
+        "end": 5.433333333333334,
+        "words": [
+          {
+            "id": "w_000013",
+            "text": "want",
+            "start": 4.933333333333334,
+            "end": 5.033333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000014",
+            "text": "to",
+            "start": 5.033333333333333,
+            "end": 5.113333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000015",
+            "text": "do?",
+            "start": 5.113333333333333,
+            "end": 5.233333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.073333333333333,
+        "end": 6.513333333333334,
+        "words": [
+          {
+            "id": "w_000016",
+            "text": "Yeah,",
+            "start": 6.073333333333333,
+            "end": 6.3533333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000017",
+            "text": "you're",
+            "start": 6.413333333333333,
+            "end": 6.513333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.513333333333334,
+        "end": 6.693333333333333,
+        "words": [
+          {
+            "id": "w_000018",
+            "text": "going to",
+            "start": 6.513333333333334,
+            "end": 6.573333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000020",
+            "text": "hit",
+            "start": 6.573333333333332,
+            "end": 6.693333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 6.693333333333333,
+        "end": 7.053333333333334,
+        "words": [
+          {
+            "id": "w_000021",
+            "text": "me?",
+            "start": 6.693333333333333,
+            "end": 6.8533333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 7.7813333333333325,
+        "end": 8.173333333333334,
+        "words": [
+          {
+            "id": "w_000022",
+            "text": "F***",
+            "start": 7.7813333333333325,
+            "end": 7.8533333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000023",
+            "text": "you,",
+            "start": 7.8533333333333335,
+            "end": 8.133333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.173333333333334,
+        "end": 8.913333333333334,
+        "words": [
+          {
+            "id": "w_000024",
+            "text": "b****.",
+            "start": 8.173333333333334,
+            "end": 8.473333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.913333333333334,
+        "end": 10.093333333333334,
+        "words": [
+          {
+            "id": "w_000025",
+            "text": "F***",
+            "start": 8.913333333333334,
+            "end": 9.273333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000026",
+            "text": "you.",
+            "start": 9.273333333333333,
+            "end": 9.533333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.093333333333334,
+        "end": 10.513333333333334,
+        "words": [
+          {
+            "id": "w_000027",
+            "text": "M***********,",
+            "start": 10.093333333333334,
+            "end": 10.453333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.513333333333334,
+        "end": 10.993333333333334,
+        "words": [
+          {
+            "id": "w_000028",
+            "text": "what's",
+            "start": 10.513333333333334,
+            "end": 10.673333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000029",
+            "text": "up?",
+            "start": 10.673333333333334,
+            "end": 10.833333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.993333333333334,
+        "end": 11.333333333333334,
+        "words": [
+          {
+            "id": "w_000030",
+            "text": "You",
+            "start": 10.993333333333334,
+            "end": 11.153333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000031",
+            "text": "got",
+            "start": 11.153333333333332,
+            "end": 11.213333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000032",
+            "text": "all",
+            "start": 11.213333333333333,
+            "end": 11.333333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.333333333333334,
+        "end": 11.753333333333334,
+        "words": [
+          {
+            "id": "w_000033",
+            "text": "those",
+            "start": 11.333333333333334,
+            "end": 11.473333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000034",
+            "text": "f******",
+            "start": 11.473333333333333,
+            "end": 11.753333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 11.753333333333334,
+        "end": 12.533333333333333,
+        "words": [
+          {
+            "id": "w_000035",
+            "text": "muscles?",
+            "start": 11.753333333333334,
+            "end": 12.133333333333333,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 12.533333333333333,
+        "end": 13.133333333333333,
+        "words": [
+          {
+            "id": "w_000036",
+            "text": "Yo,",
+            "start": 12.533333333333333,
+            "end": 12.733333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000037",
+            "text": "beat",
+            "start": 12.833333333333334,
+            "end": 12.973333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000038",
+            "text": "my",
+            "start": 12.973333333333333,
+            "end": 13.133333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 13.133333333333333,
+        "end": 13.773333333333332,
+        "words": [
+          {
+            "id": "w_000039",
+            "text": "ass.",
+            "start": 13.133333333333333,
+            "end": 13.573333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.713333333333333,
+        "end": 15.613333333333332,
+        "words": [
+          {
+            "id": "w_000040",
+            "text": "B****,",
+            "start": 14.713333333333333,
+            "end": 15.073333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000041",
+            "text": "beat",
+            "start": 15.073333333333332,
+            "end": 15.433333333333332,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000042",
+            "text": "my",
+            "start": 15.433333333333332,
+            "end": 15.613333333333332,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.613333333333332,
+        "end": 16.753333333333334,
+        "words": [
+          {
+            "id": "w_000043",
+            "text": "f******",
+            "start": 15.613333333333332,
+            "end": 16.033333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000044",
+            "text": "ass,",
+            "start": 16.033333333333335,
+            "end": 16.593333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 16.753333333333334,
+        "end": 17.153333333333336,
+        "words": [
+          {
+            "id": "w_000045",
+            "text": "n****.",
+            "start": 16.753333333333334,
+            "end": 16.953333333333337,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.213333333333335,
+        "end": 18.693333333333335,
+        "words": [
+          {
+            "id": "w_000046",
+            "text": "M***********,",
+            "start": 18.213333333333335,
+            "end": 18.573333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.693333333333335,
+        "end": 18.973333333333336,
+        "words": [
+          {
+            "id": "w_000047",
+            "text": "beat",
+            "start": 18.693333333333335,
+            "end": 18.793333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000048",
+            "text": "my",
+            "start": 18.793333333333337,
+            "end": 18.973333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 18.973333333333336,
+        "end": 19.653333333333336,
+        "words": [
+          {
+            "id": "w_000049",
+            "text": "f******",
+            "start": 18.973333333333336,
+            "end": 19.273333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000050",
+            "text": "ass.",
+            "start": 19.273333333333333,
+            "end": 19.573333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 19.653333333333336,
+        "end": 20.741333333333333,
+        "words": [
+          {
+            "id": "w_000051",
+            "text": "Who",
+            "start": 19.653333333333336,
+            "end": 19.773333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000052",
+            "text": "wants",
+            "start": 19.773333333333333,
+            "end": 19.973333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000053",
+            "text": "it?",
+            "start": 19.973333333333336,
+            "end": 20.113333333333333,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 20.741333333333333,
+        "end": 21.353333333333335,
+        "words": [
+          {
+            "id": "w_000054",
+            "text": "Come",
+            "start": 20.741333333333333,
+            "end": 20.793333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000055",
+            "text": "on.",
+            "start": 20.793333333333337,
+            "end": 20.933333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 21.353333333333335,
+        "end": 22.021333333333335,
+        "words": [
+          {
+            "id": "w_000056",
+            "text": "M***********,",
+            "start": 21.353333333333335,
+            "end": 21.713333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.021333333333335,
+        "end": 22.493333333333336,
+        "words": [
+          {
+            "id": "w_000057",
+            "text": "b****.",
+            "start": 22.021333333333335,
+            "end": 22.113333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.493333333333336,
+        "end": 22.949333333333335,
+        "words": [
+          {
+            "id": "w_000058",
+            "text": "I",
+            "start": 22.493333333333336,
+            "end": 22.653333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000059",
+            "text": "f******",
+            "start": 22.725333333333335,
+            "end": 22.757333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 22.949333333333335,
+        "end": 23.493333333333336,
+        "words": [
+          {
+            "id": "w_000060",
+            "text": "hurt.",
+            "start": 22.949333333333335,
+            "end": 23.053333333333335,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 23.493333333333336,
+        "end": 24.053333333333335,
+        "words": [
+          {
+            "id": "w_000061",
+            "text": "Ah,",
+            "start": 23.493333333333336,
+            "end": 23.633333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000062",
+            "text": "s***.",
+            "start": 23.813333333333336,
+            "end": 23.893333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.053333333333335,
+        "end": 24.833333333333336,
+        "words": [
+          {
+            "id": "w_000063",
+            "text": "Wait,",
+            "start": 24.053333333333335,
+            "end": 24.153333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000064",
+            "text": "hold",
+            "start": 24.233333333333334,
+            "end": 24.333333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000065",
+            "text": "on.",
+            "start": 24.333333333333336,
+            "end": 24.413333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 24.833333333333336,
+        "end": 25.153333333333336,
+        "words": [
+          {
+            "id": "w_000066",
+            "text": "That",
+            "start": 24.833333333333336,
+            "end": 24.953333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000067",
+            "text": "n******",
+            "start": 24.953333333333337,
+            "end": 25.153333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 25.153333333333336,
+        "end": 26.021333333333335,
+        "words": [
+          {
+            "id": "w_000068",
+            "text": "jumping?",
+            "start": 25.153333333333336,
+            "end": 25.413333333333334,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.021333333333335,
+        "end": 26.673333333333336,
+        "words": [
+          {
+            "id": "w_000069",
+            "text": "Oh,",
+            "start": 26.021333333333335,
+            "end": 26.273333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000070",
+            "text": "f***.",
+            "start": 26.393333333333334,
+            "end": 26.553333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 26.673333333333336,
+        "end": 27.333333333333336,
+        "words": [
+          {
+            "id": "w_000071",
+            "text": "Wait,",
+            "start": 26.673333333333336,
+            "end": 26.813333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000072",
+            "text": "hold",
+            "start": 26.873333333333335,
+            "end": 26.993333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000073",
+            "text": "on.",
+            "start": 26.993333333333336,
+            "end": 27.173333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 27.333333333333336,
+        "end": 28.273333333333333,
+        "words": [
+          {
+            "id": "w_000074",
+            "text": "Wait,",
+            "start": 27.333333333333336,
+            "end": 27.473333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000075",
+            "text": "wait.",
+            "start": 27.593333333333334,
+            "end": 27.713333333333335,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 28.273333333333333,
+        "end": 29.173333333333336,
+        "words": [
+          {
+            "id": "w_000076",
+            "text": "Hold",
+            "start": 28.273333333333333,
+            "end": 28.793333333333337,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000077",
+            "text": "the",
+            "start": 28.793333333333337,
+            "end": 28.973333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000078",
+            "text": "f***",
+            "start": 28.973333333333336,
+            "end": 29.173333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.173333333333336,
+        "end": 29.853333333333335,
+        "words": [
+          {
+            "id": "w_000079",
+            "text": "on",
+            "start": 29.173333333333336,
+            "end": 29.413333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000080",
+            "text": "n****.",
+            "start": 29.413333333333334,
+            "end": 29.573333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 29.853333333333335,
+        "end": 30.633333333333336,
+        "words": [
+          {
+            "id": "w_000081",
+            "text": "Hold",
+            "start": 29.853333333333335,
+            "end": 30.173333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000082",
+            "text": "the",
+            "start": 30.245333333333335,
+            "end": 30.333333333333336,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000083",
+            "text": "f***",
+            "start": 30.333333333333336,
+            "end": 30.633333333333336,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 30.633333333333336,
+        "end": 31.397333333333332,
+        "words": [
+          {
+            "id": "w_000084",
+            "text": "on.",
+            "start": 30.633333333333336,
+            "end": 30.913333333333338,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.397333333333332,
+        "end": 31.87333333333334,
+        "words": [
+          {
+            "id": "w_000085",
+            "text": "Hold",
+            "start": 31.397333333333332,
+            "end": 31.433333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000086",
+            "text": "the",
+            "start": 31.433333333333334,
+            "end": 31.613333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000087",
+            "text": "f***",
+            "start": 31.613333333333333,
+            "end": 31.87333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 31.87333333333334,
+        "end": 32.29333333333333,
+        "words": [
+          {
+            "id": "w_000088",
+            "text": "on.",
+            "start": 31.87333333333334,
+            "end": 32.03333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 32.29333333333333,
+        "end": 33.541333333333334,
+        "words": [
+          {
+            "id": "w_000089",
+            "text": "F***",
+            "start": 32.29333333333333,
+            "end": 32.65333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000090",
+            "text": "that.",
+            "start": 32.77333333333333,
+            "end": 32.90133333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 33.541333333333334,
+        "end": 34.33333333333333,
+        "words": [
+          {
+            "id": "w_000091",
+            "text": "Now",
+            "start": 33.541333333333334,
+            "end": 33.57333333333333,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000092",
+            "text": "f***",
+            "start": 33.57333333333333,
+            "end": 33.873333333333335,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000093",
+            "text": "that.",
+            "start": 33.873333333333335,
+            "end": 34.11333333333333,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 34.33333333333333,
+        "end": 34.93333333333334,
+        "words": [
+          {
+            "id": "w_000094",
+            "text": "Ah",
+            "start": 34.33333333333333,
+            "end": 34.413333333333334,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_000095",
+            "text": "f***.",
+            "start": 34.62933333333333,
+            "end": 34.733333333333334,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Dasgas Dom Fought The Whole Beach Gym And Got Wasted In GTA 6",
+      "start": 0.0,
+      "end": 41.63333333333333,
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "cards": [],
+  "broll": [],
+  "missing_broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": 19.653333333333336,
+      "category": "whoosh",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "whoosh_soft",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\whoosh_soft.wav",
+        "license": "original",
+        "source": "generated:whoosh",
+        "attribution": null
+      },
+      "reason": "accompagne le zoom rapide de la charge",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 36.63333333333333,
+      "category": "impact",
+      "level": "normal",
+      "gain_db": -8.0,
+      "asset": {
+        "asset_id": "impact_boom",
+        "file": "D:\\clippingsystem\\clipping-system-gta6\\assets\\sfx\\impact_boom.wav",
+        "license": "original",
+        "source": "generated:impact",
+        "attribution": null
+      },
+      "reason": "première image de l'écran WASTED",
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.153,
+      0.229
+    ],
+    [
+      0.773,
+      1.153
+    ],
+    [
+      2.253,
+      4.093
+    ],
+    [
+      4.533,
+      5.233
+    ],
+    [
+      6.073,
+      6.853
+    ],
+    [
+      7.781,
+      8.473
+    ],
+    [
+      8.913,
+      9.533
+    ],
+    [
+      10.093,
+      12.133
+    ],
+    [
+      12.533,
+      13.573
+    ],
+    [
+      14.713,
+      16.953
+    ],
+    [
+      18.213,
+      20.113
+    ],
+    [
+      20.741,
+      20.933
+    ],
+    [
+      21.353,
+      23.053
+    ],
+    [
+      23.493,
+      24.413
+    ],
+    [
+      24.833,
+      25.413
+    ],
+    [
+      26.021,
+      27.713
+    ],
+    [
+      28.273,
+      30.913
+    ],
+    [
+      31.397,
+      32.901
+    ],
+    [
+      33.541,
+      35.253
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : facecam au-dessus du gameplay 100 %",
+    "Montage : 44.0 s bruts → 41.6 s (0.0 s retirés en 0 coupe(s))",
+    "49 groupes de sous-titres dynamiques (bold_highlight)",
+    "1 texte(s) à l'écran, dont 1 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "2 zoom(s), 0 punch-in, 0 flash",
+    "2 effet(s) sonore(s)",
+    "Pas de musique"
+  ],
+  "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+  "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, deux zooms et deux effets sonores sur les moments forts, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté",
+  "campaign": null,
+  "watermark": null,
+  "gta": {
+    "facecam": {
+      "x": 0.0,
+      "y": 0.0,
+      "w": 0.2812,
+      "h": 0.4111
+    },
+    "gameplay": {
+      "x": 0.2812,
+      "y": 0.0,
+      "w": 0.7188,
+      "h": 1.0
+    },
+    "geometry": {
+      "pip_width": 0.3,
+      "pip_margin": 0.03,
+      "stack_facecam_share": 0.3,
+      "reaction_facecam_share": 0.6
+    },
+    "action": [
+      {
+        "t": 2.033,
+        "x": 0.5593,
+        "y": 0.5882
+      },
+      {
+        "t": 2.283,
+        "x": 0.5785,
+        "y": 0.545
+      },
+      {
+        "t": 2.533,
+        "x": 0.5761,
+        "y": 0.5537
+      },
+      {
+        "t": 2.783,
+        "x": 0.577,
+        "y": 0.5698
+      },
+      {
+        "t": 3.033,
+        "x": 0.5807,
+        "y": 0.6099
+      },
+      {
+        "t": 3.283,
+        "x": 0.5778,
+        "y": 0.6239
+      },
+      {
+        "t": 3.533,
+        "x": 0.5791,
+        "y": 0.6637
+      },
+      {
+        "t": 3.783,
+        "x": 0.5842,
+        "y": 0.6629
+      },
+      {
+        "t": 4.033,
+        "x": 0.578,
+        "y": 0.6496
+      },
+      {
+        "t": 4.283,
+        "x": 0.5643,
+        "y": 0.6295
+      },
+      {
+        "t": 10.033,
+        "x": 0.6097,
+        "y": 0.5584
+      },
+      {
+        "t": 10.283,
+        "x": 0.6083,
+        "y": 0.5772
+      },
+      {
+        "t": 10.533,
+        "x": 0.5974,
+        "y": 0.5527
+      },
+      {
+        "t": 10.783,
+        "x": 0.6038,
+        "y": 0.5337
+      },
+      {
+        "t": 11.033,
+        "x": 0.6113,
+        "y": 0.5267
+      },
+      {
+        "t": 11.283,
+        "x": 0.5997,
+        "y": 0.5113
+      },
+      {
+        "t": 11.533,
+        "x": 0.5943,
+        "y": 0.5061
+      },
+      {
+        "t": 11.783,
+        "x": 0.5989,
+        "y": 0.4971
+      },
+      {
+        "t": 12.033,
+        "x": 0.5917,
+        "y": 0.4989
+      },
+      {
+        "t": 12.283,
+        "x": 0.5797,
+        "y": 0.494
+      },
+      {
+        "t": 12.533,
+        "x": 0.5861,
+        "y": 0.5002
+      },
+      {
+        "t": 12.783,
+        "x": 0.5879,
+        "y": 0.4999
+      },
+      {
+        "t": 13.033,
+        "x": 0.5911,
+        "y": 0.5183
+      },
+      {
+        "t": 13.283,
+        "x": 0.5881,
+        "y": 0.5302
+      },
+      {
+        "t": 13.533,
+        "x": 0.5899,
+        "y": 0.5339
+      },
+      {
+        "t": 13.783,
+        "x": 0.5832,
+        "y": 0.5436
+      },
+      {
+        "t": 14.033,
+        "x": 0.5738,
+        "y": 0.5489
+      },
+      {
+        "t": 14.283,
+        "x": 0.5681,
+        "y": 0.5541
+      },
+      {
+        "t": 14.533,
+        "x": 0.5683,
+        "y": 0.5648
+      },
+      {
+        "t": 14.783,
+        "x": 0.5706,
+        "y": 0.5689
+      },
+      {
+        "t": 15.033,
+        "x": 0.5745,
+        "y": 0.5767
+      },
+      {
+        "t": 15.283,
+        "x": 0.5892,
+        "y": 0.5809
+      },
+      {
+        "t": 15.533,
+        "x": 0.5757,
+        "y": 0.5895
+      },
+      {
+        "t": 15.783,
+        "x": 0.5596,
+        "y": 0.5888
+      },
+      {
+        "t": 16.033,
+        "x": 0.5445,
+        "y": 0.6087
+      },
+      {
+        "t": 16.283,
+        "x": 0.5362,
+        "y": 0.6218
+      },
+      {
+        "t": 16.533,
+        "x": 0.5312,
+        "y": 0.624
+      },
+      {
+        "t": 16.783,
+        "x": 0.5306,
+        "y": 0.6152
+      },
+      {
+        "t": 17.533,
+        "x": 0.5322,
+        "y": 0.5441
+      },
+      {
+        "t": 17.783,
+        "x": 0.537,
+        "y": 0.5419
+      },
+      {
+        "t": 18.033,
+        "x": 0.5549,
+        "y": 0.5196
+      },
+      {
+        "t": 18.283,
+        "x": 0.5664,
+        "y": 0.5145
+      },
+      {
+        "t": 18.533,
+        "x": 0.5801,
+        "y": 0.5062
+      },
+      {
+        "t": 18.783,
+        "x": 0.5835,
+        "y": 0.4787
+      },
+      {
+        "t": 19.033,
+        "x": 0.5752,
+        "y": 0.4556
+      },
+      {
+        "t": 19.283,
+        "x": 0.5702,
+        "y": 0.4579
+      },
+      {
+        "t": 19.533,
+        "x": 0.5709,
+        "y": 0.4629
+      },
+      {
+        "t": 19.783,
+        "x": 0.568,
+        "y": 0.477
+      },
+      {
+        "t": 20.033,
+        "x": 0.5655,
+        "y": 0.4921
+      },
+      {
+        "t": 20.283,
+        "x": 0.5502,
+        "y": 0.5296
+      },
+      {
+        "t": 20.533,
+        "x": 0.5389,
+        "y": 0.5439
+      },
+      {
+        "t": 22.033,
+        "x": 0.5287,
+        "y": 0.545
+      },
+      {
+        "t": 22.283,
+        "x": 0.533,
+        "y": 0.5378
+      },
+      {
+        "t": 22.533,
+        "x": 0.5674,
+        "y": 0.5196
+      },
+      {
+        "t": 22.783,
+        "x": 0.5833,
+        "y": 0.5173
+      },
+      {
+        "t": 23.033,
+        "x": 0.568,
+        "y": 0.5303
+      },
+      {
+        "t": 23.283,
+        "x": 0.5441,
+        "y": 0.5282
+      },
+      {
+        "t": 23.783,
+        "x": 0.5283,
+        "y": 0.5205
+      },
+      {
+        "t": 24.033,
+        "x": 0.533,
+        "y": 0.5155
+      },
+      {
+        "t": 24.283,
+        "x": 0.5485,
+        "y": 0.5025
+      },
+      {
+        "t": 24.533,
+        "x": 0.5534,
+        "y": 0.5078
+      },
+      {
+        "t": 24.783,
+        "x": 0.5479,
+        "y": 0.5217
+      },
+      {
+        "t": 25.033,
+        "x": 0.5338,
+        "y": 0.5403
+      },
+      {
+        "t": 25.283,
+        "x": 0.5184,
+        "y": 0.547
+      },
+      {
+        "t": 25.533,
+        "x": 0.5097,
+        "y": 0.5486
+      },
+      {
+        "t": 25.783,
+        "x": 0.5033,
+        "y": 0.5498
+      },
+      {
+        "t": 26.033,
+        "x": 0.4946,
+        "y": 0.5595
+      },
+      {
+        "t": 26.283,
+        "x": 0.4918,
+        "y": 0.5615
+      },
+      {
+        "t": 26.533,
+        "x": 0.493,
+        "y": 0.555
+      },
+      {
+        "t": 26.783,
+        "x": 0.4944,
+        "y": 0.5431
+      },
+      {
+        "t": 27.033,
+        "x": 0.5191,
+        "y": 0.5552
+      },
+      {
+        "t": 27.283,
+        "x": 0.5387,
+        "y": 0.5489
+      },
+      {
+        "t": 27.533,
+        "x": 0.5571,
+        "y": 0.5392
+      },
+      {
+        "t": 27.783,
+        "x": 0.5604,
+        "y": 0.5442
+      },
+      {
+        "t": 28.033,
+        "x": 0.5688,
+        "y": 0.5433
+      },
+      {
+        "t": 28.283,
+        "x": 0.566,
+        "y": 0.5261
+      },
+      {
+        "t": 28.533,
+        "x": 0.5464,
+        "y": 0.5387
+      },
+      {
+        "t": 28.783,
+        "x": 0.5444,
+        "y": 0.5413
+      },
+      {
+        "t": 34.783,
+        "x": 0.5596,
+        "y": 0.5769
+      },
+      {
+        "t": 35.033,
+        "x": 0.5476,
+        "y": 0.5848
+      },
+      {
+        "t": 35.283,
+        "x": 0.5337,
+        "y": 0.6092
+      },
+      {
+        "t": 35.533,
+        "x": 0.534,
+        "y": 0.6086
+      },
+      {
+        "t": 35.783,
+        "x": 0.528,
+        "y": 0.5972
+      },
+      {
+        "t": 36.033,
+        "x": 0.5385,
+        "y": 0.5848
+      },
+      {
+        "t": 36.283,
+        "x": 0.5524,
+        "y": 0.5832
+      },
+      {
+        "t": 36.533,
+        "x": 0.5695,
+        "y": 0.57
+      },
+      {
+        "t": 36.783,
+        "x": 0.5944,
+        "y": 0.5599
+      },
+      {
+        "t": 37.033,
+        "x": 0.611,
+        "y": 0.5544
+      },
+      {
+        "t": 37.283,
+        "x": 0.6189,
+        "y": 0.5541
+      },
+      {
+        "t": 37.533,
+        "x": 0.6097,
+        "y": 0.5557
+      },
+      {
+        "t": 37.783,
+        "x": 0.5907,
+        "y": 0.5579
+      },
+      {
+        "t": 38.033,
+        "x": 0.56,
+        "y": 0.5592
+      },
+      {
+        "t": 38.283,
+        "x": 0.5354,
+        "y": 0.568
+      },
+      {
+        "t": 38.533,
+        "x": 0.5127,
+        "y": 0.5785
+      },
+      {
+        "t": 38.783,
+        "x": 0.4973,
+        "y": 0.5834
+      },
+      {
+        "t": 39.033,
+        "x": 0.4897,
+        "y": 0.5827
+      },
+      {
+        "t": 39.283,
+        "x": 0.4873,
+        "y": 0.5831
+      },
+      {
+        "t": 39.533,
+        "x": 0.4839,
+        "y": 0.5839
+      },
+      {
+        "t": 39.783,
+        "x": 0.468,
+        "y": 0.6002
+      },
+      {
+        "t": 40.033,
+        "x": 0.4835,
+        "y": 0.6081
+      }
+    ],
+    "fallback_share": 0.0,
+    "chat": null,
+    "censored": [
+      {
+        "word_id": "w_000045",
+        "start": 16.653,
+        "end": 17.053,
+        "mode": "bleep"
+      },
+      {
+        "word_id": "w_000067",
+        "start": 24.853,
+        "end": 25.253,
+        "mode": "bleep"
+      },
+      {
+        "word_id": "w_000080",
+        "start": 29.293,
+        "end": 29.693,
+        "mode": "bleep"
+      }
+    ],
+    "censor": {
+      "fade_ms": 8.0,
+      "bleep_hz": 1000.0,
+      "bleep_gain_db": -6.0
+    },
+    "masked_words": [
+      "w_000002",
+      "w_000005",
+      "w_000008",
+      "w_000022",
+      "w_000024",
+      "w_000025",
+      "w_000027",
+      "w_000034",
+      "w_000040",
+      "w_000043",
+      "w_000045",
+      "w_000046",
+      "w_000049",
+      "w_000056",
+      "w_000057",
+      "w_000059",
+      "w_000062",
+      "w_000067",
+      "w_000070",
+      "w_000078",
+      "w_000080",
+      "w_000083",
+      "w_000087",
+      "w_000089",
+      "w_000092",
+      "w_000095"
+    ],
+    "blurred": [
+      {
+        "x": 0.0,
+        "y": 0.63,
+        "w": 0.27,
+        "h": 0.37
+      }
+    ],
+    "full_frame": true,
+    "facecam_focus": [
+      0.1244,
+      0.2067
+    ]
+  }
+}

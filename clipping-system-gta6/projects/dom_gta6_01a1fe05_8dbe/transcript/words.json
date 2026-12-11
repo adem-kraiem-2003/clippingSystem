@@ -1,0 +1,210 @@
+[
+  {
+    "id": "w_000001",
+    "word": "You",
+    "start": 3.54,
+    "end": 3.82,
+    "probability": 0.357,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000002",
+    "word": "can't",
+    "start": 3.82,
+    "end": 4.0,
+    "probability": 0.975,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000003",
+    "word": "even",
+    "start": 4.0,
+    "end": 4.08,
+    "probability": 0.967,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000004",
+    "word": "steal",
+    "start": 4.08,
+    "end": 4.32,
+    "probability": 0.973,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000005",
+    "word": "this",
+    "start": 4.32,
+    "end": 4.46,
+    "probability": 0.703,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000006",
+    "word": "bitch.",
+    "start": 4.46,
+    "end": 4.62,
+    "probability": 0.27,
+    "segment": "s_00001"
+  },
+  {
+    "id": "w_000007",
+    "word": "Let's",
+    "start": 4.9,
+    "end": 5.1,
+    "probability": 0.885,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000008",
+    "word": "go",
+    "start": 22.09,
+    "end": 22.17,
+    "probability": 0.995,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000009",
+    "word": "to",
+    "start": 22.17,
+    "end": 22.25,
+    "probability": 0.994,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000010",
+    "word": "the",
+    "start": 22.25,
+    "end": 22.31,
+    "probability": 0.993,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000011",
+    "word": "beach.",
+    "start": 22.31,
+    "end": 22.61,
+    "probability": 0.985,
+    "segment": "s_00002"
+  },
+  {
+    "id": "w_000012",
+    "word": "This",
+    "start": 24.15,
+    "end": 24.43,
+    "probability": 0.883,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000013",
+    "word": "is",
+    "start": 24.43,
+    "end": 24.53,
+    "probability": 0.993,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000014",
+    "word": "literally",
+    "start": 24.53,
+    "end": 24.63,
+    "probability": 0.962,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000015",
+    "word": "where",
+    "start": 24.63,
+    "end": 24.83,
+    "probability": 0.99,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000016",
+    "word": "I",
+    "start": 24.83,
+    "end": 24.85,
+    "probability": 0.969,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000017",
+    "word": "did",
+    "start": 24.85,
+    "end": 24.95,
+    "probability": 0.992,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000018",
+    "word": "the",
+    "start": 24.95,
+    "end": 25.05,
+    "probability": 0.987,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000019",
+    "word": "interview.",
+    "start": 25.05,
+    "end": 25.27,
+    "probability": 0.992,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000020",
+    "word": "That's",
+    "start": 25.39,
+    "end": 25.51,
+    "probability": 0.696,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000021",
+    "word": "so",
+    "start": 25.51,
+    "end": 25.61,
+    "probability": 0.799,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000022",
+    "word": "fire.",
+    "start": 25.61,
+    "end": 25.89,
+    "probability": 0.838,
+    "segment": "s_00003"
+  },
+  {
+    "id": "w_000023",
+    "word": "Where",
+    "start": 29.38,
+    "end": 29.66,
+    "probability": 0.963,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000024",
+    "word": "did",
+    "start": 29.66,
+    "end": 29.74,
+    "probability": 0.394,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000025",
+    "word": "Jim",
+    "start": 29.74,
+    "end": 29.88,
+    "probability": 0.97,
+    "segment": "s_00004"
+  },
+  {
+    "id": "w_000026",
+    "word": "at?",
+    "start": 29.88,
+    "end": 30.06,
+    "probability": 0.946,
+    "segment": "s_00004"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "duration_s": 37.007,
+  "chat_delay": {
+    "seconds": null,
+    "events": 1,
+    "method": "default",
+    "strength": null,
+    "note": "pas assez d'événements ou de chat : 5 s par défaut"
+  },
+  "facecam": true,
+  "facecam_approved": false,
+  "candidates": [
+    {
+      "candidate_id": "gtc_0001",
+      "start": 10.0,
+      "end": 24.0,
+      "anchor": "moment",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "category": "discovery",
+      "narrative": {
+        "setup_start": 10.0,
+        "event_start": 12.545,
+        "payoff_end": 24.0,
+        "reaction_end": null,
+        "audience_reaction_end": null
+      },
+      "scores": {
+        "gameplay_interest_score": 0.5,
+        "visual_potential_score": 0.8,
+        "moment_confidence": 0.7,
+        "streamer_reaction_score": null,
+        "collective_reaction_score": null,
+        "chat_relevance_score": null,
+        "heatmap_score": null,
+        "speech_words": 33
+      },
+      "predictions": [],
+      "correlations": [
+        {
+          "kind": "transcript",
+          "ref": "w_000034",
+          "t": 10.16,
+          "delay_s": null,
+          "evidence": "33 mots ; « He's canoeing happily? Is he happy? »"
+        }
+      ],
+      "qualified": false,
+      "qualify_reasons": [],
+      "needs_visual_review": false
+    }
+  ],
+  "skipped": []
+}

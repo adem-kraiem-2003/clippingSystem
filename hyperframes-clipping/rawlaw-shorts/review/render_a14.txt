@@ -1,0 +1,7 @@
+a14: 37.3 s, 5 blocs, 49 lignes de sous-titres
+See, / nobody knows / about this / stuff, / the stuff you / deal with on / the back end / of all the / marketing, / too. / right? / Everyone sees / the tip of / the iceberg. / Listen, / the hate that / comes. / I mean, / listen, / they're / dissecting your / double chin, / your fat face, / your big head. / I mean, / people that get / to be behind / a screen / and anonymous, / they can be / very mean. / Oh yeah. / And over the / years, / you know, / I've developed a / very thick skin / and I'll tell / you what / makes the skin / thicker. / Money. / money makes the / thin / the skin / thick and green / yeah yeah like / an alligator / damn man
+◇  D:\hyperframes-clipping\rawlaw-shorts\clips\a14\renders\a14_v1.mp4
+   55.9 MB · 37.4s video · rendered in 1m 30.5s
+   screenshot capture · hardware gpu · compile 0.5s · extract 4.5s · audio 1.1s · probe 0.1s · setup 2.8s · capture 53.6s · encode 27.1s · assemble 0.6s
+a14_master.mp4 {'avant_LUFS': -15.79, 'avant_TP': -1.43, 'apres_LUFS': -14.2, 'apres_peak': -3.0, 'aac': '256k'}
+fini : a14

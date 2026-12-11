@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny", "reaction"],
+    "emotion": "shocked",
+    "pace": "medium",
+    "summary": "Dom n'en revient pas que le plein coûte 44 $ dans GTA 6, puis il braque le magasin de la station.",
+    "moments": [
+      {"at": "w_000019", "kind": "hook", "note": "« $44 to fill up my gas? »"},
+      {"at": "w_000050", "kind": "payoff", "note": "le braquage : « Give me everything »"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "voix de Dom sur un jeu calme : sous-titres sobres, ni zoom ni effet ; les longs silences sont resserrés"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "t=40.0",
+    "teaser": null,
+    "payoff": {"start": "w_000050", "end": "t=40.0"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": {"tighten_over_s": 3, "keep_s": 1.0, "reason": "les marches et les attentes sans voix ralentissent le clip"},
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": ["w_000019", "w_000030", "w_000035", "w_000052"],
+    "hide": [],
+    "corrections": {"w_000038": "are you"}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Saw $44 Gas Prices In GTA 6 Then Robbed The Store", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, silences resserrés, sous-titres, insultes bipées, gros mots masqués par des astérisques, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"}
+  ]
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>essai variété</title>
+<style>
+:root { --accent: #E5392F; }
+html, body { margin: 0; padding: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.layer { position: absolute; inset: 0; }
+
+@font-face { font-family: "Ink"; src: url("assets/fonts/Inkfree.ttf"); }
+@font-face { font-family: "Tall"; src: url("assets/fonts/impact.ttf"); }
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+.vg { position: absolute; white-space: nowrap; text-align: center; line-height: 1; }
+.vg.contour { font: 400 var(--fs) "Tall"; letter-spacing: .02em; color: transparent; -webkit-text-stroke: 7px var(--accent); animation: v-settle .5s cubic-bezier(.2,.8,.2,1) both; }
+.vg.aplat span { display: inline-block; padding: .06em .18em .02em; font: 400 var(--fs) "Tall"; letter-spacing: .02em; color: #111; background: var(--accent);
+  animation: v-reveal .3s cubic-bezier(.6,0,.2,1) both; }
+.vg.feutre { font: 400 var(--fs) "Ink"; color: var(--accent); transform: rotate(-4deg); animation: v-reveal .55s ease-out both;
+  text-shadow: 0 4px 14px rgba(0,0,0,.45); }
+.vg.decoupe { display: flex; justify-content: center; gap: 6px; }
+.vg.decoupe i { display: inline-block; font-style: normal; padding: .02em .08em; font-size: var(--fs); line-height: 1; box-shadow: 0 6px 16px rgba(0,0,0,.4);
+  animation: v-pop .12s ease-out var(--a) both; }
+.vg.tampon span { display: inline-block; padding: .04em .16em; border: 12px solid var(--accent); border-radius: 18px; font: 400 var(--fs) "Tall"; color: var(--accent);
+  letter-spacing: .04em; transform: rotate(-7deg); opacity: .94; animation: v-stamp .22s cubic-bezier(.3,1.6,.5,1) both; }
+@keyframes v-settle { from { opacity: 0; transform: scale(1.12); } to { opacity: 1; transform: none; } }
+@keyframes v-reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes v-pop { from { opacity: 0; transform: translateY(-30px) rotate(var(--r)) scale(1.3); } to { opacity: 1; transform: rotate(var(--r)); } }
+@keyframes v-stamp { from { opacity: 0; transform: rotate(-7deg) scale(2.3); } to { opacity: .94; transform: rotate(-7deg); } }
+.vposter { position: absolute; inset: 0; background: var(--bg); }
+.vposter p { position: absolute; left: 0; margin: 0; white-space: nowrap; font: 400 var(--fs)/.92 "Tall"; letter-spacing: .01em; text-transform: uppercase; color: var(--ink); }
+.vposter p.key { color: var(--accent); }
+.vposter span { display: inline-block; opacity: 0; animation: v-slam .14s ease-out var(--a) forwards; }
+@keyframes v-slam { from { opacity: 0; transform: scale(1.3); } to { opacity: 1; transform: none; } }
+.vfreeze { position: absolute; inset: 0; overflow: hidden; }
+.vfreeze img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; animation: v-punch var(--d) ease-out both; transform-origin: var(--ox) var(--oy); }
+@keyframes v-punch { from { transform: scale(1); } to { transform: scale(1.07); } }
+.vmark path { fill: none; stroke: var(--accent); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: var(--len); stroke-dashoffset: var(--len);
+  animation: v-draw .5s ease-out var(--a) forwards; filter: drop-shadow(0 3px 6px rgba(0,0,0,.45)); }
+@keyframes v-draw { to { stroke-dashoffset: 0; } }
+.vflash { position: absolute; inset: 0; background: #fff; animation: v-flash .12s linear both; }
+@keyframes v-flash { from { opacity: .9; } to { opacity: 0; } }
+.scene.t-coupe, .scene.t-coupe.first, .scene.t-coupe.keep, .person.sil.scene.t-coupe,
+.scene.t-flash, .scene.t-flash.first, .scene.t-flash.keep, .person.sil.scene.t-flash { animation: none; clip-path: none; }
+.scene.t-poussee, .person.sil.scene.t-poussee { animation: v-push-in .3s cubic-bezier(.6,0,.2,1) both, v-push-out .3s cubic-bezier(.6,0,.2,1) var(--out) forwards; clip-path: none; }
+.scene.t-poussee.first { animation: v-push-out .3s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-poussee.keep { animation: v-push-in .3s cubic-bezier(.6,0,.2,1) both; }
+@keyframes v-push-in { from { transform: translateY(100%); } to { transform: none; } }
+@keyframes v-push-out { from { transform: none; } to { transform: translateY(-100%); } }
+.scene.t-iris, .person.sil.scene.t-iris { animation: v-iris-in .4s cubic-bezier(.6,0,.2,1) both, v-iris-out .35s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-iris.first { animation: v-iris-out .35s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-iris.keep { animation: v-iris-in .4s cubic-bezier(.6,0,.2,1) both; }
+@keyframes v-iris-in { from { clip-path: circle(0% at 50% 45%); } to { clip-path: circle(80% at 50% 45%); } }
+@keyframes v-iris-out { from { clip-path: circle(80% at 50% 45%); } to { clip-path: circle(0% at 50% 45%); } }
+
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="rl-essai" data-start="0" data-width="1080" data-height="1920" data-duration="21.000" data-no-timeline>
+<video id="base" class="clip" src="assets/base_essai.mp4" muted playsinline data-start="0" data-duration="21.000" data-media-start="0" data-track-index="0" data-volume="0"></video>
+<div id="g0" class="clip layer" data-start="0.000" data-duration="3.000" data-track-index="10" style="z-index:40"><div class="vg contour" style="left:250px;width:790px;top:315px;--fs:250px">SMART</div></div>
+<div id="g1" class="clip layer" data-start="3.000" data-duration="3.000" data-track-index="11" style="z-index:40"><div class="vg aplat" style="left:250px;width:790px;top:420px;--fs:100px"><span>DEVASTATION</span></div></div>
+<div id="g2" class="clip layer" data-start="6.000" data-duration="3.000" data-track-index="12" style="z-index:40"><div class="vg feutre" style="left:250px;width:790px;top:315px;--fs:250px">smart</div></div>
+<div id="g3" class="clip layer" data-start="9.000" data-duration="3.000" data-track-index="13" style="z-index:40"><div class="vg decoupe" style="left:250px;width:790px;top:417px;--fs:104px"><i style="background:#E5392F;color:#FFFFFF;font-family:Mono;--r:0.2deg;--a:0.00s">D</i><i style="background:#E5392F;color:#FFFFFF;font-family:Mono;--r:-5.3deg;--a:0.06s">E</i><i style="background:#F6B90F;color:#111111;font-family:Mono;--r:-1.5deg;--a:0.12s">V</i><i style="background:#FFFFFF;color:#111111;font-family:Serif;--r:6.4deg;--a:0.18s">A</i><i style="background:#EFE8DA;color:#111111;font-family:Tall;--r:-7.1deg;--a:0.24s">S</i><i style="background:#F6B90F;color:#111111;font-family:Mono;--r:1.2deg;--a:0.30s">T</i><i style="background:#F6B90F;color:#111111;font-family:Serif;--r:-6.9deg;--a:0.36s">A</i><i style="background:#F6B90F;color:#111111;font-family:Serif;--r:2.2deg;--a:0.42s">T</i><i style="background:#EFE8DA;color:#111111;font-family:Tall;--r:-4.1deg;--a:0.48s">I</i><i style="background:#F6B90F;color:#111111;font-family:Black;--r:3.3deg;--a:0.54s">O</i><i style="background:#EFE8DA;color:#111111;font-family:Black;--r:-1.3deg;--a:0.60s">N</i></div></div>
+<div id="g4" class="clip layer" data-start="12.000" data-duration="3.000" data-track-index="14" style="z-index:40"><div class="vg tampon" style="left:250px;width:790px;top:367px;--fs:176px"><span>SMART</span></div></div>
+<div id="poster" class="clip layer" data-start="15.000" data-duration="3.000" data-track-index="20" style="z-index:36"><div class="vposter" style="--bg:#2FA866;--ink:#111111"><p class="" style="left:70px;top:410px;--fs:300px"><span style="--a:0.200s">and</span> <span style="--a:0.400s">all</span></p><p class="" style="left:70px;top:692px;--fs:270px"><span style="--a:0.600s">they</span> <span style="--a:0.800s">did</span></p><p class="" style="left:70px;top:946px;--fs:300px"><span style="--a:1.000s">was</span> <span style="--a:1.300s">be</span></p><p class="key" style="left:70px;top:1228px;--fs:300px"><span style="--a:1.600s">born</span></p></div></div>
+<div id="freeze" class="clip layer" data-start="18.000" data-duration="3.000" data-track-index="21" style="z-index:2"><div class="vfreeze" style="--d:3.000s;--ox:737px;--oy:642px"><img src="assets/img/fige_essai.jpg" alt=""><svg class="vmark" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;inset:0"><path d="M 632 44 L 684 -7 L 743 -40 L 799 8 L 859 12 L 902 92 L 956 132 L 1007 193 L 1024 304 L 1061 391 L 1056 504 L 1075 607 L 1083 719 L 1049 814 L 1037 923 L 988 989 L 957 1082 L 917 1167 L 855 1180 L 803 1233 L 744 1207 L 686 1224 L 625 1221 L 579 1142 L 523 1103 L 495 1001 L 450 930 L 411 841 L 413 725 L 393 619 L 416 513 L 415 402 L 425 290 L 474 216 L 503 118 L 561 81 L 605 8 L 657 -51 L 718 -30 L 777 -53 L 829 5" style="--len:3489;--a:0.950s"/></svg></div><i class="vflash"></i></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "excited",
+    "pace": "slow",
+    "summary": "Dom roule dans la jeep de l'homme qu'il vient de tuer (dérapage, demi-tour), lâche « Beautiful death », puis Brian appelle.",
+    "moments": [
+      {
+        "at": "t=2.2",
+        "kind": "hook",
+        "note": "dérapage de la jeep"
+      },
+      {
+        "at": "w_000027",
+        "kind": "punchline",
+        "note": "« Beautiful death »"
+      },
+      {
+        "at": "w_000030",
+        "kind": "payoff",
+        "note": "« got rid of Donny's car »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_STANDARD",
+    "profile": "DEFAULT",
+    "reason": "la conduite porte le clip : pas de coupe dans les silences, sous-titres sobres, ni zoom ni effet"
+  },
+  "structure": {
+    "start": "t=0.0",
+    "end": "w_000034:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000027",
+      "end": "w_000034:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": null,
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [],
+  "captions": {
+    "enabled": true,
+    "preset": "clean",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000028",
+      "w_000033"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Joyrides In A Dead Guy's Jeep In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, sous-titres, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}

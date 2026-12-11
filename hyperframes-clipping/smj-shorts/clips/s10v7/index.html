@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>s10v7</title>
+<style>:root { --accent: #FF3B30; }
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+@font-face { font-family: "UI"; src: url("assets/fonts/segoeuib.ttf"); font-weight: 700; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; background: #000; color: #fff; }
+#base { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.layer { position: absolute; inset: 0; }
+#mark { position: absolute; left: 90px; top: 300px; padding: 12px 14px 10px; border-radius: 12px; background: rgba(0,0,0,.4);
+  opacity: 0.9; }
+#mark img { display: block; width: 138px; height: auto; }
+#mark span { display: block; margin-top: 6px; font: 700 23px "UI"; color: #fff; }
+.cap { position: absolute; left: 60px; right: 150px; top: 985px; text-align: center; }
+.cap .w { display: inline-block; margin: 0 7px; font: 900 76px/1.06 "Black"; color: #fff; -webkit-text-stroke: 9px #000;
+  paint-order: stroke fill; text-shadow: 0 6px 0 rgba(0,0,0,.5); animation: word-in .14s ease-out var(--a) both; }
+.cap .w.key { color: #F6B90F; }
+@keyframes word-in { from { opacity: 0; transform: translateY(8px) scale(.96); } to { opacity: 1; transform: none; } }
+.hook { position: absolute; left: 60px; right: 60px; top: 120px; text-align: center; text-wrap: balance; animation: hook-in .3s ease-out both; }
+.hook b { display: block; font: 900 58px/1.08 "Black"; color: #fff; -webkit-text-stroke: 7px #000; paint-order: stroke fill; }
+.hook i { display: inline-block; margin-top: 10px; padding: 5px 20px; background: #F6B90F; color: #000;
+  font: 900 26px/1.3 "Black"; font-style: normal; letter-spacing: .03em; }
+@keyframes hook-in { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+.tag { position: absolute; left: 60px; padding: 8px 18px; background: rgba(0,0,0,.72); border-left: 7px solid #F6B90F;
+  font: 700 34px/1.2 "UI"; color: #fff; animation: tag-in .25s ease-out both; }
+@keyframes tag-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+.credit { position: absolute; left: 60px; right: 150px; top: 1500px; text-align: center; font: 700 36px/1.25 "UI";
+  color: #fff; text-shadow: 0 2px 10px #000, 0 0 4px #000; animation: tag-in .25s ease-out both; }
+
+@font-face { font-family: "Serif"; src: url("assets/fonts/georgiaz.ttf"); font-weight: 700; font-style: italic; }
+@font-face { font-family: "Mono"; src: url("assets/fonts/consolab.ttf"); font-weight: 700; }
+#grade { position: absolute; inset: 0; z-index: 3;
+  background: radial-gradient(ellipse at 50% 42%, transparent 48%, rgba(0,7,9,.5) 100%),
+              linear-gradient(180deg, transparent 58%, rgba(0,5,7,.42) 100%); }
+.stk { position: absolute; left: 60px; right: 150px; text-align: center; }
+.stk.paper { left: 70px; right: auto; width: 500px; text-align: left; color: #fff; }
+.stk.paper .vert { color: #C04074; }
+.stk .ln { display: block; margin: 0; text-wrap: balance; }
+.stk .w { display: inline-block; opacity: 0; animation: w-in .17s ease-out var(--a) forwards; }
+.stk .sm { font: 900 60px/1.14 "Black"; }
+.stk .md { font: 900 80px/1.12 "Black"; }
+.stk .xl { font: italic 700 var(--fs, 150px)/1.04 "Serif"; }
+.stk .vert { font: italic 700 var(--fs, 150px)/1.04 "Serif"; color: #2FA866; }
+.stk.real { color: #fff; text-shadow: 0 2px 4px rgba(0,0,0,.55), 0 6px 26px rgba(0,0,0,.72); }
+.stk.real .key { color: var(--accent, #F6B90F); }
+@keyframes w-in { from { opacity: 0; filter: blur(7px); transform: translateY(12px); } to { opacity: 1; filter: none; transform: none; } }
+.big { position: absolute; left: 0; right: 0; text-align: center; font: italic 700 var(--fs)/1 "Serif"; color: var(--c);
+  animation: big-in .22s ease-out both; text-shadow: 0 10px 50px rgba(0,0,0,.35); }
+@keyframes big-in { from { opacity: 0; transform: scale(1.1); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+.inverted { mix-blend-mode: difference; }
+.arcw { position: absolute; left: 0; top: 0; font: 900 52px/1 "Black"; color: #fff; white-space: nowrap;
+  text-shadow: 0 3px 16px rgba(0,0,0,.7); offset-rotate: auto; offset-anchor: 50% 50%; opacity: 0;
+  animation: arc-go .5s cubic-bezier(.2,.7,.2,1) var(--a) forwards; }
+@keyframes arc-go { 0% { offset-distance: var(--from); opacity: 0; filter: blur(6px); } 18% { opacity: 1; filter: none; }
+  100% { offset-distance: var(--to); opacity: 1; } }
+.paperbg { position: absolute; inset: 0; background: var(--paper, #EFE8DA); animation: paper-in .13s steps(1, end) both; }
+@keyframes paper-in { 0% { background: #000; } 100% { background: var(--paper, #EFE8DA); } }
+.fullimg { position: absolute; left: 0; width: 1080px; height: auto; animation: img-push 4s linear both; transform-origin: 50% 60%; }
+@keyframes img-push { from { transform: scale(1); } to { transform: scale(1.05); } }
+.reveal { position: absolute; inset: 0; animation: reveal-in .75s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes reveal-in { from { clip-path: inset(0 0 44% 0); } to { clip-path: inset(0 0 0 0); } }
+.fadein { position: absolute; inset: 0; animation: fade-in .25s ease-out both; }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.credit2 { position: absolute; left: 90px; top: 492px; font: 700 30px/1.2 "UI"; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.85); }
+.person { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+.person.sil { filter: brightness(0); animation: sil-in .13s steps(1, end) both; transform-origin: 100% 100%; transform: scale(.72); }
+@keyframes sil-in { 0% { filter: brightness(0) invert(1); } 100% { filter: brightness(0); } }
+.person.pop { animation: pop-in .13s steps(1, end) both; }
+@keyframes pop-in { 0% { filter: brightness(0) invert(1); } 100% { filter: none; } }
+.draw { position: absolute; inset: 0; animation: draw-in var(--d) cubic-bezier(.3,.7,.2,1) both; }
+@keyframes draw-in { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+.down { position: absolute; inset: 0; animation: down-in .8s cubic-bezier(.3,.7,.2,1) both; }
+@keyframes down-in { from { clip-path: inset(0 0 72% 0); } to { clip-path: inset(0 0 0 0); } }
+.hud { position: absolute; left: 0; top: 0; width: var(--w); height: var(--h); margin: calc(var(--h) / -2) 0 0 calc(var(--w) / -2); }
+.hud i { position: absolute; width: 64px; height: 64px; border: 0 solid #F6B90F; filter: drop-shadow(0 0 5px rgba(0,0,0,.7)); }
+.hud i:nth-child(1) { left: 0; top: 0; border-width: 8px 0 0 8px; }
+.hud i:nth-child(2) { right: 0; top: 0; border-width: 8px 8px 0 0; }
+.hud i:nth-child(3) { left: 0; bottom: 0; border-width: 0 0 8px 8px; }
+.hud i:nth-child(4) { right: 0; bottom: 0; border-width: 0 8px 8px 0; }
+.hud.under b { top: auto; bottom: -62px; }
+.hud b { position: absolute; left: 0; top: -62px; font: 700 48px/1 "Mono"; color: #F6B90F; white-space: nowrap;
+  text-shadow: 0 2px 8px rgba(0,0,0,.8); }
+
+@font-face { font-family: "Tall"; src: url("assets/fonts/impact.ttf"); }
+@font-face { font-family: "Fine"; src: url("assets/fonts/constani.ttf"); font-style: italic; }
+.stk .caps { font: 900 60px/1.14 "Black"; }
+.stk.real { isolation: isolate; }
+.stk.real::before { content: ""; position: absolute; z-index: -1; left: -70px; right: -70px; top: -86px; bottom: -86px; animation: fade-in .16s ease-out both;
+  background: radial-gradient(ellipse 56% 56% at 50% 50%, rgba(8,10,12,.56), rgba(8,10,12,.3) 58%, transparent 100%); }
+.stk.real.seam::before { left: -60px; right: -150px; top: -44px; bottom: -44px; background: linear-gradient(180deg, transparent, rgba(8,10,12,.6) 28%, rgba(8,10,12,.6) 72%, transparent); }
+.arcw { font-size: 62px; }
+.hud b { font: 700 44px/1 "UI"; color: #fff; padding: 9px 16px; border-radius: 13px; background: rgba(14,18,22,.74); border: 1.5px solid rgba(255,255,255,.26); text-shadow: none; }
+.scene { position: absolute; inset: 0; animation: wipe-in 0.42s cubic-bezier(.65,0,.2,1) both, wipe-out 0.42s cubic-bezier(.65,0,.2,1) var(--out) forwards; }
+.scene.first { animation: wipe-out 0.42s cubic-bezier(.65,0,.2,1) var(--out) forwards; }
+.scene.keep { animation: wipe-in 0.42s cubic-bezier(.65,0,.2,1) both; }
+.scene .paperbg, .scene .ribbed { animation: none; }
+.person.sil.scene { animation: wipe-in 0.42s cubic-bezier(.65,0,.2,1) both, wipe-out 0.42s cubic-bezier(.65,0,.2,1) var(--out) forwards; }
+@keyframes wipe-in { from { clip-path: polygon(-60% 0, 0% 0, -60% 100%, -60% 100%); } to { clip-path: polygon(-60% 0, 160% 0, 100% 100%, -60% 100%); } }
+@keyframes wipe-out { from { clip-path: polygon(0% 0, 160% 0, 100% 100%, -60% 100%); } to { clip-path: polygon(160% 0, 160% 0, 100% 100%, 100% 100%); } }
+.edge { position: absolute; left: 0; top: -12%; width: 9px; height: 124%; background: linear-gradient(180deg, transparent, #fff 18%, #fff 82%, transparent);
+  box-shadow: 0 0 34px 13px rgba(139,230,255,.7), 0 0 90px 30px rgba(255,255,255,.28); animation: edge-go 0.42s cubic-bezier(.65,0,.2,1) both; }
+@keyframes edge-go { from { transform: translateX(-324px) rotate(18.65deg); } to { transform: translateX(1404px) rotate(18.65deg); } }
+.chm.rouge b { background: linear-gradient(180deg, #fff1ee 8%, #ff8a7a 34%, #d8392d 52%, #ffb8ad 60%, #ee4a3c 90%); -webkit-background-clip: text; background-clip: text; }
+.chm.or b { background: linear-gradient(180deg, #fff4cc 8%, #f8cf55 34%, #96660f 52%, #ffe391 60%, #c48e20 90%); -webkit-background-clip: text; background-clip: text; }
+.draw-back { position: absolute; inset: 0; animation: draw-back var(--d) cubic-bezier(.3,.6,.3,1) var(--a) both; }
+@keyframes draw-back { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+.msg { position: absolute; max-width: 700px; padding: 14px 26px 18px; border-radius: 28px; color: #fff; background: rgba(14,18,22,.76); border: 1.5px solid rgba(255,255,255,.24);
+  backdrop-filter: blur(14px); box-shadow: 0 12px 34px rgba(0,0,0,.45); animation: rise-in .22s ease-out var(--a) both; }
+.msg.right { background: rgba(20,62,76,.82); border-color: rgba(139,230,255,.5); }
+.msg small { display: block; font: 700 29px/1.2 "UI"; letter-spacing: .04em; text-transform: uppercase; color: #8BE6FF; }
+.msg b { font: italic 700 56px/1.12 "Serif"; }
+.vcard { position: absolute; left: 56px; top: 640px; width: 320px; height: 470px; border-radius: 30px; overflow: hidden; background: #EFE8DA;
+  border: 2px solid rgba(255,255,255,.75); box-shadow: 0 18px 46px rgba(0,0,0,.5); transform: rotate(-3deg); animation: rise-in .24s ease-out both; }
+.vcard .trunk { position: absolute; left: 134px; top: -10px; width: 52px; height: 500px; background: #4A3526; border-radius: 14px; }
+.vcard .climber { position: absolute; left: 10px; top: 0; width: 300px; }
+.person.fillgreen { filter: brightness(0) invert(38%) sepia(48%) saturate(640%) hue-rotate(96deg) brightness(.95); transform-origin: 100% 100%; transform: scale(.72);
+  animation: fill-up var(--d) ease-out var(--a) both; }
+@keyframes fill-up { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+.stk .it { font: italic 700 var(--fs, 150px)/1.04 "Serif"; }
+.stk.paper.wide { width: 930px; }
+.stk.paper .caps { font-size: 60px; }
+.stk.head .caps { font-size: 48px; }
+.stk.head { left: 310px; right: 60px; }
+.dim { position: absolute; inset: 0; animation: fade-in .18s ease-out both;
+  background: linear-gradient(180deg, rgba(6,10,14,.86) 0%, rgba(6,10,14,.66) 42%, rgba(6,10,14,.38) 100%); }
+.sway { position: absolute; inset: 0; transform-origin: 540px 340px; animation: sway 3.2s ease-in-out both; }
+@keyframes sway { from { transform: rotate(-2.2deg); } to { transform: rotate(2.2deg); } }
+.crown { position: absolute; inset: 0; animation: crown-drop .34s cubic-bezier(.3,.8,.3,1) var(--a) both; }
+@keyframes crown-drop { from { opacity: 0; transform: translateY(-380px); } to { opacity: 1; transform: none; } }
+.chm { position: absolute; font: italic 700 var(--fs)/1.08 "Serif"; white-space: nowrap; text-align: center; transform-origin: 50% 0; animation: ch-out .35s ease-in var(--out) forwards; filter: drop-shadow(0 10px 34px rgba(0,0,0,.5)); }
+.chm.now b { animation-delay: -.24s; }
+.dim.now { animation-delay: -.18s; }
+.chm .mask { display: block; clip-path: inset(-4% -6% -4% -6%); }
+.chm b { display: block; font-weight: 400; color: transparent;
+  background: linear-gradient(180deg, #fff 10%, #e4eaee 36%, #7d868e 52%, #f3f7f9 60%, #aeb7be 90%);
+  -webkit-background-clip: text; background-clip: text; animation: ch-up .3s cubic-bezier(.2,.75,.2,1) both; }
+@keyframes ch-up { from { transform: translateY(104%); } to { transform: none; } }
+@keyframes ch-out { to { opacity: .32; } }
+.streak { position: absolute; left: -9%; right: -9%; height: 6px; top: 26%; opacity: 0; filter: blur(1.4px) drop-shadow(0 0 12px #8BE6FF);
+  background: linear-gradient(90deg, transparent, #c5f3ff 34%, #fff 50%, #c5f3ff 66%, transparent); animation: streak .8s ease-out .16s both; }
+@keyframes streak { 0% { opacity: 0; transform: scaleX(.2); top: 22%; } 30% { opacity: 1; } 100% { opacity: 0; transform: scaleX(1); top: 64%; } }
+.glint { position: absolute; top: 40%; left: 12%; width: 120px; height: 120px; margin: -60px; opacity: 0;
+  background: radial-gradient(closest-side, #fff, transparent) center / 100% 7% no-repeat, radial-gradient(closest-side, #fff, transparent) center / 7% 100% no-repeat;
+  animation: glint 1.4s ease-in-out .35s both; }
+@keyframes glint { 0% { opacity: 0; left: 12%; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { opacity: 0; left: 86%; } }
+.puce { position: absolute; display: flex; align-items: center; gap: 12px; padding: 13px 22px 13px 16px; border-radius: 20px; white-space: nowrap;
+  font: 700 42px/1 "UI"; color: #fff; background: rgba(18,22,26,.7); border: 1.5px solid rgba(255,255,255,.26); backdrop-filter: blur(14px);
+  box-shadow: 0 10px 30px rgba(0,0,0,.4); animation: rise-in .22s ease-out var(--a) both; }
+.puce svg { width: 36px; height: 36px; fill: none; stroke: #8BE6FF; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes rise-in { from { opacity: 0; transform: translateY(18px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
+.gcard { position: absolute; left: 90px; width: 760px; height: 290px; padding: 24px 30px; border-radius: 30px; overflow: hidden; color: #fff;
+  background: linear-gradient(0deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 100% 46px, linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px) 0 0 / 46px 100%, rgba(14,18,22,.72);
+  border: 1.5px solid rgba(255,255,255,.22); backdrop-filter: blur(16px); box-shadow: 0 16px 44px rgba(0,0,0,.5); animation: rise-in .25s ease-out var(--a) both; }
+.gcard .gt { display: block; font: 700 31px/1.2 "UI"; letter-spacing: .05em; text-transform: uppercase; opacity: .78; }
+.gcard .gv { display: block; position: relative; height: 74px; margin-top: 4px; font: 700 64px/1.14 "UI"; }
+.gcard .gv span { position: absolute; left: 0; top: 0; opacity: 0; animation: num-on var(--len) steps(1, end) var(--a); }
+.gcard .gv span.last { animation: num-last .01s steps(1, end) var(--a) forwards; }
+@keyframes num-on { from { opacity: 1; } to { opacity: 1; } }
+@keyframes num-last { to { opacity: 1; } }
+.gplot { position: absolute; left: 30px; right: 30px; bottom: 22px; height: 130px; filter: drop-shadow(0 0 8px #8BE6FF); }
+.gplot .line { position: absolute; inset: 0; animation: draw-in var(--d) cubic-bezier(.4,.1,.3,1) var(--a) both; }
+.gplot i { position: absolute; left: 0; top: 0; width: 24px; height: 24px; margin: -12px; border-radius: 50%; background: #fff; box-shadow: 0 0 22px 7px #8BE6FF;
+  offset-rotate: 0deg; offset-anchor: 50% 50%; animation: tip var(--d) cubic-bezier(.4,.1,.3,1) var(--a) both; }
+@keyframes tip { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+.ribbed { position: absolute; inset: 0; animation: fade-in .2s ease-out both, ribbed-out .16s ease-in var(--out) forwards;
+  background: linear-gradient(118deg, transparent 49.85%, rgba(255,255,255,.55) 49.95%, rgba(255,255,255,.09) 50.05%, rgba(255,255,255,.05) 100%),
+    radial-gradient(ellipse 58% 30% at 62% 74%, rgba(196,214,228,.26), transparent 72%),
+    linear-gradient(180deg, rgba(0,0,0,.42), transparent 28%, transparent 72%, rgba(0,0,0,.5)),
+    repeating-linear-gradient(90deg, #0f1215 0, #2a2f35 15px, #0d1013 30px); }
+@keyframes ribbed-out { to { opacity: 0; } }
+.pathbox { position: absolute; inset: 0; filter: drop-shadow(0 0 7px #8BE6FF); }
+.traveller { position: absolute; left: 0; top: 0; width: 26px; height: 26px; margin: -13px; border-radius: 50%; background: #fff; box-shadow: 0 0 26px 9px #8BE6FF;
+  offset-rotate: 0deg; offset-anchor: 50% 50%; }
+.node { position: absolute; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: radial-gradient(circle at 42% 38%, #fff, #8BE6FF 62%);
+  box-shadow: 0 0 30px 9px rgba(139,230,255,.75); animation: node-in .24s ease-out var(--a) both; }
+@keyframes node-in { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: none; } }
+.nlabel { position: absolute; width: 420px; white-space: nowrap; font: italic 700 80px/1.05 "Serif"; color: #fff; text-shadow: 0 0 22px rgba(139,230,255,.55), 0 4px 18px rgba(0,0,0,.7);
+  animation: rise-in .28s ease-out var(--a) both; }
+.nlabel.left { text-align: right; }
+.pt { position: absolute; width: 17px; height: 17px; margin: -8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c);
+  animation: node-in .2s ease-out var(--a) both; }
+.car { position: absolute; width: 96px; height: 196px; border-radius: 26px; background: var(--c); box-shadow: 0 7px 0 rgba(0,0,0,.14); animation: car-in .2s ease-out var(--a) both; }
+.car::before { content: ""; position: absolute; left: 12px; right: 12px; top: 34px; height: 42px; border-radius: 12px 12px 5px 5px; background: rgba(255,255,255,.6); }
+.car::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 26px; height: 26px; border-radius: 5px 5px 10px 10px; background: rgba(255,255,255,.34); }
+@keyframes car-in { from { opacity: 0; transform: translateY(-34px) scale(.9); } to { opacity: 1; transform: none; } }
+.fig { position: absolute; width: 36px; height: 62px; animation: car-in .2s ease-out var(--a) both; }
+.fig::before { content: ""; position: absolute; left: 8px; top: 0; width: 20px; height: 20px; border-radius: 50%; background: #111; }
+.fig::after { content: ""; position: absolute; left: 2px; top: 23px; width: 32px; height: 39px; border-radius: 14px 14px 5px 5px; background: #111; }
+.drive { position: absolute; left: 492px; top: 0; }
+.drive .car { animation: none; }
+
+@font-face { font-family: "Ink"; src: url("assets/fonts/Inkfree.ttf"); }
+@font-face { font-family: "Tall"; src: url("assets/fonts/impact.ttf"); }
+@font-face { font-family: "Black"; src: url("assets/fonts/seguibl.ttf"); font-weight: 900; }
+.vg { position: absolute; white-space: nowrap; text-align: center; line-height: 1; }
+.vg.contour { font: 400 var(--fs) "Tall"; letter-spacing: .02em; color: transparent; -webkit-text-stroke: 9px var(--accent); animation: v-settle .5s cubic-bezier(.2,.8,.2,1) both;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,.7)); }
+.vg.aplat span { display: inline-block; padding: .06em .18em .02em; font: 400 var(--fs) "Tall"; letter-spacing: .02em; color: #111; background: var(--accent);
+  animation: v-reveal .3s cubic-bezier(.6,0,.2,1) both; }
+.vg.feutre { font: 400 var(--fs) "Ink"; color: var(--accent); transform: rotate(-4deg); animation: v-reveal .55s ease-out both;
+  text-shadow: 0 0 6px rgba(0,0,0,.75), 0 4px 14px rgba(0,0,0,.5); }
+.vg.decoupe { display: flex; justify-content: center; gap: 6px; }
+.vg.decoupe i { display: inline-block; font-style: normal; padding: .02em .08em; font-size: var(--fs); line-height: 1; box-shadow: 0 6px 16px rgba(0,0,0,.4);
+  animation: v-pop .12s ease-out var(--a) both; }
+.vg.barre { font: 400 var(--fs) "Ink"; color: var(--accent); transform: rotate(-4deg); animation: v-reveal .5s ease-out both;
+  text-shadow: 0 0 6px rgba(0,0,0,.75), 0 4px 14px rgba(0,0,0,.5); }
+.vg.barre span { position: relative; display: inline-block; }
+.vg.barre span::after { content: ""; position: absolute; left: -7%; right: -7%; top: 52%; height: .1em; border-radius: 99px; background: var(--accent); box-shadow: 0 3px 8px rgba(0,0,0,.4);
+  transform-origin: 0 50%; transform: rotate(-6deg) scaleX(0); animation: v-strike .22s ease-out var(--strike, .4s) forwards; }
+@keyframes v-strike { to { transform: rotate(-6deg) scaleX(1); } }
+.vg.tampon span { display: inline-block; padding: .04em .16em; border: 12px solid var(--accent); border-radius: 18px; font: 400 var(--fs) "Tall"; color: var(--accent);
+  letter-spacing: .04em; transform: rotate(-7deg); opacity: .94; animation: v-stamp .22s cubic-bezier(.3,1.6,.5,1) both; }
+@keyframes v-settle { from { opacity: 0; transform: scale(1.12); } to { opacity: 1; transform: none; } }
+@keyframes v-reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes v-pop { from { opacity: 0; transform: translateY(-30px) rotate(var(--r)) scale(1.3); } to { opacity: 1; transform: rotate(var(--r)); } }
+@keyframes v-stamp { from { opacity: 0; transform: rotate(-7deg) scale(2.3); } to { opacity: .94; transform: rotate(-7deg); } }
+.vposter { position: absolute; inset: 0; background: var(--bg); }
+.vposter p { position: absolute; left: 0; margin: 0; white-space: nowrap; font: 400 var(--fs)/.92 "Tall"; letter-spacing: .01em; text-transform: uppercase; color: var(--ink); }
+.vposter p.key { color: var(--key, var(--accent)); }
+.vposter span { display: inline-block; opacity: 0; animation: v-slam .14s ease-out var(--a) forwards; }
+@keyframes v-slam { from { opacity: 0; transform: scale(1.3); } to { opacity: 1; transform: none; } }
+.vfreeze { position: absolute; inset: 0; overflow: hidden; }
+.vfreeze img { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; animation: v-punch var(--d) ease-out both; transform-origin: var(--ox) var(--oy); }
+@keyframes v-punch { from { transform: scale(1); } to { transform: scale(1.07); } }
+.stk .gros { font: 400 var(--fs, 120px)/1.02 "Tall"; letter-spacing: .01em; text-transform: uppercase; color: var(--accent); }
+.stk.paper .gros, .stk.paper .key { color: var(--accent-paper); }
+@font-face { font-family: "Wide"; src: url("assets/fonts/bahnschrift.ttf"); }
+.stk .brut { font: 400 var(--fs, 120px)/1.02 "Tall"; text-transform: uppercase; color: #E5392F;
+  text-shadow: 4px 0 0 rgba(0,230,255,.5), -4px 0 0 rgba(255,0,40,.55), 0 6px 26px rgba(0,0,0,.7); }
+.stk.real .brut .key { color: #E5392F; }
+.stk.paper .brut, .stk.paper .brut .key { color: #0AAFAB; text-shadow: none; }
+.stk .brut .w { animation: w-in .12s ease-out var(--a) forwards, v-shake .36s steps(9) var(--a) both; }
+@keyframes v-shake { 0% { translate: 0 0; } 20% { translate: -9px 4px; } 40% { translate: 8px -5px; } 60% { translate: -6px -3px; }
+  80% { translate: 4px 3px; } 100% { translate: 0 0; } }
+.stk .espace { font: 300 var(--fs, 90px)/1.1 "Wide"; text-transform: uppercase; color: #FFF8EC; }
+.stk .espace .w { animation: w-in .3s ease-out var(--a) forwards, v-spread 1.1s cubic-bezier(.2,.7,.2,1) var(--a) both; }
+@keyframes v-spread { from { letter-spacing: .02em; } to { letter-spacing: .3em; } }
+.vmark path { fill: none; stroke: var(--marker); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: var(--len); stroke-dashoffset: var(--len);
+  animation: v-draw .5s ease-out var(--a) forwards; filter: drop-shadow(0 3px 6px rgba(0,0,0,.45)); }
+@keyframes v-draw { to { stroke-dashoffset: 0; } }
+.vflash { position: absolute; inset: 0; background: #fff; animation: v-flash .12s linear both; }
+@keyframes v-flash { from { opacity: .9; } to { opacity: 0; } }
+.scene.t-coupe, .scene.t-coupe.first, .scene.t-coupe.keep, .person.sil.scene.t-coupe,
+.scene.t-flash, .scene.t-flash.first, .scene.t-flash.keep, .person.sil.scene.t-flash { animation: none; clip-path: none; }
+.scene.t-poussee, .person.sil.scene.t-poussee { animation: v-push-in .3s cubic-bezier(.6,0,.2,1) both, v-push-out .3s cubic-bezier(.6,0,.2,1) var(--out) forwards; clip-path: none; }
+.scene.t-poussee.first { animation: v-push-out .3s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-poussee.keep { animation: v-push-in .3s cubic-bezier(.6,0,.2,1) both; }
+@keyframes v-push-in { from { translate: 0 100%; } to { translate: 0 0; } }
+@keyframes v-push-out { from { translate: 0 0; } to { translate: 0 -100%; } }
+.scene.t-iris, .person.sil.scene.t-iris { animation: v-iris-in .4s cubic-bezier(.6,0,.2,1) both, v-iris-out .35s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-iris.first { animation: v-iris-out .35s cubic-bezier(.6,0,.2,1) var(--out) forwards; }
+.scene.t-iris.keep { animation: v-iris-in .4s cubic-bezier(.6,0,.2,1) both; }
+@keyframes v-iris-in { from { clip-path: circle(0% at 50% 45%); } to { clip-path: circle(80% at 50% 45%); } }
+@keyframes v-iris-out { from { clip-path: circle(80% at 50% 45%); } to { clip-path: circle(0% at 50% 45%); } }
+
+@font-face { font-family: "Narrow"; src: url("assets/fonts/bahnschrift.ttf"); font-weight: 300 700; font-stretch: 75% 100%; }
+:root { --ease: cubic-bezier(.23,1,.32,1); --move: cubic-bezier(.77,0,.175,1); }
+.stk.real { color: #F4F1EA; }
+.stk.real .key { color: #FF3B30; }
+.stk .gros { font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs, 120px); line-height: 1.02; letter-spacing: .005em;
+  text-transform: uppercase; color: #F4F1EA; }
+.stk.real .gros .key { color: #FF3B30; }
+.pw { position: absolute; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 28px; white-space: nowrap;
+  font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .82; letter-spacing: .005em; text-transform: uppercase;
+  color: var(--c); animation: pw-in 0.24s var(--ease) both, pw-out 0.14s ease-in var(--o) forwards; }
+.pw.first { animation-name: pw-first, pw-out; }
+.dot { flex: none; width: 28px; height: 28px; border-radius: 50%; background: #FF3B30; }
+@keyframes pw-in { from { opacity: 0; transform: translateY(12px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes pw-first { from { transform: translateY(6px) scale(.96); } to { transform: none; } }
+@keyframes pw-out { to { opacity: 0; transform: translateY(-6px); } }
+.pls { position: absolute; left: 72px; top: 188px; width: 936px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 14px; }
+.pl { display: inline-flex; align-items: center; height: 112px; padding: 0 40px; border-radius: 56px; background: rgba(11,13,14,.92);
+  border: 2px solid rgba(255,255,255,.14); box-shadow: 0 10px 28px rgba(0,0,0,.32); font-family: "Narrow"; font-weight: 600; font-stretch: 100%;
+  font-size: 60px; letter-spacing: .04em; text-transform: uppercase; color: #F4F1EA; opacity: 0;
+  animation: pl-in 0.24s var(--ease) var(--a) forwards, pl-out 0.14s ease-in var(--o) forwards; }
+@keyframes pl-in { from { opacity: 0; transform: translateY(12px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes pl-out { to { opacity: 0; transform: translateY(6px); } }
+@keyframes v-out { to { opacity: 0; filter: blur(3px); } }
+@keyframes v-in { from { opacity: 0; filter: blur(3px); } to { opacity: 1; filter: none; } }
+.ntag { position: absolute; left: 72px; top: 1010px; padding: 12px 26px 14px; background: rgba(11,13,14,.9); border-left: 6px solid #F4F1EA; border-radius: 6px;
+  animation: pl-in 0.24s var(--ease) both, pl-out 0.14s ease-in var(--o) forwards; }
+.ntag b { display: block; font-family: "UI"; font-weight: 700; font-size: 44px; line-height: 1.15; color: #F4F1EA; }
+.ntag span { display: block; font-family: "Narrow"; font-weight: 600; font-size: 28px; letter-spacing: .14em; text-transform: uppercase; color: #8A9099; }
+.stk.ink { color: #0B0D0E; }
+.stk.ink .key { color: #FF3B30; }
+.stk.ink .gros { font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs, 120px); line-height: 1.02; letter-spacing: .005em;
+  text-transform: uppercase; color: #0B0D0E; }
+.stk.ink .gros .key { color: #FF3B30; }
+.sheet { position: absolute; inset: 0; background: #F4F1EA;
+  animation: sheet-in 0.38s cubic-bezier(.77,0,.175,1) both, sheet-out 0.3s cubic-bezier(.77,0,.175,1) var(--o) forwards; }
+@keyframes sheet-in { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+@keyframes sheet-out { from { clip-path: inset(0); } to { clip-path: inset(0 0 100% 0); } }
+.lab { position: absolute; left: 72px; top: 190px; font-family: "Narrow"; font-weight: 600; font-size: 40px; letter-spacing: .16em; text-transform: uppercase;
+  color: #8A9099; }
+.lab.s1 { animation: v-out .2s ease var(--f) forwards; }
+.lab.s2 { opacity: 0; animation: v-in .2s ease var(--f) forwards; }
+.clab { position: absolute; font-family: "Narrow"; font-weight: 600; font-size: 40px; letter-spacing: .16em; text-transform: uppercase; color: #8A9099; opacity: 0;
+  animation: pl-in 0.24s var(--ease) var(--a) forwards, pl-out 0.14s ease-in var(--o, 99s) forwards; }
+.hv { position: absolute; left: 60px; top: 300px; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .86;
+  letter-spacing: .005em; text-transform: uppercase; white-space: nowrap; transform-origin: 0 50%; }
+.hv.v1 { color: #0B0D0E; animation: hug 7s linear both, v-out .2s ease var(--f) forwards; }
+.hv.v2 { color: #FF3B30; opacity: 0; animation: hug 7s linear var(--f) both, v-in .2s ease var(--f) forwards; }
+@keyframes hug { from { transform: scale(1); } to { transform: scale(1.04); } }
+.emo { position: absolute; inset: 0; opacity: 0; animation: pl-in 0.24s var(--ease) var(--a) forwards, pl-out 0.14s ease-in var(--o) forwards; }
+.itm { position: absolute; left: 72px; display: flex; align-items: flex-start; gap: 36px; opacity: 0;
+  animation: pl-in 0.24s var(--ease) var(--a) forwards; }
+.itm span { font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .9; letter-spacing: .005em; text-transform: uppercase;
+  color: #0B0D0E; white-space: nowrap; }
+.itm .dot { margin-top: calc(var(--fs) * .45 - 14px + var(--bx, 0px)); animation: pl-out 0.14s ease-in var(--d) forwards; }
+.itm .box { padding: 16px 36px; border: 5px dashed #0B0D0E; border-radius: 64px; }
+.pl.dashed { background: rgba(11,13,14,.55); border: 5px dashed rgba(244,241,234,.92); box-shadow: none; }
+.hv.v1.late { opacity: 0; animation: hug 7s linear both, v-in .24s var(--ease) var(--j) forwards, v-out .2s ease var(--f) forwards; }
+.sheet.first { animation: sheet-out 0.3s cubic-bezier(.77,0,.175,1) var(--o) forwards; }
+.pgl { position: absolute; left: 72px; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: .9; letter-spacing: .005em;
+  text-transform: uppercase; color: #0B0D0E; white-space: nowrap; opacity: 0; animation: pl-in 0.24s var(--ease) var(--a) forwards; }
+.pgl.first { opacity: 1; animation: pw-first 0.24s var(--ease) both; }
+.kw { font-weight: inherit; animation: kw-on .12s linear var(--k) both, kw-off .12s linear var(--e) forwards; }
+@keyframes kw-on { from { color: #0B0D0E; } to { color: #FF3B30; } }
+@keyframes kw-off { from { color: #FF3B30; } to { color: #0B0D0E; } }
+.pgdot { display: inline-block; width: calc(var(--fs) * .2); height: calc(var(--fs) * .2); margin-left: calc(var(--fs) * .08); border-radius: 50%; background: #FF3B30;
+  opacity: 0; animation: pl-in 0.24s var(--ease) var(--a) forwards; }
+
+@property --g { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.rd { position: absolute; left: 0; top: 0; width: 138px; height: 138px; transform-origin: 69.0px 69.0px; }
+.rdd { position: absolute; left: 15.56px; top: 15.56px; width: 106.88px; height: 106.88px;
+  border-radius: 50%; background: #FF3B30; }
+.rdr { position: absolute; inset: 0; box-sizing: border-box; border-radius: 50%; border: 16.56px solid #FF3B30;
+  -webkit-mask-image: conic-gradient(#000 0deg calc(90deg - var(--g) / 2), transparent calc(90deg - var(--g) / 2) calc(90deg + var(--g) / 2), #000 calc(90deg + var(--g) / 2) 360deg); mask-image: conic-gradient(#000 0deg calc(90deg - var(--g) / 2), transparent calc(90deg - var(--g) / 2) calc(90deg + var(--g) / 2), #000 calc(90deg + var(--g) / 2) 360deg); }
+.vlx { position: absolute; }
+.vlm { overflow: hidden; }
+.vli { display: block; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: var(--fs); line-height: 0.82; text-transform: uppercase; color: var(--c);
+  white-space: nowrap; animation: vl-rise 0.26s cubic-bezier(.23,1,.32,1) var(--a) both, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+@keyframes vl-rise { from { transform: translateY(108%); } to { transform: none; } }
+@keyframes vl-gone { to { opacity: 0; } }
+@keyframes vl-up { to { transform: translateY(-108%); } }
+.rpx { position: absolute; white-space: nowrap; }
+.rpi { display: block; font-family: "Serif"; font-weight: 700; font-style: italic; font-size: var(--fs); line-height: 1; color: var(--c); opacity: 0;
+  animation: rp-in .3s ease var(--a) forwards, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+@keyframes rp-in { from { opacity: 0; filter: blur(3px); } to { opacity: 1; filter: none; } }
+.rl { position: absolute; background: var(--c); transform-origin: 0 50%; transform: scaleX(0);
+  animation: rl-in .32s cubic-bezier(.23,1,.32,1) var(--a) both, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+@keyframes rl-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rl-to-grey { to { background: #8A9099; } }
+@keyframes tx-grey { to { color: #8A9099; } }
+@keyframes tx-paper2 { to { color: #F4F1EA; } }
+@keyframes tx-dim { to { opacity: .3; } }
+.lt { position: absolute; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; line-height: 0.82; white-space: nowrap; opacity: 0; }
+@keyframes lt-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes lt-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-8px); } }
+.tk { position: absolute; background: var(--c); opacity: 0; animation: tk-in .2s ease var(--a) forwards, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+@keyframes tk-in { to { opacity: 1; } }
+.fd { position: absolute; opacity: 0; animation: tk-in .3s ease var(--a) forwards, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+.dlx { position: absolute; width: 190px; height: 210px; opacity: 0; animation: dl-in .24s cubic-bezier(.23,1,.32,1) var(--a) forwards, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+.dlx.now { opacity: 1; animation: vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+@keyframes dl-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.dlr { position: absolute; left: 20px; top: 0; width: 150px; height: 150px; transform-origin: 75px 75px; }
+.dlr.pulse { animation: dpulse .4s ease-in-out var(--p) 1 both; }
+@keyframes dpulse { 0% { transform: scale(1); } 40% { transform: scale(1.15); } 100% { transform: scale(1); } }
+.dlr .rg { position: absolute; inset: 0; box-sizing: border-box; border-radius: 50%; border: 3px solid rgba(244,241,234,.55); }
+.dlr .tc { position: absolute; width: 2px; height: 12px; background: rgba(244,241,234,.55); }
+.dlb { position: absolute; left: 0; top: 166px; width: 190px; text-align: center; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; font-size: 30px;
+  letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; color: #F4F1EA; }
+.pn { position: absolute; left: 0; top: 1100px; width: 1080px; height: 820px; background: #0B0D0E; border-top: 2px solid #8A9099;
+  animation: pn-in .46s cubic-bezier(.77,0,.175,1) var(--a) both; }
+@keyframes pn-in { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0); } }
+.st { position: absolute; font-family: "Narrow"; font-weight: 700; font-stretch: 75%; line-height: 0.82; text-transform: uppercase; white-space: nowrap; }
+.pop { position: absolute; border-radius: 50%; background: #FF3B30; opacity: 0; animation: pop-in 0.22s cubic-bezier(.23,1,.32,1) var(--a) forwards; }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+
+.rgx { position: absolute; box-sizing: border-box; border: 5px solid #F4F1EA; border-radius: 50%; background: #0B0D0E; opacity: 0;
+  animation: pop-in .22s cubic-bezier(.23,1,.32,1) var(--a) forwards, vl-gone 0.14s ease-in var(--o, 999s) forwards; }
+.rgs { position: absolute; box-sizing: border-box; border: 4px solid rgba(244,241,234,.55); border-radius: 50%; }
+.gp { position: absolute; background: #0B0D0E; transform: scaleX(0); transform-origin: 50% 50%; animation: gp-in .3s cubic-bezier(.23,1,.32,1) var(--a) forwards; }
+@keyframes gp-in { to { transform: scaleX(1); } }
+.tn { position: absolute; animation: tn-turn .5s cubic-bezier(.23,1,.32,1) var(--a) forwards; }
+@keyframes tn-turn { to { transform: rotate(180deg); } }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="smj-s10v7" data-start="0" data-width="1080" data-height="1920" data-duration="24.350" data-no-timeline>
+<video id="base" class="clip" src="assets/video/base.mp4" muted playsinline data-start="0" data-duration="24.350" data-media-start="0" data-track-index="0" data-volume="0"></video>
+<div id="ag1" class="clip layer" data-start="0.000" data-duration="8.440" data-track-index="60" style="z-index:34"><div class="rl" style="left:72.0px;top:270.5px;width:936.0px;height:3.0px;--c:#F4F1EA;transform-origin:0 50%;animation:rl-in 0.32s cubic-bezier(.23,1,.32,1) 0.120s both, vl-gone 0.14s ease-in 8.250s forwards"></div><div class="vlx" style="left:122.0px;top:166.4px;"><div class="vlm" style="width:566.4px;height:90.2px"><div class="vli" style="--fs:110.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 2.670s both, vl-up .22s ease-in 3.590s forwards;margin-left:8px">AGAINST META</div></div></div><div class="vlx" style="left:122.0px;top:166.4px;"><div class="vlm" style="width:409.1px;height:90.2px"><div class="vli" style="--fs:110.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 3.650s both, vl-up .22s ease-in 7.470s forwards;margin-left:8px">META ADS</div></div></div><div class="vlx" style="left:122.0px;top:166.4px;"><div class="vlm" style="width:356.3px;height:90.2px"><div class="vli" style="--fs:110.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 7.530s both, vl-gone 0.14s ease-in 8.250s forwards;margin-left:8px">AGAINST</div></div></div><div class="tn" style="left:463.3px;top:166.4px;width:228.8px;height:90.2px;--a:8.180s"><div class="vlx" style="left:-8.0px;top:0.0px;"><div class="vlm" style="width:284.8px;height:90.2px"><div class="vli" style="--fs:110.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 7.830s both, vl-gone 0.14s ease-in 8.250s forwards;margin-left:8px">ITSELF</div></div></div></div></div>
+<div id="cy0" class="clip layer" data-start="8.310" data-duration="5.390" data-track-index="61" style="z-index:34"><div class="vlx" style="left:671.2px;top:208.8px;"><div class="vlm" style="width:119.6px;height:98.4px"><div class="vli" style="--fs:120.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 1.800s both, vl-gone 0.14s ease-in 5.200s forwards;margin-left:8px">IT</div></div></div><div class="vlx" style="left:408.4px;top:208.8px;"><div class="vlm" style="width:282.8px;height:98.4px"><div class="vli" style="--fs:120.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 1.800s both, vl-up .22s ease-in 2.740s forwards;margin-left:8px">KNOW</div></div></div><div class="vlx" style="left:443.2px;top:208.8px;"><div class="vlm" style="width:248.0px;height:98.4px"><div class="vli" style="--fs:120.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 2.800s both, vl-up .22s ease-in 3.860s forwards;margin-left:8px">PLAY</div></div></div><div class="vlx" style="left:445.6px;top:208.8px;"><div class="vlm" style="width:245.6px;height:98.4px"><div class="vli" style="--fs:120.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 3.920s both, vl-up .22s ease-in 4.720s forwards;margin-left:8px">BEAT</div></div></div><div class="vlx" style="left:329.2px;top:208.8px;"><div class="vlm" style="width:362.0px;height:98.4px"><div class="vli" style="--fs:120.0px;--c:#FF3B30;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 4.780s both, vl-gone 0.14s ease-in 5.200s forwards;margin-left:8px">CHANGE</div></div></div></div>
+<div id="mo0" class="clip layer" data-start="15.350" data-duration="9.000" data-track-index="62" style="z-index:34"><div class="vlx" style="left:449.9px;top:257.0px;"><div class="vlm" style="width:220.2px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 0.660s both, vl-up .22s ease-in 2.200s forwards;margin-left:8px">META</div></div></div><div class="vlx" style="left:347.7px;top:257.0px;"><div class="vlm" style="width:424.6px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 2.260s both, vl-up .22s ease-in 3.880s forwards;margin-left:8px">PLATFORMS</div></div></div><div class="vlx" style="left:186.4px;top:257.0px;"><div class="vlm" style="width:165.4px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 3.940s both;margin-left:8px">THE</div></div></div><div class="vlx" style="left:322.7px;top:257.0px;"><div class="vlm" style="width:206.7px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 3.940s both, vl-up .22s ease-in 5.000s forwards;margin-left:8px">BEST</div></div></div><div class="vlx" style="left:322.7px;top:257.0px;"><div class="vlm" style="width:225.9px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 5.060s both;margin-left:8px">MOST</div></div></div><div class="vlx" style="left:519.5px;top:257.0px;"><div class="vlm" style="width:364.2px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#FF3B30;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 5.220s both, vl-up .22s ease-in 5.880s forwards;margin-left:8px">ADDICTIVE</div></div></div><div class="vlx" style="left:519.5px;top:257.0px;"><div class="vlm" style="width:414.1px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#F4F1EA;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 5.940s both, vl-up .22s ease-in 6.460s forwards;margin-left:8px">SHAREABLE</div></div></div><div class="vlx" style="left:519.5px;top:257.0px;"><div class="vlm" style="width:364.2px;height:78.7px"><div class="vli" style="--fs:96.0px;--c:#FF3B30;animation:vl-rise 0.26s cubic-bezier(.23,1,.32,1) 6.520s both;margin-left:8px">ADDICTIVE</div></div></div><div class="pop" style="left:847.2px;top:300.0px;width:30.0px;height:30.0px;--a:8.150s"></div></div>
+<div id="tag0" class="clip layer" data-start="15.400" data-duration="2.200" data-track-index="63" style="z-index:46"><div class="ntag" style="--o:2.060s"><b>Anthony Johnson</b><span>Lawyer</span></div></div>
+<div id="tx0_0" class="clip layer" data-start="0.050" data-duration="0.630" data-track-index="20" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">I</span> <span class="w" style="--a:0.180s">asked</span> <span class="w" style="--a:0.420s">you,</span></span></div></div>
+<div id="tx0_1" class="clip layer" data-start="0.730" data-duration="0.660" data-track-index="21" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">how</span> <span class="w" style="--a:0.240s">are</span> <span class="w" style="--a:0.480s">you</span></span></div></div>
+<div id="tx0_2" class="clip layer" data-start="1.390" data-duration="0.920" data-track-index="22" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">marketing</span> <span class="w" style="--a:0.620s">this</span></span></div></div>
+<div id="tx0_3" class="clip layer" data-start="2.310" data-duration="0.640" data-track-index="23" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">lawsuit</span> <span class="w" style="--a:0.400s">against</span></span></div></div>
+<div id="tx0_4" class="clip layer" data-start="2.950" data-duration="0.200" data-track-index="24" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Meta?</span></span></div></div>
+<div id="tx1_0" class="clip layer" data-start="3.150" data-duration="0.360" data-track-index="25" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">You&#x27;re</span> <span class="w" style="--a:0.160s">like,</span></span></div></div>
+<div id="tx1_1" class="clip layer" data-start="3.510" data-duration="0.130" data-track-index="26" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">oh,</span></span></div></div>
+<div id="tx1_2" class="clip layer" data-start="3.690" data-duration="0.310" data-track-index="27" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Meta.</span></span></div></div>
+<div id="tx1_3" class="clip layer" data-start="4.050" data-duration="0.540" data-track-index="28" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Meta</span> <span class="w" style="--a:0.260s">ads.</span></span></div></div>
+<div id="tx2_0" class="clip layer" data-start="4.590" data-duration="0.380" data-track-index="29" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Of</span> <span class="w" style="--a:0.140s">course.</span></span></div></div>
+<div id="tx2_1" class="clip layer" data-start="4.970" data-duration="0.640" data-track-index="30" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">We&#x27;re</span> <span class="w" style="--a:0.160s">throwing</span> <span class="w" style="--a:0.420s">money</span></span></div></div>
+<div id="tx2_2" class="clip layer" data-start="5.610" data-duration="0.340" data-track-index="31" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">as</span> <span class="w" style="--a:0.100s">fast</span> <span class="w" style="--a:0.260s">as</span></span></div></div>
+<div id="tx2_3" class="clip layer" data-start="5.950" data-duration="0.350" data-track-index="32" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">we</span> <span class="w" style="--a:0.100s">can.</span></span></div></div>
+<div id="tx3_0" class="clip layer" data-start="6.350" data-duration="1.220" data-track-index="33" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">systems</span> <span class="w" style="--a:0.760s">being</span> <span class="w" style="--a:1.020s">used</span></span></div></div>
+<div id="tx3_1" class="clip layer" data-start="7.570" data-duration="0.690" data-track-index="34" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">against</span> <span class="w" style="--a:0.300s">itself.</span></span></div></div>
+<div id="tx4_0" class="clip layer" data-start="8.310" data-duration="0.320" data-track-index="35" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">if</span> <span class="w" style="--a:0.060s">you&#x27;re</span> <span class="w" style="--a:0.200s">going</span></span></div></div>
+<div id="tx4_1" class="clip layer" data-start="8.630" data-duration="0.620" data-track-index="36" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">to</span> <span class="w" style="--a:0.100s">change</span> <span class="w" style="--a:0.520s">the</span></span></div></div>
+<div id="tx4_2" class="clip layer" data-start="9.250" data-duration="0.310" data-track-index="37" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">game,</span></span></div></div>
+<div id="tx4_3" class="clip layer" data-start="9.610" data-duration="0.490" data-track-index="38" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">you</span> <span class="w" style="--a:0.180s">have</span> <span class="w" style="--a:0.340s">to</span></span></div></div>
+<div id="tx4_4" class="clip layer" data-start="10.150" data-duration="0.460" data-track-index="39" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">know</span> <span class="w" style="--a:0.220s">it,</span></span></div></div>
+<div id="tx4_5" class="clip layer" data-start="10.610" data-duration="0.240" data-track-index="40" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">you</span> <span class="w" style="--a:0.077s">have</span> <span class="w" style="--a:0.180s">to</span></span></div></div>
+<div id="tx4_6" class="clip layer" data-start="10.850" data-duration="0.300" data-track-index="41" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">know</span> <span class="w" style="--a:0.100s">how</span> <span class="w" style="--a:0.220s">to</span></span></div></div>
+<div id="tx4_7" class="clip layer" data-start="11.150" data-duration="0.320" data-track-index="42" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">play</span> <span class="w" style="--a:0.220s">it,</span></span></div></div>
+<div id="tx4_8" class="clip layer" data-start="11.530" data-duration="0.480" data-track-index="43" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">you</span> <span class="w" style="--a:0.120s">know</span> <span class="w" style="--a:0.340s">how</span></span></div></div>
+<div id="tx4_9" class="clip layer" data-start="12.010" data-duration="0.670" data-track-index="44" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">to</span> <span class="w" style="--a:0.260s">beat</span> <span class="w" style="--a:0.500s">it,</span></span></div></div>
+<div id="tx4_10" class="clip layer" data-start="12.730" data-duration="0.300" data-track-index="45" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">and</span> <span class="w" style="--a:0.100s">then</span> <span class="w" style="--a:0.200s">you</span></span></div></div>
+<div id="tx4_11" class="clip layer" data-start="13.030" data-duration="0.490" data-track-index="46" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">can</span> <span class="w" style="--a:0.100s">change</span> <span class="w" style="--a:0.340s">it,</span></span></div></div>
+<div id="tx5" class="clip layer" data-start="13.570" data-duration="1.730" data-track-index="47" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">right</span> <span class="w" style="--a:0.160s">now</span> <span class="w" style="--a:0.340s">the</span> <span class="w" style="--a:0.460s">game</span> <span class="w" style="--a:0.800s">is</span></span><span class="ln gros" style="--fs:96px"><span class="w" style="--a:1.000s">digital</span> <span class="w" style="--a:1.320s">marketing</span></span></div></div>
+<div id="tx6_0" class="clip layer" data-start="15.350" data-duration="0.320" data-track-index="48" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">of</span> <span class="w" style="--a:0.120s">course,</span></span></div></div>
+<div id="tx6_1" class="clip layer" data-start="15.670" data-duration="0.320" data-track-index="49" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">we&#x27;re</span> <span class="w" style="--a:0.140s">going</span> <span class="w" style="--a:0.240s">to</span></span></div></div>
+<div id="tx6_2" class="clip layer" data-start="15.990" data-duration="0.270" data-track-index="50" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">use</span> <span class="w" style="--a:0.060s">Meta.</span></span></div></div>
+<div id="tx6_3" class="clip layer" data-start="16.290" data-duration="0.300" data-track-index="51" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Of</span> <span class="w" style="--a:0.120s">course,</span></span></div></div>
+<div id="tx6_4" class="clip layer" data-start="16.590" data-duration="0.380" data-track-index="52" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">we&#x27;re</span> <span class="w" style="--a:0.120s">going</span> <span class="w" style="--a:0.240s">to</span></span></div></div>
+<div id="tx6_5" class="clip layer" data-start="16.970" data-duration="0.680" data-track-index="53" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">use</span> <span class="w" style="--a:0.300s">their</span> <span class="w" style="--a:0.540s">own</span></span></div></div>
+<div id="tx6_6" class="clip layer" data-start="17.650" data-duration="0.750" data-track-index="54" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">platforms</span> <span class="w" style="--a:0.520s">to</span></span></div></div>
+<div id="tx6_7" class="clip layer" data-start="18.450" data-duration="0.520" data-track-index="55" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">advertise.</span></span></div></div>
+<div id="tx6_8" class="clip layer" data-start="18.970" data-duration="0.580" data-track-index="56" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">They&#x27;re</span> <span class="w" style="--a:0.260s">the</span> <span class="w" style="--a:0.360s">best</span></span></div></div>
+<div id="tx6_9" class="clip layer" data-start="19.550" data-duration="0.550" data-track-index="57" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">platforms.</span></span></div></div>
+<div id="tx6_10" class="clip layer" data-start="20.150" data-duration="0.460" data-track-index="58" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">They&#x27;re</span> <span class="w" style="--a:0.200s">the</span> <span class="w" style="--a:0.300s">most</span></span></div></div>
+<div id="tx6_11" class="clip layer" data-start="20.610" data-duration="0.320" data-track-index="59" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">addictive.</span></span></div></div>
+<div id="tx6_12" class="clip layer" data-start="20.930" data-duration="0.400" data-track-index="60" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">They&#x27;re</span> <span class="w" style="--a:0.160s">the</span> <span class="w" style="--a:0.260s">most</span></span></div></div>
+<div id="tx6_13" class="clip layer" data-start="21.330" data-duration="0.460" data-track-index="61" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">shareable.</span></span></div></div>
+<div id="tx7_0" class="clip layer" data-start="21.850" data-duration="0.280" data-track-index="62" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">Of</span> <span class="w" style="--a:0.120s">course,</span></span></div></div>
+<div id="tx7_1" class="clip layer" data-start="22.130" data-duration="0.640" data-track-index="63" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">we&#x27;re</span> <span class="w" style="--a:0.120s">going</span> <span class="w" style="--a:0.500s">to</span></span></div></div>
+<div id="tx7_2" class="clip layer" data-start="22.770" data-duration="0.580" data-track-index="64" style="z-index:40"><div class="stk real" style="top:1200px"><span class="ln caps"><span class="w" style="--a:0.000s">use</span> <span class="w" style="--a:0.340s">them.</span></span></div></div>
+<audio id="voice" src="assets/sfx/voice.wav" data-start="0" data-duration="24.350" data-media-start="0" data-track-index="9" data-volume="1" data-audio-group="master"></audio>
+<hf-audio-group id="master" data-label="Mix final" data-volume="1"></hf-audio-group>
+<audio id="sfx00" src="assets/sfx/lhm2_tic_0.wav" data-start="2.704" data-duration="0.040" data-track-index="5" data-volume="0.0237" data-audio-group="master"></audio>
+<audio id="sfx01" src="assets/sfx/lhm2_tic_1.wav" data-start="3.684" data-duration="0.040" data-track-index="6" data-volume="0.0328" data-audio-group="master"></audio>
+<audio id="sfx02" src="assets/sfx/lhm2_tic_2.wav" data-start="7.564" data-duration="0.040" data-track-index="7" data-volume="0.0179" data-audio-group="master"></audio>
+<audio id="sfx03" src="assets/sfx/lhm2_tic_vide_0.wav" data-start="8.175" data-duration="0.020" data-track-index="5" data-volume="0.1616" data-audio-group="master"></audio>
+<audio id="sfx04" src="assets/sfx/lhm2_tic_3.wav" data-start="10.144" data-duration="0.040" data-track-index="6" data-volume="0.0906" data-audio-group="master"></audio>
+<audio id="sfx05" src="assets/sfx/lhm2_tic_4.wav" data-start="11.144" data-duration="0.040" data-track-index="7" data-volume="0.0395" data-audio-group="master"></audio>
+<audio id="sfx06" src="assets/sfx/lhm2_tic_5.wav" data-start="12.264" data-duration="0.040" data-track-index="5" data-volume="0.0612" data-audio-group="master"></audio>
+<audio id="sfx07" src="assets/sfx/lhm2_tic_6.wav" data-start="13.124" data-duration="0.040" data-track-index="6" data-volume="0.1104" data-audio-group="master"></audio>
+<audio id="sfx08" src="assets/sfx/lhm2_end_tink.wav" data-start="23.742" data-duration="0.231" data-track-index="7" data-volume="0.0504" data-audio-group="master"></audio>
+</div>
+
+</body>
+</html>

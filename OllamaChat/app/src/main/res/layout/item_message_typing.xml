@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- « L'assistant écrit… » : trois points. Le code lance R.animator.dot_pulse sur dot_1/dot_2/dot_3
+     avec un décalage de 0, 150 et 300 ms (Animator.setStartDelay). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="bottom"
+    android:orientation="horizontal"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp">
+
+    <ImageView
+        android:layout_width="@dimen/size_avatar_sm"
+        android:layout_height="@dimen/size_avatar_sm"
+        android:background="@drawable/bg_circle_tonal"
+        android:contentDescription="@string/cd_assistant_avatar"
+        android:padding="7dp"
+        android:src="@drawable/ic_sparkle"
+        app:tint="@color/color_primary" />
+
+    <LinearLayout
+        android:id="@+id/ll_dots"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginStart="@dimen/space_sm"
+        android:background="@drawable/bg_bubble_assistant"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_md"
+        android:paddingEnd="@dimen/space_md">
+
+        <View
+            android:id="@+id/dot_1"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/bg_dot" />
+
+        <View
+            android:id="@+id/dot_2"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_dot" />
+
+        <View
+            android:id="@+id/dot_3"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="6dp"
+            android:background="@drawable/bg_dot" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Palette « Clean Mint » — MODE SOMBRE.
+  Valeurs issues de DESIGN.md (Dark Palette) ; celles marquées « dérivé » n'existent pas dans DESIGN.md
+  et ont été calculées (contraste texte/fond >= 4,5:1 vérifié).
+-->
+<resources>
+    <color name="color_background">#0E1513</color>
+    <color name="color_surface">#151D1A</color>
+    <color name="color_surface_variant">#1F2A26</color>
+    <color name="color_container_low">#1A2420</color>        <!-- dérivé -->
+
+    <color name="color_on_surface">#E3ECE8</color>
+    <color name="color_on_surface_muted">#93A39C</color>
+
+    <color name="color_primary">#4FD1A5</color>
+    <color name="color_on_primary">#0E1513</color>
+    <color name="color_primary_strong">#78D8B7</color>        <!-- inverse-primary de DESIGN.md -->
+    <color name="color_tonal">#24352E</color>                 <!-- dérivé -->
+    <color name="color_tonal_soft">#1B2823</color>            <!-- dérivé -->
+
+    <color name="color_bubble_user">#0A7F63</color>
+    <color name="color_on_bubble_user">#FFFFFF</color>
+    <color name="color_bubble_assistant">@color/color_surface_variant</color>
+    <color name="color_on_bubble_assistant">@color/color_on_surface</color>
+
+    <color name="color_outline">#2B3A34</color>
+    <color name="color_error">#FF8A80</color>
+    <color name="color_on_error">#690005</color>
+    <color name="color_error_container">#4A2220</color>       <!-- dérivé -->
+    <color name="color_error_container_soft">#3A2321</color>  <!-- dérivé -->
+    <color name="color_error_outline">#66FF8A80</color>
+    <color name="color_primary_outline_soft">#334FD1A5</color>
+    <color name="color_ripple">#1F4FD1A5</color>
+
+    <color name="color_stop_button">#E3ECE8</color>
+    <color name="color_on_stop_button">#0E1513</color>
+
+    <color name="color_code_bg">#0B1210</color>
+    <color name="color_code_text">#E3ECE8</color>
+    <color name="color_code_muted">#93A39C</color>
+    <color name="color_code_button_bg">#33FFFFFF</color>
+
+    <color name="transparent">#00000000</color>
+</resources>

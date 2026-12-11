@@ -1,0 +1,899 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_008",
+  "source": "D:\\clipping-system\\projects\\2026-10-20_spending-9-700-in-72-hours-in-2\\clips_raw\\clip_008_source.mp4",
+  "source_width": 1920,
+  "source_height": 1080,
+  "source_fps": 23.976,
+  "source_duration": 20.103,
+  "edit_hash": "54a1d8725ef6d381ecc58c6ec60f416470c389378168844570561db2f0f3aa67",
+  "styles_hash": "01b203d1306febeb",
+  "strategy": "FAST_PACED",
+  "profile": "CLEAN",
+  "colors": {
+    "description": "Blanc sur contour sombre, sans couleur d'accent : l'emphase passe par la taille",
+    "primary": "#FFFFFF",
+    "accent": "#FFFFFF",
+    "stroke": "#111111",
+    "shadow": "#000000",
+    "box": "#1C1C1E",
+    "card": "#1C1C1E",
+    "card_text": "#FFFFFF"
+  },
+  "timeline": {
+    "fps": 30.0,
+    "keep_start": 4.2,
+    "keep_end": 20.1,
+    "keep_methods": [
+      "margin",
+      "margin"
+    ],
+    "removals": [],
+    "segments": [
+      {
+        "kind": "main",
+        "src_start": 4.2,
+        "src_end": 20.1,
+        "out_start": 0.0,
+        "out_end": 15.900000000000002,
+        "transition": "cut"
+      }
+    ],
+    "duration": 15.900000000000002
+  },
+  "layouts": [
+    {
+      "start": 0.0,
+      "end": 15.900000000000002,
+      "layout": "track_face",
+      "reason": "cadrage de base"
+    }
+  ],
+  "no_face": "fit_blur",
+  "zooms": [
+    {
+      "start": 4.877999999999999,
+      "peak_start": 5.377999999999999,
+      "peak_end": 6.478,
+      "end": 7.178,
+      "factor": 1.08,
+      "reason": "l'aveu"
+    }
+  ],
+  "punch_factor": 1.12,
+  "punch_segments": [],
+  "flashes": [],
+  "captions": {
+    "enabled": true,
+    "preset": "pop",
+    "position": "box_lower",
+    "events": [
+      {
+        "start": 0.043999999999999595,
+        "end": 0.3639999999999999,
+        "words": [
+          {
+            "id": "w_003883",
+            "text": "I",
+            "start": 0.043999999999999595,
+            "end": 0.12399999999999967,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003884",
+            "text": "wanted",
+            "start": 0.12399999999999967,
+            "end": 0.3639999999999999,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 0.3639999999999999,
+        "end": 1.7640000000000002,
+        "words": [
+          {
+            "id": "w_003885",
+            "text": "to",
+            "start": 0.3639999999999999,
+            "end": 0.6840000000000002,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003886",
+            "text": "swim",
+            "start": 0.6840000000000002,
+            "end": 1.7640000000000002,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 1.7640000000000002,
+        "end": 2.0839999999999996,
+        "words": [
+          {
+            "id": "w_003887",
+            "text": "with",
+            "start": 1.7640000000000002,
+            "end": 1.944,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003888",
+            "text": "the",
+            "start": 1.944,
+            "end": 2.0839999999999996,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.0839999999999996,
+        "end": 2.8039999999999994,
+        "words": [
+          {
+            "id": "w_003889",
+            "text": "dolphins",
+            "start": 2.0839999999999996,
+            "end": 2.484,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003890",
+            "text": "and",
+            "start": 2.484,
+            "end": 2.8039999999999994,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 2.8039999999999994,
+        "end": 3.224,
+        "words": [
+          {
+            "id": "w_003891",
+            "text": "play",
+            "start": 2.8039999999999994,
+            "end": 3.0439999999999996,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003892",
+            "text": "with",
+            "start": 3.0439999999999996,
+            "end": 3.224,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 3.224,
+        "end": 3.944,
+        "words": [
+          {
+            "id": "w_003893",
+            "text": "the",
+            "start": 3.224,
+            "end": 3.3439999999999994,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003894",
+            "text": "monkeys.",
+            "start": 3.3439999999999994,
+            "end": 3.7439999999999998,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 4.877999999999999,
+        "end": 5.063999999999999,
+        "words": [
+          {
+            "id": "w_003895",
+            "text": "I",
+            "start": 4.877999999999999,
+            "end": 4.924,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003896",
+            "text": "ain't",
+            "start": 4.924,
+            "end": 5.063999999999999,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 5.063999999999999,
+        "end": 5.424,
+        "words": [
+          {
+            "id": "w_003897",
+            "text": "do",
+            "start": 5.063999999999999,
+            "end": 5.143999999999999,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003898",
+            "text": "neither",
+            "start": 5.143999999999999,
+            "end": 5.424,
+            "emphasized": true,
+            "tone": "red"
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.424,
+        "end": 5.823999999999999,
+        "words": [
+          {
+            "id": "w_003899",
+            "text": "one",
+            "start": 5.424,
+            "end": 5.624,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003900",
+            "text": "of",
+            "start": 5.624,
+            "end": 5.823999999999999,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 5.823999999999999,
+        "end": 6.424,
+        "words": [
+          {
+            "id": "w_003901",
+            "text": "them,",
+            "start": 5.823999999999999,
+            "end": 5.9639999999999995,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003902",
+            "text": "bro.",
+            "start": 6.063999999999999,
+            "end": 6.184,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 6.424,
+        "end": 7.024,
+        "words": [
+          {
+            "id": "w_003903",
+            "text": "So",
+            "start": 6.424,
+            "end": 6.544,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003904",
+            "text": "I'm",
+            "start": 6.544,
+            "end": 7.024,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 7.024,
+        "end": 8.323999999999998,
+        "words": [
+          {
+            "id": "w_003905",
+            "text": "low-key",
+            "start": 7.024,
+            "end": 7.424,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003907",
+            "text": "blow.",
+            "start": 7.424,
+            "end": 7.803999999999999,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 8.323999999999998,
+        "end": 8.604,
+        "words": [
+          {
+            "id": "w_003908",
+            "text": "I",
+            "start": 8.323999999999998,
+            "end": 8.443999999999999,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003909",
+            "text": "gotta",
+            "start": 8.443999999999999,
+            "end": 8.604,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 8.604,
+        "end": 9.024000000000001,
+        "words": [
+          {
+            "id": "w_003910",
+            "text": "organize",
+            "start": 8.604,
+            "end": 9.024000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.024000000000001,
+        "end": 9.884,
+        "words": [
+          {
+            "id": "w_003911",
+            "text": "better,",
+            "start": 9.024000000000001,
+            "end": 9.424,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003912",
+            "text": "bro.",
+            "start": 9.544,
+            "end": 9.664000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 9.884,
+        "end": 10.264,
+        "words": [
+          {
+            "id": "w_003913",
+            "text": "I",
+            "start": 9.884,
+            "end": 9.983999999999998,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003914",
+            "text": "promise",
+            "start": 9.983999999999998,
+            "end": 10.264,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.264,
+        "end": 10.524000000000001,
+        "words": [
+          {
+            "id": "w_003915",
+            "text": "you",
+            "start": 10.264,
+            "end": 10.424,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003916",
+            "text": "I'm",
+            "start": 10.424,
+            "end": 10.524000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 10.524000000000001,
+        "end": 10.904,
+        "words": [
+          {
+            "id": "w_003917",
+            "text": "not",
+            "start": 10.524000000000001,
+            "end": 10.643999999999998,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003918",
+            "text": "going",
+            "start": 10.643999999999998,
+            "end": 10.904,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 10.904,
+        "end": 11.95,
+        "words": [
+          {
+            "id": "w_003919",
+            "text": "nowhere",
+            "start": 10.904,
+            "end": 11.364,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 11.95,
+        "end": 12.504000000000001,
+        "words": [
+          {
+            "id": "w_003920",
+            "text": "without",
+            "start": 11.95,
+            "end": 12.144000000000002,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003921",
+            "text": "my",
+            "start": 12.144000000000002,
+            "end": 12.504000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 12.504000000000001,
+        "end": 13.404,
+        "words": [
+          {
+            "id": "w_003922",
+            "text": "entire",
+            "start": 12.504000000000001,
+            "end": 13.064,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003923",
+            "text": "sh*t",
+            "start": 13.064,
+            "end": 13.404,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 13.404,
+        "end": 14.044,
+        "words": [
+          {
+            "id": "w_003924",
+            "text": "planned",
+            "start": 13.404,
+            "end": 13.784000000000002,
+            "emphasized": true,
+            "tone": null
+          },
+          {
+            "id": "w_003925",
+            "text": "out",
+            "start": 13.784000000000002,
+            "end": 14.044,
+            "emphasized": true,
+            "tone": null
+          }
+        ],
+        "position": "band_bottom"
+      },
+      {
+        "start": 14.044,
+        "end": 14.964000000000002,
+        "words": [
+          {
+            "id": "w_003926",
+            "text": "before.",
+            "start": 14.044,
+            "end": 14.504000000000001,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 14.964000000000002,
+        "end": 15.484000000000002,
+        "words": [
+          {
+            "id": "w_003927",
+            "text": "I",
+            "start": 14.964000000000002,
+            "end": 15.164000000000001,
+            "emphasized": false,
+            "tone": null
+          },
+          {
+            "id": "w_003928",
+            "text": "promise",
+            "start": 15.278000000000002,
+            "end": 15.484000000000002,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      },
+      {
+        "start": 15.484000000000002,
+        "end": 15.900000000000002,
+        "words": [
+          {
+            "id": "w_003929",
+            "text": "y'all.",
+            "start": 15.484000000000002,
+            "end": 15.784000000000002,
+            "emphasized": false,
+            "tone": null
+          }
+        ],
+        "position": null
+      }
+    ]
+  },
+  "overlays": [
+    {
+      "text": "Two things I missed",
+      "start": 0.0,
+      "end": 15.900000000000002,
+      "style": "bar",
+      "position": "bar_top",
+      "animation": "fade",
+      "purpose": "hook"
+    }
+  ],
+  "cards": [],
+  "broll": [
+    {
+      "start": 2.0839999999999996,
+      "end": 3.3439999999999994,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "halo_dolphin",
+        "file": "D:\\clipping-system\\assets\\broll\\halo_dolphin.mp4",
+        "license": "public-domain",
+        "source": "Halo vert (HyperFrames, .motion/halo_dolphin/index.html) sur « web_dolphin » : Wikimedia Commons, version réduite à 1280 px de large, téléchargée le 2026-10-21 avec l'accord de l'utilisateur : File:Anim1069 - Flickr - NOAA Photo Library.jpg (NOAA, domaine public)",
+        "attribution": null
+      }
+    },
+    {
+      "start": 3.3439999999999994,
+      "end": 5.063999999999999,
+      "layout": "top_half",
+      "kind": "video",
+      "asset": {
+        "asset_id": "halo_monkey",
+        "file": "D:\\clipping-system\\assets\\broll\\halo_monkey.mp4",
+        "license": "cc0",
+        "source": "Halo vert (HyperFrames, .motion/halo_monkey/index.html) sur « web_spider_monkey » : Wikimedia Commons, version réduite à 1280 px de large, téléchargée le 2026-10-21 avec l'accord de l'utilisateur : File:Spider monkey on tree.jpg (CC0)",
+        "attribution": null
+      }
+    }
+  ],
+  "missing_broll": [],
+  "motions": [
+    {
+      "id": "m01",
+      "type": "checklist",
+      "start": 5.144,
+      "end": 7.804,
+      "layer": "half",
+      "params": {
+        "title": "What I missed",
+        "items": [
+          {
+            "label": "Swim with dolphins",
+            "at_s": 0.0,
+            "mark": "cross"
+          },
+          {
+            "label": "Play with monkeys",
+            "at_s": 0.92,
+            "mark": "cross"
+          }
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 5.144
+        },
+        {
+          "at": "item",
+          "t": 5.394
+        },
+        {
+          "at": "item",
+          "t": 6.314
+        },
+        {
+          "at": "end",
+          "t": 6.714
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\3608c3f3c613ad90efe6.webm",
+      "asset_hash": "3608c3f3c613ad90efe6",
+      "width": 1080,
+      "height": 545,
+      "beat": "enumeration",
+      "reason": "les deux choses qu'il n'a pas faites",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    },
+    {
+      "id": "m02",
+      "type": "glass_type",
+      "start": 10.524,
+      "end": 14.044,
+      "layer": "half",
+      "params": {
+        "kicker": "My promise",
+        "text": "Not going anywhere without it planned out",
+        "highlight": [
+          "planned"
+        ]
+      },
+      "events": [
+        {
+          "at": "start",
+          "t": 10.524
+        }
+      ],
+      "asset": "D:\\clipping-system\\assets\\motion_cache\\9d502ce5f04187ca354c.webm",
+      "asset_hash": "9d502ce5f04187ca354c",
+      "width": 1080,
+      "height": 545,
+      "beat": "quote",
+      "reason": "sa promesse : tout planifier avant",
+      "priority": 2,
+      "confidence": 0.8,
+      "face_cover": "partial",
+      "fallback_from": null
+    }
+  ],
+  "sfx": [
+    {
+      "at": 2.0839999999999996,
+      "category": "pop",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "pop_bubble",
+        "file": "D:\\clipping-system\\assets\\sfx\\pop_bubble.wav",
+        "license": "original",
+        "source": "generated:pop",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 3.3439999999999994,
+      "category": "pop",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "ui_pluck",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_pluck.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/pluck_001.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": null,
+      "fade_in_s": 0.0,
+      "fade_out_s": 0.0,
+      "voice_cap_db": null,
+      "role": null,
+      "origin": "plan",
+      "priority": 2
+    },
+    {
+      "at": 5.394,
+      "category": "click",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "ui_tick_a",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_tick_a.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/tick_001.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": 0.045,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "text.tick",
+      "origin": "motion:m01",
+      "priority": 2
+    },
+    {
+      "at": 6.314,
+      "category": "click",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "ui_tick_b",
+        "file": "D:\\clipping-system\\assets\\sfx\\ui_tick_b.wav",
+        "license": "cc0",
+        "source": "Kenney Interface Sounds (https://kenney.nl/assets/interface-sounds), fichier Audio/tick_002.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.0,
+      "duration_s": 0.02033333333333333,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "text.tick",
+      "origin": "motion:m01",
+      "priority": 2
+    },
+    {
+      "at": 6.574,
+      "category": "riser",
+      "level": "subtle",
+      "gain_db": -14.0,
+      "asset": {
+        "asset_id": "rise_power_b",
+        "file": "D:\\clipping-system\\assets\\sfx\\rise_power_b.wav",
+        "license": "cc0",
+        "source": "Kenney Digital Audio (https://kenney.nl/assets/digital-audio), fichier Audio/powerUp4.ogg",
+        "attribution": null
+      },
+      "impact_s": 0.14,
+      "duration_s": 0.5456875,
+      "fade_in_s": 0.005,
+      "fade_out_s": 0.03,
+      "voice_cap_db": -6.0,
+      "role": "data.success",
+      "origin": "motion:m01",
+      "priority": 2
+    }
+  ],
+  "music": null,
+  "music_dips": [],
+  "audio": {
+    "highpass_hz": 70.0,
+    "noise_reduction": null,
+    "normalize": true,
+    "target_lufs": -14.0,
+    "true_peak_db": -3.0,
+    "join_fade_ms": 6.0
+  },
+  "ending": {
+    "type": "cut",
+    "duration_s": 0.0
+  },
+  "progress_bar": false,
+  "speech": [
+    [
+      0.044,
+      3.744
+    ],
+    [
+      4.878,
+      7.804
+    ],
+    [
+      8.324,
+      11.364
+    ],
+    [
+      11.95,
+      14.504
+    ],
+    [
+      14.964,
+      15.784
+    ]
+  ],
+  "transformation_facts": [
+    "Recadrage 9:16 : suivi du visage 100 %",
+    "Montage : 20.1 s bruts → 15.9 s (0.0 s retirés en 0 coupe(s))",
+    "25 groupes de sous-titres dynamiques (pop)",
+    "1 texte(s) à l'écran, dont 0 de contexte, commentaire ou chiffre",
+    "0 carte(s) graphique(s) originale(s)",
+    "1 zoom(s), 0 punch-in, 0 flash",
+    "5 effet(s) sonore(s)",
+    "Pas de musique",
+    "2 motion(s) : checklist 5.1-7.8 s, glass_type 10.5-14.0 s",
+    "2 B-roll : halo_dolphin (public-domain), halo_monkey (cc0)"
+  ],
+  "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+  "added_value": "accroche écrite, sous-titres blancs mot par mot (gros mot masqué), photos du dauphin et du singe à halo vert, zoom léger, effets discrets ; motions : checklist, glass_type, sons calés sur les animations",
+  "campaign": "juvon",
+  "watermark": null
+}

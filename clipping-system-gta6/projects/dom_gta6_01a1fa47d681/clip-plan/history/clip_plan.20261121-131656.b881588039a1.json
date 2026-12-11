@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\Gigabyte\\Downloads\\01a1fa47-d681-7f3b-a5ad-f01aa9a6c570.mp4",
+  "clips": [
+    {
+      "id": "clip_001",
+      "status": "approved",
+      "start": 31.0,
+      "end": 59.8,
+      "duration": 28.128,
+      "hook": "Dasgas Dom vs the GTA 6 pool controls",
+      "topic": "Dom plays pool in a bar and rages at the confusing controls until he pockets the cue ball",
+      "reason": "Self-contained rant with a visible payoff (CUE BALL POCKETED) and a punchline ('Shut the fuck up'). Weak visuals (dark bar): the facecam carries the clip.",
+      "context_needed": "none",
+      "estimated_quality": 5,
+      "title": "Dasgas Dom can't figure out the pool controls in GTA 6",
+      "caption": "The controls this year are so confusing 😭 Dom (dasgasd3m) live on Kick: kick.com/dasgasd3m #dasgasdom3 #GTA6",
+      "text_overlay": "",
+      "snapped": {
+        "start": 31.45,
+        "end": 59.578,
+        "first_word": "w_000001",
+        "last_word": "w_000040",
+        "start_method": "margin",
+        "end_method": "gap",
+        "first_words": "The fucking controls this year are so fucking confusing, it's",
+        "last_words": "that? Fuckin' it. Go fuck already? Shut the fuck up."
+      },
+      "evidence": null
+    }
+  ]
+}

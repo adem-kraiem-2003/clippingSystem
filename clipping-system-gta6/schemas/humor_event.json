@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/humor_event.json",
+  "$defs": {
+    "HumorStructure": {
+      "additionalProperties": false,
+      "properties": {
+        "setup_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Setup Start"
+        },
+        "payoff_start": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Payoff Start"
+        },
+        "payoff_end": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Payoff End"
+        },
+        "reaction_end": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reaction End"
+        }
+      },
+      "required": [
+        "setup_start",
+        "payoff_start",
+        "payoff_end",
+        "reaction_end"
+      ],
+      "title": "HumorStructure",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "event_id": {
+      "pattern": "^humor_\\d{4}$",
+      "title": "Event Id",
+      "type": "string"
+    },
+    "candidate_id": {
+      "pattern": "^cand_\\d{4}$",
+      "title": "Candidate Id",
+      "type": "string"
+    },
+    "is_humorous": {
+      "title": "Is Humorous",
+      "type": "boolean"
+    },
+    "humor_score": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Humor Score",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "humor_type": {
+      "enum": [
+        "punchline",
+        "irony",
+        "sarcasm",
+        "absurd",
+        "reaction",
+        "anticlimax",
+        "contrast",
+        "reveal",
+        "teasing",
+        "none"
+      ],
+      "title": "Humor Type",
+      "type": "string"
+    },
+    "structure": {
+      "$ref": "#/$defs/HumorStructure"
+    },
+    "reason": {
+      "maxLength": 300,
+      "title": "Reason",
+      "type": "string"
+    }
+  },
+  "required": [
+    "event_id",
+    "candidate_id",
+    "is_humorous",
+    "humor_score",
+    "confidence",
+    "humor_type",
+    "structure",
+    "reason"
+  ],
+  "title": "Moment drôle détecté par l'agent humour (détection seule, sans clip_score)",
+  "type": "object"
+}

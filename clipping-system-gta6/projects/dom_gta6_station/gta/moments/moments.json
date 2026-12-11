@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "e780954364a8262371cd7b68",
+  "duration_s": 49.012,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 1,
+  "shortlisted": [
+    "gtw_0001"
+  ],
+  "pending": [],
+  "rejected": [],
+  "moments": [
+    {
+      "moment_id": "gtam_0001",
+      "window_id": "gtw_0001",
+      "rank": 1,
+      "start_time": 23.25,
+      "end_time": 37.25,
+      "category": "dangerous_situation",
+      "description": "At night Jason walks across a gas station, enters the convenience store and points at the cashier across the counter.",
+      "visual_evidence": [
+        {
+          "t": 23.25,
+          "frame": "frame_01.jpg",
+          "observation": "Jason walks across a dark gas station forecourt next to his car."
+        },
+        {
+          "t": 30.886,
+          "frame": "frame_07.jpg",
+          "observation": "Jason pushes open the door of the convenience store."
+        },
+        {
+          "t": 33.432,
+          "frame": "frame_09.jpg",
+          "observation": "Jason stands at the counter facing the cashier."
+        },
+        {
+          "t": 35.977,
+          "frame": "frame_11.jpg",
+          "observation": "Jason extends his arm toward the cashier across the counter."
+        }
+      ],
+      "signal_evidence": [
+        {
+          "signal": "local_motion",
+          "t": 31.25,
+          "value": 59.475,
+          "z": 6.72
+        },
+        {
+          "signal": "warm_flash",
+          "t": 31.25,
+          "value": 43.26,
+          "z": null
+        },
+        {
+          "signal": "audio_transient",
+          "t": 19.5,
+          "value": 0.923365,
+          "z": 10.05
+        },
+        {
+          "signal": "cut",
+          "t": 31.25,
+          "value": 59.65,
+          "z": 6.89
+        },
+        {
+          "signal": "camera_motion",
+          "t": 31.5,
+          "value": 0.03,
+          "z": null
+        }
+      ],
+      "gameplay_interest_score": 0.45,
+      "visual_potential_score": 0.6,
+      "confidence": 0.6,
+      "ranking_factors": {
+        "unexpectedness": 0.3,
+        "visual_clarity": 0.6,
+        "intensity": 0.4,
+        "narrative_completeness": 0.4,
+        "standalone_value": 0.35,
+        "rarity": 0.7
+      },
+      "narrative_context": {
+        "setup_start": 23.25,
+        "event_start": 33.432,
+        "peak_time": 35.977,
+        "resolution_end": 37.25,
+        "before": "Jason arrives at a gas station at night.",
+        "after": "The standoff with the cashier continues past this dossier."
+      },
+      "recommended_clip_format": null,
+      "reason": "Store holdup setup; its outcome is not visible in these frames, so the payoff is missing.",
+      "assessor": "claude_skill"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "candidate_id": "gtc_0001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "Let Dom's roast of the canoeist land, from the first look to the last line.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 6.0,
+        "payoff_end": 24.1,
+        "reaction_end": 24.5
+      },
+      "criteria": {
+        "hook": 0.7,
+        "narrative_completeness": 0.7,
+        "standalone_clarity": 0.75,
+        "payoff": 0.7,
+        "visual_readability": 0.8
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Self-contained joke with a clear punchline; the scenery is readable in 9:16."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "key": {
+    "start": 177.84,
+    "end": 204.58,
+    "source_size": 157614913,
+    "source_modified_ns": 1793270795559598100,
+    "encoder": "h264_nvenc",
+    "config": {
+      "nvenc": {
+        "preset": "p5",
+        "cq": 17
+      },
+      "x264": {
+        "preset": "veryfast",
+        "crf": 16
+      },
+      "audio_bitrate": "192k"
+    }
+  },
+  "clip_id": "clip_004",
+  "status": "ok",
+  "problems": [],
+  "source": "C:\\Users\\Gigabyte\\Downloads\\How I Cut out Distractions to Become a Millionaire at 21.mp4",
+  "start": 177.84,
+  "end": 204.58,
+  "duration": 26.74,
+  "created_at": "2026-10-29T10:52:19+00:00",
+  "elapsed_s": 3.8,
+  "command": [
+    "D:\\tools\\ffmpeg\\bin\\ffmpeg.exe",
+    "-y",
+    "-hide_banner",
+    "-nostats",
+    "-loglevel",
+    "error",
+    "-ss",
+    "177.840",
+    "-i",
+    "C:\\Users\\Gigabyte\\Downloads\\How I Cut out Distractions to Become a Millionaire at 21.mp4",
+    "-t",
+    "26.740",
+    "-map",
+    "0:v:0",
+    "-map",
+    "0:a:0",
+    "-c:v",
+    "h264_nvenc",
+    "-preset",
+    "p5",
+    "-rc",
+    "vbr",
+    "-cq",
+    "17",
+    "-b:v",
+    "0",
+    "-pix_fmt",
+    "yuv420p",
+    "-c:a",
+    "aac",
+    "-b:a",
+    "192k",
+    "-ar",
+    "48000",
+    "-movflags",
+    "+faststart",
+    "D:\\clipping-system\\projects\\2026-10-29_how-i-cut-out-distractions-to-become-a\\clips_raw\\clip_004_source.mp4"
+  ]
+}

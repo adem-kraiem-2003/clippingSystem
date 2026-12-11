@@ -1,0 +1,22 @@
+a14m: 30.7 s, 36 blocs, 8 passages à détourer
+person_0 (derriere) : 58 images en 44 s
+person_1 (arc) : 42 images en 35 s
+person_4 (derriere) : 43 images en 30 s
+person_14 (derriere) : 14 images en 11 s
+person_15 (papier) : 58 images en 46 s
+person_17 (ecailles) : 23 images en 29 s
+   14.57 s  pic  14.64 s  scene      wipe_air_0        gain   -1.8 dB  marge sous la voix  12.5 dB  (voix locale -9.6 dB, crête locale 1.5 dB)
+   17.70 s  pic  17.86 s  scene      wipe_simple_1     gain  -11.8 dB  marge sous la voix   6.0 dB  (voix locale -20.2 dB, crête locale 0.6 dB)
+   20.38 s  pic  20.39 s  accent     accent_pluck_1    gain   -8.9 dB  marge sous la voix  18.9 dB  (voix locale -12.2 dB, crête locale 1.2 dB)
+   22.20 s  pic  22.31 s  riser      short_riser       gain  -12.7 dB  marge sous la voix  10.3 dB  (voix locale -17.7 dB, crête locale -2.5 dB)
+   24.27 s  pic  24.37 s  caisse     till              gain   -3.6 dB  marge sous la voix   9.6 dB  (voix locale -13.3 dB, crête locale 1.5 dB)
+   25.81 s  pic  26.25 s  scene      wipe_fast_1       gain   -4.6 dB  marge sous la voix  16.1 dB  (voix locale -10.7 dB, crête locale 1.5 dB)
+   28.15 s  pic  28.22 s  scene      wipe_air_1        gain   -3.6 dB  marge sous la voix   6.0 dB  (voix locale -17.8 dB, crête locale 1.0 dB)
+   29.39 s  pic  29.40 s  end        end_tink          gain   -3.5 dB  marge sous la voix   6.3 dB  (voix locale -17.4 dB, crête locale 1.4 dB)
+a14m: 22 calques d'effet, 23 blocs de texte, 15 sons
+◇  D:\clippingsystem\hyperframes-clipping\rawlaw-shorts\clips\a14m\renders\a14m_v1.mp4
+   37.4 MB · 30.7s video · rendered in 2m 38.5s
+   screenshot capture · hardware gpu · compile 2.8s · extract 7.5s · audio 2.4s · probe 1.6s · setup 6.4s · capture 1m 46.1s · encode 29.3s · assemble 3.6s
+a14m_master.mp4 {'avant_LUFS': -16.29, 'avant_TP': -1.48, 'apres_LUFS': -14.5, 'apres_peak': -2.9, 'aac': '256k'}
+{"clip": "a14m", "durée_s": 30.7, "dans_la_cible": true, "blocs": 36, "grands_changements": 30, "événements_par_minute": 97.7, "échecs": {}}
+fini : a14m

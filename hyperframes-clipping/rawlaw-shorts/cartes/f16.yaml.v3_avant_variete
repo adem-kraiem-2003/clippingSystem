@@ -1,0 +1,226 @@
+clip: f16
+sujet: AI, OPPORTUNITY AND FOOL'S GOLD
+source:
+- 3466.65
+- 3544.35
+ouverture:
+- 3528.15
+- 3531.25
+hote:
+- - 3466.6
+  - 3471.15
+- - 3494.25
+  - 3494.8
+- - 3502.0
+  - 3502.6
+retirer:
+- - 3471.1
+  - 3492.7
+  - fin de question et phrase hésitante
+- - 3508.9
+  - 3516.5
+  - plan d'embauche daté
+- - 3519.4
+  - 3523.6
+  - phrase incertaine à l'écoute
+- - 3531.5
+  - 3535.8
+  - « and what I would tell everybody out there in internet land is »
+corriger:
+  3536.04: that
+mots_cles:
+- gold
+- youth
+lignes:
+- phrase: you can end up with more fool's gold than real gold
+  camera: punch
+  intensite: 2
+  raison: l'avertissement en premier
+  fx:
+    type: derriere
+    mot: GOLD
+    style: chrome
+  texte:
+  - cap:you can end up with more
+  - it:fool's gold than real gold
+  son: statement
+  animation: GOLD chromé derrière la tête
+  image_ia: —
+- phrase: do you think that it's going to become a lot more difficult for new businesses
+  camera: aucune
+  intensite: 2
+  raison: l'hôte pose la question
+  son: transition
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: i never count anybody out
+  camera: punch
+  intensite: 2
+  raison: sa réponse
+  texte:
+  - cap:i never count
+  - it:anybody out
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: okay
+  camera: aucune
+  intensite: 2
+  raison: l'hôte acquiesce
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: because i think
+  camera: poussee
+  intensite: 1
+  raison: il va dire pourquoi
+  texte:
+  - cap:because i think
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: youth and innovation and energy can always trump seniority
+  camera: poussee
+  intensite: 2
+  raison: la balance penche du côté de la jeunesse
+  fx:
+    type: panneau
+    dessin: balance_jeunesse
+    etendre: 0
+  texte:
+  - it:youth and innovation and energy
+  - cap:can always trump
+  - it:seniority
+  son: transition
+  animation: 'balance : jeunesse, innovation et énergie contre l''ancienneté'
+  image_ia: —
+  y: 1290
+- phrase: i really do
+  camera: punch
+  intensite: 2
+  raison: il y croit
+  texte:
+  - it:i really do
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: yeah
+  camera: aucune
+  intensite: 2
+  raison: l'hôte approuve
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: and ai is an unknown quantity right now
+  camera: poussee
+  intensite: 2
+  raison: le doute
+  fx:
+    type: derriere
+    mot: AI
+    style: chrome
+  texte:
+  - cap:and ai is an
+  - it:unknown quantity
+  - cap:right now
+  animation: AI chromé derrière la tête
+  image_ia: —
+- phrase: we don't know what it's going to be what it's going to do
+  camera: poussee
+  intensite: 1
+  raison: il admet qu'on ne sait pas
+  texte:
+  - cap:we don't know what it's going to be
+  - cap:what it's going to do
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: but look ai is here
+  camera: punch
+  intensite: 2
+  raison: il pose le fait
+  texte:
+  - cap:but look
+  - it:ai is here
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: it's not going away
+  camera: aucune
+  intensite: 2
+  raison: la phrase tourne autour de lui
+  fx:
+    type: arc
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: with that said
+  camera: poussee
+  intensite: 1
+  raison: il prépare la mise en garde
+  texte:
+  - cap:with that said
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: it can also be this gold rush for ai
+  camera: aucune
+  intensite: 2
+  raison: les silhouettes courent toutes vers le sommet doré
+  fx:
+    type: panneau
+    dessin: ruee_or
+    etendre: 0
+  texte:
+  - cap:it can also be this
+  - it:gold rush for ai
+  son: transition
+  animation: montagne au sommet doré, des silhouettes y courent
+  image_ia: —
+  y: 1290
+- phrase: you can end up with more fool's gold than real gold
+  camera: punch
+  intensite: 3
+  raison: l'avertissement revient
+  texte:
+  - cap:you can end up with more
+  - it:fool's gold than real gold
+  son: payoff
+  animation: petites capitales et serif italique
+  image_ia: —
+  puces:
+  - mot: fool's
+    label: Fool's gold
+    x: 110
+    y: 1085
+    icone: dossier
+  - mot: real
+    label: Real gold
+    x: 620
+    y: 1085
+    icone: etoile
+- phrase: all that glitters is not gold
+  camera: punch
+  intensite: 2
+  raison: le proverbe
+  texte:
+  - cap:all that glitters
+  - xl:is not gold
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: there's a lot of gold that's not gold
+  camera: poussee
+  intensite: 2
+  raison: il insiste
+  texte:
+  - cap:there's a lot of
+  - it:gold that's not gold
+  animation: petites capitales et serif italique
+  image_ia: —
+- phrase: it's just wood painted yellow
+  camera: aucune
+  intensite: 2
+  raison: un lingot de bois que la peinture jaune recouvre
+  fx:
+    type: panneau
+    dessin: lingot_bois
+    etendre: 0
+  texte:
+  - cap:it's just
+  - it:wood painted yellow
+  son: riser
+  animation: lingot en bois, la peinture jaune le recouvre, les éclats laissent voir le bois
+  image_ia: —
+  y: 1290
+mixte: true

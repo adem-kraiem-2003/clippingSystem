@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_005",
+  "analysis": {
+    "types": [
+      "narrative",
+      "emotional"
+    ],
+    "emotion": "inspiring",
+    "pace": "medium",
+    "summary": "À 16 ans il rêvait de la NBA et d'être millionnaire ; il l'est devenu à 21 ans, et pense que commencer plus tôt aurait échoué.",
+    "moments": [
+      {
+        "at": "w_003342",
+        "kind": "hook",
+        "note": "la pensée d'ouverture"
+      },
+      {
+        "at": "w_003364",
+        "kind": "context",
+        "note": "le rêve"
+      },
+      {
+        "at": "w_003418",
+        "kind": "claim",
+        "note": "le résultat"
+      },
+      {
+        "at": "w_003445",
+        "kind": "payoff",
+        "note": "le retournement"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 2 : texte POV fixe en haut, plans de voyage en cut-ins fréquents, sous-titres karaoké blancs"
+  },
+  "structure": {
+    "start": "w_003342",
+    "end": "w_003454:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003431",
+      "end": "w_003454:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 0.7,
+    "keep_s": 0.35,
+    "keep_after": [],
+    "reason": "resserrer la seule hésitation longue (« if I… »)"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_003418",
+      "until": null,
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le résultat"
+    },
+    {
+      "at": "w_003445",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "le retournement final"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "karaoke",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003372",
+      "w_003363",
+      "w_003408",
+      "w_003409",
+      "w_003448",
+      "w_003418",
+      "w_003419",
+      "w_003420"
+    ],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {
+      "text": "pov: at 16 you wanted the NBA and to be a millionaire",
+      "at": "@start",
+      "until": "@end",
+      "style": "context",
+      "position": "top",
+      "animation": "fade",
+      "purpose": "context"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003367",
+      "until": "w_003372:end",
+      "reason": "le rêve de NBA",
+      "suggestion": "golf_swing",
+      "source": {
+        "kind": "asset",
+        "asset": "golf_swing"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003383",
+      "until": "w_003389:end",
+      "reason": "l'autre rêve",
+      "suggestion": "palm_pool_aerial",
+      "source": {
+        "kind": "asset",
+        "asset": "palm_pool_aerial"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003391",
+      "until": "w_003402:end",
+      "reason": "le chemin parcouru",
+      "suggestion": "forest_road_pov",
+      "source": {
+        "kind": "asset",
+        "asset": "forest_road_pov"
+      },
+      "layout": "top_half"
+    },
+    {
+      "at": "w_003408",
+      "until": "w_003416:end",
+      "reason": "le virage à 21 ans",
+      "suggestion": "pr_street_drive",
+      "source": {
+        "kind": "asset",
+        "asset": "pr_street_drive"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003367",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "cut-in 1"
+    },
+    {
+      "at": "w_003383",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "cut-in 2"
+    },
+    {
+      "at": "w_003391",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "cut-in 3"
+    },
+    {
+      "at": "w_003408",
+      "sound": "whoosh",
+      "variant": null,
+      "level": "subtle",
+      "reason": "cut-in 4"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "texte POV fixe, quatre cut-ins de voyage, sous-titres karaoké blancs, zooms légers, effets discrets"
+  }
+}

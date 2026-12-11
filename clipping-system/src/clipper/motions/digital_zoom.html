@@ -1,0 +1,29 @@
+<!-- Maquette seulement : en production, le compositeur applique ce mouvement à la vidéo, image par image. -->
+<style>
+  .m-dzoom { overflow: hidden; }
+  .m-dzoom .cam, .m-dzoom .pix, .m-dzoom .rgb { position: absolute; inset: 0; transform-origin: ${fx}px ${fy}px; }
+  .m-dzoom img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .m-dzoom .cam { animation: dz-snap 80ms steps(1, start) ${at} both, dz-back 380ms var(--ease-in-out) ${back_at} forwards; }
+  .m-dzoom .pix { opacity: 0; transform: scale($factor); animation: dz-glitch ${glitch_ms}ms steps(1, end) ${at} forwards; }
+  .m-dzoom .rgb { opacity: 0; mix-blend-mode: screen; transform: scale($factor);
+    animation: dz-glitch ${glitch_ms}ms steps(1, end) ${at} forwards; }
+  .m-dzoom .rgb .r { filter: url(#dz-red); transform: translateX(16px); }
+  .m-dzoom .rgb .b { filter: url(#dz-blue); transform: translateX(-16px); }
+  .m-dzoom .scan { position: absolute; inset: 0; opacity: 0;
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.34) 0 3px, transparent 3px 7px);
+    animation: dz-scan ${scan_ms}ms linear ${at} forwards; }
+  @keyframes dz-snap { from { transform: scale(1); } to { transform: scale($factor); } }
+  @keyframes dz-back { from { transform: scale($factor); } to { transform: scale(1); } }
+  @keyframes dz-glitch { 0% { opacity: 1; } 55% { opacity: 0.55; } 100% { opacity: 0; } }
+  @keyframes dz-scan { 0% { opacity: 0.9; } 100% { opacity: 0; } }
+</style>
+<div class="m m-dzoom">
+  <svg width="0" height="0" style="position: absolute">
+    <filter id="dz-red"><feColorMatrix values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
+    <filter id="dz-blue"><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+  </svg>
+  <div class="cam"><img src="$backdrop_a" alt=""></div>
+  <div class="pix"><img src="$backdrop_pix" alt=""></div>
+  <div class="rgb"><img class="r" src="$backdrop_a" alt=""><img class="b" src="$backdrop_a" alt=""></div>
+  <div class="scan"></div>
+</div>

@@ -1,0 +1,805 @@
+{
+ "version": 1,
+ "regles": "juvon : yes = Juvon bien visible (visage, silhouette ou dos reconnaissable), partial = il est dans le plan mais petit ou partiel, no = absent. Poids du contrôle des 75 % : 1 / 0,5 / 0. Les instants (t0, t1) de la vidéo Cancún sont relevés sur des planches d'images, à 1 s près.",
+ "sources": {
+  "cancun": {
+   "file": "C:/Users/Gigabyte/Downloads/Spending $7,000 In Cancun on a random Tuesday.mp4",
+   "licence": "vidéo de Juvon, partagée par la campagne Clingman Clips",
+   "drive": "https://drive.google.com/file/d/1pbDLe9FgcNI7s7eyjSqlnCyfaJVPLAXS"
+  },
+  "jetski": {
+   "file": "assets/broll_drive/jetski.mov",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1yflicuN20ILngHIcGloBqv63tnrznz8E"
+  },
+  "beachfood": {
+   "file": "assets/broll_drive/beachfood.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/18jvLeUxSumE9Hh-a9GjXEU3v4jwBMFF-"
+  },
+  "pool": {
+   "file": "assets/broll_drive/pool.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1BUgZBEGmIF_6Q6d5A3eS4bi79YqYjn3u"
+  },
+  "newcar": {
+   "file": "assets/broll_drive/newcar.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1_Ws21iy5vjTFg_xcwXxCJPbJj3s4D-DR"
+  },
+  "hourglass": {
+   "file": "assets/broll_stock/hourglass_a.mp4",
+   "licence": "Pixabay Content License (voir assets/broll_stock/LICENSES.md)",
+   "drive": ""
+  },
+  "hourglass_b": {
+   "file": "assets/broll_stock/hourglass_b.mp4",
+   "licence": "Pixabay Content License (voir assets/broll_stock/LICENSES.md)",
+   "drive": ""
+  },
+  "privatejet": {
+   "file": "assets/broll_drive/privatejet1.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1oXu0QZ5O01uMbNMrBGr8jyuDaE_Mw64S",
+   "format": "3840x2160 h264, 27,5 s"
+  },
+  "club": {
+   "file": "assets/broll_drive/club1.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1EoKaxhzl98rlVHRAnm8h8QL9T831Svhb",
+   "format": "3840x2160 hevc, 19,6 s"
+  },
+  "hotel": {
+   "file": "assets/broll_drive/hotel.mp4",
+   "licence": "dossier « broll juvon » de la campagne",
+   "drive": "https://drive.google.com/file/d/1XpElY61vFGpMLyQPMA1Fk9r59BL5mRmg",
+   "format": "7680x4320 hevc, 84,5 s"
+  }
+ },
+ "broll": [
+  {
+   "id": "jetski_drone",
+   "source": "jetski",
+   "t0": 0,
+   "t1": 73,
+   "what": "plans de drone : Juvon en jet-ski, sillages, skyline au fond, un plan plus serré en gilet orange",
+   "keywords": [
+    "jetski",
+    "speed",
+    "freedom",
+    "success",
+    "travel",
+    "water",
+    "adrenaline",
+    "drone",
+    "lifestyle",
+    "work hard play hard"
+   ],
+   "juvon": "partial",
+   "telecharge": true
+  },
+  {
+   "id": "beach_eating",
+   "source": "beachfood",
+   "t0": 0,
+   "t1": 3.4,
+   "what": "Juvon mange sur la terrasse d'un restaurant, plage et mer derrière lui, t-shirt blanc",
+   "keywords": [
+    "food",
+    "eating",
+    "beach",
+    "relax",
+    "lifestyle",
+    "vacation",
+    "enjoy",
+    "balance"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "pool_drink",
+   "source": "pool",
+   "t0": 0,
+   "t1": 3.0,
+   "what": "Juvon debout au bord d'une piscine à débordement, boisson et téléphone en main, mer derrière (plan vertical)",
+   "keywords": [
+    "pool",
+    "luxury",
+    "vacation",
+    "relax",
+    "drink",
+    "phone",
+    "success",
+    "freedom",
+    "result"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "new_car",
+   "source": "newcar",
+   "t0": 0,
+   "t1": 7.0,
+   "what": "Juvon tourne autour d'un Cadillac Escalade noir dans un parking",
+   "keywords": [
+    "car",
+    "luxury",
+    "money",
+    "success",
+    "purchase",
+    "reward",
+    "goal",
+    "dream",
+    "result"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "hourglass_glass",
+   "source": "hourglass",
+   "t0": 0,
+   "t1": 12,
+   "what": "sablier en verre, sable blanc, posé sur une table à côté d'une pomme",
+   "keywords": [
+    "hourglass",
+    "time",
+    "patience",
+    "waiting",
+    "deadline",
+    "no rush",
+    "clock"
+   ],
+   "juvon": "no",
+   "telecharge": true
+  },
+  {
+   "id": "hourglass_vintage",
+   "source": "hourglass_b",
+   "t0": 0,
+   "t1": 4.4,
+   "what": "sablier ancien en bois, ambiance sépia avec engrenages d'horloge",
+   "keywords": [
+    "hourglass",
+    "time",
+    "patience",
+    "past",
+    "years",
+    "clock"
+   ],
+   "juvon": "no",
+   "telecharge": true
+  },
+  {
+   "id": "pool_talk_intro",
+   "source": "cancun",
+   "t0": 0,
+   "t1": 8,
+   "what": "Juvon assis au bord de la piscine, face caméra, mer et toit de paille derrière",
+   "keywords": [
+    "pool",
+    "talking",
+    "intro",
+    "money",
+    "results"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "beach_restaurant",
+   "source": "cancun",
+   "t0": 231,
+   "t1": 238,
+   "what": "Juvon mange des quesadillas dans un restaurant sur la plage",
+   "keywords": [
+    "food",
+    "eating",
+    "beach",
+    "mexican",
+    "relax",
+    "enjoy"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "taxi_selfie_a",
+   "source": "cancun",
+   "t0": 239,
+   "t1": 247,
+   "what": "Juvon en selfie dans un taxi, il parle à la caméra",
+   "keywords": [
+    "taxi",
+    "travel",
+    "talking",
+    "on the road",
+    "cancun"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "hotel_walk_backpack",
+   "source": "cancun",
+   "t0": 252,
+   "t1": 257,
+   "what": "Juvon marche de dos avec un sac à dos devant l'entrée de l'hôtel (St. Regis), lumière du jour",
+   "keywords": [
+    "walk",
+    "journey",
+    "travel",
+    "hotel",
+    "arrive",
+    "moving forward",
+    "path"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "fountain_wave",
+   "source": "cancun",
+   "t0": 259,
+   "t1": 264,
+   "what": "Juvon salue devant une fontaine avec une grande sculpture, façade de l'hôtel",
+   "keywords": [
+    "hotel",
+    "arrive",
+    "travel",
+    "luxury",
+    "welcome"
+   ],
+   "juvon": "partial",
+   "telecharge": true
+  },
+  {
+   "id": "welcome_drink",
+   "source": "cancun",
+   "t0": 275,
+   "t1": 279,
+   "what": "Juvon boit la boisson de bienvenue dans le hall de l'hôtel",
+   "keywords": [
+    "drink",
+    "hotel",
+    "luxury",
+    "relax",
+    "reward"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "lobby_walk",
+   "source": "cancun",
+   "t0": 283,
+   "t1": 289,
+   "what": "Juvon traverse le hall de l'hôtel, casque sur les oreilles, sac à dos",
+   "keywords": [
+    "walk",
+    "hotel",
+    "luxury",
+    "journey",
+    "travel"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "room_window",
+   "source": "cancun",
+   "t0": 295,
+   "t1": 303,
+   "what": "chambre d'hôtel, Juvon en silhouette devant la baie vitrée, vue mer",
+   "keywords": [
+    "view",
+    "thinking",
+    "reflect",
+    "hotel",
+    "gratitude",
+    "dream"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "pool_view_palms",
+   "source": "cancun",
+   "t0": 303,
+   "t1": 306,
+   "what": "vue sur la mer et les palmiers depuis la terrasse (sans Juvon)",
+   "keywords": [
+    "view",
+    "sea",
+    "palm",
+    "vacation",
+    "calm"
+   ],
+   "juvon": "no",
+   "telecharge": true
+  },
+  {
+   "id": "pool_back_view",
+   "source": "cancun",
+   "t0": 306,
+   "t1": 312,
+   "what": "Juvon de dos dans l'eau de la piscine, devant la mer",
+   "keywords": [
+    "pool",
+    "sea",
+    "reflect",
+    "freedom",
+    "thinking",
+    "alone"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "pool_front_drink",
+   "source": "cancun",
+   "t0": 312,
+   "t1": 318,
+   "what": "Juvon dans la piscine face caméra, boisson et téléphone en main",
+   "keywords": [
+    "pool",
+    "drink",
+    "talking",
+    "luxury",
+    "relax"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "taxi_phone_towel",
+   "source": "cancun",
+   "t0": 396,
+   "t1": 441,
+   "what": "Juvon dans un taxi, serviette et téléphone en main, il parle à la caméra",
+   "keywords": [
+    "taxi",
+    "phone",
+    "work",
+    "talking",
+    "business",
+    "channels",
+    "travel"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "night_walk_villa",
+   "source": "cancun",
+   "t0": 540,
+   "t1": 548,
+   "what": "Juvon de dos, de nuit, marche vers la villa avec une canette",
+   "keywords": [
+    "walk",
+    "night",
+    "journey",
+    "villa",
+    "alone"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "villa_terrace_night",
+   "source": "cancun",
+   "t0": 574,
+   "t1": 580,
+   "what": "Juvon de dos sur la terrasse de la villa, de nuit, guirlandes lumineuses et palmiers",
+   "keywords": [
+    "night",
+    "terrace",
+    "reflect",
+    "view",
+    "villa",
+    "alone"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "night_patio_talk",
+   "source": "cancun",
+   "t0": 598,
+   "t1": 620,
+   "what": "Juvon face caméra dans le jardin la nuit, guirlandes lumineuses derrière",
+   "keywords": [
+    "night",
+    "talking",
+    "work",
+    "grind",
+    "focus"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "drone_jetski_cancun",
+   "source": "cancun",
+   "t0": 669,
+   "t1": 689,
+   "what": "plans de drone d'un jet-ski dans la baie, sillages et skyline",
+   "keywords": [
+    "jetski",
+    "speed",
+    "freedom",
+    "success",
+    "water",
+    "drone"
+   ],
+   "juvon": "partial",
+   "telecharge": true
+  },
+  {
+   "id": "pool_closeup_looking_down",
+   "source": "cancun",
+   "t0": 689,
+   "t1": 696,
+   "what": "Juvon au bord de la piscine, regard vers le bas, gros plan",
+   "keywords": [
+    "pool",
+    "thinking",
+    "reflect",
+    "serious"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "pool_walk_cocktail",
+   "source": "cancun",
+   "t0": 708,
+   "t1": 711,
+   "what": "Juvon de dos marche au bord de la piscine avec un cocktail",
+   "keywords": [
+    "walk",
+    "pool",
+    "relax",
+    "vacation"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "terrace_night_sitting",
+   "source": "cancun",
+   "t0": 712,
+   "t1": 721,
+   "what": "Juvon assis sur la terrasse la nuit, il parle, balustrade en bois",
+   "keywords": [
+    "night",
+    "talking",
+    "focus",
+    "monk mode",
+    "discipline"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "dancers_walk",
+   "source": "cancun",
+   "t0": 724,
+   "t1": 732,
+   "what": "Juvon en débardeur blanc marche avec un ami, danseurs en costumes à plumes autour",
+   "keywords": [
+    "family",
+    "friends",
+    "culture",
+    "walk",
+    "celebrate",
+    "night"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "rushes_c90xx",
+   "source": "drive:1R_Lv6XU5eHCw8Z7p4-TLXBJ9o1YlLpQg",
+   "t0": 0,
+   "t1": 0,
+   "what": "Copy of C9031, C9032, C9033, C9061 (6,7 Go au total), rushes bruts non regardés",
+   "keywords": [
+    "rushes",
+    "unknown"
+   ],
+   "juvon": "yes",
+   "telecharge": false,
+   "taille_mo": 6700
+  },
+  {
+   "id": "jet_parked",
+   "source": "privatejet",
+   "t0": 0,
+   "t1": 8,
+   "what": "jet privé blanc garé sur le tarmac, porte qui s'ouvre (sans Juvon)",
+   "keywords": [
+    "private jet",
+    "luxury",
+    "travel",
+    "arrival",
+    "money",
+    "success"
+   ],
+   "juvon": "no",
+   "telecharge": true
+  },
+  {
+   "id": "jet_exit",
+   "source": "privatejet",
+   "t0": 8.5,
+   "t1": 19.5,
+   "what": "Juvon en ensemble bleu ciel descend l'escalier du jet privé, sac à la main, sourit à la caméra",
+   "keywords": [
+    "private jet",
+    "millionaire",
+    "success",
+    "luxury",
+    "travel",
+    "made it",
+    "arrival",
+    "money",
+    "lifestyle"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "jet_airport",
+   "source": "privatejet",
+   "t0": 20,
+   "t1": 27.5,
+   "what": "aérodrome, panneau « Welcome to North Carolina » (sans Juvon)",
+   "keywords": [
+    "travel",
+    "airport",
+    "arrival"
+   ],
+   "juvon": "no",
+   "telecharge": true
+  },
+  {
+   "id": "club_lounge",
+   "source": "club",
+   "t0": 1,
+   "t1": 4.5,
+   "what": "Juvon assis dans un canapé de restaurant lounge, regarde son téléphone",
+   "keywords": [
+    "relax",
+    "lifestyle",
+    "night",
+    "luxury",
+    "phone",
+    "reward"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "club_rooftop",
+   "source": "club",
+   "t0": 6,
+   "t1": 12,
+   "what": "restaurant en terrasse la nuit (enseigne TORA), Juvon de dos face à la salle",
+   "keywords": [
+    "night",
+    "luxury",
+    "restaurant",
+    "lifestyle",
+    "reward",
+    "view"
+   ],
+   "juvon": "partial",
+   "telecharge": true
+  },
+  {
+   "id": "club_face",
+   "source": "club",
+   "t0": 16,
+   "t1": 19.6,
+   "what": "Juvon face caméra puis de profil dans le restaurant de nuit",
+   "keywords": [
+    "night",
+    "lifestyle",
+    "luxury",
+    "confidence"
+   ],
+   "juvon": "yes",
+   "note": "éviter 12,5-16 s : il boit, bouteille avec feu de Bengale (image négative possible)",
+   "telecharge": true
+  },
+  {
+   "id": "hotel_arrival",
+   "source": "hotel",
+   "t0": 0,
+   "t1": 22,
+   "what": "Juvon (t-shirt vert, short jaune, sac à dos) arrive devant un hôtel de luxe, fontaine et statue blanche",
+   "keywords": [
+    "hotel",
+    "luxury",
+    "travel",
+    "arrival",
+    "resort",
+    "success",
+    "lifestyle"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "hotel_entrance",
+   "source": "hotel",
+   "t0": 22,
+   "t1": 45,
+   "what": "Juvon de dos monte les marches et entre dans le hall en bois de l'hôtel",
+   "keywords": [
+    "hotel",
+    "luxury",
+    "entrance",
+    "travel",
+    "new level",
+    "walk"
+   ],
+   "juvon": "yes",
+   "telecharge": true
+  },
+  {
+   "id": "hotel_lobby",
+   "source": "hotel",
+   "t0": 45,
+   "t1": 84.4,
+   "what": "hall et réception de l'hôtel, Juvon de dos ou petit dans le cadre, contre-jour",
+   "keywords": [
+    "hotel",
+    "lobby",
+    "luxury",
+    "check in"
+   ],
+   "juvon": "partial",
+   "telecharge": true
+  }
+ ],
+ "sources_non_traitees": [
+  {
+   "titre": "From $12 hr To COMPLETE Financial Freedom With YouTube Automation.mp4",
+   "taille_mo": 385,
+   "drive": "https://drive.google.com/file/d/1EGxpkiCvyYNbArnsSiQDy2G9U8od00WK"
+  },
+  {
+   "titre": "How to become the person who deserves successful.mp4",
+   "taille_mo": 297,
+   "drive": "https://drive.google.com/file/d/1JnrriYBIlUkFp7Q1kQChjsdON8DPHjqW"
+  },
+  {
+   "titre": "Took a Private Jet to buy my new car, then this happened....mp4",
+   "taille_mo": 295,
+   "drive": "https://drive.google.com/file/d/1MduRzR9jBka2WEyqlJd7WUl8RvpWT6gS"
+  }
+ ],
+ "shots": {
+  "cancun": {
+   "clip_001": [
+    [
+     0,
+     2.2,
+     "none"
+    ],
+    [
+     2.2,
+     4.713,
+     "back"
+    ],
+    [
+     4.713,
+     8.467,
+     "none"
+    ],
+    [
+     8.467,
+     11.22,
+     "face"
+    ],
+    [
+     11.22,
+     16.517,
+     "back"
+    ],
+    [
+     16.517,
+     22.397,
+     "face"
+    ],
+    [
+     22.397,
+     24.233,
+     "face"
+    ],
+    [
+     24.233,
+     25.609,
+     "none"
+    ],
+    [
+     25.609,
+     31.698,
+     "back"
+    ]
+   ],
+   "clip_002": [
+    [
+     0,
+     41.5,
+     "face"
+    ]
+   ],
+   "clip_003": [
+    [
+     0,
+     20.5,
+     "face"
+    ]
+   ],
+   "clip_004": [
+    [
+     0,
+     17.434,
+     "face"
+    ],
+    [
+     17.434,
+     20.395,
+     "partial"
+    ],
+    [
+     20.395,
+     23.816,
+     "face"
+    ]
+   ]
+  },
+  "distractions": {
+   "clip_001": [
+    [
+     0,
+     24,
+     "face"
+    ]
+   ],
+   "clip_002": [
+    [
+     0,
+     31,
+     "face"
+    ]
+   ],
+   "clip_003": [
+    [
+     0,
+     38,
+     "face"
+    ]
+   ],
+   "clip_004": [
+    [
+     0,
+     27,
+     "face"
+    ]
+   ],
+   "clip_005": [
+    [
+     0,
+     33,
+     "face"
+    ]
+   ]
+  }
+ }
+}

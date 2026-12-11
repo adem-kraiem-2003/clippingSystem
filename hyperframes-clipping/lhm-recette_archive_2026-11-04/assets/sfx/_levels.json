@@ -1,0 +1,58 @@
+{
+ "boom_low": {
+  "mean_db": -16.4,
+  "duration": 1.4
+ },
+ "cash_register": {
+  "mean_db": -16.5,
+  "duration": 1.0
+ },
+ "chime_two": {
+  "mean_db": -14.5,
+  "duration": 0.721
+ },
+ "click_tick": {
+  "mean_db": -21.9,
+  "duration": 0.03
+ },
+ "fall_high": {
+  "mean_db": -11.0,
+  "duration": 0.52
+ },
+ "hit_punch_heavy": {
+  "mean_db": -18.0,
+  "duration": 0.649
+ },
+ "hit_punch_medium": {
+  "mean_db": -17.2,
+  "duration": 0.431
+ },
+ "pop_bubble": {
+  "mean_db": -12.2,
+  "duration": 0.12
+ },
+ "record_scratch": {
+  "mean_db": -16.7,
+  "duration": 0.5
+ },
+ "tink_glass": {
+  "mean_db": -21.8,
+  "duration": 0.231
+ },
+ "ui_swipe_in": {
+  "mean_db": -13.0,
+  "duration": 0.258
+ },
+ "whoosh_field": {
+  "mean_db": -11.5,
+  "duration": 0.954
+ },
+ "whoosh_reverse": {
+  "mean_db": -18.8,
+  "duration": 0.6
+ },
+ "whoosh_soft": {
+  "mean_db": -18.0,
+  "duration": 0.55
+ }
+}

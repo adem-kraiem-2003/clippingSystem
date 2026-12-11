@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": ["funny", "surprising", "reaction"],
+    "emotion": "shocked",
+    "pace": "slow",
+    "summary": "Une créature (Bigfoot) surgit dans les bois, assomme Jason et le traîne ; il se réveille près de sa voiture : « Bigfoot just took my butt ».",
+    "moments": [
+      {"at": "w_000001", "kind": "hook", "note": "« What the fuck? » : la créature apparaît"},
+      {"at": "w_000005", "kind": "reaction", "note": "Jason se fait frapper"},
+      {"at": "w_000017", "kind": "payoff", "note": "« Bigfoot just took my f****** butt »"}
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 validée sur la plage : gros sous-titres mot par mot, zoom lent sur l'apparition, impact sur le coup, zoom rapide sur la chute ; écrans noirs raccourcis"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000023:end",
+    "teaser": null,
+    "payoff": {"start": "w_000016", "end": "w_000023:end"},
+    "ending": {"type": "cut", "duration_s": 0}
+  },
+  "cuts": [],
+  "pauses": {"tighten_over_s": 2.5, "keep_s": 1.2, "keep_after": ["w_000003"],
+             "reason": "garder toute l'apparition de la créature ; raccourcir les écrans noirs et l'attente"},
+  "reframe": {"layout": "gameplay_facecam_stack", "no_face": "hold", "shots": []},
+  "zooms": [
+    {"at": "t=2.0", "until": "t=12.9", "strength": "medium", "ease": "slow", "reason": "la créature approche : montée de tension"},
+    {"at": "w_000017", "until": "w_000022:end", "strength": "medium", "ease": "snap", "reason": "la chute : « Bigfoot just took my butt »"}
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": ["w_000017", "w_000022"],
+    "hide": [],
+    "corrections": {}
+  },
+  "text_overlays": [
+    {"text": "Dasgas Dom Got Taken By Bigfoot In GTA 6", "at": "@start", "until": "@end",
+     "style": "title", "position": "upper", "animation": "none", "purpose": "context"}
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {"at": "w_000005", "sound": "impact", "variant": "impact_boom", "level": "normal", "reason": "Jason se fait frapper par la créature"},
+    {"at": "w_000017", "sound": "whoosh", "variant": "whoosh_soft", "level": "subtle", "reason": "accompagne le zoom rapide de la chute"}
+  ],
+  "music": {"enabled": false, "reason": "son du live seul ; pas de musique automatique (R5)"},
+  "audio": {"noise_reduction": "none", "normalize": true},
+  "graphics": {"progress_bar": false},
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu suivi, titre-phrase fixe, gros sous-titres mot par mot, zooms et effets sonores sur les moments forts, écrans noirs raccourcis, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {"x": 0.0, "y": 0.63, "w": 0.27, "h": 0.37, "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"}
+  ]
+}

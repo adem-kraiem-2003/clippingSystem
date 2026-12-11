@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/chat_message.json",
+  "additionalProperties": false,
+  "description": "Un message du chat, horodaté dans le temps de la vidéo source. Le texte n'est jamais réécrit.",
+  "properties": {
+    "id": {
+      "pattern": "^c_\\d{6}$",
+      "title": "Id",
+      "type": "string"
+    },
+    "t": {
+      "minimum": 0,
+      "title": "T",
+      "type": "number"
+    },
+    "t_precision_s": {
+      "exclusiveMinimum": 0,
+      "maximum": 60,
+      "title": "T Precision S",
+      "type": "number"
+    },
+    "author": {
+      "pattern": "^viewer_[0-9a-f]{10}$",
+      "title": "Author",
+      "type": "string"
+    },
+    "text": {
+      "title": "Text",
+      "type": "string"
+    },
+    "kind": {
+      "default": "text",
+      "enum": [
+        "text",
+        "paid",
+        "membership"
+      ],
+      "title": "Kind",
+      "type": "string"
+    },
+    "emotes": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Emotes",
+      "type": "array"
+    },
+    "platform": {
+      "enum": [
+        "youtube",
+        "twitch",
+        "file"
+      ],
+      "title": "Platform",
+      "type": "string"
+    },
+    "source_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Id"
+    }
+  },
+  "required": [
+    "id",
+    "t",
+    "t_precision_s",
+    "author",
+    "text",
+    "platform"
+  ],
+  "title": "Message du chat importé (signals/chat.jsonl, une ligne par message)",
+  "type": "object"
+}

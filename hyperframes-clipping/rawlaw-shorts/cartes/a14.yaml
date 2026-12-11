@@ -1,0 +1,164 @@
+# Carte mot à mot du clip « peau épaisse ». Les colonnes animation, graphique et image_ia attendent les exemples de style.
+clip: a14r
+sujet: JOHN MORGAN ON ONLINE HATE
+source: [3117.40, 3154.75]
+ouverture: [3148.10, 3151.56]
+retirer:
+  - [3148.84, 3149.50, "faux départ « the thin »"]
+  - [3125.38, 3126.01, "« I mean, listen, »"]
+  - [3130.58, 3130.85, "« I mean, »"]
+  - [3138.72, 3139.05, "« you know, »"]
+tenir:
+  - [3144.82, 3146.05, "rire de l'hôte, seule vraie pause du clip"]
+hote:
+  - [3117.40, 3123.69]
+  - [3136.60, 3137.00]
+  - [3144.85, 3148.05]
+  - [3151.58, 3152.40]
+  - [3154.10, 3154.75]
+cadres:
+  - [3136.60, 3137.00, host]
+  - [3144.30, 3144.85, john]
+  - [3144.85, 3146.05, host]
+  - [3154.10, 3154.75, host]
+mots_cles: [hate, anonymous, mean, thick, thicker, money, green, alligator]
+cartouches:
+  - {texte: "John Morgan", phrase: "money makes", duree: 2.2, y: 1190}
+  - {texte: "Raw Law Media podcast host", phrase: "see nobody knows", duree: 2.4, y: 1190}
+lignes:
+  - phrase: "money makes the skin thick and green"
+    role: accroche
+    animation: "MONEY en très grand, puis la phrase se construit mot par mot"
+    graphique: "billet vert qui glisse derrière le mot green"
+    image_ia: non
+    camera: punch
+    intensite: 2
+    son: statement
+    raison: "la phrase la plus forte du clip, dès la première seconde"
+  - phrase: "see nobody knows about this stuff"
+    role: retour au début
+    animation: "retour en arrière rapide, comme une bande rembobinée"
+    graphique: non
+    image_ia: non
+    camera: aucune
+    son: transition
+    raison: "annoncer qu'on repart au début de l'histoire"
+  - phrase: "the back end of all the marketing"
+    role: contexte
+    animation: "une affiche publicitaire pivote et montre son dos"
+    graphique: "panneau d'affichage générique, sans marque"
+    image_ia: non
+    camera: poussee
+    intensite: 1
+    raison: "rendre concret ce que le public ne voit pas"
+  - phrase: "everyone sees the tip of the iceberg"
+    role: image
+    animation: "la ligne d'eau descend et révèle la masse cachée"
+    graphique: "ligne d'eau animée"
+    image_ia: "iceberg en coupe, partie immergée immense"
+    camera: poussee
+    intensite: 2
+    raison: "il dit lui-même l'image : on la montre"
+  - phrase: "the hate that comes"
+    role: affirmation
+    animation: "des commentaires méchants génériques montent sur les côtés"
+    graphique: "bulles sans nom ni marque"
+    image_ia: non
+    camera: punch
+    intensite: 2
+    raison: "le sujet du clip arrive"
+  - phrase: "dissecting your double chin"
+    role: liste 1
+    animation: "étiquette double chin posée sur le mot"
+    graphique: étiquette
+    image_ia: non
+    camera: humour
+    raison: "John joue le geste : on suit son rythme"
+  - phrase: "your fat face"
+    role: liste 2
+    animation: "étiquette fat face, en plus de la première"
+    graphique: étiquette
+    image_ia: non
+    camera: humour
+    raison: "la liste monte"
+  - phrase: "your big head"
+    role: liste 3
+    animation: "étiquette big head, les trois tiennent ensemble"
+    graphique: étiquette
+    image_ia: non
+    camera: humour
+    son: humor
+    raison: "fin de la liste, petit rire"
+  - phrase: "people that get to be behind a screen"
+    role: image
+    animation: "un écran se pose, silhouette anonyme derrière"
+    graphique: écran générique
+    image_ia: "silhouette sans visage éclairée par un écran"
+    camera: poussee
+    intensite: 1
+    raison: "montrer qui parle sans le nommer"
+  - phrase: "anonymous they can be very mean"
+    role: affirmation
+    animation: "la silhouette se répète, de plus en plus nombreuse"
+    graphique: non
+    image_ia: non
+    camera: punch
+    intensite: 1
+    raison: "la foule anonyme"
+  - phrase: "oh yeah"
+    role: réaction de l'hôte
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    raison: "l'hôte est présent, comme le demande le brief"
+  - phrase: "i've developed a very thick skin"
+    role: affirmation
+    animation: "une texture de peau épaisse recouvre le mot thick"
+    graphique: texture sur le mot
+    image_ia: non
+    camera: poussee
+    intensite: 2
+    raison: "préparer la chute"
+  - phrase: "i'll tell you what makes the skin thicker"
+    role: montée
+    animation: "le mot thicker grossit jusqu'à la coupe"
+    graphique: non
+    image_ia: non
+    camera: poussee
+    intensite: 3
+    son: riser
+    raison: "la tension monte juste avant le mot"
+  - phrase: "money"
+    role: chute
+    animation: "MONEY plein écran, une image, puis coupe sur le rire"
+    graphique: mot géant
+    image_ia: non
+    camera: punch
+    intensite: 3
+    son: payoff
+    raison: "le mot que tout le clip attend"
+  - phrase: "money makes the skin thick and green"
+    role: reprise
+    animation: "la peau vire au vert, billets en écailles"
+    graphique: texture verte
+    image_ia: non
+    camera: punch
+    intensite: 2
+    raison: "la phrase d'ouverture prend tout son sens"
+  - phrase: "like an alligator"
+    role: humour
+    animation: "des écailles d'alligator couvrent le cadre puis se retirent"
+    graphique: texture d'écailles
+    image_ia: "alligator illustré, peau verte très texturée"
+    camera: humour
+    son: humor
+    raison: "dernière image forte"
+  - phrase: "damn man"
+    role: fin
+    animation: non
+    graphique: non
+    image_ia: non
+    camera: aucune
+    son: end
+    raison: "l'hôte a le dernier mot, le clip finit sur une réaction"

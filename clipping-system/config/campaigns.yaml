@@ -1,0 +1,73 @@
+# Règles des campagnes de clipping. Le code ne contient aucune de ces valeurs : tout se règle ici.
+# Une campagne s'active par projet (`clipper campaign use <projet> <nom>`). Elle durcit la validation des plans
+# d'édition, pose son filigrane sur toute la durée quand elle en exige un et ajoute ses contrôles au QC.
+# Les règles facultatives (hook, watermark, subject, post) s'appliquent seulement si la campagne les déclare.
+
+campaigns:
+  curious_mike:
+    title: "ClipFarm x Curious Mike"
+    rules_source: "Curious Mike Clipping Campaign Guidelines (brief collé le 2026-09-30), règles 1 à 6 et Editing specs"
+    # Sous-chaînes (sans tenir compte de la casse) qui doivent figurer dans le titre de la source du projet.
+    allowed_sources: ["Trae Young", "Chandler Hutchison"]
+    allowed_rights: [permission, licensed, own]
+    duration: {min_s: 20, max_s: 60, aim_min_s: 30, aim_max_s: 45}
+    # « Podcast audio only » : ni musique, ni effets sonores par-dessus la voix.
+    audio: {allow_music: false, allow_sfx: false}
+    # Les B-roll recouvriraient le filigrane ou en gêneraient la lecture : interdits tant que la règle n'est pas levée.
+    allow_broll: false
+    # « Captions: burned in, word by word, big enough to read outside in the sun ».
+    caption_presets: [bold_highlight, karaoke]
+    # « Hook: text on screen in the first half second ».
+    hook: {max_start_s: 0.5, min_visible_s: 1.0}
+    # Le fichier officiel (PNG transparent) est installé par `clipper campaign watermark`, jamais recréé.
+    watermark:
+      file: watermark/curious_mike.png
+      # Centre du filigrane, en fractions de l'image : entre le visage et les sous-titres, à gauche des boutons
+      # des plateformes, le même endroit sur chaque clip.
+      x: 0.5
+      y: 0.56
+      width_fraction: 0.38
+      min_width_fraction: 0.25
+      # Zones d'angle interdites (fractions de la largeur et de la hauteur) et marge minimale avec le bord.
+      corner_zone: {width: 0.25, height: 0.12}
+      edge_margin: 0.03
+      # Demi-hauteur de la bande occupée par un texte autour de sa position (fraction de la hauteur).
+      text_band_half: 0.075
+    words: &words
+      # Gros mots : le texte affiché doit être masqué (captions.corrections), ex. « f*** ». Expressions régulières
+      # sur un mot sans ponctuation, en minuscules. Un mot prononcé mais masqué à l'écran reste signalé.
+      masked: ["fuck\\w*", "motherfuck\\w*", "shit\\w*", "bullshit\\w*", "bitch\\w*", "asshole\\w*", "ass", "asses",
+               "dick\\w*", "pussy", "cunt\\w*"]
+      # Propos injurieux visant un groupe : jamais, ni à l'écran ni dans la voix conservée.
+      blocked: ["nigg\\w*", "fagg?ots?", "retard(ed|s)?", "tranny", "chinks?", "spics?", "kikes?"]
+    # Noms propres donnés à la seconde passe Whisper de `clipper edit audit` pour repérer les fautes de sous-titres.
+    glossary: ["Trae Young", "Michael Porter Jr.", "MPJ", "Curious Mike", "Giannis", "Wembanyama", "Wemby", "Jokic",
+               "Kawhi Leonard", "Bogdanovic", "Julius Randle", "Pat Bev", "Austin Rivers", "Draymond Green",
+               "Kevin Durant", "KD", "Russ", "OKC", "SGA", "Steph Curry", "Jayson Tatum", "Devin Booker",
+               "Anthony Edwards", "Knicks", "Hawks", "Thunder", "Nuggets", "Nike Skills Academy"]
+
+  juvon:
+    title: "Clingman Clips x Juvon (@dwnengine)"
+    rules_source: "Post Juvon to Clip Pages (brief collé le 2026-10-20) : 3 $ pour 1 000 vues, 4,50 $ minimum et 150 $ maximum par post"
+    # Chaînes YouTube de Juvon (champ chaîne ou auteur du projet) ou rushes du Drive dont le nom de fichier contient
+    # « Juvon » : le moteur ne peut pas reconnaître un rushe autrement.
+    allowed_sources: ["juvon", "dwnengine", "dwn engine"]
+    allowed_rights: [permission, licensed, own]
+    # Le brief ne fixe que le minimum (10 s) ; le maximum est le nôtre (Reels).
+    duration: {min_s: 10, max_s: 90, aim_min_s: 15, aim_max_s: 45}
+    # Rien n'interdit musique, effets sonores ni B-roll. Juvon peut reprendre la vidéo sur son compte : pistes
+    # libres de droits seulement (bibliothèque `clipper assets`).
+    audio: {allow_music: true, allow_sfx: true}
+    allow_broll: true
+    # Le brief n'impose ni sous-titres ni accroche ; nous les gardons sur tous les clips (rétention).
+    caption_presets: [bold_highlight, karaoke, kinetic, pop, clean, minimal]
+    # « Juvon must appear in 75% of the video » : part du temps avec un visage à l'écran, hors plans sans visage et
+    # hors B-roll ou cartes plein écran (le suivi compte tout visage, pas seulement celui de Juvon). Sous
+    # min_share + warn_margin, la mesure ne suffit plus à garantir le seuil : avertissement.
+    subject: {min_share: 0.75, warn_margin: 0.05}
+    # Bio de chaque compte et compte principal à citer dans chaque légende (`clipper campaign posts`).
+    post:
+      bio: "Follow @dwnengine for more"
+      mentions: {tiktok: "@dwnengine", instagram: "@dwnengine", youtube: "@cantfindjuvon"}
+    words: *words
+    glossary: ["Juvon", "DWNEngine", "CantFindJuvon"]

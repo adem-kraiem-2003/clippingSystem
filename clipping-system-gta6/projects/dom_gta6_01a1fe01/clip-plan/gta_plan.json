@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "editorial_objective": "From 'we can fly public airplanes' to the takeoff under fire.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 0.0,
+        "event_start": 6.5,
+        "payoff_end": 29.7,
+        "reaction_end": 29.9
+      },
+      "criteria": {
+        "hook": 0.7,
+        "narrative_completeness": 0.65,
+        "standalone_clarity": 0.7,
+        "payoff": 0.65,
+        "visual_readability": 0.8
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Rare ability and a clear visual of the plane."
+    }
+  ]
+}

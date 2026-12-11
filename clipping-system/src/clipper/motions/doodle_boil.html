@@ -1,0 +1,24 @@
+<style>
+  .m-doodle svg { position: absolute; inset: 0; width: 1080px; height: 1090px; overflow: visible; }
+  .m-doodle path {
+    fill: none; stroke-width: 13; stroke-linecap: round; stroke-linejoin: round;
+    stroke-dasharray: var(--len); stroke-dashoffset: var(--len);
+    filter: drop-shadow(0 5px 0 rgba(0, 0, 0, 0.45));
+    animation: dd-draw var(--draw) var(--ease-out) var(--t) both;
+  }
+  .m-doodle .v { opacity: 0; animation: dd-boil ${boil_cycle}ms steps(1, end) var(--phase) ${boil_repeat} forwards; }
+  .m-doodle .label {
+    position: absolute; transform: translate(-50%, -50%) rotate(-6deg);
+    font: 700 64px "Hand"; white-space: nowrap; color: var(--c);
+    text-shadow: 0 5px 0 rgba(0, 0, 0, 0.5), 0 0 3px #000;
+    animation: dd-label 360ms var(--spring) var(--t) both;
+  }
+  @keyframes dd-draw { from { stroke-dashoffset: var(--len); } to { stroke-dashoffset: 0; } }
+  @keyframes dd-boil { 0% { opacity: 1; } 33.34% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes dd-label { from { opacity: 0; transform: translate(-50%, -50%) rotate(-6deg) scale(0.5); }
+                        to { opacity: 1; transform: translate(-50%, -50%) rotate(-6deg) scale(1); } }
+</style>
+<div class="m m-doodle exit">
+  <svg viewBox="0 0 1080 1090">$paths</svg>
+  $labels
+</div>

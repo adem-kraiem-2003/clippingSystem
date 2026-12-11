@@ -1,0 +1,246 @@
+[
+  {
+    "kind": "hook",
+    "first": "w_001971",
+    "last": "w_001976",
+    "start": 0.05,
+    "end": 2.05,
+    "text": "Well I started like recording clips.",
+    "evidence": "premières 3 s",
+    "confidence": 0.5,
+    "motions": [
+      "bar_text",
+      "cover_story",
+      "headline_text",
+      "headline_wipe"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_001980",
+    "last": "w_001980",
+    "start": 2.41,
+    "end": 2.45,
+    "text": "I",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "place",
+    "first": "w_001988",
+    "last": "w_001988",
+    "start": 3.77,
+    "end": 3.99,
+    "text": "school.",
+    "evidence": "lieu « school »",
+    "confidence": 0.6,
+    "motions": [
+      "broll_top_half",
+      "halo_image",
+      "green_screen"
+    ]
+  },
+  {
+    "kind": "app_mention",
+    "first": "w_001998",
+    "last": "w_001998",
+    "start": 6.51,
+    "end": 6.87,
+    "text": "YouTube",
+    "evidence": "mot « youtube »",
+    "confidence": 0.6,
+    "motions": [
+      "phone_mockup",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_001998",
+    "last": "w_001998",
+    "start": 6.51,
+    "end": 6.87,
+    "text": "YouTube",
+    "evidence": "nom propre « YouTube »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_002004",
+    "last": "w_002004",
+    "start": 8.27,
+    "end": 8.27,
+    "text": "So",
+    "evidence": "nom propre « So »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "question",
+    "first": "w_002007",
+    "last": "w_002015",
+    "start": 8.93,
+    "end": 11.97,
+    "text": "faceless YouTube because it's not your face showing, right?",
+    "evidence": "phrase interrogative",
+    "confidence": 0.6,
+    "motions": []
+  },
+  {
+    "kind": "app_mention",
+    "first": "w_002008",
+    "last": "w_002008",
+    "start": 9.47,
+    "end": 9.79,
+    "text": "YouTube",
+    "evidence": "mot « youtube »",
+    "confidence": 0.6,
+    "motions": [
+      "phone_mockup",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "person",
+    "first": "w_002008",
+    "last": "w_002008",
+    "start": 9.47,
+    "end": 9.79,
+    "text": "YouTube",
+    "evidence": "nom propre « YouTube »",
+    "confidence": 0.5,
+    "motions": [
+      "broll_top_half",
+      "cover_story",
+      "halo_image",
+      "orbit"
+    ]
+  },
+  {
+    "kind": "question",
+    "first": "w_002017",
+    "last": "w_002030",
+    "start": 12.17,
+    "end": 15.19,
+    "text": "I was getting views, but I wasn't really making money like that, you know?",
+    "evidence": "phrase interrogative",
+    "confidence": 0.6,
+    "motions": []
+  },
+  {
+    "kind": "app_mention",
+    "first": "w_002020",
+    "last": "w_002020",
+    "start": 12.55,
+    "end": 13.03,
+    "text": "views,",
+    "evidence": "mot « views »",
+    "confidence": 0.6,
+    "motions": [
+      "phone_mockup",
+      "ui_world"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_002022",
+    "last": "w_002022",
+    "start": 13.37,
+    "end": 13.49,
+    "text": "I",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "money",
+    "first": "w_002026",
+    "last": "w_002026",
+    "start": 14.05,
+    "end": 14.35,
+    "text": "money",
+    "evidence": "mot vert du lexique",
+    "confidence": 0.5,
+    "motions": [
+      "chart_grow",
+      "money_burst",
+      "phone_mockup",
+      "stat_text"
+    ]
+  },
+  {
+    "kind": "energy_peak",
+    "first": "w_002043",
+    "last": "w_002043",
+    "start": 19.01,
+    "end": 19.13,
+    "text": "I",
+    "evidence": "voix plus forte",
+    "confidence": 0.7,
+    "motions": [
+      "digital_zoom",
+      "frame_break"
+    ]
+  },
+  {
+    "kind": "reveal",
+    "first": "w_002078",
+    "last": "w_002090",
+    "start": 27.01,
+    "end": 29.95,
+    "text": "And then I just dove into it, found out more about it and",
+    "evidence": "marqueur « and then »",
+    "confidence": 0.5,
+    "motions": [
+      "headline_text",
+      "headline_wipe",
+      "pull_back_reveal",
+      "zoom_smooth"
+    ]
+  },
+  {
+    "kind": "reveal",
+    "first": "w_002078",
+    "last": "w_002097",
+    "start": 27.01,
+    "end": 31.81,
+    "text": "And then I just dove into it, found out more about it and then you're stuck with it ever since.",
+    "evidence": "marqueur « and then »",
+    "confidence": 0.5,
+    "motions": [
+      "headline_text",
+      "headline_wipe",
+      "pull_back_reveal",
+      "zoom_smooth"
+    ]
+  },
+  {
+    "kind": "loss",
+    "first": "w_002093",
+    "last": "w_002093",
+    "start": 30.77,
+    "end": 30.97,
+    "text": "stuck",
+    "evidence": "mot rouge du lexique",
+    "confidence": 0.5,
+    "motions": []
+  }
+]

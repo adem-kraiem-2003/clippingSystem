@@ -1,0 +1,145 @@
+[
+  {
+    "id": "s_00001",
+    "start": 1.22,
+    "end": 2.5,
+    "text": "Scrab-a-dab-dab",
+    "first_word": "w_000001",
+    "last_word": "w_000004",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00002",
+    "start": 2.5,
+    "end": 4.18,
+    "text": "And my tabby-tab-tab",
+    "first_word": "w_000005",
+    "last_word": "w_000009",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00003",
+    "start": 4.18,
+    "end": 6.44,
+    "text": "Where the fuck is my shower curtains?",
+    "first_word": "w_000010",
+    "last_word": "w_000016",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00004",
+    "start": 8.16,
+    "end": 9.84,
+    "text": "Turn around? I'm trying to bro",
+    "first_word": "w_000017",
+    "last_word": "w_000022",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00005",
+    "start": 9.84,
+    "end": 11.34,
+    "text": "I can't see the nigga wee-wee",
+    "first_word": "w_000023",
+    "last_word": "w_000029",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00006",
+    "start": 11.34,
+    "end": 13.16,
+    "text": "Yo, this nigga got no buns",
+    "first_word": "w_000030",
+    "last_word": "w_000035",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00007",
+    "start": 13.68,
+    "end": 14.88,
+    "text": "I can move my hands around",
+    "first_word": "w_000036",
+    "last_word": "w_000041",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00008",
+    "start": 18.17,
+    "end": 19.03,
+    "text": "Oh, yeah",
+    "first_word": "w_000042",
+    "last_word": "w_000043",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00009",
+    "start": 20.07,
+    "end": 21.85,
+    "text": "Oh, yeah, get up in there, Jason",
+    "first_word": "w_000044",
+    "last_word": "w_000050",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00010",
+    "start": 22.97,
+    "end": 24.79,
+    "text": "Yep, watch that luscious hair",
+    "first_word": "w_000051",
+    "last_word": "w_000055",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00011",
+    "start": 25.31,
+    "end": 26.35,
+    "text": "That I fucking",
+    "first_word": "w_000056",
+    "last_word": "w_000058",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00012",
+    "start": 26.35,
+    "end": 27.73,
+    "text": "Don't fucking have",
+    "first_word": "w_000059",
+    "last_word": "w_000061",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  },
+  {
+    "id": "s_00013",
+    "start": 27.73,
+    "end": 29.57,
+    "text": "Yo, I ain't gonna lie bro, I can't wear this wig",
+    "first_word": "w_000062",
+    "last_word": "w_000072",
+    "avg_logprob": -0.203,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.557
+  }
+]

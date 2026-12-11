@@ -1,0 +1,258 @@
+clip: f04
+mixte: true
+sujet: HARD WORK, LUCK AND GRATITUDE
+source:
+- 505.3
+- 555.45
+ouverture:
+- 531.1
+- 532.9
+hote:
+- - 511.5
+  - 512.0
+retirer:
+- - 539.4
+  - 539.75
+  - « You know, »
+- - 511.5
+  - 512.0
+  - « Okay. »
+corriger:
+  519.22: to
+mots_cles:
+- lucky
+lignes:
+- phrase: and all they did was be born
+  camera: aucune
+  intensite: 2
+  raison: 'le master est noir ici : le mot chromé remplit l''image'
+  fx:
+    type: derriere
+    mot: BORN
+    style: chrome
+    vide: true
+  texte:
+  - cap:and all they did was
+  - it:be born
+  son: statement
+  animation: BORN chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: here's the lucky part of life
+  camera: aucune
+  intensite: 2
+  raison: il annonce l'idée
+  fx:
+    type: arc
+  son: transition
+  animation: mots en arc derrière la tête (Ref 1)
+  image_ia: —
+- phrase: today in the jungle a sloth will be born
+  camera: aucune
+  intensite: 2
+  raison: il raconte une image
+  fx:
+    type: papier
+    image: paresseux
+    repli: paresseux
+    decalage: 0
+    sans_personne: true
+    vide: true
+    etendre: 1
+  texte:
+  - cap:today in the jungle
+  - it:a sloth will be born
+  son: transition
+  animation: monde papier (Ref 1)
+  image_ia: paresseux
+  y: 1290
+- phrase: a sloth is fucked day one
+  camera: aucune
+  intensite: 2
+  raison: le rire
+  texte:
+  - cap:a sloth is
+  - xl:fucked
+  - cap:day one
+  son: humor
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  monde: papier
+  y: 1290
+- phrase: they can barely come down
+  camera: poussee
+  intensite: 1
+  raison: le paresseux descend dans sa vignette pendant que John parle
+  texte:
+  - cap:they can barely
+  - cap:come down
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  vignette:
+    etendre: 3
+- phrase: they come out of the tree once a day
+  camera: poussee
+  intensite: 1
+  raison: retour sur John
+  texte:
+  - cap:they come out of the tree
+  - it:once a day
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: just to shit
+  camera: humour
+  intensite: 2
+  raison: la chute de la blague
+  texte:
+  - xl:just to shit
+  son: humor
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: and can go back up and sleep
+  camera: aucune
+  intensite: 2
+  raison: le paresseux remonte
+  texte:
+  - cap:and can go back up
+  - cap:and sleep
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: just biologically they're fucked
+  camera: punch
+  intensite: 2
+  raison: il insiste
+  texte:
+  - cap:just biologically
+  - it:they're fucked
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: a lion is born and he's the king she's the queen
+  camera: aucune
+  intensite: 2
+  raison: le contraste avec le paresseux, l'image couvre le noir du master
+  fx:
+    type: papier
+    image: lion
+    repli: lion
+    decalage: 0
+    sans_personne: true
+    vide: true
+  texte:
+  - cap:a lion is born
+  - cap:and he's
+  - it:the king
+  - cap:she's the queen
+  son: transition
+  animation: monde papier (Ref 1)
+  image_ia: lion
+  y: 1290
+- phrase: and all they did was be born
+  camera: aucune
+  intensite: 3
+  raison: le plan d'ouverture revient à l'identique, c'est le rappel
+  fx:
+    type: derriere
+    mot: BORN
+    style: chrome
+    vide: true
+  texte:
+  - cap:and all they did was
+  - it:be born
+  son: payoff
+  animation: BORN chromé derrière la tête, trait de lumière (Ref 2)
+  image_ia: —
+- phrase: we're born in america instead of north korea
+  camera: aucune
+  intensite: 2
+  raison: 'sa vie en étapes : un chemin de nœud en nœud'
+  fx:
+    type: panneau
+    etendre: 1
+    noeuds:
+    - mot: america
+      label: America
+    - mot: parents
+      label: Good parents
+  texte:
+  - cap:we're born in america
+  - cap:instead of north korea
+  son: transition
+  animation: panneau strié, chemin lumineux de nœud en nœud (Ref 2)
+  image_ia: —
+  y: 170
+- phrase: we had good parents instead of bad parents
+  camera: aucune
+  intensite: 2
+  raison: deuxième étape
+  texte:
+  - cap:we had good parents
+  - cap:instead of bad parents
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  y: 170
+- phrase: we went to good schools instead of bad schools
+  camera: poussee
+  intensite: 2
+  raison: retour sur John, les deux puces opposent les deux vies
+  texte:
+  - cap:we went to
+  - it:good schools
+  - cap:instead of bad schools
+  animation: mot chromé et puces en verre (Ref 2)
+  image_ia: —
+  cadre: solo_cu
+  puces:
+  - mot: good
+    label: Good schools
+    x: 110
+    y: 1085
+    icone: etoile
+  - mot: bad
+    label: Bad schools
+    x: 590
+    y: 1085
+    icone: dossier
+- phrase: it's all these different turns and twists and then you end up here
+  camera: poussee
+  intensite: 2
+  raison: le chemin lumineux du panneau continue autour de lui et se pose sur lui au mot here
+  fx:
+    type: chemin
+  texte:
+  - cap:it's all these different
+  - it:turns and twists
+  - cap:and then you end up here
+  animation: chemin lumineux autour de la personne (Ref 2)
+  image_ia: —
+- phrase: and when you end up here you can't just say hey
+  camera: poussee
+  intensite: 2
+  raison: le ton se durcit, l'hôte écoute
+  texte:
+  - cap:and when you end up here
+  - it:you can't just say hey
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+- phrase: it was all me
+  camera: poussee
+  intensite: 3
+  raison: ce qu'on ne peut pas dire
+  fx:
+    type: derriere
+    mot: ME
+    couleur: rouge
+  texte:
+  - cap:it was all
+  - xl:me
+  son: riser
+  animation: ME géant derrière la tête (Ref 1)
+  image_ia: —
+- phrase: because it wasn't
+  camera: punch
+  intensite: 3
+  raison: la leçon, sur John en plein cadre
+  texte:
+  - it:because it wasn't
+  son: end
+  animation: petites capitales et serif italique, mot à mot
+  image_ia: —
+  plein: true

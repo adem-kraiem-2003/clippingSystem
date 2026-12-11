@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_007",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "funny",
+    "pace": "fast",
+    "summary": "Petit-déjeuner : pire chocolat chaud de sa vie, puis un désaccord sur le pain perdu qu'il juge le meilleur qu'il ait goûté.",
+    "moments": [
+      {
+        "at": "w_003750",
+        "kind": "hook",
+        "note": "le verdict"
+      },
+      {
+        "at": "w_003767",
+        "kind": "reaction",
+        "note": "l'exagération"
+      },
+      {
+        "at": "w_003773",
+        "kind": "punchline",
+        "note": "le retournement"
+      },
+      {
+        "at": "w_003812",
+        "kind": "payoff",
+        "note": "la chute"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "FAST_PACED",
+    "profile": "CLEAN",
+    "reason": "Style 1 : le duel du petit-déjeuner en tableau animé, question finale"
+  },
+  "structure": {
+    "start": "w_003750",
+    "end": "w_003827:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_003812",
+      "end": "w_003827:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [
+    {
+      "type": "words",
+      "start": "w_003769",
+      "end": "w_003772",
+      "reason": "phrase inachevée",
+      "transition": "punch_in"
+    }
+  ],
+  "pauses": {
+    "tighten_over_s": 0.4,
+    "keep_s": 0.15,
+    "keep_after": [],
+    "reason": "enchaîner les répliques sans temps mort"
+  },
+  "reframe": {
+    "layout": "track_face",
+    "no_face": "fit_blur",
+    "shots": [
+      {
+        "at": "t=10.9902",
+        "layout": "fit_blur",
+        "reason": "plan large : les deux personnes à l'image"
+      },
+      {
+        "at": "t=11.6158",
+        "layout": "track_face",
+        "reason": "retour au gros plan"
+      }
+    ]
+  },
+  "zooms": [
+    {
+      "at": "w_003776",
+      "until": null,
+      "strength": "subtle",
+      "ease": "snap",
+      "reason": "le retournement"
+    },
+    {
+      "at": "w_003815",
+      "until": "@end",
+      "strength": "subtle",
+      "ease": "smooth",
+      "reason": "la chute"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "kinetic",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_003753",
+      "w_003768",
+      "w_003776",
+      "w_003777",
+      "w_003778",
+      "w_003779",
+      "w_003780",
+      "w_003781"
+    ],
+    "hide": [
+      {
+        "start": "w_003800",
+        "end": "w_003800",
+        "reason": "mot remplacé dans « the way||it »"
+      },
+      {
+        "start": "w_003812",
+        "end": "w_003812",
+        "reason": "mot remplacé dans « |It was|the|best »"
+      }
+    ],
+    "corrections": {
+      "w_003817": "toast sticks",
+      "w_003818": "I've",
+      "w_003799": "the way",
+      "w_003801": "it",
+      "w_003813": "It was",
+      "w_003814": "the",
+      "w_003815": "best",
+      "w_003761": "f***ing",
+      "w_003764": "sh*t",
+      "w_003792": "sh*t"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "BREAKFAST WARS",
+      "at": "@start",
+      "until": "w_003766:end",
+      "style": "headline",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "hook"
+    },
+    {
+      "text": "WHO'S RIGHT?",
+      "at": "w_003812",
+      "until": "@end",
+      "style": "question",
+      "position": "top",
+      "animation": "pop",
+      "purpose": "question"
+    }
+  ],
+  "broll": [
+    {
+      "at": "w_003767",
+      "until": "w_003781:end",
+      "reason": "le verdict des deux plats",
+      "suggestion": "juvon_007_breakfast",
+      "source": {
+        "kind": "asset",
+        "asset": "juvon_007_breakfast"
+      },
+      "layout": "top_half"
+    }
+  ],
+  "sfx": [
+    {
+      "at": "w_003768",
+      "sound": "hit",
+      "variant": null,
+      "level": "subtle",
+      "reason": "le verdict"
+    },
+    {
+      "at": "w_003776",
+      "sound": "pop",
+      "variant": null,
+      "level": "subtle",
+      "reason": "le retournement"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "audio du podcast seul"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "Extrait du vlog « Spending $9,700 in 72 hours in 2 different countries » (chaîne CantFindJuvon) ; droits : autorisation de la campagne Clingman Clips x Juvon",
+    "added_value": "accroche écrite, sous-titres blancs mot par mot (gros mots masqués), tableau animé (imbuvable / 10/10), zooms légers, effets discrets"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "source_fingerprint": "bc13a7b203e4642176553917",
+  "duration_s": 75.017,
+  "rules_version": "gtam-rules-v1",
+  "assessor": "claude_skill",
+  "windows_detected": 0,
+  "shortlisted": [],
+  "pending": [],
+  "rejected": [],
+  "moments": []
+}

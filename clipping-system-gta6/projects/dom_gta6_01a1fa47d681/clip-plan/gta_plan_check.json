@@ -1,0 +1,13 @@
+{
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "CRAZY_GAMEPLAY",
+      "clip_score": 0.721,
+      "reason": "New game feature: gameplay first, Dom's reaction second.",
+      "errors": []
+    }
+  ],
+  "ok": true
+}

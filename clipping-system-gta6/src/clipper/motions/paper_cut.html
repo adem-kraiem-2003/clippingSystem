@@ -1,0 +1,44 @@
+<!-- Demi-bande (1080x545) : le présentateur reste visible dans la moitié basse. -->
+<style>
+  .m-paper .sheet {
+    position: absolute; left: 90px; right: 90px; top: 64px; height: ${sheet_h}px;
+    transform-origin: 50% 0%;
+    filter: drop-shadow(0 22px 26px rgba(0, 0, 0, 0.45));
+    animation: pc-drop 620ms var(--ease-expo) 0s both;
+  }
+  .m-paper .paper {
+    position: absolute; inset: 0; clip-path: polygon($tear);
+    background-color: #f2ece0;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.3  0 0 0 0.35 0'/></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>"),
+      linear-gradient(170deg, #f7f2e8, #e9e0cf);
+  }
+  .m-paper .tape { position: absolute; top: -26px; left: 50%; width: 200px; height: 56px; margin-left: -100px;
+    background: rgba(236, 222, 180, 0.72); transform: rotate(-3deg);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
+  .m-paper .title { position: absolute; left: 0; right: 0; top: ${title_top}px; display: flex; justify-content: center;
+    gap: 8px; flex-wrap: wrap; }
+  .m-paper .ch {
+    display: inline-block; padding: 6px 14px 2px; font: 900 ${size}px/1 var(--f); color: var(--fg); background: var(--bg);
+    transform: rotate(var(--r)) translateY(var(--y));
+    box-shadow: 2px 4px 0 rgba(0, 0, 0, 0.25);
+    animation: pc-ch 300ms var(--spring) var(--t) both;
+  }
+  .m-paper .ch.gap { background: none; box-shadow: none; width: 22px; }
+  .m-paper .sub { position: absolute; left: 0; right: 0; top: ${sub_top}px; text-align: center;
+    font: 700 40px "Mono"; letter-spacing: 0.08em; text-transform: uppercase; color: #2a241c; }
+  .m-paper .sub span { opacity: 0; animation: pc-type 1ms linear var(--t) both; }
+  @keyframes pc-drop { from { opacity: 0; transform: translateY(-90px) rotate(-8deg) scale(1.05); }
+                       to { opacity: 1; transform: rotate(-2deg); } }
+  @keyframes pc-ch { from { opacity: 0; transform: rotate(var(--r)) translateY(var(--y)) scale(0.2); }
+                     to { opacity: 1; transform: rotate(var(--r)) translateY(var(--y)); } }
+  @keyframes pc-type { to { opacity: 1; } }
+</style>
+<div class="m m-paper exit">
+  <div class="sheet">
+    <div class="paper"></div>
+    <div class="tape"></div>
+    <div class="title">$letters</div>
+    <div class="sub">$typed</div>
+  </div>
+</div>

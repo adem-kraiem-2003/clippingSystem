@@ -1,0 +1,35 @@
+[
+  {
+    "id": "s_00001",
+    "start": 0.0,
+    "end": 19.0,
+    "text": "around whoa whoa what what the fuck nigga yes what the oh that's badass not gonna lie this",
+    "first_word": "w_000001",
+    "last_word": "w_000018",
+    "avg_logprob": -0.295,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.759
+  },
+  {
+    "id": "s_00002",
+    "start": 19.0,
+    "end": 33.31,
+    "text": "one's cooler though i kind of fuck with this one heavy i fuck with this one heavy oh yeah",
+    "first_word": "w_000019",
+    "last_word": "w_000037",
+    "avg_logprob": -0.295,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.759
+  },
+  {
+    "id": "s_00003",
+    "start": 34.83,
+    "end": 36.91,
+    "text": "badass yeah bad fucking",
+    "first_word": "w_000038",
+    "last_word": "w_000041",
+    "avg_logprob": -0.295,
+    "no_speech_prob": 0.0,
+    "compression_ratio": 1.759
+  }
+]

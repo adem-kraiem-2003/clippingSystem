@@ -1,0 +1,17 @@
+lhm_01j/index.html écrit, 3116.9 s → 50.1 s (ouverture 3.5 s), 0 bips, 3 zooms, 0 schémas, 6 sons
+  lhm_01j : 6 sons, marge minimale 5.4 dB, bruit hors bruitages -68.3 dB  → À REFAIRE
+lhm_01j_master.mp4 {'avant_LUFS': -24.76, 'avant_TP': -7.11, 'apres_LUFS': -14.6, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01j
+lhm_01n/index.html écrit, 3116.9 s → 20.5 s (ouverture 0.0 s), 0 bips, 1 zooms, 0 schémas, 5 sons
+  lhm_01n : 5 sons, marge minimale 5.2 dB, bruit hors bruitages -76.4 dB  → À REFAIRE
+lhm_01n_master.mp4 {'avant_LUFS': -34.05, 'avant_TP': -9.29, 'apres_LUFS': -14.4, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01n
+lhm_01o/index.html écrit, 3116.9 s → 14.0 s (ouverture 0.0 s), 0 bips, 2 zooms, 0 schémas, 5 sons
+  lhm_01o : 5 sons, marge minimale 5.4 dB, bruit hors bruitages -62.6 dB  → À REFAIRE
+lhm_01o_master.mp4 {'avant_LUFS': -29.3, 'avant_TP': -11.08, 'apres_LUFS': -14.7, 'apres_peak': -2.9, 'aac': '256k'}
+fini : lhm_01o
+lhm_01r/index.html écrit, 3116.9 s → 37.9 s (ouverture 4.4 s), 0 bips, 2 zooms, 0 schémas, 7 sons
+  lhm_01r : 7 sons, marge minimale 5.5 dB, bruit hors bruitages -73.4 dB  → ok
+lhm_01r_master.mp4 {'avant_LUFS': -28.69, 'avant_TP': -8.42, 'apres_LUFS': -14.5, 'apres_peak': -3.0, 'aac': '256k'}
+fini : lhm_01r
+LOT TERMINE

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "duration_s": 183.007,
+  "chat_delay": {
+    "seconds": null,
+    "events": 2,
+    "method": "default",
+    "strength": null,
+    "note": "pas assez d'événements ou de chat : 5 s par défaut"
+  },
+  "facecam": true,
+  "facecam_approved": false,
+  "candidates": [
+    {
+      "candidate_id": "gtc_0001",
+      "start": 77.75,
+      "end": 91.75,
+      "anchor": "moment",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "category": "cinematic_moment",
+      "narrative": {
+        "setup_start": 77.75,
+        "event_start": 82.841,
+        "payoff_end": 91.75,
+        "reaction_end": null,
+        "audience_reaction_end": null
+      },
+      "scores": {
+        "gameplay_interest_score": 0.6,
+        "visual_potential_score": 0.5,
+        "moment_confidence": 0.75,
+        "streamer_reaction_score": null,
+        "collective_reaction_score": null,
+        "chat_relevance_score": null,
+        "heatmap_score": null,
+        "speech_words": 16
+      },
+      "predictions": [],
+      "correlations": [
+        {
+          "kind": "transcript",
+          "ref": "w_000128",
+          "t": 81.47,
+          "delay_s": null,
+          "evidence": "16 mots ; « Yes! »"
+        }
+      ],
+      "qualified": false,
+      "qualify_reasons": [],
+      "needs_visual_review": false
+    }
+  ],
+  "skipped": []
+}

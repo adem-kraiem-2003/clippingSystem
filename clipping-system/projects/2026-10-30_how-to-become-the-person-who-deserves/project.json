@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "name": "2026-10-30_how-to-become-the-person-who-deserves",
+  "created_at": "2026-10-30T00:00:43+00:00",
+  "source": {
+    "kind": "file",
+    "reference": "C:\\Users\\Gigabyte\\Downloads\\How to become the person who deserves successful.mp4",
+    "title": "How to become the person who deserves successful",
+    "uploader": null,
+    "channel": null,
+    "duration_s": 773.248,
+    "upload_date": null,
+    "webpage_url": null,
+    "license": null,
+    "was_live": null
+  },
+  "media": {
+    "path": "C:\\Users\\Gigabyte\\Downloads\\How to become the person who deserves successful.mp4",
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 773.248,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_channels": 2,
+    "audio_sample_rate": 44100,
+    "size_bytes": 311210639,
+    "modified_ns": 1793318391975005200
+  },
+  "rights": {
+    "status": "unknown",
+    "license_detected": null,
+    "notes": "Fichier local : préciser son origine et les droits."
+  },
+  "campaign": null,
+  "stages": {
+    "acquired": {
+      "completed_at": "2026-10-30T00:00:43+00:00",
+      "details": {
+        "mode": "reference",
+        "copied": false
+      }
+    },
+    "transcribed": {
+      "completed_at": "2026-10-30T00:01:33+00:00",
+      "details": {
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "language": "en",
+        "words": 2830,
+        "segments": 160,
+        "dropped_segments": 0,
+        "compressed_segments": 0,
+        "silences": 137,
+        "elapsed_s": 44.1,
+        "speed_x_realtime": 17.5
+      }
+    },
+    "signals": {
+      "completed_at": "2026-10-30T00:01:35+00:00",
+      "details": {
+        "sources": {
+          "replay": false,
+          "comments": null,
+          "energy": true,
+          "chat": false
+        },
+        "hot_zones": 6
+      }
+    },
+    "plan_validated": {
+      "completed_at": "2026-10-30T00:04:36+00:00",
+      "details": {
+        "plan_hash": "931917986d709534a6bab6d65f796f1d06a1a820c775c686db56bacf974b0e98",
+        "clips": 11,
+        "approved": 11,
+        "warnings": 0
+      }
+    },
+    "extracted": {
+      "completed_at": "2026-10-30T00:05:46+00:00",
+      "details": {
+        "clips": {
+          "clip_001": "ok",
+          "clip_002": "ok",
+          "clip_003": "ok",
+          "clip_004": "ok",
+          "clip_005": "ok",
+          "clip_006": "ok",
+          "clip_007": "ok",
+          "clip_008": "ok",
+          "clip_009": "ok",
+          "clip_010": "ok",
+          "clip_011": "ok"
+        },
+        "plan_hash": "931917986d709534a6bab6d65f796f1d06a1a820c775c686db56bacf974b0e98"
+      }
+    }
+  }
+}

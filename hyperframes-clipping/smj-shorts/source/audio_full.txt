@@ -1,0 +1,644 @@
+[   0.0] Welcome to Mindful Podcast. I'm your host, Danny Kaufman.
+[   3.9] And it's Michael Graziano.
+[   5.3] And today we've got the real pleasure of having Anthony Johnson with us, AJ.
+[  10.2] He is a super lawyer who is taking on big tech and really bringing the power back to the people.
+[  16.5] AJ, thank you so much for joining us.
+[  18.3] Thanks for having me.
+[  19.3] Yeah, so, you know, we're all friends here and we've known you for the last, you know, couple of years.
+[  24.7] But we're curious to hear, you know, tell us a bit about your backstory.
+[  27.2] Like, how did you get into both this role as, you know, the super lawyer that you are?
+[  31.3] And how did you get into the role of really kind of holding these companies accountable?
+[  35.8] Yeah, so I originally have a background in computers.
+[  38.8] I was a computer engineer.
+[  40.2] And then I got into finance for a little bit.
+[  42.1] I was a stockbroker.
+[  42.7] And then got into law school.
+[  45.4] And it was interesting because the law field was just so archaic.
+[  49.4] I mean, there was these banker boxes and triplicate copies and whatnot.
+[  52.2] And so I decided that I could use my tech skills to improve the client experience.
+[  58.5] I was doing that for a little bit.
+[  60.1] I mean, I got named America's techiest lawyer, which was baffling because it was like taking my firm to the cloud.
+[  64.7] Like, it's just not even that techie.
+[  67.1] I was like, yeah, Dropbox is really innovative.
+[  69.5] But it just told me, like, the space needed it.
+[  71.7] And so then I ended up getting into Striker Orthopedics, had a lot of litigation with medical devices.
+[  78.9] And I just saw a place that I could add a lot of value because it's against these huge corporations that have put profits over people.
+[  88.8] And I was like, I'm very good at getting the word out there, using technology to streamline, you know, educating clients and then getting them with the right lawyers.
+[  98.1] And I realized I wasn't the guy to be in court at the time.
+[ 100.6] I'd been in court a little bit, but there's always some guy in the country that I thought was better.
+[ 104.5] And I felt like it was better to help clients find that right person for their case.
+[ 108.9] And that's how I kind of got into mass torts and class actions and really taking on the biggest pharmaceutical companies, tech companies, oil companies in the world.
+[ 118.9] So you have, I mean, we know each other for a couple of years.
+[ 121.6] I'm amazed at your creativity and your marketing side, but also your legal, technical, administrative side.
+[ 127.7] It's truly unique.
+[ 128.9] I've never met anyone quite like it.
+[ 131.7] How would you say you discovered that balance and really tapped into it?
+[ 136.5] yeah well there's a lot of great trial lawyers um we're working with a few now on this new
+[ 143.0] litigation um what was lacking was the infrastructure to really make this an efficient
+[ 149.3] market um and i say by what i mean by that is like there weren't great customer service call
+[ 154.7] centers there weren't great uh advertisers or marketing people brand you know specialists um
+[ 160.6] and there wasn't just the you know these things happen these events that hurt a lot of people
+[ 165.9] and trying to get that information out to the people, you know, in time to make them aware that they have a claim
+[ 170.9] and then get them with the right person, it just wasn't happening at the level I wanted it to.
+[ 175.5] And so, you know, I ended up building call centers, building marketing companies, data and software companies
+[ 180.6] to help, you know, create some rails, some railroad tracks for the law firms to represent more clients
+[ 187.8] and have more justice for individuals.
+[ 190.7] That's incredible. I love the idea of kind of thinking like outside of the box
+[ 193.8] and how can you create the infrastructure to support these kind of cases.
+[ 196.3] So tell us, before we dive into your current case,
+[ 198.6] what's the largest case you've ever closed?
+[ 201.1] What's the largest settlement or largest case you've ever led or worked on?
+[ 206.2] Well, I was very involved with the Roundup litigation.
+[ 210.8] Roundup is a, you know, they spray it on crops.
+[ 213.8] It's a pesticide, and it was causing non-hodgative lymphoma.
+[ 217.7] And we had about 5,000 clients there.
+[ 220.8] That's already gone through resolution,
+[ 222.3] So that was probably the largest full case I did, which lasted years, maybe five or six years.
+[ 227.7] We have a current litigation against video game companies where we have over 100,000 clients.
+[ 232.7] So, you know, we represent a lot of people.
+[ 237.1] How did you get into sticking it to the big guys?
+[ 241.4] Because I know there's a bit of intimidation factor with these companies.
+[ 244.3] They have seemingly endless pockets.
+[ 247.7] They have some of the best law firms in the world.
+[ 249.9] they seem to be stacked up against the little guys and so how did you really develop that
+[ 256.1] passion and and find that the courage to go up against them and how's that going so at first i
+[ 261.6] just i it fell in my lap there was a guy next to me that was a it headhunter young guy and he had
+[ 267.8] medical advice i was failing and he got a recall letter he's like how do you recall something
+[ 272.1] that's in my hip you know so it was a it was a big deal um and i got curious and started learning a
+[ 277.6] lot about it and calling other law firms but I think what really motivated me was my grandfather
+[ 283.3] actually had taken one of these drugs and it was against Actos was the lawsuit and he got
+[ 290.1] pancreatic cancer and so it was interesting just having a family member come to you and say hey
+[ 294.7] you're doing this like how can you help and so really just going back into like what am I doing
+[ 300.4] I'm trying to find the best help for you know real people and so getting the experience that
+[ 305.3] on a personal level was definitely motivating
+[ 307.4] because I got to see that we got him the best help,
+[ 309.9] we got him the best outcome,
+[ 311.7] really took care of him in his final days
+[ 313.5] and also my grandmother at the time after he had passed.
+[ 318.6] And it just made me realize we are doing something
+[ 321.0] that's really good for society.
+[ 322.9] And then really, lawyers are the balancing act
+[ 325.4] to try to help level the playing field
+[ 327.0] of people doing bad shit.
+[ 329.1] Yeah, and then how do you go about selecting
+[ 331.1] which cases to go after?
+[ 336.6] um yeah for me i think it's i've got to believe in it you know it's it's one of those things that
+[ 341.6] for me to personally be involved i've got to believe it's true like and people joke about
+[ 346.6] you know us suing everybody and you know ambulance chasers and all that but but the
+[ 349.9] reality is like to sue a corporation or a medical company or a tech company it's expensive it's
+[ 354.9] hard you have to have research and proof um if there's a lawsuit it's not taken lightly these
+[ 360.0] are multi-million dollar commitments just on cost um and so for me it's like i have to believe in
+[ 364.8] in the truth of it and also how can i help you know so because of my background in finance and
+[ 369.6] tech you know i tend to get involved in some of the technology lawsuits that are out there
+[ 373.2] yeah and i mean now let's talk about your current uh case or cases for whatever you can share
+[ 380.1] people are really getting sick online with social media the anxiety suicide rates suicide
+[ 386.7] ideation stress like it the stats are alarming um what are you doing about it and how is that going
+[ 394.8] um so the current litigation that we are really involved in is the meta litigation
+[ 400.2] it also involves youtube snapchat tiktok and essentially there's this protection that
+[ 409.0] platforms have it's called 230 and it allows people to create content and put it on your
+[ 413.9] platform and you're not liable for it it's like a first amendment right and so they had tried to
+[ 418.3] go down that path uh lawyers lost on that path and then they really realized that this isn't about
+[ 423.1] first amendment rights or you know the content itself it's about the product the actual social
+[ 427.7] media product is a is an actual product instead of a um you know a negligence claim and they're
+[ 433.8] saying that the product was designed in a way that's defective um and there are things that
+[ 440.0] are in the design that make it very addictive for children and it's intentionally designed that way
+[ 444.7] there's things called intermittent variable reward systems and very simply put it's likes and
+[ 450.4] notifications right you have your algorithmic feed where they're throwing cat pictures or whatever
+[ 455.3] in the thing that make you really get that dopamine hit and then they let you hit see the likes and
+[ 459.5] notifications in a way that maximizes addiction and they know that the younger you are the more
+[ 466.2] likely you're going to be on this platform forever. Because addictive behavior, there's
+[ 469.9] a lot of neuroscience that says that you get that addictive behavior before the age of
+[ 473.3] 15. And so after 15, it's a lot harder. And so they started actually optimizing to addict
+[ 479.1] younger and younger users of the platform.
+[ 481.8] You know, I remember when the Social Dilemma came out years ago by Tristan Harris and others
+[ 487.8] working in that area at the time. And it shined a really bright light on kind of some of these
+[ 492.7] issues around the really dark side of social media and the negative impact it's having I'm
+[ 497.1] curious from your perspective why do you feel like these companies have not shifted their approaches
+[ 501.7] yet like knowing like they there's obviously so much evidence now that shows the harmful impact
+[ 506.3] of social media especially on children why do you think that they haven't actually made a shift in
+[ 511.4] their behavior yet yeah I mean that's a good reference I remember there's a point in the
+[ 514.7] movie where he talks about Zuck wanting three dials and it was make more money get more users
+[ 520.1] and more time on site and what you don't notice is a dial that says be healthy for your kids
+[ 527.2] so you're sitting there and you're cranking their revenue number you're cranking the time on site
+[ 530.7] like get them addicted keep them on the site or get more users or make more money like those are
+[ 535.2] the dials and so they don't do it because it doesn't make you more money to do that and i
+[ 540.6] think that their whole advertising model is like how do you get people to behave in a way where
+[ 545.3] you can actually make them, you know, buy something or do something next.
+[ 550.5] And like we've seen with the elections, polarization works the best.
+[ 554.4] You know, a lot of negative impact on health is what actually works the best on
+[ 558.1] certainty when it comes to advertising.
+[ 559.9] And so in the end, it's about money.
+[ 562.3] And return on investments and maximizing shareholder return.
+[ 566.7] Ironically, a lot of these executives don't let their kids on social media
+[ 570.0] because they know what's happening on the back end, right?
+[ 571.9] um so my question is look there's two ways to look at the world there's a let's change the
+[ 579.9] world and let's find world peace and all unite hands and kumbaya together and then there's
+[ 584.9] taking the realistic approach saying look this shit is happening how do we play within the forces of
+[ 592.6] nature and the forces of capitalism and how do we and how do we um find a solution so what's what's
+[ 600.2] your path for that yeah so it's it's been interesting because there's a lot of issues
+[ 605.6] with the capitalist market right so you're you're trying to make money and then innovation happens
+[ 609.6] but also shortcuts happen and you miss things um in our world we have a very good judicial system
+[ 615.7] you know so the counterbalance for people against corporations is is the legal system you know and
+[ 620.8] so what's been happening recently is there's been this godlike technology that's booming and then
+[ 626.4] the court systems are trying to keep up and so what has then happened is that the like wall street
+[ 630.7] guys and the money guys are coming and saying hey let us help you know maybe fund some of this
+[ 635.2] this growth in in legal claims and trying to protect individuals and so it's interesting that
+[ 640.1] capitalism may be the answer for capitalism that's right um it's pretty fascinating and so yeah so i
+[ 646.1] think what what happens in these litigations though to actually get involved like say the
+[ 649.3] meta litigation um individuals will file a case they'll go to court you know they'll set some
+[ 653.7] precedent you know in the courtroom and then once that happens other people become aware this is an
+[ 659.4] issue that needs to you know represent more individuals it's not like an AT&T fee where
+[ 664.7] you know one guy goes and he represents everybody and you make three bucks or whatever
+[ 668.5] this is it's called a mass tort multi-district litigation each individual client is injured
+[ 674.1] in a very specific way so each person has to have their own lawyer and it's the damages are
+[ 679.2] significant. I mean, it's suicide attempts, suicide completions, it's body dysmorphia,
+[ 684.0] it's self-harm. I mean, it's a lot of real serious injuries. And what happens, they all
+[ 688.7] start filing with lawsuits, and there's many, many, many of them. So now there's thousands of
+[ 692.2] them. There'll probably be tens of thousands, maybe even hundreds of thousands at this level,
+[ 697.5] at this rate. And they consolidate them, and they kind of group together to try to figure it out.
+[ 702.9] and they started doing some trials um one just happened a few months ago in la where they
+[ 708.8] settled for six million dollars um snapchat and uh tick tock actually settled before court so
+[ 715.9] those aren't disclosed and then youtube and meta went to court and lost and they had to pay six
+[ 721.3] million um three million was for the actual damages like the the person's compensatory is
+[ 726.1] like your actual injuries and then three million was because the evidence was so bad they were
+[ 730.1] like we want to punish Facebook and actually added another $3 million just to deter them from doing
+[ 735.4] it more. Wow. So, you know, I mean, obviously this is a huge issue. There was a $25 billion
+[ 741.2] settlement, I believe with Meta. So I'm curious in this case, how many, how many cases do you need
+[ 747.4] to really be able to make a sea change to really get Meta and these other companies to actually
+[ 752.1] listen, to see the impact of what they're doing and to change their algorithm, to change the way
+[ 756.3] that they're doing business? Yeah. I mean, you know, Facebook is, I think their market cap's
+[ 760.5] like $1.6 trillion. So it's crazy. Yeah. So they're, they're huge. And so you really want,
+[ 766.7] I mean, even if you look at their cashflow, I mean, their free cashflow is in the hundreds
+[ 769.7] of billions. So, so it's a lot of money. Um, and to, to really make them feel it, you have to have
+[ 775.9] a size of damages here that, that really hurts their bottom line. Um, the AG settlement's a
+[ 781.3] good example. Uh, I think it's now down, I think they ended up moving the needle. It's like 17
+[ 785.4] billion um paid over 10 years um the good thing about that is it goes towards the states like all
+[ 791.2] the like medicare medicaid costs for treating these people um you know some of the recovery
+[ 795.6] programs they also added some restrictions on children and like how much time they can have
+[ 800.2] on site i believe and just how the children interact with the platform which were the biggest
+[ 805.0] argument arguing points for facebook which is interesting more than i think even the money was
+[ 808.9] but um so that that's good we're starting to get some regulatory visibility we're starting to get
+[ 813.6] some rule changes um some restrictions on you know kids using this this platform for too many
+[ 819.0] hours and what's left open still is the individual claims so to that point there are like I said
+[ 825.1] tens of thousands I believe over 100,000 now um claims at least with lawyers maybe not filed yet
+[ 830.6] um that will be coming down the pipe and you know if you're talking tens of thousands of dollars per
+[ 836.5] person you know now we're talking about tens of billions of dollars in damages so it's very
+[ 840.4] meaningful and it will actually change the behavior of companies. Now there's parents
+[ 844.1] watching this saying, my son or daughter went through this years ago and they may be better now,
+[ 849.9] they may be not. Is there a timeframe that they can actually open the lawsuit and can they still
+[ 855.3] get damages and claims from something that happened in the past? Yeah. So right now we are looking at
+[ 860.6] anyone that used one of these social platforms, Instagram, Facebook, TikTok, Snapchat, YouTube.
+[ 867.4] And if you have a child that used it for more than three hours a day on average.
+[ 872.2] Which is everyone.
+[ 873.2] Yeah, I was going to say.
+[ 875.1] Exactly.
+[ 876.4] Yeah, you'll be baffled on how many hours we actually see on these intakes.
+[ 880.4] But between the ages of 5 and 17, you had to have used it then.
+[ 884.8] And you have to sign up by the time you're 25.
+[ 889.2] And so the ideal person was kind of used it as a child.
+[ 892.4] That's a claim.
+[ 893.4] And the reason why we go to 25 is their statute of limitations.
+[ 895.5] So you can still run out a few years after that.
+[ 897.8] So I would say like parents of children that are still minors would be the ones signing up or young adults that are actually 18 to 23, 4, 5 all have claims right now.
+[ 908.5] And the claims are still open.
+[ 911.0] You also have to have some kind of damages.
+[ 912.9] So like I said, body dysmorphia, self-harm, depression, anxiety, and have been treated or going to be treated for one of these issues.
+[ 922.0] And so let's say someone fits that.
+[ 924.4] How do they go about signing up?
+[ 925.9] And what, if anything, does it cost?
+[ 928.2] Yeah, so like many litigations out there, they're very expensive.
+[ 933.3] And so lawyers work on contingency.
+[ 935.3] So it doesn't cost anything to get signed up.
+[ 938.4] You would just find one of the lawyers involved in these litigations, and they do on a contingency fee.
+[ 944.1] So whenever you make money, then the lawyer gets paid.
+[ 947.3] But otherwise, they don't get paid anything.
+[ 948.8] And they front all the costs.
+[ 950.1] There's never any payback of expenses.
+[ 951.7] if they lose and um yeah so it's it's pretty easy process i would say that if you have been
+[ 958.3] um affected by this claim and if you have injuries definitely reach out to a lawyer and see
+[ 963.2] if it qualifies if you're a parent i would say there's been a lot of struggle with some parents
+[ 969.3] blaming themselves for the behavior but we've seen over and over that this technology is not
+[ 975.2] really something you can parent around you know i mean kids kids are undefeated you know like they
+[ 979.1] if they want something they get it like i've got i've got three children like it's it's very hard
+[ 983.4] to like to work against like their whole friend groups on snapchat like what are you gonna do
+[ 987.1] about it you know they're gonna i'm curious uh your journey with your kids how old are your kids
+[ 991.9] now and what was your uh observation with their relationship with social media yeah it was
+[ 997.3] interesting i have a 19 year old so you know full grown adult uh three girls and then i have a 12
+[1002.8] and a 13 year old and my first girl you know i kind of went through this whole journey because
+[1007.7] i felt i was like okay this is like you know before we knew a lot of these things i was like
+[1013.1] well it's better to get her like used to it like so she can like defend against herself and like
+[1016.9] so i got her on the platform early and i let her use it and luckily with her personality she just
+[1022.0] didn't really get sucked in and didn't really but you know i had my other two kids that are very
+[1026.1] different um but we now see it totally different like we don't really we try to delay as long as
+[1031.8] possible to get them on the on the platform um you know we they don't have you know most of these
+[1037.2] social platforms they don't have accounts on uh even at 12 and 13 which all their friends do but
+[1041.7] we still are holding out um yeah it's just a very we're just much more educated now and i think
+[1047.8] parents should look at it that way like we didn't know and these platforms are very addictive like
+[1051.6] it's hard to say no to your kids like that yeah and i guess for any any parents listening right now
+[1057.9] what advice would you have for them i would say that at this point that it's not your fault first
+[1064.8] of all um second of all it is important for a few reasons that one your kid may be suffering
+[1071.7] from issues or have injuries you might have bills i mean these are all reasons why you should be
+[1076.6] compensated um not only that but getting them treatment or you know recovery like this is to help
+[1082.5] you you know take care of your kid no matter what or why it happened um so get involved um the other
+[1088.4] reason uh besides getting involved personally for personal reasons is to deter and to stop these
+[1094.5] companies from doing it to other people so this will set a lot of precedent it is important
+[1099.2] our whole world is becoming more and more technology driven and so you need more people
+[1103.3] willing to stand up and you know say no and draw a line now going back to this open case that you
+[1109.8] have for parents watching and for the kids teenagers people who are interested in going
+[1115.8] through the actual process take them through the entire process beginning to end of what they can
+[1121.2] expect, how it works, the timeline, the intake, all that? Yeah, so it's pretty simple to get signed
+[1127.0] up. You'll go through a questionnaire. You'll make sure that you, you know, meet the qualifications
+[1131.8] that we went over. Then you'll sign up with the lawyer. There's, like I said, there's no cost.
+[1138.2] It's all basically lawyers cover the cost of everything going on, and they'll walk you through
+[1142.6] the process. And if you win, then the lawyer will take a fee out of what you win. And are you a
+[1147.6] lawyer or do you represent lawyers or how does it work uh yes and um i'm a lawyer uh we work with
+[1154.0] the top lawyers in the country uh mark lanier is the guy with the first verdict so he's one of our
+[1158.2] our top uh co-counsel partners that we work with so um anyone that comes to us basically we look at
+[1163.7] him and one of the three other guys that are the largest biggest trial guys in the country
+[1167.3] um so they have the power they have the resources to to fight this fight because it's it's david
+[1172.5] david and goliath for sure wow yeah definitely a david and goliath moment and i'm curious you know
+[1177.0] So if, you know, parents listening and this has happened to their child or if there's a young adult listening and this happened to them, you know, let's say someone signs up right now.
+[1186.8] How long does this process normally take?
+[1188.7] Obviously, I can't imagine you have exact day, but, you know, timing.
+[1191.2] But I'm just curious, like generally speaking, your experience, how long does it take from when someone might sign up to when there's actually some type of resolution?
+[1198.0] Yeah, so the whole case could take four or five years.
+[1200.8] I mean, it could be a long thing.
+[1202.6] But this has been going on for, you know, over a year now.
+[1205.8] and this one's moving a lot faster um the the guy that hit the first trial verdict uh is probably
+[1212.1] the best traveler in the country um arguably he's he's the same guy that had a billion dollar
+[1216.5] verdict in roundup billion dollar verdict in calc powder you know so very very uh um good
+[1222.7] trialer so he's gonna definitely get the attention of the defense council and of facebook and so he
+[1227.3] has a trial going on right now and so what happens is as you have trials um they start
+[1232.7] hitting the bottom line of the stock prices and eventually they decide we better settle with
+[1237.2] everyone not just this guy and so because this is happening like it could happen four or five
+[1242.1] months it could be a year or so to sign up um but i would just get moving pretty quickly am i right
+[1248.0] then that the more people that sign up now or in the near future the more weight that these cases
+[1254.7] collectively have and the higher likelihood that there will be a settlement and that all these
+[1259.6] people have been so many people that we all know and so many children of friends of ours are so
+[1263.5] impacted by this so i'm just thinking like so the more people that sign up the more likely that
+[1268.3] you're going to get more of an outcome strength by numbers and more of a change ultimately by
+[1272.2] these companies is that right absolutely yeah the more people the better um especially with a company
+[1276.2] that's worth 1.6 trillion dollars i mean you really have to have power by numbers um they're
+[1281.7] not going to run out of money they don't you know that's not a worry like it's it's as many people
+[1286.1] that can stand up you know the better now this is a really hard topic to even bring up but suicide
+[1293.3] suicide ideation and and all of us have been affected by people who have taken their lives
+[1300.4] and people whose kids have taken their lives um can parents who have lost their children or know
+[1307.7] of people who have taken their life um apply and and what does that process look like yeah that's
+[1314.8] It's one of the primary injuries and one of the most significant.
+[1319.1] Everyone knows suicide rates have gone up across the country in the last 10 years.
+[1323.5] I think we're just now seeing the side effects of these platforms and other technologies across a group of people that have grew up with these technologies in their hand.
+[1333.1] So this is just now becoming relevant and prevalent because we're seeing these kids grow up and actually having enough data to understand that it's because of the era they grew up in.
+[1344.7] Um, suicide rates right now in our clients are, you know, maybe four or 5% of our clients
+[1349.5] have actually completed suicides.
+[1351.7] So it's really insane on the number of significant injuries here.
+[1356.8] This isn't one of those things that like they, that we're just suing on no reason.
+[1361.2] I mean, these are, these are real, real injuries.
+[1363.4] Um, absolutely.
+[1364.7] They can sign up, uh, whoever is the state, usually the parent would sign up.
+[1369.7] Um, I think those are the most important.
+[1371.3] Those are going to hit the, the, the balance sheet and the, you know, their pocketbooks
+[1374.4] the most um they have the the story is the most compelling i mean it's it's it's the most sad
+[1380.2] thing that can happen is for someone to lose a kid um so absolutely those people are very
+[1385.0] important to tell their story and to be heard and seen and compensated yeah you know and i'm just
+[1390.7] thinking you know with uh with the rise in in ai right now and how that's you know shifting the
+[1395.5] landscape and how we kind of interact with the world around us and even on social media right
+[1400.2] what do you what are you seeing come down the pipeline i know this is such an important topic
+[1403.7] and how are you seeing things like this hopefully making a dent in a moment
+[1407.5] when there's a lot shifting in the world of technology?
+[1410.8] Yeah, it's fascinating.
+[1411.9] I mean, AI is coming out.
+[1414.9] I remember when the first Facebook ad platform was coming out
+[1419.3] and the machine learning they were doing there,
+[1420.5] and I had talked to some engineers that were saying
+[1422.2] they don't really understand what's going on,
+[1424.5] especially when one machine learning algorithm is talking to another one.
+[1428.0] And now we have AI, which is even more, you know, by a factor of log 10 complicated.
+[1436.6] And so you have these technologies that we don't understand, and they're growing so rapidly.
+[1441.1] And shit's going to happen.
+[1442.4] I mean, like, it's going to hurt people.
+[1444.2] We're going to mess up.
+[1445.7] I'm a huge fan of innovation.
+[1447.6] I'm a very tech forward person.
+[1450.1] But we just have to, like, make sure to slow down long enough that we take care of humans.
+[1453.7] You know, robots can't be more important.
+[1455.8] Well, it's funny.
+[1457.5] At Slaughterhouses, they have the feed where everyone comes to eat, and so here we are, the users, getting our feed every day.
+[1466.1] And at some point, they have to realize that we're all getting so sick and dying that they need the next generation of users to come in.
+[1476.0] So once again, capital markets working against itself and capital to save capital is like, hey, you need healthy people that live long lives in order to maximize your profit.
+[1486.8] in the next generation right yeah and so how do how do you know they come to that realization
+[1492.9] yeah it's always interesting like the comment that the only two industries that use the word
+[1496.5] users are drug dealers and software yeah wow that's right sit with that for a moment yeah
+[1503.8] so it's it's just fascinating how they approach um getting people on the platform i think mobile
+[1508.6] really took it to the next level because like the idea of like freemium models came out where
+[1512.6] everything was free but then they try to like get you really addicted with some dopamine and then
+[1516.6] make you pay afterwards they realize they can make a lot more money um optimizing for dopamine
+[1521.5] than they could on charging someone up front in app purchases in app purchases um and that's in
+[1526.9] social media be algorithmic feeds it'd be autoplay it'd be like pull to refresh was one on twitter
+[1531.5] that they they patented um all these things like trigger these brain chemicals that make you feel
+[1536.1] happy and make you feel good um it's gold coins in the in the video game you know um and now our
+[1541.6] economy runs on basically addiction giving crack to the children and then charging them for it
+[1547.0] after they're addicted like yeah I'm you know I'm I'm reminded of a this is actually over New Year's
+[1555.6] of an exercise um with Tristan Harris and some friends around imagining what would have happened
+[1560.9] with social media had they made changes and it was like this idea kind of you're talking about
+[1564.7] kind of these three levers that that they have to pull and this idea of like what if one of those
+[1569.4] levers was actually like what's best for humanity or what's best for our children and it's not
+[1574.3] currently however imagine if that was the case and imagine if you know you would imagine these
+[1579.9] companies would probably still be profitable maybe not 1.6 trillion but maybe they would be
+[1583.0] at 1 trillion or whatever the number is and and so I'm just wondering you know how we as a society
+[1588.5] move that in in this direction well I mean I you know shout out to Roland Peralta our dear friend
+[1596.6] who sold his company to Unilever and could have just retired,
+[1600.7] but he started a nonprofit called When Justice,
+[1603.5] where he raises money from LPs and from micro donations
+[1606.8] and retains the best legal counsel in the world
+[1609.4] to go after bad actors, and it's working.
+[1612.5] It's like fighting fire with fire,
+[1614.3] fighting lawfare with lawfare,
+[1616.4] and playing their game and going up to bat against them,
+[1620.1] and that seems to have some legs, that whole idea.
+[1623.4] Yeah, I mean, I think of this whole,
+[1624.7] our country is built on you know immigrants innovation like really trying to become the
+[1630.3] thought leader of the world if you will on on the future um i think we solve this the same way it's
+[1636.3] like you get really talented really smart people to care about humanity and you know how how the
+[1642.6] earth is and how your human experience is um and the more people that are as smart as the tech guys
+[1648.6] that are doing this i mean we start to move the needle and i think there's a course craig going
+[1652.3] on now. I mean, we had all this growth and this rapid innovation, and everyone's now seeing some
+[1657.3] of the shadow sides of maybe the AI and the proliferation of all this technology we don't
+[1662.8] understand. So we just need innovation on the other side. I'm an optimist in that way.
+[1667.2] Yeah, you know, and speaking of optimism, I think you're already starting to answer this question,
+[1670.3] but, you know, given that you're kind of in the weeds with all of these kind of the harmful,
+[1674.6] you know, negative externalities of these different industries, how do you, like,
+[1679.3] how do you maintain hope and where where do you see us moving forward that you know because i know
+[1683.5] you're an optimist like in a way that is optimistic what does that look like for you so that's
+[1688.1] interesting realistic yeah yeah uh you know because i am neck deep and and very bad behavior and a lot
+[1694.9] of harm um but at the same time i love technology i think it's it's fascinating i think uh i think
+[1701.0] humans are curious like we were meant to find fire and to go to space um you know we're meant
+[1706.8] to push the button open the box whatever it is it's what we were designed to do um so i just have
+[1712.4] faith that humanity has balance you know there's there's kind of the good and the bad and there's
+[1717.4] the shadow and the light and i think that we can use technology um to preserve humanity and to make
+[1724.1] life better uh in a way that makes sense for everybody and i think that that future of the
+[1729.9] world is just inevitable to me and it's just about getting there now speaking of technology
+[1734.8] you have two microphones on you right now you got one tucked away underneath there you mind showing
+[1739.4] that little piece sure he's on he's got a wire daddy oh yeah that's right that's right now do you
+[1744.6] can you explain to the audience what that is and where that's going yeah so it's an ai voice
+[1750.3] transcriber um so it takes everything i say it goes on to my local laptop um and then i use it
+[1755.7] just to like remember everything take notes and get information now you showed me the back end
+[1760.7] can you explain i've ever seen anything like it like it's a hive mind digital brain and it's wild
+[1768.0] like what have you cooked up over there yeah so my my realization was that ai um you know your
+[1773.6] chat gpt's clods they're very good at knowing what we want and everything about humans but they don't
+[1778.9] really let you preserve any information about yourself like individualized information um it's
+[1785.1] kind of like facebook i mean facebook did the same thing they were like they know everything about
+[1787.8] you but if you try to get everything about you out of facebook it's not really a way to do that
+[1792.6] um and so it's very smart because it gives them the power and doesn't give the individual very
+[1796.5] much and so when i was thinking about that i was like well maybe i'll take all my digital
+[1800.5] footprint myself and put it somewhere um so i started recording my just my conversations i
+[1805.8] started uh pulling in my emails and my texts and everything and this is all local so it doesn't go
+[1809.8] anywhere um and then i i take that information and create this database that actually ties into my
+[1815.6] my chats and so now i can personalize my conversation with ai in a way that you can't
+[1821.5] do without you know the work and fascinating what would have been some of your key takeaways
+[1827.1] or learnings about yourself that have come through from that um from trying this experiment yeah so
+[1833.2] the original reason i did this was because i was curious um about where i put my energy into the
+[1838.6] world you know i was meeting all these amazing people you know we've become really close friends
+[1842.8] and I was like do I have alignment and integrity with what I think I'm putting my energy into and
+[1848.1] what I'm actually doing so that's been very interesting so you take there's a lot of work
+[1852.2] context that gets a bigger digital footprint so you kind of got to like adjust for that but then
+[1857.6] you realize like your most personal intimate moments aren't really surrounded by technology
+[1860.8] you're not recording them you're not you know they're they're they're just in life being alive
+[1865.3] right and so I was like how do I reconstruct that to give it enough information and then the outcomes
+[1871.2] what i did was after i got it all in there and i got years of of documents and knowledge bases and
+[1876.1] company information everything in there and i was like okay well let's run like an inference model
+[1879.9] prediction model to say what am i going to do next who am i talking to more who will i chat with who
+[1885.6] will who will initiate the chat well out of in a new relationship like who's going to text who first
+[1889.9] it's interesting so then it gives you these predictions that's the most interesting to me
+[1893.8] because it's like you will go set up a live meeting with this person 70 chance and i'll read
+[1898.3] it i'm like am i gonna do it because i just read it or who was i gonna do it anyway so that's
+[1904.2] fascinating so all these things are and then it gets better and better at predicting what you're
+[1908.4] gonna do so it's very good at human behavior i've learned that the most is like predicting your
+[1912.9] behavior it's it's it's it's excellent at and so ai is gonna use that skill to understand humans more
+[1919.5] and more it's funny he showed me a book of our visa trip and that was our first time we met and
+[1925.8] he cut to the scene where I had entered in our first interaction. It was like a good New York
+[1931.8] Times bestseller book. I wanted to know what happened left. Next, there's Cliffhangers. It's
+[1936.2] a really well-written book slash memoir. And I can only imagine everyone's got a book in their head
+[1942.3] at Mindful Agency. That's all we see. Everyone's got a book or multiple books, but they just don't
+[1946.3] know how to sit down and write it. Or it feels weird just having AI just drum something up.
+[1951.7] but this is more in depth because it was real moments captured and shared yeah that's actually
+[1958.1] i was trying to do a journal entry this is right before i started working on this and i had voiced
+[1962.6] a note into the chat gpt i was like just write it as a chapter of a book and i was like thinking
+[1966.5] it'd be perfect it was not it hallucinated it did all these things it forgot the context you know so
+[1971.1] all those things failed and so i built this to solve that problem at first um but yeah so the
+[1976.0] accuracy i mean there's like one prompt it was no no correcting any facts um and so what i look at
+[1981.7] is like if we can use technology to wrap like an iron man suit around every person like not just
+[1987.4] iron man um i think that's a cool goal for ai is like how do you enable and activate creativity
+[1993.6] and creation and and beauty in a world that makes it difficult usually like make it easier
+[1998.5] um and give it to everyone like democratize it and so i think that's a beautiful outlook for
+[2004.0] for where technology can go.
+[2005.3] I love that perspective.
+[2007.0] I mean, I think it's
+[2007.5] where this interesting
+[2008.2] like intersection right now, right?
+[2010.1] Where, you know, ultimately
+[2011.1] and this kind of
+[2011.6] what I'm hearing from you
+[2012.3] is that technology
+[2013.1] is just powerful
+[2014.3] and it's getting, you know,
+[2016.3] exponentially more powerful
+[2017.4] right now with having the AI.
+[2019.1] And it's not that it's good or bad,
+[2021.3] but rather it's how we use it, right?
+[2023.2] There's so much good
+[2024.4] that we can do with AI
+[2025.2] and there's also so much harm
+[2026.2] that can be done with AI,
+[2027.5] just like we're seeing
+[2028.0] with social media, you know?
+[2029.5] And so I think going back
+[2030.3] to kind of the initial conversation
+[2031.5] here around the, you know,
+[2033.3] kind of the the big case that you're working on right now um you know it's like how do we
+[2038.2] how do we incentivize social media to actually be pro-human how do we incentivize social media to
+[2044.9] actually be something that is a positive over time for humanity versus a lot of what we're
+[2050.6] seeing right now which is actually have causing all this harm yeah i think that's a tough one i
+[2055.4] think inherently the advertising model um it wasn't on purpose like i guess i'll go back to
+[2061.7] that like i was talking to the guy that invented the like button and he was like he was like we
+[2066.0] meant for this to be joy like and happiness he's like but we realized that the lack of likes
+[2070.6] actually made people feel stronger than having the likes so it was actually a tool to to do like
+[2077.4] thumbs down is really what it is for not having the thumbs up um and then they also realized that
+[2082.4] the advertising model wanted certainty on behavior and negative certainty and negative click like
+[2088.8] headlines or whatever clickbait actually works better and so it optimizes for that psychology
+[2094.5] so i think the advertising model is the broken part um how do you make it better i think that
+[2099.9] it goes back to like financial models is how i look at it if you don't incentivize and reward
+[2104.2] good behavior then it's not going to train itself to produce more good behavior um and so i think
+[2110.3] with like regulation and with you know certain type of oversights like right now what we're
+[2114.0] doing with children is like you have to teach the ai what good means right and so until we make laws
+[2120.1] and force these companies to do good and do what's right then then there's no information out there
+[2125.7] that trains ais to do better well look what elon's doing he just launched x money his original idea he
+[2131.2] bought x.com and they're supposed to merge with paypal years ago this was during the paypal mafia
+[2136.1] days and then they chose paypal and he got kicked out of the company he kept the domain and then
+[2141.3] obviously bought ended up buying twitter with his tesla shares used as collateral 44 billion
+[2148.2] dollar purchase um that our friend was actually involved with uh owen talking about how they did
+[2152.9] a 420 uh stock price just just to meme the entire system but anyways um so elon now launched x money
+[2161.9] where people can send each other money through x in this x currency and then i guess they take some
+[2166.3] sort of fee so i mean like when you own the entire ecosystem imagine meta um facilitating events and
+[2173.3] clipping at ticket sales imagine being able to send some sort of meta money and taking that or
+[2177.8] all these platforms like there's so many models when you own four billion people on your network
+[2183.7] that they could just get creative with why are they not doing that i don't know i think it's
+[2189.2] like i said i think it goes back to their their revenue models and just trying to grow so they're
+[2192.4] just you know it goes back to leadership i guess um you know these companies are ran by very powerful
+[2198.5] ceos i mean you mentioned elon musk for instance like he pretty much has absolute power over
+[2203.2] companies he's running uh same with zuck he has like a zuckerberg trust where he doesn't really
+[2207.7] have to listen to the board he doesn't have to listen to stockholders you know voting rights or
+[2211.7] whatever like they have absolute power and so i think it goes back to leadership i mean you got to
+[2215.5] get them to pay attention uh lawsuits is one way to do it but how do you get these people to care
+[2220.5] because they kind of are stewarding like the future of humanity yeah you know one thing i think a lot
+[2224.5] about you know i know michael and i think about this a lot with mindful capital so much of our
+[2227.4] intention of behind what we do is to really how can we get behind you know conscious entrepreneurs
+[2232.9] and the companies that they're building that have products that are actually moving humanity in the
+[2236.4] right direction they're actually good for people planet and profit and how can we show that more
+[2240.8] and more you can actually get positive returns while also doing actual real impactful good you
+[2246.6] You know, and how can we kind of create that as a cultural norm versus kind of being the, like, the unusual, unique thing that people invest in, right?
+[2254.7] And how can we show that over and over again that that's actually the direction that, you know, that society and that companies want to move in to then kind of bend the needle in capitalism in the right direction?
+[2263.4] And I kind of see the work that you're doing as kind of holding, you know, one piece of the very important piece of the accountability for a lot of these larger tech companies to remind them to move back in that direction.
+[2273.8] Yeah, I would say I look at the legal industry like computers back when there was like pocket protectors, you know, and like khaki shorts and IBM servers.
+[2283.0] Nobody thought computers were cool.
+[2285.7] But I feel like I see a future where like lawyers could actually be, you know, the iPhone, you know, be actually way cooler.
+[2292.8] Like I think of it like the tip of the spear, like the 300, like Marcus Aurelius.
+[2296.1] Like he was he was the one in the front of the battlefield.
+[2298.4] field and i think that that's the role of lawyers is actually being the tip of the spear fighting
+[2303.7] the fight like being in the courtroom i think that everything else can be kind of standardized and
+[2308.3] made much more efficient when it comes to access to justice and processing claims and whatnot
+[2311.9] but actually championing the cause of humanity this is why there are so many lawyer shows like
+[2316.6] there's it's it's conflict and human conflict at its core it's interesting it matters um i think
+[2322.5] lawyers were meant to do that work um and i think that's what's going to shake out in the next 10
+[2326.4] years is really um holding some accountability and visibility to that space well because nobody's
+[2331.3] above the law in the in a land of justice and liberty and so you're yeah you're you're front
+[2337.5] manning that and that's i mean lawyer documents and these these incredible long i don't know how
+[2344.0] you even do it i can't even read these types of literally i go cross-eyed uh so thank you for
+[2350.9] your service um and so just going back to what you're currently working on now you obviously
+[2356.2] have this big lawsuit uh is there any others that are that you can share that are of interest or
+[2361.5] that could be um something uh to bring visibility to yeah i mean right now i've transitioned from
+[2367.8] um a lot of these medical and big oil type companies that we were going after um and really
+[2373.9] focusing on technology like that's what i know uh that's what i love uh i think it's interesting
+[2378.5] and also focusing on children because i think that right now children are really becoming the
+[2382.9] the real victims and a lot of what's going on they're becoming the guinea pigs essentially um
+[2387.6] you know because if you get the kids you know you get the adults and so and you've seen it with
+[2392.4] tiktok you know musically it was the first musically site it was geared towards like
+[2396.1] eight-year-olds and ten-year-olds you know and they turned into tiktok um snapchats you know the
+[2400.2] is one of the lower average age of the users um so you see this trend going on um so yeah i think
+[2407.9] it's it's fascinating so we've been looking at technology we've been looking at like video games
+[2411.4] Obviously, they talk about gamification.
+[2413.7] I mean, it comes from the video game industry, which also stems from the gambling industry.
+[2418.1] I mean, it's all the same psychology.
+[2421.4] And then, yeah, we looked at, like, Roblox.
+[2423.8] There's a lot of issues with content and, like, having predatorial things going on on the platform
+[2429.6] and sexual abuse going on through the platform and them using it.
+[2433.6] And so that's been another litigation that's been, you know, close to my heart
+[2437.4] and just trying to figure out how can we really get enough attention to stop this behavior.
+[2442.9] Is that use sexual predators as users in the game interacting with other users and children?
+[2448.6] Yeah, so it's the same argument here.
+[2450.3] It's like Roblox is a platform.
+[2452.2] They allow other people to make video games and to make things that they can then host on this platform.
+[2456.7] It's like an iPhone OS in an app store.
+[2459.4] We don't make the apps.
+[2460.5] It's kind of their argument.
+[2462.5] But people are making the apps, and you have children on there.
+[2464.9] And so there's, like, let's get out of the legal here and say, like, you should care.
+[2469.5] Like, that's it.
+[2470.5] You know, it's super simple.
+[2472.4] You should protect children.
+[2473.7] And if people are using your platform, you should care.
+[2476.3] I don't care what the law says.
+[2478.1] And so I think that's what we're trying to make them care, you know, and make them stop hiding behind nuances of law.
+[2484.9] Now, are there any efforts to change law at the federal level around these issues?
+[2491.2] I'm just wondering because right now it's kind of going directly after this company, a super powerful direct approach.
+[2495.6] But I can also imagine a world where you're going at, you know, trying to change state or federal laws to help protect.
+[2501.0] It's just like we're looking at right now.
+[2502.1] There's a discussion around how do we regulate AI and should we have federal regulation, et cetera.
+[2506.5] Yeah, so I think this is a big moment because the AG settlement is, I guess, one step in working with the government.
+[2511.5] So you're working with the head of this arm of each state.
+[2515.9] And so they're creating state regulations right now around what's going on.
+[2519.9] And I think out of that, you'll get a lot of attention for federal and national regulation.
+[2524.7] We'll see what happens.
+[2525.7] But I think this is the path to make it happen.
+[2529.0] Wow.
+[2529.5] That's powerful.
+[2530.9] And just to educate the viewers, the users on this feed, which is funny because I asked you, how are you marketing this lawsuit against Meta?
+[2543.0] You're like, oh, Meta.
+[2544.2] Meta ads.
+[2544.9] Of course.
+[2545.3] We're throwing money as fast as we can.
+[2546.5] So it's systems being used against itself.
+[2550.3] That's what we did with Mindful Agency for the last five years.
+[2552.8] We used the media network that thrives off of clickbait, fake news, to go and tell stories of mindful people doing mindful things.
+[2560.7] And now we're dabbling into the capitalistic system saying, how does capital in its search for returns get maximized returns into these companies that are actually healing the planet?
+[2571.7] And the same thing for social now.
+[2573.4] It's like, okay, well, how do we do ads and UGC and creator networks to really tell this story so that we can jump on as Powered by Numbers and make change, right?
+[2585.2] Yeah, and that's been like a 15-year journey for me, getting into legal and the archaic nature of it.
+[2590.5] It was all TV ads kind of when I first started, and I've never ran a TV ad.
+[2594.6] Maybe tiny ones here and there, but a long time ago.
+[2597.6] But in this space, always on digital, and I've always been a proponent, and no one believed it, and I just kept doing it.
+[2603.4] And it's like, guys, if you're going to change the game, you have to know it, you have to know how to play it, you know how to beat it, and then you can change it, right?
+[2611.2] And so right now the game is digital marketing.
+[2613.2] I mean, digital marketing is how you get information to the world.
+[2616.6] And so, of course, we're going to use Meta.
+[2618.2] Of course, we're going to use their own platforms to advertise.
+[2621.4] They're the best platforms.
+[2622.9] They're the most addictive.
+[2623.9] They're the most shareable.
+[2624.7] Of course, we're going to use them.
+[2625.6] And it's also where your direct demographic is, right?
+[2628.8] because the people who are literally have been and are being harmed by social media are, where are they?
+[2634.8] On social media.
+[2635.7] So it makes a lot of sense.
+[2637.6] AJ, anything else that you want to share with our listeners,
+[2641.3] either around specifically this case, how to get involved,
+[2644.3] or anything else more broadly, just because you've done such deep work,
+[2646.9] and like you said, this is one of the main ways that we actually, as collectively, as a society,
+[2652.3] and as individuals, get to hold these companies accountable for the harm that is being caused.
+[2658.0] anything else you want to share with with our listeners here yeah i would say one of the most
+[2662.3] interesting things we didn't touch on um is the actual evidence here so a lot of this came to
+[2669.0] light because in 2021 an actual facebook employee there's a movie about this just came out um aaron
+[2675.5] sorkin i believe did it and the the woman left and she took the internal documents and the internal
+[2682.0] research of facebook and basically launched it to the world and gave it up to the world
+[2686.9] um and so basically in court we're going in there and they're saying oh we didn't know
+[2691.2] we're not doing this on purpose and they have their own research studies saying that children
+[2696.3] were being addicted and that this was causing body dysmorphia in young women and like there's
+[2701.1] causing them to hate themselves and to you know have a you know uh depression and anxiety and
+[2705.7] and i'm like you're literally reading their own material to them in court as proof they did it
+[2710.8] it's like i don't know how you argue so it's a whistleblower showing the negligence that was
+[2716.2] going on they they did the studies they found the results and then they just kind of tucked that
+[2720.3] under yep and someone was brave enough to leave and show it to the world and then so now in court
+[2724.9] we're having them read their own transcripts when did that happen uh 2021 was when that yeah yeah
+[2729.9] i actually remember that that that time period um because that's right when they were making
+[2733.2] the social dilemma i yeah i mean it's such a powerful thing where oftentimes with these
+[2738.0] companies they actually because they have so much resources you know they actually do have the
+[2742.7] ability to see what's actually happening and i think that's where there there's real negligence
+[2747.6] that you talked about right because they actually literally know that this is happening yet they
+[2750.5] continue with their algorithms and with the model yeah yeah it's it's beyond negligence yeah
+[2755.7] well i mean there's also everyone thinks they're right right you know you you have a criminal who
+[2760.3] blew up the capital building he thought he was right because he was you know these were the bad
+[2763.8] guys so it's so you know i'm sure zuck and uh and spiegel these guys like well sure all these
+[2770.1] byproducts are happening but look how connected everyone it is look how happy everyone is you know
+[2774.9] yeah i'll say justifications but i mean the bottom line though is like they did the research
+[2778.3] maybe they did or didn't know the result you know uh they got the result it was very clear
+[2782.5] what it was doing and they decided to do nothing about it so yeah yeah um well we like to end our
+[2789.1] podcast on a intimate moment um you have three kids all daughters um i know i'm sure you're not
+[2797.8] into them having boyfriends but at some point they're going to have partners and and hopefully
+[2802.8] kids of their own these kids are going to be growing up in this next world and they're going
+[2808.0] to be wanting to hear from their grandpa what his i know you don't do this often so i want to honor
+[2813.6] you for coming on this show yeah and um they're listening right now and they want to know a bit
+[2820.0] about their grandpa and i'm wondering if you have a message for your grandkids and your great
+[2825.3] grandkids and your great great grandkids i think that my philosophy now on being a parent is that
+[2833.3] i think a lot of people get it wrong where they they think they have this responsibility to
+[2837.7] shape them or train them or like make them a certain way and i truly believe that i guess
+[2844.6] knowing who you are as a parent and being happy um and being yourself is the best example you can
+[2851.3] give and then just love your children and whatever they do they're going to do you know it's not my
+[2855.9] i don't own the child like it's it's actually they become an independent person way earlier
+[2860.1] than most parents realize or they're willing to accept um so yeah i have beautiful beautiful
+[2865.6] daughters i'm sure they'll have beautiful boyfriends and children um and i will be there
+[2870.6] to love them all and uh hopefully to be myself as an example of what they're able to be as well
+[2876.2] be alive so your grandkids are six years old listening to granddaddy right now uh live on
+[2882.1] this microphone what what's the message you have simply for them you know um have fun uh have
+[2889.6] passion know that they're loved and uh you know be their most alive authentic self i mean what
+[2897.2] else are you gonna do with your life well said aj thank you so much for joining us it's really
+[2904.1] wonderful to learn about your story the work that you're doing and also um some more of your values
+[2909.4] yeah absolutely thank you for having me it was beautiful

@@ -1,0 +1,5 @@
+Région de la facecam corrigée à la main le 21 nov. 2026.
+Avant : [0.0, 0.0, 0.4188, 0.5111]
+Après : [0.0, 0.0, 0.2812, 0.4]
+la détection prenait aussi un bout du jeu (0,42 × 0,51) ; la webcam du stream mesure 0,2812 × 0,40 comme dans les autres vidéos de dasgasd3m
+L'ancien fichier est gardé : source_layout.avant_region_manuelle.json

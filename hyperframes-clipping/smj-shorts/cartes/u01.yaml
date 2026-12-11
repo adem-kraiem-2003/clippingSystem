@@ -1,0 +1,244 @@
+clip: u01
+sujet: USERS
+mixte: true
+titre: false
+accent: "#1FD1C1"
+transition: coupe
+famille:
+- T
+- R
+source:
+- 1495.0
+- 1543.37
+queue: 1.0
+hote:
+- - 1499.4
+  - 1503.5
+- - 1523.25
+  - 1525.3
+retirer:
+- - 1499.4
+  - 1499.75
+  - « yeah » avant la réaction
+- - 1503.1
+  - 1510.2
+  - « yeah » puis le détour « so it's just fascinating… took it to the next level because like »
+- - 1519.85
+  - 1520.05
+  - « um »
+- - 1523.25
+  - 1526.1
+  - l'hôte coupe la parole (« in-app purchases », deux fois), puis « um »
+- - 1532.64
+  - 1533.3
+  - « um »
+- - 1537.7
+  - 1537.95
+  - « um »
+- - 1538.87
+  - 1539.2
+  - faux départ « in the »
+- - 1539.95
+  - 1541.1
+  - « you know, um »
+cartouche:
+  texte: Anthony Johnson
+  sous: Lawyer
+  apres: 5.0
+  duree: 2.6
+mots_cles:
+- users
+- addicted
+- dopamine
+- money
+- patented
+- addiction
+lignes:
+- phrase: the only two industries that use the word users
+  camera: punch
+  intensite: 3
+  son: statement
+  raison: la phrase-choc dès la première image
+  animation: sous-titres, « users » en capitales d'accent
+  texte:
+  - cap:the only two industries
+  - cap:that use the word
+  - gros:users
+  ui:
+  - type: notif
+    mot: drug
+    app: users
+    texte: drug dealers
+    rang: 0
+    etendre: 1
+    tenir: 0.38
+  - type: notif
+    mot: software
+    app: users
+    texte: software
+    rang: 1
+    etendre: 1
+    tenir: 0.38
+- phrase: are drug dealers and software
+  camera: aucune
+  intensite: 3
+  raison: deux notifications tombent, une par industrie
+  animation: bannières de notification génériques, chacune sur son mot
+  texte:
+  - cap:are drug dealers
+  - cap:and software
+- phrase: wow
+  camera: aucune
+  raison: réaction entendue pendant qu'AJ reste à l'image
+  texte:
+  - espace:wow
+- phrase: that's right sit with that for a moment
+  camera: aucune
+  intensite: 1
+  raison: la réaction de l'hôte laisse la phrase agir ; aucun effet
+  animation: rien, sous-titres seuls
+  texte:
+  - cap:that's right
+  - espace:sit with that
+  - cap:for a moment
+- phrase: the idea of like freemium models came out where everything was free
+  camera: poussee
+  intensite: 2
+  son: transition
+  raison: le bouton « free » pose le piège
+  animation: bouton d'application générique « FREE »
+  texte:
+  - cap:the idea of like
+  - cap:freemium models came out
+  - cap:where everything was
+  - gros:free
+  ui:
+  - type: prix
+    mot: free
+    avant: free
+    apres: pay
+    bascule: pay
+    etendre: 2
+- phrase: but then they try to like get you really addicted with some dopamine
+  camera: punch
+  intensite: 2
+  raison: la jauge de dopamine apparaît et monte
+  animation: jauge « dopamine » sous le bouton
+  texte:
+  - cap:but then they try to like
+  - cap:get you really addicted
+  - cap:with some dopamine
+  ui:
+  - type: jauge
+    mot: dopamine
+    label: dopamine
+    y: 330
+    etendre: 3
+    niveaux:
+    - - dopamine
+      - 45
+    - - money
+      - 72
+    - - optimizing
+      - 100
+- phrase: and then make you pay afterwards
+  camera: aucune
+  intensite: 2
+  raison: le bouton bascule de FREE à PAY sur le mot
+  animation: bascule du bouton, bruit de caisse
+  texte:
+  - cap:and then make you
+  - gros:pay
+  - cap:afterwards
+- phrase: they realize they can make a lot more money
+  camera: aucune
+  intensite: 1
+  raison: la jauge monte encore sur « money »
+  texte:
+  - cap:they realize they can
+  - cap:make a lot more money
+- phrase: optimizing for dopamine than they could on charging someone up front
+  camera: poussee
+  intensite: 2
+  raison: la jauge arrive au maximum
+  texte:
+  - cap:optimizing for dopamine
+  - cap:than they could on
+  - cap:charging someone up front
+- phrase: and that's in social media be algorithmic feeds it'd be autoplay
+  camera: punch
+  intensite: 2
+  son: transition
+  raison: trois mécanismes, une tuile par mot
+  animation: tuiles d'interface, chacune avec son geste dessiné
+  texte:
+  - cap:and that's in social media
+  - cap:be algorithmic feeds
+  - cap:it'd be autoplay
+  ui:
+  - type: tuiles
+    etendre: 1
+    items:
+    - mot: algorithmic
+      label: algorithmic feeds
+      icone: flux
+    - mot: autoplay
+      label: autoplay
+      icone: lecture
+    - mot: pull
+      label: pull to refresh
+      icone: tirer
+- phrase: it'd be like pull to refresh was one on twitter that they they patented
+  camera: aucune
+  intensite: 2
+  raison: la troisième tuile sur « pull »
+  texte:
+  - cap:it'd be like pull to refresh
+  - cap:was one on twitter
+  - cap:that they they patented
+- phrase: all these things like trigger these brain chemicals
+  camera: punch
+  intensite: 2
+  raison: il resserre sur le mécanisme ; l'écran se vide
+  animation: rien, cadre serré
+  texte:
+  - cap:all these things like
+  - cap:trigger these
+  - gros:brain chemicals
+- phrase: that make you feel happy and make you feel good
+  camera: poussee
+  intensite: 1
+  raison: mots calmes, lettres qui s'écartent
+  texte:
+  - cap:that make you feel
+  - espace:happy
+  - cap:and make you feel
+  - espace:good
+- phrase: it's gold coins in the video game
+  camera: aucune
+  intensite: 2
+  raison: les pièces sautent sur « gold »
+  animation: pièces d'or génériques
+  texte:
+  - cap:it's
+  - gros:gold coins
+  - cap:in the video game
+  ui:
+  - type: pieces
+    mot: gold
+- phrase: and now our economy runs on basically addiction
+  camera: punch
+  intensite: 3
+  son: payoff
+  raison: la chute ; le mot claque en rouge et l'image se fige
+  animation: ADDICTION en aplat rouge, dernière image tenue une seconde
+  texte:
+  - cap:and now our economy
+  - cap:runs on basically addiction
+  mot_geant:
+    mot: addiction
+    texte: ADDICTION
+    style: aplat
+    couleur: "#FF3B30"
+    y: 215
+    tenir: 0.95

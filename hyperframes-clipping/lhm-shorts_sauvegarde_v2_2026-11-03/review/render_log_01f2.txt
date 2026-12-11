@@ -1,0 +1,5 @@
+lhm_01f2/index.html écrit, 3116.9 s → 43.1 s (ouverture 2.3 s), 0 bips, 0 zooms, 0 schémas, 5 sons
+  lhm_01f2 : 5 sons, marge minimale 6.0 dB, bruit hors bruitages -72.3 dB  → ok
+lhm_01f2_master.mp4 {'avant_LUFS': -27.72, 'avant_TP': -9.74, 'apres_LUFS': -14.3, 'apres_peak': -2.8, 'aac': '256k'}
+fini : lhm_01f2
+LOT TERMINE

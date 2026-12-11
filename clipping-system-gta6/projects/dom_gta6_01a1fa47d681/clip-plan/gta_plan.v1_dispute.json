@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "GTA6_LIVESTREAM",
+  "clips": [
+    {
+      "clip_id": "clip_001",
+      "clip_format": "FUNNY_MOMENT",
+      "editorial_objective": "From the complaint about the controls to the pocketed cue ball.",
+      "moment_ids": [
+        "gtam_0001"
+      ],
+      "narrative": {
+        "setup_start": 31.0,
+        "event_start": 42.6,
+        "payoff_end": 59.3,
+        "reaction_end": 59.8
+      },
+      "criteria": {
+        "hook": 0.55,
+        "narrative_completeness": 0.6,
+        "standalone_clarity": 0.6,
+        "payoff": 0.55,
+        "visual_readability": 0.45
+      },
+      "needs_facecam": true,
+      "show_chat": false,
+      "reason": "Dom's frustration is the content; dark scenery."
+    }
+  ]
+}

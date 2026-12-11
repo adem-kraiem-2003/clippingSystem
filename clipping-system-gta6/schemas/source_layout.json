@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/source_layout.json",
+  "$defs": {
+    "Criterion": {
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value"
+        },
+        "threshold": {
+          "title": "Threshold",
+          "type": "number"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "note": {
+          "default": "",
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "value",
+        "threshold",
+        "passed"
+      ],
+      "title": "Criterion",
+      "type": "object"
+    },
+    "FacecamCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "face_box": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Face Box",
+          "type": "array"
+        },
+        "region": {
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Region",
+          "type": "array"
+        },
+        "hits": {
+          "minimum": 0,
+          "title": "Hits",
+          "type": "integer"
+        },
+        "central": {
+          "title": "Central",
+          "type": "boolean"
+        },
+        "criteria": {
+          "additionalProperties": {
+            "$ref": "#/$defs/Criterion"
+          },
+          "propertyNames": {
+            "enum": [
+              "persistence",
+              "cut_persistence",
+              "position_std",
+              "background_ratio"
+            ]
+          },
+          "title": "Criteria",
+          "type": "object"
+        },
+        "confidence": {
+          "maximum": 1,
+          "minimum": 0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "accepted": {
+          "title": "Accepted",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "face_box",
+        "region",
+        "hits",
+        "central",
+        "criteria",
+        "confidence",
+        "accepted"
+      ],
+      "title": "FacecamCandidate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "samples": {
+      "minimum": 1,
+      "title": "Samples",
+      "type": "integer"
+    },
+    "sample_times": {
+      "items": {
+        "type": "number"
+      },
+      "title": "Sample Times",
+      "type": "array"
+    },
+    "facecam": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/FacecamCandidate"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/FacecamCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "sheet": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Sheet"
+    },
+    "extra_masks": {
+      "default": [],
+      "items": {
+        "maxItems": 4,
+        "minItems": 4,
+        "prefixItems": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "type": "array"
+      },
+      "title": "Extra Masks",
+      "type": "array"
+    },
+    "approved": {
+      "default": false,
+      "title": "Approved",
+      "type": "boolean"
+    },
+    "approved_at": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Approved At"
+    }
+  },
+  "required": [
+    "samples",
+    "sample_times",
+    "facecam",
+    "candidates",
+    "confidence",
+    "sheet"
+  ],
+  "title": "Facecam du live (layout/source_layout.json), à valider par un humain",
+  "type": "object"
+}

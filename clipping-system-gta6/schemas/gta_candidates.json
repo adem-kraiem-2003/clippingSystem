@@ -1,0 +1,458 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "clipper/gta_candidates.json",
+  "$defs": {
+    "CandidateNarrative": {
+      "additionalProperties": false,
+      "properties": {
+        "setup_start": {
+          "minimum": 0,
+          "title": "Setup Start",
+          "type": "number"
+        },
+        "event_start": {
+          "minimum": 0,
+          "title": "Event Start",
+          "type": "number"
+        },
+        "payoff_end": {
+          "minimum": 0,
+          "title": "Payoff End",
+          "type": "number"
+        },
+        "reaction_end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reaction End"
+        },
+        "audience_reaction_end": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Audience Reaction End"
+        }
+      },
+      "required": [
+        "setup_start",
+        "event_start",
+        "payoff_end"
+      ],
+      "title": "CandidateNarrative",
+      "type": "object"
+    },
+    "CandidatePrediction": {
+      "additionalProperties": false,
+      "properties": {
+        "message_id": {
+          "title": "Message Id",
+          "type": "string"
+        },
+        "verdict": {
+          "enum": [
+            "confirmed",
+            "unconfirmed",
+            "contradicted",
+            "ambiguous"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        },
+        "moment_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Moment Id"
+        }
+      },
+      "required": [
+        "message_id",
+        "verdict",
+        "moment_id"
+      ],
+      "title": "CandidatePrediction",
+      "type": "object"
+    },
+    "ChatDelay": {
+      "additionalProperties": false,
+      "properties": {
+        "seconds": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Seconds"
+        },
+        "events": {
+          "minimum": 0,
+          "title": "Events",
+          "type": "integer"
+        },
+        "method": {
+          "enum": [
+            "cross_correlation",
+            "default"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "strength": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Strength"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        }
+      },
+      "required": [
+        "seconds",
+        "events",
+        "method",
+        "strength",
+        "note"
+      ],
+      "title": "ChatDelay",
+      "type": "object"
+    },
+    "Correlation": {
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "reaction",
+            "chat_peak",
+            "prediction",
+            "question",
+            "transcript",
+            "heatmap",
+            "moment"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "ref": {
+          "title": "Ref",
+          "type": "string"
+        },
+        "t": {
+          "title": "T",
+          "type": "number"
+        },
+        "delay_s": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Delay S"
+        },
+        "evidence": {
+          "maxLength": 300,
+          "title": "Evidence",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "ref",
+        "t",
+        "delay_s",
+        "evidence"
+      ],
+      "title": "Correlation",
+      "type": "object"
+    },
+    "DetectionScores": {
+      "additionalProperties": false,
+      "properties": {
+        "gameplay_interest_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gameplay Interest Score"
+        },
+        "visual_potential_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Visual Potential Score"
+        },
+        "moment_confidence": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Moment Confidence"
+        },
+        "streamer_reaction_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Streamer Reaction Score"
+        },
+        "collective_reaction_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Collective Reaction Score"
+        },
+        "chat_relevance_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Chat Relevance Score"
+        },
+        "heatmap_score": {
+          "anyOf": [
+            {
+              "maximum": 1,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heatmap Score"
+        },
+        "speech_words": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Speech Words",
+          "type": "integer"
+        }
+      },
+      "title": "DetectionScores",
+      "type": "object"
+    },
+    "GtaCandidate": {
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "pattern": "^gtc_\\d{4}$",
+          "title": "Candidate Id",
+          "type": "string"
+        },
+        "start": {
+          "minimum": 0,
+          "title": "Start",
+          "type": "number"
+        },
+        "end": {
+          "exclusiveMinimum": 0,
+          "title": "End",
+          "type": "number"
+        },
+        "anchor": {
+          "enum": [
+            "moment",
+            "reaction",
+            "chat",
+            "question"
+          ],
+          "title": "Anchor",
+          "type": "string"
+        },
+        "moment_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Moment Ids",
+          "type": "array"
+        },
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Category"
+        },
+        "narrative": {
+          "$ref": "#/$defs/CandidateNarrative"
+        },
+        "scores": {
+          "$ref": "#/$defs/DetectionScores"
+        },
+        "predictions": {
+          "items": {
+            "$ref": "#/$defs/CandidatePrediction"
+          },
+          "title": "Predictions",
+          "type": "array"
+        },
+        "correlations": {
+          "items": {
+            "$ref": "#/$defs/Correlation"
+          },
+          "title": "Correlations",
+          "type": "array"
+        },
+        "qualified": {
+          "title": "Qualified",
+          "type": "boolean"
+        },
+        "qualify_reasons": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Qualify Reasons",
+          "type": "array"
+        },
+        "needs_visual_review": {
+          "title": "Needs Visual Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "candidate_id",
+        "start",
+        "end",
+        "anchor",
+        "moment_ids",
+        "category",
+        "narrative",
+        "scores",
+        "predictions",
+        "correlations",
+        "qualified",
+        "qualify_reasons",
+        "needs_visual_review"
+      ],
+      "title": "GtaCandidate",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1,
+      "default": 1,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "duration_s": {
+      "exclusiveMinimum": 0,
+      "title": "Duration S",
+      "type": "number"
+    },
+    "chat_delay": {
+      "$ref": "#/$defs/ChatDelay"
+    },
+    "facecam": {
+      "title": "Facecam",
+      "type": "boolean"
+    },
+    "facecam_approved": {
+      "title": "Facecam Approved",
+      "type": "boolean"
+    },
+    "candidates": {
+      "items": {
+        "$ref": "#/$defs/GtaCandidate"
+      },
+      "title": "Candidates",
+      "type": "array"
+    },
+    "skipped": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Skipped",
+      "type": "array"
+    }
+  },
+  "required": [
+    "duration_s",
+    "chat_delay",
+    "facecam",
+    "facecam_approved",
+    "candidates",
+    "skipped"
+  ],
+  "title": "Candidats GTA fusionnés avec leurs rapprochements (gta/candidates.json)",
+  "type": "object"
+}

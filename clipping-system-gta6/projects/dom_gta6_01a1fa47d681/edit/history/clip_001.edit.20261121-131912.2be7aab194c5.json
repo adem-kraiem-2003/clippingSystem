@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "clip_id": "clip_001",
+  "analysis": {
+    "types": [
+      "funny",
+      "reaction"
+    ],
+    "emotion": "angry",
+    "pace": "slow",
+    "summary": "Dom râle contre les commandes du billard dans un bar, rate un coup, puis empoche la blanche : « Shut the f*** up ».",
+    "moments": [
+      {
+        "at": "w_000001",
+        "kind": "hook",
+        "note": "« The controls this year are so confusing »"
+      },
+      {
+        "at": "w_000037",
+        "kind": "punchline",
+        "note": "« Shut the f*** up »"
+      }
+    ]
+  },
+  "style": {
+    "strategy": "GTA_ADVANCED",
+    "profile": "DEFAULT",
+    "reason": "recette v3 : gros sous-titres, silences de jeu resserrés, zoom rapide et effet comique sur la chute"
+  },
+  "structure": {
+    "start": "w_000001",
+    "end": "w_000040:end",
+    "teaser": null,
+    "payoff": {
+      "start": "w_000037",
+      "end": "w_000040:end"
+    },
+    "ending": {
+      "type": "cut",
+      "duration_s": 0
+    }
+  },
+  "cuts": [],
+  "pauses": {
+    "tighten_over_s": 3,
+    "keep_s": 1.2,
+    "reason": "le jeu de billard sans parole entre les plaintes"
+  },
+  "reframe": {
+    "layout": "gameplay_facecam_stack",
+    "no_face": "hold",
+    "shots": []
+  },
+  "zooms": [
+    {
+      "at": "w_000037",
+      "until": "w_000040:end",
+      "strength": "medium",
+      "ease": "snap",
+      "reason": "« Shut the f*** up » : la chute"
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "preset": "bold_highlight",
+    "position": "lower_middle",
+    "emphasis": [
+      "w_000003",
+      "w_000040"
+    ],
+    "hide": [],
+    "corrections": {
+      "w_000011": "it's not"
+    }
+  },
+  "text_overlays": [
+    {
+      "text": "Dasgas Dom Can't Figure Out The Pool Controls In GTA 6",
+      "at": "@start",
+      "until": "@end",
+      "style": "title",
+      "position": "upper",
+      "animation": "none",
+      "purpose": "context"
+    }
+  ],
+  "broll": [],
+  "motions": [],
+  "sfx": [
+    {
+      "at": "w_000037",
+      "sound": "comedy",
+      "variant": "record_scratch",
+      "level": "normal",
+      "reason": "la chute « Shut the f*** up »"
+    }
+  ],
+  "music": {
+    "enabled": false,
+    "reason": "son du live seul ; pas de musique automatique (R5)"
+  },
+  "audio": {
+    "noise_reduction": "none",
+    "normalize": true
+  },
+  "graphics": {
+    "progress_bar": false
+  },
+  "transformation": {
+    "original": "clip d'un live GTA 6 de dasgasd3m sur Kick, téléchargé par l'utilisateur ; campagne RUCKUS × dasgasd3m (permission)",
+    "added_value": "format d'exemple de la campagne : webcam de Dom en grand au-dessus du jeu, titre-phrase fixe, gros sous-titres mot par mot, silences raccourcis, zoom et effet comique, insulte bipée, gros mots masqués, chat incrusté flouté"
+  },
+  "blur": [
+    {
+      "x": 0.0,
+      "y": 0.63,
+      "w": 0.27,
+      "h": 0.37,
+      "reason": "chat des spectateurs incrusté dans l'image (insultes possibles)"
+    }
+  ]
+}
